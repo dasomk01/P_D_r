@@ -1,0 +1,26 @@
+# 야마 선지별 해설 · 흉부 손상(y_chest). 태그 c=올해 김태윤 수업(강의록·STT) / w=학습지에만 / k=수업 외 지식
+_D=[('맞음 – 우측은 간이 완충 ⇒ urgent or elective operation(강의록 p.34)','c'),
+    ('맞음 – 좌측은 bowel herniation 쉬움 ⇒ urgent, 위·대장 strangulation(강의록·STT 4교시 약 14:00)','c'),
+    ('맞음 – Left > right(강의록 p.34)','c'),
+    ('틀림 – 단독 손상보다 severe multisystem trauma 동반이 흔함(강의록 p.34)','c')]
+X = {
+('chest-isth',2025,'객5'):[('완두동맥 – 호발 부위 아님','k'),('대동맥근부(동굴관 접합부) – 호발 부위 아님','w'),('하행대동맥은 가장 치명적인 손상 부위지만 「가장 많은 부위」는 isthmus(강의록 p.28)','c'),('상행대동맥 – 「잘 생기지 않아요」(STT 4교시 약 05:31)','c'),('정답 – aortic isthmus, 동맥관 인대로 고정(강의록 p.28·STT 4교시 약 06:20–09:30)','c')],
+('chest-dia',2025,'객6'):[('a·c만 – b도 맞음','c'),('b·d – d는 틀림','c'),('정답 – a, b, c(강의록 p.34)','c'),('d는 틀린 설명','c'),('d가 틀려서 전부는 아님','c')],
+('chest-dia',2023,'객35'):[_D[0],_D[1],_D[2],('정답(틀린 설명) – 다발성 복합 손상 동반 위험이 큼(강의록 p.34)','c'),('맞음 – 초기 단순 영상에서 놓치기 쉬움(학습지 해설; 강의록 p.36 CT로 rupture vs eventration 감별)','w')],
+('chest-rib',2025,'객94'):[('a·c만 – b·d도 맞음','c'),('b·d만 – a·c도 맞음','c'),('a·b·c만 – d(통증 over 50 days)도 맞음','c'),('d만 – 나머지도 맞음','c'),('정답 – a(9번 아래 골절 → 복부 장기, CT 2nd), b(uncomplicated → conservative), c(bone scan 가장 정확, STT 3교시 약 31:11), d(over 50 days) 모두 맞음(강의록 p.12)','c')],
+('chest-mhtx',2021,'객10'):[('맞음 – 늑간동맥 외 폐·심장·대혈관 손상으로도 고임','w'),('맞음 – 혈흉만으로는 경정맥이 오히려 납작(저혈량)','k'),('정답(부적절) – 시간당 다량 출혈이 지속되면 관찰이 아니라 개흉 고려(올해 강의록 p.42: > 250 mL/hr × 3시간)','c'),('맞음 – 1500 mL 넘는 초기 배액 → 개흉(강의록 p.42)','c'),('맞음 – 탁음·호흡음 감소·저혈압','w')],
+('chest-tampsign',2021,'객31'):[('압전 소견 – pulsus paradoxus','w'),('압전 소견 – CVP 상승(경정맥 팽대)','w'),('정답(소견 아님) – 압전은 맥압이 좁아짐(narrowing)','w'),('김종헌 강의록에서는 압전 소견(흡기 시 경정맥 팽대 증가)','w'),('압전 소견 – Beck triad의 심음 약화','w')],
+('chest-tampsign',2020,'객12'):[('압전 소견','w'),('압전 소견 – CVP 상승','w'),('맥압 증가는 압전 소견이 아님 – 2021 같은 선지 공개 정답','w'),('학습지 답 – 정래영: 압전에서는 Kussmaul sign 없음(김종헌 강의록에는 있음)','w'),('압전 소견 – 심음 약화','w')],
+('chest-lungop',2021,'객32'):[('정답(적응증 아님) – 기준은 > 1500 mL(올해 강의록 p.42도 1500 mL)','c'),('적응증 – delayed operation(persistent air leak)','w'),('적응증 – delayed operation(empyema)','w'),('적응증 – delayed operation(retained hemothorax)','w'),('적응증 – emergent thoracic exploration(강의록 p.9 unresponsive hypotension과 같은 맥락)','c')],
+('chest-hptx',2021,'객33'):[('농흉 소견 아님 – 급성 외상','w'),('기흉만이 아니라 아래쪽 혈액도 있음, 개흉 불필요','w'),('flail chest는 흡기 시 흉벽 함몰 – 영상 소견과 다름','c'),('정답 – 아래 혈액·위 공기 → 혈기흉 → 흉관(누운 환자: 기흉은 위·혈흉은 아래, STT 4교시 약 21:18)','c'),('흉골 골절 소견 아님','w')],
+('chest-aorta',2021,'객34'):[('혈흉 소견 아님','w'),('기흉 소견 아님','w'),('정답(학습지) – 대동맥궁 이상 → dissection, 초기 BP control','w'),('rupture는 더 위중한 소견(학습지)','w'),('무명동맥 손상 소견 아님','w')],
+('chest-diarup',2020,'객11'):[('흉강 안 음영이 장(bowel) – 혈흉 아님','c'),('식도 파열 소견 아님','w'),('대동맥 파열 소견 아님','w'),('정답 – 좌측 횡격막 파열·탈장 → 수술적 repair(강의록 p.34–39: left ⇒ urgent)','c'),('기흉·쐐기절제 아님','w')],
+('chest-thor',2018,'객1'):[('적응증 – > 1500 mL(강의록 p.42)','c'),('적응증 – 흉관을 넣어도 지속되는 혈흉(김경화)','w'),('김경화 강의록에서는 적응증(> 200–300cc/h over 4h); 올해 강의록은 > 250 mL/hr × 3시간','c'),('김경화 강의록에 없어 학습지 답 하나 – 올해 강의록 p.9는 unresponsive hypotension을 적응증으로 둠','c'),('윤재철 해설 답 – 공기는 흉관으로 해결(massive air leak만 적응증)','w')],
+('chest-ng',2018,'객2'):[('혈흉으로 오인하면 흉관 → 탈장된 장 손상 위험','w'),('조영 검사는 NG tube 이후','w'),('먼저 할 처치 아님','w'),('먼저 할 처치 아님','w'),('정답 – NG tube 삽입: 좌측 흉강에 NG tube 확인 = 횡격막 파열 진단(김경화·윤재철 해설)','w')],
+('chest-multirib',2018,'객3'):[('틀림 – incentive spirometry는 폐 합병증 예방에 도움','k'),('틀림 – epidural catheter는 권장(optimal analgesia)','w'),('틀림 – 예방적 흉관 아님(강의록 p.12: uncomplicated → pain control & conservative)','c'),('정답 – epidural analgesia로 합병증·사망률 향상(가이드라인)','w'),('틀림 – 노인이 합병증·사망률 더 높음','k')],
+('chest-tamp',2018,'객15'):[('정답 – Beck triad + CT 심낭 액체 → 압전, 외상성 응고 혈액은 open pericardiotomy(강의록 p.3: pericardiocentesis, operative repair)','c'),('흉강 음영 아님 – 심낭','w'),('대동맥 파열 소견 아님','w'),('대량 혈흉 아님 – 심낭 내 혈액','w'),('긴장성 기흉 아님 – 기관 편위·과팽창 없음','c')],
+('chest-tension',2017,'객24'):[('맞음 – 호흡장애 + 혈역학 불안정(STT 3교시 약 06:07 「ABC 다 흩어지게」)','c'),('맞음 – X-ray 기다리지 않고 임상 진단','w'),('맞음 – 흉강내압↑ → preload↓ → 심박출 감소(STT 3교시 약 06:07)','c'),('맞음 – 즉시 감압(「일단 튜브 넣으면 돼」)','c'),('정답 – 모두 맞음','c')],
+('chest-edt',2017,'객25'):[('맞음 – relief of cardiac tamponade(강의록 p.8)','c'),('맞음 – control of ongoing intrathoracic hemorrhage(강의록 p.8)','c'),('맞음 – open cardiac massage(강의록 p.8)','c'),('맞음 – crossclamp lower thoracic aorta(강의록 p.8)','c'),('정답 – 모두(강의록 p.8 「thoracotomy allows」)','c')],
+('chest-tube',2014,'주27(R)'):[('틀림 – 공기는 위, 액체는 아래(STT 4교시 약 21:18)','c'),('맞음(학습지) – 시술 후 chest PA f/u','w'),('틀림 – 항응고제는 꼭 확인(STT 4교시 약 27:56 「anticoagulant를 물어봐야」)','c'),('틀림 – 늑골 위쪽 가장자리(강의록 p.9 그림: incise along the top of the rib)','c'),('맞음(학습지) – 기계환기 중 천자는 긴장성 기흉 위험','w'),('맞음(학습지, ?) – 많은 양을 빨리 빼면 재팽창 폐부종(STT 3교시 약 09:07 「천천히」)','c')],
+('chest-pcc',2012,'객35'):[('맞음 – 심초음파로 확진','w'),('맞음 – pulsus paradoxus·electrical alternans','w'),('맞음 – subxiphoid, 좌측 어깨 방향 45°','k'),('정답(틀린 설명) – 응고된 혈액이면 천자 무효 → open pericardiotomy','w'),('맞음 – 심전도 유도로 심근 손상 최소화','k')],
+}

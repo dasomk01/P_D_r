@@ -7,6 +7,6 @@ IMG = {
  'y-trauma-diaph-2019':['img/trauma-diaph-2019.jpg'],    # p83 2019 객13 흉부 X선
  'y-trauma-tampo-2019':['img/trauma-tampo-2019.jpg'],    # p83 2019 객14 흉부 CT
  'y-trauma-diaph-2018':['img/trauma-diaph-2018.jpg'],    # p86 2018 객14 흉부 X선
- 'y-trauma-tampo-2018':['img/trauma-tampo-2018.jpg'],    # p87 2018 객15 흉부 CT
 }
+# 2018 객15(p87, 같은 CT)는 빌드에서 2019 객14 카드로 합쳐짐 → 그림은 2019 것 하나만.
 NOTE = {}

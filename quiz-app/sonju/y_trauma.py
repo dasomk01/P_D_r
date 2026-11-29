@@ -113,7 +113,7 @@ Y=[
  '횡격막 파열로 장기가 흉강으로 탈장: 좌측 가슴이 뿌옇게, 종격동 음영이 오른쪽으로 약간 치우침, 좌측 가슴 장음. 윤재철 교수님 해설 강의 참고.',['그림 문항(흉부 X선)','2019 객13과 같은 증례(선지에 영문 병기만 다름)'],LJ),
 (S,'trauma-tampo',2018,'객15','35세 남자가 앞가슴에 자상 (penetration wound)을 입고 내원하였다. 내원 당시 혈압 80/50 mmHg, 맥박 수 130회/분, 호흡수 24회/분이었다. 경부 정맥은 팽대되어 있었고, 청진에서 심음이 약하게 들렸다. 환자의 CT 소견이 다음과 같을 때 이 환자의 진단명과 술기 명을 정확하게 나열한 것은?',
  ['심장눌림증(Cardiac tamponade) - 심장막창냄술 (Pericardiotomy)','혈기흉(Hemopneumothorax) - 흉관삽입술 (Closed thoracostomy)','대동맥파열(Aortic rupture) - 대동맥 교차 클램프 (Aortic cross clamping)','대량혈흉(Massive hemothorax) - 응급개흉술 (Emergency thoracotomy)','긴장성기흉(Tension pneumothorax) - 바늘천자술 (Needle decompression)'],[1],
- '해설 강의: 심낭에 물이 차 있어 cardiac tamponade. 강의록(thoracic trauma 2017): pericardiocentesis는 subxiphoid로, 심낭 혈액이 응고된 외상 환자는 open pericardiotomy 필요. '+_TAMP,['그림 문항(흉부 CT 관상면)','2019 객14와 같은 문제'],KK),
+ '해설 강의: 심낭에 물이 차 있어 cardiac tamponade. 강의록(thoracic trauma 2017): pericardiocentesis는 subxiphoid로, 심낭 혈액이 응고된 외상 환자는 open pericardiotomy 필요. '+_TAMP,['그림 문항(흉부 CT 관상면)'],KK),
 # p87–88 (2017)
 (S,'trauma-head17',2017,'객27','다음 중 두부외상환자에게서 주의해야 하는 것은?',
  ['Keep cerebral perfusion, MAP>90mmHg','Reduction of increased ICP','Maintenance of normal MAP','Restoration of normal oxygenation and normocapnia','all of these'],[5],
