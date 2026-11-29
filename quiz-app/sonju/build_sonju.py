@@ -1,0 +1,151 @@
+# 손상과 주술기의학(손주술) 문풀 빌드 – 이과 앱(quiz-app/ent)과 같은 구조.  python3 build_sonju.py → sonju-app.html
+# 출력의 errs·dup·구역누락·answer-much-longer 가 모두 비어야 한다.
+import importlib,sys,json,collections,os,re,difflib,glob,hashlib,random,base64
+D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D)
+from mk import build
+def opt(mod,name,default):
+  return getattr(importlib.import_module(mod),name) if os.path.exists(D+'/'+mod+'.py') else default
+def gl(pat,name):
+  o={}
+  for p in sorted(glob.glob(D+'/'+pat)): o.update(getattr(importlib.import_module(os.path.basename(p)[:-3]),name,{}))
+  return o
+from lessons import MODS,YMODS,YSEC,YSRC,PRE,PREFAM   # 수업 순서·야마 구역 배치(lessons.py)
+TQ=opt('tq_tyb','TQ',{})     # 티야방 내용을 문제로 만든 티야 {수업 모듈:[튜플]}
+FQ=opt('fq_fh','FQ',{})      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
+FIX=gl('fix_choices*.py','FIX')   # 길이로 정답이 티 나지 않게 다시 쓴 선지 {키:[선지5]}
+EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS')
+TYB=opt('tyb','TYB',{})
+IMG=gl('yimg_*.py','IMG'); INOTE=gl('yimg_*.py','NOTE')
+YX=gl('yx_*.py','X')
+AF=opt('ansfix','F',{}); MA=opt('memo_ans','A',{})
+def imgs(k): return ['data:image/'+('png' if f.endswith('png') else 'jpeg')+';base64,'+base64.b64encode(open(D+'/'+f,'rb').read()).decode() for f in IMG.get(k,[])]
+P='sj-'
+
+def N(t): return re.sub(r'[\s\W_]+','',t.lower())
+def R(a,b): return difflib.SequenceMatcher(None,N(a),N(b)).ratio()
+def same(c,s,ch,ans):
+  if not c['ans'] or not ans or R(c['stem'],s)<0.8 or len(c['ch'])!=len(ch): return False
+  if R(' '.join(c['ch'][a-1] for a in c['ans']),' '.join(ch[a-1] for a in ans))<0.85: return False
+  return min(R(x,y) for x,y in zip(c['ch'],ch))>=0.9
+def cfnote(cf,prof):
+  g=collections.OrderedDict()
+  for y in sorted(cf,reverse=True): g.setdefault(cf[y] or '미상',[]).append(y)
+  if not g: return None
+  t='✍️ 출제: '+' / '.join(p+(' 교수님' if p!='미상' else '')+' ('+'·'.join(ys)+')' for p,ys in g.items())
+  if any(p not in (prof,'미상') and p not in prof for p in g): t+=' — 올해 담당 '+prof+' 교수님과 다른 교수님 출제 포함'
+  return t
+TAG={'c':' 🎓올해 수업','w':' 📚학습지에만(올해 수업엔 없음)','k':' 🧠수업 외 지식(학습지·올해 수업 모두 없음)'}
+def yexps(c):
+  y,n=c['ys'][0].split(); x=YX.get((c['f'],int(y),n))
+  if not x: return []
+  if len(x)!=len(c['ch']): print('YX 선지 수 불일치',c['f'],y,n); return []
+  return [t+TAG[g] for t,g in x]
+def secof(code):
+  if code in PRE: return PRE[code][:2]
+  return importlib.import_module(YSEC[code]).SEC
+
+def yama():
+  cards=[];fam=collections.defaultdict(list)
+  for m in YMODS:
+    for sec,f,y,n,stem,ch,ans,basis,notes,prof in importlib.import_module(m).Y:
+      yl='%d %s'%(y,n)
+      if stem is None and ans is None:            # 바로 앞 해와 같은 문제
+        c=fam[f][-1]; c['ys'].append(yl); c['cf'][str(y)]=prof; c['notes']+=list(notes or []); continue
+      if stem is None:                             # 문제·선지는 앞과 같고 정답만 다른 해 → 따로 카드
+        stem,ch=fam[f][-1]['stem'],fam[f][-1]['ch']; basis=basis or fam[f][-1]['basis']
+      excl=not ans and bool(ch)
+      for c in fam[f]:
+        if not excl and same(c,stem,ch,ans): c['ys'].append(yl); c['cf'][str(y)]=prof; c['notes']+=list(notes or []); break
+      else:
+        c=dict(m=m,sec=PREFAM.get(f,sec),f=f,ys=[yl],stem=stem,ch=ch,ans=ans,basis=basis,notes=list(notes or []),excl=excl,cf={str(y):prof})
+        fam[f].append(c);cards.append(c)
+  out=collections.defaultdict(list);seen=set()
+  for c in cards:
+    allys=[y for d in fam[c['f']] for y in d['ys']]
+    rep=len({y.split()[0] for y in allys})
+    k='y-'+c['f']+'-'+c['ys'][0].split()[0]
+    if k in seen: k+='-'+c['ys'][0].split()[1]
+    seen.add(k)
+    notes=list(dict.fromkeys(c['notes']))
+    if len(c['ys'])>1: notes=['같은 문제(문제·선지 거의 동일): '+' · '.join(c['ys'][1:])]+notes
+    if c['excl']: notes=notes+['학습지 정답 그대로는 채점하지 않고, 확인되면 반영할게요.']
+    tb=TYB.get(k) or TYB.get('fam:'+c['f']);ex=EXP.get(k,{});cls=ex.get('cls') or CLS.get(c['f'])
+    parts=['📌 티야방('+tb[0]+'): '+tb[1]] if tb else []
+    if cls: parts.append('🎓 올해 수업 기준: '+cls)
+    parts.append('📚 학습지 해설: '+ex['wb'] if ex.get('wb') else '📚 학습지 해설 요약: '+c['basis'])
+    sec,prof=secof(c['sec'])
+    cn=cfnote(c['cf'],prof)
+    if cn: notes=[cn]+notes
+    out[c['sec']].append(dict(k=P+k,fam=c['f'],area='야마',prof=prof,sec=sec,meta='근거: '+YSRC[c['sec']],tyb=bool(tb),
+      year=c['ys'][0],type='객' if c['ch'] else '주',rep=rep,repyears=' · '.join(y for y in allys if y!=c['ys'][0]) if rep>1 else '',
+      stem=c['stem'],choices=c['ch'],ans=c['ans'],excl=c['excl'],imgs=imgs(k),vis=[],notes=notes,basis='\n\n'.join(parts),exps=yexps(c),ai='',ymod=c['m']))
+  return out
+
+Y=yama()
+items=[];errs=[]
+def tiya(m):
+  M=importlib.import_module(m); sec,prof=M.SEC
+  for t in M.Q+TQ.get(m,[])+FQ.get(m,[]):
+    area,k,stem,ch,ans,basis,exps,src=t[:8]; qn=list(t[8]) if len(t)>8 else []
+    ch=FIX.get(k,ch)
+    r=random.Random(int(hashlib.md5(k.encode()).hexdigest(),16)); idx=list(range(len(ch)))
+    if area=='형성평가' and not stem.startswith(('🤍','💜')): stem='🤍형성평가 '+stem
+    if '원문' not in src: r.shuffle(idx)   # 형성평가 원문은 선지 순서 그대로
+    ch=[ch[i] for i in idx]; exps=[exps[i] for i in idx]; ans=idx.index(ans-1)+1
+    if not (len(ch)==5 or '원문' in src and len(ch) in (4,5)) or len(exps)!=len(ch) or not 1<=ans<=len(ch): errs.append((k,len(ch),len(exps),ans))
+    tb=TYB.get(k)
+    if not tb and src.startswith('티야방'): tb=(src.split()[1],'')
+    if tb and tb[1]: basis='📌 티야방('+tb[0]+'): '+tb[1]+'\n\n'+basis
+    items.append(dict(k=P+k,area=area,prof=prof,sec=sec,meta=('📌티야방 · ' if tb else '')+'근거: '+src,tyb=bool(tb),
+      year='',type='객',rep=1,stem=stem,choices=ch,ans=[ans],imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=exps,ai=''))
+for m in MODS:
+  tiya(m)
+  for ys,ym in YSEC.items():
+    if ym==m: items+=Y[ys]
+  for ys,v in PRE.items():
+    if v[2]==m: items+=Y[ys]
+for ys,v in PRE.items():          # 아직 수업 전이고 붙일 수업도 없는 구역 → 맨 뒤
+  if v[2] is None: items+=Y[ys]
+for i in items:
+  if i['area']=='야마' and not i.get('excl') and i['choices'] and (not i['ans'] or max(i['ans'])>len(i['choices'])): errs.append(i['k'])
+_AU=[e for f in sorted(glob.glob(D+'/audit/g*.json')) for e in json.load(open(f))]
+L=len(P)
+for e in _AU:   # 강의록 전수 점검 결과 {key,current,proposed,type,confidence,reason_ko,fix_text}
+  for i in items:
+    if i['k'][L:]!=e['key']: continue
+    ft=e.get('fix_text')
+    if ft and i['choices'] and 1<=ft['choice']<=len(i['choices']):
+      c=i['choices'][ft['choice']-1]; i['choices'][ft['choice']-1]=c.replace(ft['from'],ft['to']) if ft['from'] in c else c
+    hm=e['confidence'] in ('high','medium')
+    if hm and e['type'] in ('wrong','multi','excl-resolved') and e.get('proposed') and i['choices']:
+      if sorted(e['proposed'])!=sorted(i['ans']): i['ans']=list(e['proposed']); i['excl']=False; i['notes']=['✏️ 정답 수정(강의록 점검): '+'·'.join('①②③④⑤'[n-1] for n in e['proposed'])+(' (복수정답 – 모두 골라야 정답)' if len(e['proposed'])>1 else '')]+list(i['notes'])
+    if hm and e['type']=='none' and i['choices']:
+      i['ans']=[]; i['excl']=True; i['notes']=['✏️ 맞는 답이 없는 문항(강의록 점검) – 채점 안 함']+list(i['notes'])
+    i['notes']=list(i['notes'])+['🔎 강의록 점검('+e['confidence']+'): '+e['reason_ko']]
+for i in items:
+  if i['k'][L:] in AF:   # 수동 정답 수정 {카드키:([새 정답],사유)} – 정답 [] = 해석이 갈려 채점 제외
+    i['ans'],_r=AF[i['k'][L:]]; i['excl']=not i['ans']; i['notes']=[n for n in i['notes'] if not n.startswith(('✏️ 정답 수정(강의록 점검','✏️ 맞는 답이 없는'))]; i['notes']=[('✏️ 정답 수정(강의록·수업 기준): ' if i['ans'] else '⚖️ 해석이 갈려 채점 안 함: ')+_r]+list(i['notes'])
+for i in items:
+  if i['k'][L:] in MA: i['notes']=list(i['notes'])+['💬 메모 답 – \n'+MA[i['k'][L:]]]
+  if i['k'][L:] in INOTE: i['notes']=list(i['notes'])+[INOTE[i['k'][L:]]]
+keys=[i['k'] for i in items]; dup=[k for k,c in collections.Counter(keys).items() if c>1]
+lost=[s for s in Y if s not in YSEC and s not in PRE]
+print(len(items),collections.Counter(i['area'] for i in items),'errs',errs,'dup',dup,'구역누락',lost)
+ym=[i for i in items if i['area']=='야마']
+print('야마',len(ym),'킹야(2회)',sum(i['rep']==2 for i in ym),'킹킹야(3회+)',sum(i['rep']>=3 for i in ym),'확인필요',len([i for i in ym if i.get('excl')]))
+ny=[i for i in items if i['area'] not in ('야마','형성평가')]
+print('정답위치',sorted(collections.Counter(i['ans'][0] for i in ny).items()))
+long=[i['k'] for i in ny if len(i['choices'][i['ans'][0]-1])>1.6*max(len(c) for j,c in enumerate(i['choices']) if j!=i['ans'][0]-1)]
+print('answer-much-longer',len(long),long)
+print('야마 선지별 해설',sum(bool(i['exps']) for i in ym if i['choices']),'/',sum(1 for i in ym if i['choices']))
+noimg=[i['k'] for i in items if not i['imgs'] and any('그림 문항' in n for n in i['notes'])]
+print('그림',sum(bool(i['imgs']) for i in items),'주관식',len([i for i in ym if not i['choices']]),'IMG키없음',[k for k in IMG if P+k not in keys],'그림문항인데그림없음',noimg)
+for i in items:
+  if i['area']=='형성평가': i['fh']=True
+  if i['area']!='야마' and any(n.startswith('국시 기출') for n in i['notes']): i['fh']=i['ks']=True
+print('메모 답',sum(any(n.startswith('💬 메모 답') for n in i['notes']) for i in items),'/',len(MA),'키없음',[k for k in MA if P+k not in keys])
+print('형성평가',sum(bool(i.get('fh')) and not i.get('ks') for i in items),'국시',sum(bool(i.get('ks')) for i in items))
+if os.environ.get('DUMP'): json.dump(items,open(os.environ['DUMP'],'w'),ensure_ascii=False)
+if not items:   # 빈 앱: 안내 카드 하나
+  items=[dict(k=P+'hello',area='안내',prof='',sec='시작',meta='',year='',type='주',rep=1,stem='손상과 주술기의학 문풀 앱이 준비됐어요. 수업이 끝날 때마다 티야(수업 기반)·야마(학습지 기출)를 채워 갈게요.',choices=[],ans=[],imgs=[],vis=[],notes=[],basis='',exps=[],ai='')]
+print(build(items,'손상과 주술기의학 문풀','sonju-app',D+'/sonju-app.html'))
