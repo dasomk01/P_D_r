@@ -10,14 +10,14 @@ def gl(pat,name):
   for p in sorted(glob.glob(D+'/'+pat)): o.update(getattr(importlib.import_module(os.path.basename(p)[:-3]),name,{}))
   return o
 from lessons import MODS,YMODS,YSEC,YSRC,PRE,PREFAM   # 수업 순서·야마 구역 배치(lessons.py)
-TQ=opt('tq_tyb','TQ',{})     # 티야방 내용을 문제로 만든 티야 {수업 모듈:[튜플]}
-FQ=opt('fq_fh','FQ',{})      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
+TQ=gl('tq_*.py','TQ')     # 티야방 내용을 문제로 만든 티야 {수업 모듈:[튜플]}
+FQ=gl('fq_*.py','FQ')      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
 FIX=gl('fix_choices*.py','FIX')   # 길이로 정답이 티 나지 않게 다시 쓴 선지 {키:[선지5]}
 EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS')
 TYB=opt('tyb','TYB',{})
 IMG=gl('yimg_*.py','IMG'); INOTE=gl('yimg_*.py','NOTE')
 YX=gl('yx_*.py','X')
-AF=opt('ansfix','F',{}); MA=opt('memo_ans','A',{})
+AF=gl('ansfix*.py','F'); MA=gl('memo_ans*.py','A')
 def imgs(k): return ['data:image/'+('png' if f.endswith('png') else 'jpeg')+';base64,'+base64.b64encode(open(D+'/'+f,'rb').read()).decode() for f in IMG.get(k,[])]
 P='sj-'
 
