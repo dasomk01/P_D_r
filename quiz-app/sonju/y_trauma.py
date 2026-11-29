@@ -108,10 +108,6 @@ Y=[
 # p84
 (S,'trauma-jvd',2019,'주6','60세 남자환자는 교통사고 후 심한 가슴통증을 주소로 응급실에 내원하였다. 환자의 내원 당시 혈압은 80/40mmHg, 맥박은 140/min, 청진상 심장음은 감소되어 있었다. 환자의 목 부위 진찰 소견이다. 이러한 진찰 소견의 명칭 및 환자의 진단명은?',[],[],
  '정답: 진찰 소견 – jugular vein distension(경정맥 팽대), 진단명 – cardiac tamponade. 문제 해설 때 교수님이 이렇게 적으라고 함. 앞 객관식(객14)과 겹침.',['주관식 – 답: 경정맥 팽대(JVD) / 심낭압전(cardiac tamponade)','학습지에는 목 진찰 사진이 실려 있지 않음(문제 글만 복원)'],LJ),
-(S,'trauma-prehosp',2018,'객8',None,None,None,None,None,LJ) if False else None,
-]
-Y=[y for y in Y if y]
-Y+=[
 (S,'trauma-diaph',2018,'객14','56세 남자환자가 1.5 ton 트럭을 운전하던 중 가드레일을 들이받고 119를 통하여 응급실로 이송되었다. 내원당시 혈압은 90/50 mmHg, 맥박은 120/min, 호흡수는 20/min 이었다. 좌측 가슴에서 장음이 청진되었다. 내원 당시 시행한 chest X-ray는 다음과 같았다. 가장 가능성이 있는 진단은?',
  ['동요흉 (flail chest)','횡경막파열 (diaphragmatic rupture)','대동맥파열 (aortic rupture)','식도파열 (esophageal rupture)','폐좌상 (pulmonary contusion)'],[2],
  '횡격막 파열로 장기가 흉강으로 탈장: 좌측 가슴이 뿌옇게, 종격동 음영이 오른쪽으로 약간 치우침, 좌측 가슴 장음. 윤재철 교수님 해설 강의 참고.',['그림 문항(흉부 X선)','2019 객13과 같은 증례(선지에 영문 병기만 다름)'],LJ),
