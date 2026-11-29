@@ -1,23 +1,23 @@
 # 🎓 올해 수업 기준 점검(묶음별) – 「저혈압과 쇼크」 야마(y_shock)
-# 'shock' 구역(진영호 출제) → 정태오 11/25 5교시 강의록 「Shock(손주의학) 2026」(쪽 이미지 준비 안 됨 → 슬라이드 제목)·STT 「1795581064.4126868」
+# 'shock' 구역(진영호 출제) → 정태오 11/25 5교시 강의록 「Shock(손주의학) 2026」(86쪽, 11/29 페이지 이미지 전체 확인 → p.N)·STT 「1795581064.4126868」
 # 'shockped' 구역(정연준 출제) → 신현백 11/25 3–4교시 강의록 「Shock (소아외과 신현백)」(쪽은 q05_shockped 근거 표기 그대로)·STT 「1125 3교시」 + 정태오 수업
 JT='🔎 정태오 강의록 '; SH='🔎 신현백 강의록 '
 CLS = {
  # ── 진영호(응급의학과) 구역
- 'shk-fluidcl': JT+'「수액 재소생 전략」(SSC 2021): Balanced crystalloids 권장 – 0.9% NS 다량 시 hyperchloremic metabolic acidosis → LR·Plasmalyte 우선, 교질액 이득 없음. STT 약 16:32–18:24 「노말 셀라인 Cl 154… 노말이 아니다」. 학습지 정답 그대로 맞음.',
- 'shk-plr10': JT+'「PLR」: 다리 45°, 약 300 mL, SV·CO > 10% 증가 → 양성. STT 약 13:55 「스트로크 볼륨이 10% 이상 증가」. 정답 ② 맞음(신현백 강의록 p.36은 BP 10–15% 상승으로 표현).',
- 'shk-plr': JT+': PLR(+) → 수액, NS 대신 balanced, 교질액 불필요, 혈관이 「full」일 때 승압제, 초기 500–1000 mL/5–20분·총 30 mL/kg. 2017 객26 학습지 정답 ①은 해설 내용(PLR)과 어긋남 → ②로 수정.',
- 'shk-type': JT+'「쇼크의 4대 혈역학적 분류」 표: 저혈량 preload↓↓ SVR↑↑ CO↓↓ / 심장성 preload↑↑ SVR↑↑ CO↓↓ / 폐쇄성 preload↓ SVR↑↑ CO↓↓ / 분배성 preload 감소·정상 SVR↓↓↓ CO 증가·혼합. STT 약 06:37–08:34. 정답 모두 맞음. 참고: 척수쇼크(spinal shock)는 신경성 쇼크와 다른 개념(STT 약 54:34).',
- 'shk-anaph': JT+'「Anaphylactic Shock」: 국소 두드러기 → 전신 진행 가능, 60분 이내, 빠를수록 중증, biphasic 최대 20%(3–4h), hoarseness = 후두부종, 재발률 곤충 40–60%·조영제 20–40%·페니실린 10–20%. 정답 모두 맞음.',
- 'shk-h1': JT+'Sepsis 치료 + STT 약 46:50–47:58: 1-hour bundle – lactate, 항생제 전 혈액배양, broad spectrum 항생제(1시간 이내, 늦어도 3시간), 저혈압에 수액, 안 되면 승압제로 MAP 65. 스테로이드·「배양 확인 후 항생제」는 번들 아님 → 정답 ② 맞음.',
- 'shk-ptx': JT+'「Obstructive Shock – Tension pneumothorax」: no tests needed, needle decompression·chest tube. STT 약 59:16: 미드클라비큘러 라인 2번째 늑간에 라지보어 니들. 정답 맞음.',
- 'shk-ne': JT+'「Vasopressor 가이드라인」: NE 1차, dopamine 사용 강하게 자제. STT 약 21:08 「퍼스트 초이스는 노르에피네프린… 도파는 거의 안 씁니다」. 수액 2 L 후에도 저혈압 → ④ NE. 2017(추가복원) 학습지 정답 ① 도파민은 올해 기준 틀림 → ④로 수정.',
- 'shk-rvmi': JT+'「Treatment of Cardiogenic Shock」: RV infarct – fluids(volume loading), 질산염·이뇨제 피함. 강의록 예제 「55 yo M, crushing CP → Cardiogenic」. 정답 ④ 신속 수액 맞음.',
- 'shk-auto': JT+'「Understanding Shock」: SNS → vasoconstriction(Anrep)·HR↑(Bowditch)·수축력(CO)↑ / RAAS → 수분·Na 보존. STT 약 01:46. 정답 맞음(2021 ① 빈호흡은 반응 목록에 없음).',
- 'shk-qsofa': JT+'「Quick SOFA」 + STT 약 44:51: 호흡수·멘탈·혈압 100 이하. 신현백 p.16: RR ≥22·의식변화·SBP ≤100 중 2개. 정답 ① 맞음.',
- 'shk-ssc17': JT+'승압제 표: NE 1차(epinephrine은 NE 실패 시 2차), D(Delivery): Hb ≥7–9, 목표 MAP ≥65. → 다섯 선지 모두 틀림. 2018은 교수님이 「답 없음」 확인, 2017 학습지 「④?」도 올해 기준 답 없음 → 채점 제외.',
- 'shk-egdt': JT+'「재소생 목표」 MAP ≥65·ScvO2 >70% + STT 약 25:52 「65에서 90… 중심정맥은 10 이상… 산소 포화도 70 이상」 → CVP(복원 「CAP」)–MAP–SvO2 = ①.',
- 'shk-ssc12': JT+'「Vasopressor 가이드라인」: Dopamine 「사용 강하게 자제(부정맥·사망률 증가)」, NE 1차, vasopressin 2차 병용 → 학습지 정답 ① 「저용량 dopamine 신기능 유지」와 ② 「NE·dopamine 중 하나」 모두 올해 기준 틀림 → 채점 제외.',
+ 'shk-fluidcl': JT+'p.17 「수액 재소생 전략」(SSC 2021): Balanced crystalloids 권장 – 0.9% NS 다량 시 hyperchloremic metabolic acidosis → LR·Plasmalyte 우선, 교질액 이득 없음, p.14·p.55 동일. STT 약 16:32–18:24 「노말 셀라인 Cl 154… 노말이 아니다」. 학습지 정답 그대로 맞음.',
+ 'shk-plr10': JT+'p.17–18 「PLR」: 다리 45°(3분), 약 300 mL, SV·CO > 10% 증가 → 양성. STT 약 13:55 「스트로크 볼륨이 10% 이상 증가」. 정답 ② 맞음(신현백 강의록 p.36은 BP 10–15% 상승으로 표현).',
+ 'shk-plr': JT+'p.17–19: PLR(+) → 수액, NS 대신 balanced, 교질액 불필요, 혈관이 「full」일 때 승압제, 초기 500–1000 mL/5–20분·총 30 mL/kg. 2017 객26 학습지 정답 ①은 해설 내용(PLR)과 어긋남 → ②로 수정.',
+ 'shk-type': JT+'p.8 「쇼크의 4대 혈역학적 분류」 표(p.26 영문 표 동일): 저혈량 preload↓↓ SVR↑↑ CO↓↓ / 심장성 preload↑↑ SVR↑↑ CO↓↓ / 폐쇄성 preload↓ SVR↑↑ CO↓↓ / 분배성 preload 감소·정상 SVR↓↓↓ CO 증가·혼합(화상 = 저혈량성 원인). STT 약 06:37–08:34. 정답 모두 맞음. 참고: 척수쇼크(spinal shock)는 신경성 쇼크와 다른 개념(STT 약 54:34).',
+ 'shk-anaph': JT+'p.61–64 「Anaphylactic Shock」(p.42 요약도 같음): 국소 두드러기 → 전신 진행 가능, 60분 이내, 빠를수록 중증, biphasic 최대 20%(3–4h), hoarseness = 후두부종, 재발률 곤충 40–60%·조영제 20–40%·페니실린 10–20%. 정답 모두 맞음.',
+ 'shk-h1': JT+'p.58 「Hour-1 Bundle」: lactate(>2면 재측정)·항생제 전 혈액배양·광범위 항생제 즉시·저혈압 또는 lactate ≥4면 정질액 30 mL/kg·지속 저혈압에 승압제(MAP ≥65) + STT 약 46:50–47:58: 1-hour bundle – lactate, 항생제 전 혈액배양, broad spectrum 항생제(1시간 이내, 늦어도 3시간), 저혈압에 수액, 안 되면 승압제로 MAP 65. 스테로이드·「배양 확인 후 항생제」는 번들 아님 → 정답 ② 맞음.',
+ 'shk-ptx': JT+'p.76 「Obstructive Shock – Tension pneumothorax」: no tests needed, needle decompression·chest tube, p.78 그림 midclavicular line 2nd ICS. STT 약 59:16: 미드클라비큘러 라인 2번째 늑간에 라지보어 니들. 정답 맞음.',
+ 'shk-ne': JT+'p.21 「Vasopressor 가이드라인」: NE 1차, dopamine 사용 강하게 자제. STT 약 21:08 「퍼스트 초이스는 노르에피네프린… 도파는 거의 안 씁니다」. 수액 2 L 후에도 저혈압 → ④ NE. 2017(추가복원) 학습지 정답 ① 도파민은 올해 기준 틀림 → ④로 수정.',
+ 'shk-rvmi': JT+'p.39 「Treatment of Cardiogenic Shock」: RV infarct – fluids(volume loading), 질산염·이뇨제 피함. p.40 증례 「55세 남성, 짓누르는 흉통·발한·빈맥·차가운 사지」, RV 경색엔 수액 필수·질산염·이뇨제 절대 금기. 정답 ④ 신속 수액 맞음.',
+ 'shk-auto': JT+'p.2 「Understanding Shock」(p.4 요약): SNS → vasoconstriction(Anrep)·HR↑(Bowditch)·수축력(CO)↑ / RAAS → 수분·Na 보존. STT 약 01:46. 정답 맞음(2021 ① 빈호흡은 반응 목록에 없음).',
+ 'shk-qsofa': JT+'p.49 「Quick SOFA」: RR ≥22/min·altered mentation·SBP ≤100 + STT 약 44:51: 호흡수·멘탈·혈압 100 이하. 신현백 p.16: RR ≥22·의식변화·SBP ≤100 중 2개. 정답 ① 맞음.',
+ 'shk-ssc17': JT+'p.21 승압제 표: NE 1차(epinephrine은 NE 실패 시 2차), p.13·22 D(Delivery): Hb ≥7–9, p.23 목표 MAP ≥65, p.17 초기 30 mL/kg(6시간 기준 없음), p.58 배양은 항생제 전 채취만. → 다섯 선지 모두 틀림. 2018은 교수님이 「답 없음」 확인, 2017 학습지 「④?」도 올해 기준 답 없음 → 채점 제외.',
+ 'shk-egdt': JT+'p.23 재소생 목표 MAP ≥65·ScvO2 >70%, p.24 Endpoints: MAP 65–90·소변 >0.5·CVP 8–12·ScvO2 >70% + STT 약 25:52 「65에서 90… 중심정맥은 10 이상… 산소 포화도 70 이상」 → CVP(복원 「CAP」)–MAP–SvO2 = ①.',
+ 'shk-ssc12': JT+'p.21 「Vasopressor 가이드라인」: Dopamine 「사용 강하게 자제(부정맥·사망률 증가)」, NE 1차, vasopressin 2차 병용, epinephrine NE 실패 시 2차, p.17·29 수액은 30 mL/kg·대개 2 L(교수님) → 학습지 정답 ① 「저용량 dopamine 신기능 유지」와 ② 「NE·dopamine 중 하나」 모두 올해 기준 틀림 → 채점 제외.',
  # ── 정연준(소아외과) 구역 – 신현백 수업
  'shk-hypo': SH+'p.7–8: 출혈 → HR↑(가장 빠름), BP↓면 이미 대량출혈(Class III 30–40%). 외상·복부팽만·저혈압·빈맥·Hb 8·젖산 산증 → 저혈량(출혈)성. 정답 ① 맞음.',
  'shk-cvp': '🔎 신현백 STT 약 49:53–53:14: 쇄골하정맥은 덜 불편하나 기흉·압박지혈 곤란, 내경정맥은 그 면에서 안전·초음파 잘 보임. 「가장 널리·유지 쉽고 편한」 = 쇄골하 ③ 그대로. 2019 「부작용 가장 적고 성공률 낮은」 외경정맥은 올해 수업에 없음(📚).',
