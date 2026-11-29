@@ -1,8 +1,8 @@
 # 정태오 교수님 (응급의학과) – 11/25 5–6교시 Shock(쇼크의 응급 진단과 치료 개론)
 
-자료: 강의록 「Shock(손주의학) 2026.pdf」(86쪽, 글자층은 읽힘 / 페이지 이미지는 「AI 원본 준비」 전이라 못 봄 → 근거는 슬라이드 제목으로 표기), STT 「1795581064.4126868.txt」(2026.11.25 오후 4:56 녹음, 65분 29초 – 5교시 시작해 6교시 시간 전에 끝남: 「혼자 연습할 때는 1시간 40분… 빨리 했는데」).
+자료: 강의록 「Shock(손주의학) 2026.pdf」(86쪽 – 11/29 페이지 이미지 전체(p.1–86) 확인, 근거는 「강의록 p.N」), STT 「1795581064.4126868.txt」(2026.11.25 오후 4:56 녹음, 65분 29초 – 5교시 시작해 6교시 시간 전에 끝남: 「혼자 연습할 때는 1시간 40분… 빨리 했는데」).
 - 시작(약 00:00): 앞 수업(신현백 교수님 쇼크)과 「겹치는 게 좀 많네… 겹치는 부분이 있으니까 그런 것들은 그냥 넘어가면서」.
-- 강의록 SOFA·qSOFA·Sepsis bundle·Antibiotic timing·「3 components of sepsis management」 슬라이드는 그림뿐(글자층 없음) → 내용은 STT로 확인.
+- 글자층이 없던 그림 슬라이드도 이미지로 확인: SOFA 표 p.48, Sepsis-3 기준 p.47, qSOFA p.49·한계 p.50, 3 components p.54, Antibiotic Timing p.57·59, Hour-1 Bundle p.58 → q06 s06-30~33 추가.
 
 ## 시험·출제 관련 직접 발언
 - 이번 STT에는 「시험에 낸다」 같은 직접 출제 발언이 없음.
@@ -26,6 +26,23 @@
 - 약 59:16 긴장성 기흉 – mid-clavicular line 2번째 늑간 large-bore needle → 이후 흉관.
 - 약 1:00:24 심낭압전 – 같은 50 cc라도 「갑자기」 차면 압전(속도가 중요), Beck 삼징.
 - 약 1:01:24 D-dimer는 민감도 높고 특이도 낮음, 진단은 CT angio.
+
+## 강의록 슬라이드 표시(이미지 확인, p.1–86)
+- 「시험」「중요」「★」 같은 글자 표시는 86쪽 어디에도 없음. 강조는 빨강·파랑 글씨·밑줄·별표(***)뿐:
+- p.2 빨강 「autonomic responses」 / p.3 파랑 「systemic metabolic lactic acidosis」 / p.6 파랑 「Lactate (& BE)」.
+- p.7 빨강 「Bedside US」「CT」 / p.8 4대 분류 표에서 분배성 SVR 「현저히 감소(↓↓↓)」만 빨강 / p.10 RUSH 「2. Tank」 칸만 빨간 테두리.
+- p.12 ABCDE 머리글자 빨강 / p.16 빨강 「tachypnea」, 「Mechanical ventilation and sedation decrease WOB and improves survival」(문장 전체 빨강).
+- p.21 승압제 표 – Dopamine 「사용 강하게 자제(부정맥 발생률 및 사망률 증가)」만 빨강.
+- p.46 빨강 「dysregulated host response」 / p.47 밑줄: 「infection」「acute increase of ≥2 SOFA points」(빨강), 「Sepsis」「vasopressor therapy」「lactate >2 mmol/L (18 mg/dL)」(파랑).
+- p.50 qSOFA 경고 칸에 빨간 사선(2021 가이드라인: qSOFA 단일 선별 권장 안 함 → 성인 패혈증 의심 시 lactate >2 측정).
+- p.51 상자 「Pediatrics still using this one.」(SIRS 기반 정의 – 소아는 아직 SIRS).
+- p.55 「NS IVF bolus 1–2 L wide open … *** hyperchloremia deleterious effects on the kidneys」(별표 3개) → balanced solution.
+- p.56 빨강 「Antibiotics – Survival correlates with how quickly the correct drug was given」.
+- p.61 파랑 「IgE mediated」/「Not IgE mediated」(anaphylactoid) / p.64 파랑 「within 60 minutes」「Biphasic phenomenon」 / p.67 파랑 「unopposed alpha stimulation」.
+- p.71 빨강 「Spinal shock」 + 파랑 「not the same as neurogenic shock, the terms are not interchangeable」 / p.72 「Any injury above T1」.
+- p.76·79·81·83 폐쇄성 원인 제목(Tension pneumothorax·Cardiac tamponade·Pulmonary embolism·Aortic stenosis) 빨강.
+- 주의: p.85 MODS 요약 그림은 폐쇄성을 「↓Afterload」로 그렸지만 p.8·26·75 표는 폐쇄성 SVR ↑ – 문제 풀이는 p.8 표 기준.
+- 참고 수치(이미지 확인): p.11 맥박 촉지 carotid 40·femoral 60·radial 80 / p.24 Endpoints MAP 65–90·소변 >0.5·CVP 8–12·ScvO2 >70% / p.21 NE 0.01–3 mcg/kg/min, vasopressin 0.03–0.04 units/min / p.17 수액 500–1000 mL 5–20분, 30 mL/kg / p.58 Hour-1 bundle 수액 기준 「저혈압 또는 lactate ≥4 mmol/L」.
 
 ## 넘어감 / 몰라도 됨
 - 약 11:55 ABCDE 요약 슬라이드: 「그냥 보고 계세요. 이건 중요한 건 아니니까… AI가 그냥 정리해서 나오는 거니까 그게 중요한 건 아닙니다」.
