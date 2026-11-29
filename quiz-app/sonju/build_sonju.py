@@ -7,7 +7,9 @@ def opt(mod,name,default):
   return getattr(importlib.import_module(mod),name) if os.path.exists(D+'/'+mod+'.py') else default
 def gl(pat,name):
   o={}
-  for p in sorted(glob.glob(D+'/'+pat)): o.update(getattr(importlib.import_module(os.path.basename(p)[:-3]),name,{}))
+  for p in sorted(glob.glob(D+'/'+pat)):
+    try: o.update(getattr(importlib.import_module(os.path.basename(p)[:-3]),name,{}))
+    except Exception as e: print('⚠ 읽기 실패(건너뜀)',os.path.basename(p),repr(e)[:120])
   return o
 from lessons import MODS,YMODS,YSEC,YSRC,PRE,PREFAM   # 수업 순서·야마 구역 배치(lessons.py)
 TQ=gl('tq_*.py','TQ')     # 티야방 내용을 문제로 만든 티야 {수업 모듈:[튜플]}
