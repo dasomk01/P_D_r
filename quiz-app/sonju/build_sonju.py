@@ -148,4 +148,4 @@ print('형성평가',sum(bool(i.get('fh')) and not i.get('ks') for i in items),'
 if os.environ.get('DUMP'): json.dump(items,open(os.environ['DUMP'],'w'),ensure_ascii=False)
 if not items:   # 빈 앱: 안내 카드 하나
   items=[dict(k=P+'hello',area='안내',prof='',sec='시작',meta='',year='',type='주',rep=1,stem='손상과 주술기의학 문풀 앱이 준비됐어요. 수업이 끝날 때마다 티야(수업 기반)·야마(학습지 기출)를 채워 갈게요.',choices=[],ans=[],imgs=[],vis=[],notes=[],basis='',exps=[],ai='')]
-print(build(items,'손상과 주술기의학 문풀','sonju-app',D+'/sonju-app.html'))
+print(build(items,'손상과 주술기의학 문풀','sonju-app',D+('/test-app.html' if os.environ.get('ONLY') else '/sonju-app.html')))
