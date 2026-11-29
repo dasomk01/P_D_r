@@ -19,7 +19,7 @@ def gll(pat,name):   # {모듈:[튜플]} 을 파일끼리 이어 붙임(같은 �
       for k,v in getattr(importlib.import_module(os.path.basename(p)[:-3]),name,{}).items(): o.setdefault(k,[]).extend(v)
     except Exception as e: print('⚠ 읽기 실패(건너뜀)',os.path.basename(p),repr(e)[:120])
   return o
-TQ=gll('tq_*.py','TQ')     # 티야방 내용을 문제로 만든 티야 {수업 모듈:[튜플]}
+TQ=gll('tq_*.py','TQ'); CGK=gl('tq_*.py','CGK')     # 티야방 내용을 문제로 만든 티야 {수업 모듈:[튜플]}
 FQ=gll('fq_*.py','FQ')      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
 FIX=gl('fix_choices*.py','FIX')   # 길이로 정답이 티 나지 않게 다시 쓴 선지 {키:[선지5]}
 EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS')
@@ -105,7 +105,8 @@ def tiya(m):
     tb=TYB.get(k)
     if not tb and src.startswith('티야방'): tb=(src.split()[1],'')
     if tb and tb[1]: basis='📌 티야방('+tb[0]+'): '+tb[1]+'\n\n'+basis
-    cg=area=='출제경향' or src.startswith('🔥')   # 🔥 출제경향 예상문제 – 수업 티야 안에 두고 칩으로도 모음
+    cg=area=='출제경향' or src.startswith('🔥') or k in CGK
+    if k in CGK: basis='🔥 출제경향: '+CGK[k]+'\n\n'+basis   # 🔥 출제경향 예상문제 – 수업 티야 안에 두고 칩으로도 모음
     if cg and not stem.startswith('🔥'): stem='🔥 '+stem
     items.append(dict(k=P+k,area=area,prof=prof,sec=sec,cg=cg,meta=('🔥출제경향 예상 · ' if cg else '')+('📌티야방 · ' if tb else '')+'근거: '+src,tyb=bool(tb),
       year='',type='객',rep=1,stem=stem,choices=ch,ans=[ans],imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=exps,ai=''))
