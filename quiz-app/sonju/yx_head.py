@@ -1,28 +1,28 @@
 # 야마 선지별 해설 · 두경부 손상(y_head). 태그 c=🎓올해 수업(박정수 11/27 2교시 강의록·STT) / w=📚학습지에만 / k=🧠수업 외 지식
-# 척추(spine) 문항은 오영민 교수님 11/30 수업 전 – 올해 강의록·STT가 없으므로 학습지(w)·일반 지식(k)으로만.
+# 척추(spine) 문항은 오영민 교수님 11/30 1교시 「경부손상」 강의록·STT로 다시 태그(c) – 강의록 p.4·8–9(인대), p.22–25(Jefferson·Gehweiler), p.30(odontoid).
 _LIG=lambda ans:[(('정답 – ' if ans==i else '')+t,g) for i,(t,g) in enumerate([
-  ('① apical ligament of dens(치아끝인대) – dens 끝에서 대후두공 앞쪽으로','w'),
-  ('② alar ligament(날개인대) – dens 양옆에서 후두과로 비스듬히','w'),
-  ('③ cruciate ligament의 superior longitudinal fibers(위세로섬유)','w'),
-  ('④ cruciate ligament의 transverse ligament of atlas(환추가로인대) – dens 뒤를 가로질러 C1 lateral mass 사이','w'),
-  ('⑤ cruciate ligament의 inferior longitudinal fibers(아래세로섬유) – C2 body 쪽으로','w')],1)]
+  ('① apical ligament of dens(치아끝인대) – dens 끝에서 대후두공 앞쪽으로(강의록 p.5–6 「Apical ligament of dens」)','c'),
+  ('② alar ligament(날개인대) – dens 양옆에서 후두과로 비스듬히(강의록 p.8 3D 그림 「AL」, STT 약 06:19)','c'),
+  ('③ cruciate ligament의 superior longitudinal fibers(위세로섬유) – vertical band(강의록 p.4·9)','c'),
+  ('④ cruciate ligament의 transverse ligament of atlas(환추가로인대) – dens 뒤를 가로질러 C1 lateral mass 사이(강의록 p.4·9, STT 약 07:05)','c'),
+  ('⑤ cruciate ligament의 inferior longitudinal fibers(아래세로섬유) – C2 body 쪽으로(강의록 p.6·9)','c')],1)]
 _G='강의록 p.17 GCS(E 1–4·V 1–5·M 1–6) · STT 약 03:01 「말의 의미를 정확히」'
 X = {
 ('head-sp-tl',2025,'객95'):_LIG(4),
 ('head-sp-alar',2023,'객33'):_LIG(2),
 ('head-sp-alarmsk',2022,'객55'):_LIG(2),
 ('head-sp-atlas',2025,'객96'):[
-  ('Jefferson I은 한쪽 arch만 – 이 환자는 앞뒤 arch 모두','w'),
-  ('Gehweiler II는 posterior arch 단독 골절','w'),
-  ('정답 – 앞뒤 arch 동시 골절 = Jefferson II·Gehweiler III(유합술 → 횡인대 파열, IIIb). 교수님이 표가 맞다고 답함','w'),
-  ('Gehweiler IV는 anterior arch 골절(이 경우와 다름)','w'),
-  ('Jefferson III는 lateral mass 위주 – 강의록 그림의 잘못된 표기(교수님 인정)','w')],
+  ('Jefferson I은 한쪽 arch만(single arch), Gehweiler I은 anterior arch 단독 – 이 환자는 앞뒤 arch 모두(강의록 p.22·25)','c'),
+  ('Jefferson II는 맞지만 Gehweiler II는 posterior arch 단독 골절(강의록 p.25)','c'),
+  ('정답 – 앞뒤 arch 동시 골절 = Jefferson II·Gehweiler III(강의록 p.25 Table 2; 유합술 → 횡인대 손상 IIIb, p.23)','c'),
+  ('Gehweiler IV는 lateral mass 골절(강의록 p.25) – 이 경우와 다름','c'),
+  ('Jefferson III는 lateral mass 위주(p.22) – p.25 그림 설명의 잘못된 표기(교수님 인정)','c')],
 ('head-sp-odont',2023,'객32'):[
-  ('Type I은 dens 끝(apex) 골절 – 사진은 base 골절, C1–C2 유합 아님','w'),
-  ('정답 – base 골절(Type II) + 수술 후 사진의 전방 나사못 1개(transverse ligament intact일 때)','w'),
-  ('Type II는 맞지만 수술 후 사진은 C1–C2 screw fixation이 아님','w'),
-  ('Type III은 C2 body 골절','w'),
-  ('Type III은 C2 body 골절, 수술도 다름','w')],
+  ('Type I은 dens 끝(apex) 골절 – 사진은 base 골절, C1–C2 유합 아님(강의록 p.30)','c'),
+  ('정답 – base 골절(Type II) + 수술 후 사진의 전방 나사못(transverse ligament intact일 때, 강의록 p.30·STT 약 31:36)','c'),
+  ('Type II는 맞지만 수술 후 사진은 C1–C2 screw fixation이 아님(C1–C2는 TAL rupture일 때, STT 약 32:33)','c'),
+  ('Type III은 C2 body 골절(강의록 p.30)','c'),
+  ('Type III은 C2 body 골절, 수술도 다름(대부분 halo vest, STT 약 31:36)','c')],
 ('head-gcs',2023,'객29'):[
   ('부를 때 뜬 것은 E3, 회피는 M4 – E2·V3 모두 틀림','c'),
   ('E·V·M 모두 하나씩 틀림','c'),
