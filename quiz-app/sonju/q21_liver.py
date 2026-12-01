@@ -7,7 +7,7 @@ L = '강의록 「[2026 야첵] 복부손상(1T)_유희철」 '
 def S(t): return 'STT 12/1 4교시(유희철) 약 '+t
 Q = [
 ('외상 초기 평가','s21-01','대량 사상자에서 손상을 4단계(Exigent·Emergency·Urgent·Deferrable)로 나눌 때 「Urgent(권고)」 – 처음 몇 시간 안에 처치가 필요한 상태 – 에 해당하는 것은?',
- ['위장관(hollow viscus) 손상','긴장성 기흉','두개 내 종괴 병변','요도 파열','안면부 골절'],1,
+ ['위장관(hollow viscus) 손상','긴장성 기흉(tension pneumothorax)','두개 내 종괴 병변(mass lesion)','요도 파열(urethral disruption)','안면부 골절(facial fracture)'],1,
  '강의록 p.6: ① Exigent(긴급) – 즉각 조치, 완전 상기도 폐쇄를 동반한 후두 골절·긴장성 기흉 ② Emergency(응급) – 첫 1시간 안(지속 출혈·두개내 종괴) ③ Urgent(권고) – 처음 몇 시간 안(오염된 개방성 골절, 허혈성 사지, hollow viscus injury) ④ Deferrable(지연) – 요도 파열, 안면 골절. 교수님(약 02:47–03:24): 「Open Fracture 환자, 정형외과 환자들 그다음에 Hollow Viscus Injury … 지연은 urethral injury라든지 facial fracture」.',
  ['정답 – Urgent(오염 개방성 골절·허혈성 사지와 함께).','Exigent(긴급) – 현장에서 즉각 처치.','Emergency(응급) – 첫 1시간 안.','Deferrable(지연).','Deferrable(지연).'],
  L+'p.6 · '+S('02:14–03:24')),
@@ -92,7 +92,7 @@ Q = [
  ['정답 – p.44.','문맥·간정맥 출혈은 색전 불가 → 수술.','간동맥은 25%, 동맥 출혈이 색전 대상.','불안정 → 개복(p.59).','close observation 계속.'],
  L+'p.44·59 · '+S('20:11–21:42')),
 ('간 손상','s21-18','간 손상으로 개복 중 Pringle maneuver로 간십이지장인대를 차단했는데도 출혈이 계속된다. 의심해야 할 손상은?',
- ['간정맥 또는 간후방 하대정맥 손상','고유간동맥 손상','문맥 손상','총담관 손상','위십이지장동맥 손상'],1,
+ ['간정맥 또는 간후방 하대정맥 손상','고유간동맥(proper hepatic a.) 손상','문맥(portal vein) 본간 손상','총담관(common bile duct) 손상','위십이지장동맥(GDA) 손상'],1,
  '강의록 p.46 Pringle maneuver: 간으로의 혈류를 일시적으로 차단하는 술기 / Continuous bleeding despite of Pringle maneuver – hepatic vein injury(필기 「특히」), retrohepatic vena cava injury. 교수님(약 22:38): 「Hepatic vein 인저리가 있을 때는 Inflow를 차단해도 … Retrograde bleeding이 있기 때문에 … 리버스 플로우에서 블리딩을 컨트롤할 수 없습니다」. p.49: packing도 hepatic vein·retrohepatic IVC·동맥 출혈엔 효과 없음.',
  ['정답 – p.46.','간동맥은 Pringle로 차단되는 inflow.','문맥도 Pringle로 차단되는 inflow.','출혈원 아님(담즙 누출).','Pringle 차단 범위 밖이나 강의록 제시 원인 아님.'],
  L+'p.46 · '+S('22:38')),
