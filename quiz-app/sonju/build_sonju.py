@@ -32,7 +32,9 @@ P='sj-'
 
 def N(t): return re.sub(r'[\s\W_]+','',t.lower())
 def R(a,b): return difflib.SequenceMatcher(None,N(a),N(b)).ratio()
-def same(c,s,ch,ans):
+def same(c,s,ch,ans):   # 글자 하나라도 다르면 다른 카드(공백·문장부호만 무시)
+  return bool(c['ans']) and bool(ans) and N(c['stem'])==N(s) and [N(x) for x in c['ch']]==[N(x) for x in ch] and sorted(c['ans'])==sorted(ans)
+def near(c,s,ch,ans):   # 예전 자동 합침 기준 – 이제는 합치지 않고 「부모」로만 기록해 해설·그림·판정을 물려받음
   if not c['ans'] or not ans or R(c['stem'],s)<0.8 or len(c['ch'])!=len(ch): return False
   if R(' '.join(c['ch'][a-1] for a in c['ans']),' '.join(ch[a-1] for a in ans))<0.85: return False
   return min(R(x,y) for x,y in zip(c['ch'],ch))>=0.9
@@ -49,6 +51,15 @@ def yexps(c):
   if not x: return []
   if len(x)!=len(c['ch']): print('YX 선지 수 불일치',c['f'],y,n); return []
   return [t+TAG[g] for t,g in x]
+PARENT={}
+def diffnote(p,c):
+  a,b=p['stem'].split(),c['stem'].split(); sm=difflib.SequenceMatcher(None,[N(x) for x in a],[N(x) for x in b]); d=[]
+  for op,i1,i2,j1,j2 in sm.get_opcodes():
+    if op!='equal': d.append('「'+' '.join(a[i1:i2])+'」→「'+' '.join(b[j1:j2])+'」' if op=='replace' else ('「'+' '.join(a[i1:i2])+'」 없음' if op=='delete' else '「'+' '.join(b[j1:j2])+'」 추가'))
+  for x,y2 in zip(p['ch'],c['ch']):
+    if N(x)!=N(y2): d.append('선지 「'+x+'」→「'+y2+'」')
+  if sorted(p['ans'])!=sorted(c['ans']): d.append('학습지 정답 '+'·'.join(map(str,p['ans']))+' → '+'·'.join(map(str,c['ans'])))
+  return ' / '.join(d[:4])+(' …' if len(d)>4 else '') if d else '띄어쓰기·문장부호 외 차이 없음'
 def secof(code):
   if code in PRE: return PRE[code][:2]
   return importlib.import_module(YSEC[code]).SEC
@@ -66,19 +77,24 @@ def yama():
       for c in fam[f]:
         if not excl and same(c,stem,ch,ans): c['ys'].append(yl); c['cf'][str(y)]=prof; c['notes']+=list(notes or []); break
       else:
-        c=dict(m=m,sec=PREFAM.get(f,sec),f=f,ys=[yl],stem=stem,ch=ch,ans=ans,basis=basis,notes=list(notes or []),excl=excl,cf={str(y):prof})
+        par=next((d for d in fam[f] if not excl and near(d,stem,ch,ans)),None)
+        c=dict(m=m,sec=PREFAM.get(f,sec),f=f,ys=[yl],stem=stem,ch=ch,ans=ans,basis=basis,notes=list(notes or []),excl=excl,cf={str(y):prof},par=par)
         fam[f].append(c);cards.append(c)
   out=collections.defaultdict(list);seen=set()
   for c in cards:
-    allys=[y for d in fam[c['f']] for y in d['ys']]
-    rep=len({y.split()[0] for y in allys})
     k='y-'+c['f']+'-'+c['ys'][0].split()[0]
     if k in seen: k+='-'+c['ys'][0].split()[1]
-    seen.add(k)
+    seen.add(k); c['k']=k
+  for c in cards:
+    allys=[y for d in fam[c['f']] for y in d['ys']]
+    rep=len({y.split()[0] for y in allys})
+    k=c['k']; p=c.get('par'); pk=p['k'] if p else None
+    if pk: PARENT[k]=pk
     notes=list(dict.fromkeys(c['notes']))
+    if p: notes=['✂️ '+p['ys'][0]+' 문제와 글자가 조금 달라 따로 채점하는 카드: '+diffnote(p,c)]+notes
     if len(c['ys'])>1: notes=['같은 문제(문제·선지 거의 동일): '+' · '.join(c['ys'][1:])]+notes
     if c['excl']: notes=notes+['학습지 정답 그대로는 채점하지 않고, 확인되면 반영할게요.']
-    tb=TYB.get(k) or TYB.get('fam:'+c['f']);ex=EXP.get(k,{});cls=ex.get('cls') or CLS.get(c['f'])
+    tb=TYB.get(k) or (TYB.get(pk) if pk else None) or TYB.get('fam:'+c['f']);ex=EXP.get(k) or (EXP.get(pk,{}) if pk else {});cls=ex.get('cls') or CLS.get(c['f'])
     parts=['📌 티야방('+tb[0]+'): '+tb[1]] if tb else []
     if cls: parts.append('🎓 올해 수업 기준: '+cls)
     parts.append('📚 학습지 해설: '+ex['wb'] if ex.get('wb') else '📚 학습지 해설 요약: '+c['basis'])
@@ -87,7 +103,7 @@ def yama():
     if cn: notes=[cn]+notes
     out[c['sec']].append(dict(k=P+k,fam=c['f'],area='야마',prof=prof,sec=sec,meta='근거: '+YSRC[c['sec']],tyb=bool(tb),
       year=c['ys'][0],type='객' if c['ch'] else '주',rep=rep,repyears=' · '.join(y for y in allys if y!=c['ys'][0]) if rep>1 else '',
-      stem=c['stem'],choices=c['ch'],ans=c['ans'],excl=c['excl'],imgs=imgs(k),vis=[],notes=notes,basis='\n\n'.join(parts),exps=yexps(c),ai='',ymod=c['m']))
+      stem=c['stem'],choices=c['ch'],ans=c['ans'],excl=c['excl'],imgs=imgs(k) or (imgs(pk) if pk else []),vis=[],notes=notes,basis='\n\n'.join(parts),exps=yexps(c) or (yexps(p) if p and len(p['ch'])==len(c['ch']) else []),ai='',ymod=c['m']))
   return out
 
 Y=yama()
@@ -124,9 +140,11 @@ for i in items:
   if i['area']=='야마' and not i.get('excl') and i['choices'] and (not i['ans'] or max(i['ans'])>len(i['choices'])): errs.append(i['k'])
 _AU=[e for f in sorted(glob.glob(D+'/audit/g*.json')) for e in json.load(open(f))]
 L=len(P)
+NOINH=gl('ansfix*.py','NOINH')   # {카드키:사유} – 부모 카드의 정답 수정을 물려받지 않을 카드
+def own(k): return k if k in AF or k in NOINH or k not in PARENT else PARENT[k]
 for e in _AU:   # 강의록 전수 점검 결과 {key,current,proposed,type,confidence,reason_ko,fix_text}
   for i in items:
-    if i['k'][L:]!=e['key']: continue
+    if own(i['k'][L:])!=e['key']: continue
     ft=e.get('fix_text')
     if ft and i['choices'] and 1<=ft['choice']<=len(i['choices']):
       c=i['choices'][ft['choice']-1]; i['choices'][ft['choice']-1]=c.replace(ft['from'],ft['to']) if ft['from'] in c else c
@@ -137,11 +155,13 @@ for e in _AU:   # 강의록 전수 점검 결과 {key,current,proposed,type,conf
       i['ans']=[]; i['excl']=True; i['notes']=['✏️ 맞는 답이 없는 문항(강의록 점검) – 채점 안 함']+list(i['notes'])
     i['notes']=list(i['notes'])+['🔎 강의록 점검('+e['confidence']+'): '+e['reason_ko']]
 for i in items:
-  if i['k'][L:] in AF:   # 수동 정답 수정 {카드키:([새 정답],사유)} – 정답 [] = 해석이 갈려 채점 제외
-    i['ans'],_r=AF[i['k'][L:]]; i['excl']=not i['ans']; i['notes']=[n for n in i['notes'] if not n.startswith(('✏️ 정답 수정(강의록 점검','✏️ 맞는 답이 없는'))]; i['notes']=[('✏️ 정답 수정(강의록·수업 기준): ' if i['ans'] else '⚖️ 해석이 갈려 채점 안 함: ')+_r]+list(i['notes'])
+  _k=own(i['k'][L:])
+  if _k in AF:   # 수동 정답 수정 {카드키:([새 정답],사유)} – 정답 [] = 해석이 갈려 채점 제외 (나뉜 카드는 부모 판정을 물려받음)
+    i['ans'],_r=AF[_k]; _r=_r+(' (원래 함께 묶였던 '+_k[2:]+' 카드 판정을 그대로 적용)' if _k!=i['k'][L:] else ''); i['excl']=not i['ans']; i['notes']=[n for n in i['notes'] if not n.startswith(('✏️ 정답 수정(강의록 점검','✏️ 맞는 답이 없는'))]; i['notes']=[('✏️ 정답 수정(강의록·수업 기준): ' if i['ans'] else '⚖️ 해석이 갈려 채점 안 함: ')+_r]+list(i['notes'])
 for i in items:
   if i['k'][L:] in MA: i['notes']=list(i['notes'])+['💬 메모 답 – \n'+MA[i['k'][L:]]]
-  if i['k'][L:] in INOTE: i['notes']=list(i['notes'])+[INOTE[i['k'][L:]]]
+  if own(i['k'][L:]) in INOTE: i['notes']=list(i['notes'])+[INOTE[own(i['k'][L:])]]
+  if i['k'][L:] in NOINH: i['notes']=['⚖️ '+NOINH[i['k'][L:]]]+list(i['notes'])
 keys=[i['k'] for i in items]; dup=[k for k,c in collections.Counter(keys).items() if c>1]
 lost=[s for s in Y if s not in YSEC and s not in PRE]
 print(len(items),collections.Counter(i['area'] for i in items),'errs',errs,'dup',dup,'구역누락',lost)
