@@ -1,6 +1,5 @@
 # 🎓 올해 수업 기준 점검(11/30 5–6교시 김소은 「물리적 손상」 강의록 96쪽·STT 5교시 01:42–50:43·6교시 00:00–37:34) – 물리적 손상 야마 전부.
-# phys(이번 수업 주제)는 강의록 페이지·STT로 다시 확인, phys2(동상·열질환·전기·저체온·교상·광견병)는 아직 정태오·윤재철 수업 전이라 「확인 필요」.
-_PRE = '🔎 이번 김소은 수업(11/30)에서 다루지 않은 주제 – 정태오·윤재철 교수님 수업(아직 전)에서 확인 필요. 학습지 정답 그대로 둠.'
+# phys(이번 수업 주제)는 강의록 페이지·STT로 다시 확인, 구역 env(예전 phys2: 동상·열질환·전기·저체온·교상·광견병)는 12/1 정태오 강의록·STT로 다시 점검(아래).
 CLS = {
  'phys-dcs': '🔎 강의록 p.28 Tx of Decompression Illness(supine – not Trendelenburg, 100% O2, IV fluid, rapid recompression), p.29 같은 증례(2025 객66과 문제·선지 동일), p.92 요약·STT 5교시 약 26:15–27:14 「적절한 처치는 신속 재가압입니다… 잠수병에서 가장 중요한 건 신속 재가압」 → 학습지 정답(재가압) 그대로 맞음.',
  'phys-age': '🔎 강의록 p.19–20 동맥 가스색전증(CAGE – stroke syndrome, 빠른 상승 후, immediate recompression; 폐 압력손상 상황의 신경학적 증상은 모두 AGE로 치료)·STT 5교시 약 18:37–20:35 「혈전이 가서 막았냐, 에어가 가서 막았냐의 차이… 바로 하이퍼바릭 챔버」 → 정답 ① 재가압 그대로.',
@@ -20,12 +19,38 @@ CLS = {
  'phys-lympho': '🔎 강의록 p.71·74·76(같은 증례)·96 – 림프구 급감이 hallmark·가장 이른 지표(8시간 이내)·STT 6교시 약 23:31 「수년간 내려오던 족보고요. 이게 나오진 않을 거예요」(그래도 요약 약 36:03 「림프구가 가장 먼저 없어지고」) → 정답 림프구 그대로.',
  'phys-jelly': '🔎 강의록 p.87–88: 바닷물로 헹굼, 식초·알코올·수돗물은 독침 발사 증가로 사용 금지, 온수 담금·STT 6교시 약 33:18–34:14 「바닷물로 세척… 식초 같은 거 쓰면 안 돼요」 → 선지 중 바닷물과 가장 가까운 ④ 생리식염수 그대로(올해 강의록엔 생리식염수라는 말은 없음).',
 }
-for _f in ['phys-frost','phys-frostfield','phys-frostgr','phys-frost15','phys-frostworst','phys-frostmass','phys-frostwrong','phys-hunter',
-           'phys-heatexh','phys-heatstroke','phys-heatcramp','phys-heatstrokex','phys-heatloss','phys-elec','phys-hypovf','phys-hypovf29',
-           'phys-snakefa','phys-snakeband','phys-snakeg1','phys-snakecoag','phys-snakemisc','phys-snakeshock','phys-snakepep','phys-snakehyal',
-           'phys-snakeuo','phys-snakefield','phys-rabies']:
-  CLS[_f] = _PRE
-CLS['phys-snakeg1'] = _PRE + ' ⚠️ 같은 문제(경한 국소부종 grade 1)의 학습지 정답이 해마다 ①(항생제·파상풍: 2023·2021·2017) / ②(antivenin: 2016·2014·2012·2011·2010)으로 갈림 – 정태오 교수님 「야마에 답이 틀린 문제가 있는데 매년 답이 안 고쳐지는 문제가 있다」(2017 해설).'
+# ── 구역 env(예전 phys2) – 12/1 1–2교시 정태오 「environmental injury」 강의록(125쪽)·STT(00:00–01:14:02)로 다시 점검 ──
+_E = '🔎 정태오 12/1 강의록 「environmental injury」 '
+_S = ' · STT 12/1 1–2교시'
+CLS.update({
+ 'phys-frost': _E+'p.45 Field: friction massage ×, dry heat ×, rapid field rewarming 40~42°C water(field rewarming rarely practical) / p.46 ED thaw 40~42°C 10~30분 / p.47 clear blister No touch, hemorrhagic blister debridement'+_S+' 약 19:11–21:06 「프릭션 마사지… 효과가 없고」, 「드라이 히트는 별로」 → 40–42°C 물(2025·2021 ④, 2022·2017 ①, 2016·2014·2012·2011 ③) 그대로. 2010 객53(따뜻한 물 선지 없음) ① 「그대로 두고 하산」도 p.45 「Field rewarming – rarely practical, not recommended」와 맞음.',
+ 'phys-frostfield': _E+'p.45 friction massage ×, rapid rewarming 40~42°C / p.46 해동은 10~30분 → ③(42°C 급속 난온) 그대로. ⚠️ 선지의 「30~60분」은 올해 강의록(10~30분)과 다름 – 다른 선지가 모두 틀려 정답은 그대로.',
+ 'phys-frostgr': _E+'p.42 1도 홍반·부종·hyperemia / 2도 홍반·부종·vesicle / p.43 3도 hemorrhagic blister·skin necrosis / 4도 deep layer damage'+_S+' 약 19:11 → 홍반+수포 2도, 괴사 3도 그대로.',
+ 'phys-frost15': _E+'p.32–47(분류·field·thaw·post-thaw) – 선지 복원 안 됨, 채점 없음.',
+ 'phys-frostworst': _E+'p.43 Fourth – deep layer damage, little edema, mottled·cyanotic, dry black mummified → ⑤(부종 별로 없음·나무 만지는 느낌) 그대로.',
+ 'phys-frostmass': _E+'p.45 friction massage – not effective, increase tissue loss / immobilization → 틀린 것 ① 마사지 그대로. (③ 「30~60분」은 올해 강의록 10~30분)',
+ 'phys-frostwrong': _E+'p.36 chilblain 만성 노출 / p.37 trench foot 군인·뱃사람 / p.41 frostnip 재가온 시 정상화 / p.39 hunting response – to protect extremities / p.47 clear blister – No touch!!'+_S+' 약 21:06 → 틀린 것 ⑤ 그대로.',
+ 'phys-hunter': _E+'p.39 Hunting response – to protect extremities, below 10°C vasodilatation and vasoconstriction(5~10 min cycle)'+_S+' 약 17:19 「바스 딜라테이션과 컨스트릭션이 계속 교대로」 → ①(체온유지 위한 수축)·③(소동맥 확장) 모두 강의록 설명과 딱 맞지 않아 채점 제외 유지.',
+ 'phys-heatexh': _E+'p.81–82 heat exhaustion – core <40°C, weakness·fatigue·frontal headache·vertigo·nausea, No CNS symptoms / p.85 heat stroke >40°C·CNS·anhidrosis / p.80 heat cramp 근육연축'+_S+' 약 48:28 → ③ heat exhaustion 그대로.',
+ 'phys-heatstroke': _E+'p.85 classic – core >40°C, CNS dysfunction, anhidrosis'+_S+' 약 50:20–51:15 → 41.2°C·혼수 ④ heat stroke 그대로.',
+ 'phys-heatcramp': _E+'p.80 heat cramp – painful, involuntary, spasmodic contraction(calves·thigh·shoulder)'+_S+' 약 46:36 → ① 열경련 그대로. 열테타니·열피로는 강의록에 없음.',
+ 'phys-heatstrokex': _E+'p.85 >40°C / p.94 NS·LR 250 mL/h(5DW 아님) / p.89 tachycardia·hyperventilation·hypotension / p.102 overshoot hypothermia – rectal 40°C면 중단'+_S+' 약 55:51 「오버슈트… 하이포서미아… 조심」 → ③ 그대로.',
+ 'phys-heatloss': _E+'p.49·68 radiation 55~65%, conduction 2~75%, convection 10%, respiration 2~9%, evaporation 20~27%'+_S+' 약 22:42 → shivering(열 생산) ① 그대로.',
+ 'phys-elec': _E+'p.106 Type of circuits – AC > DC, amperage(let-go 6~9 mA) / p.108 VF 70~4000 mA / p.116 low-voltage AC 사망 원인 VF'+_S+' 약 56:43–59:39 「AC가 훨씬 더 안 좋죠」 → 틀린 것 ③ 그대로. (⑤ 소변 알칼리화는 올해 강의록엔 없고 p.111 수액 부하만)',
+ 'phys-hypovf': _E+'p.67 VF – 1 shock → if unsuccessful, focus on continuing CPR, <30°C면 재가온 전 전환 안 될 수 있음'+_S+' 약 35:54–37:54 「퍼스트 샷만 합니다… 리워밍에 더 포커싱」 → ③ 제세동 후 재가온 그대로.',
+ 'phys-hypovf29': _E+'p.67 dysrhythmia – resistant to atropine·pacing·countershock, VF 1 shock 후 CPR 지속 / p.62 사망 판정 기준 신뢰 못함'+_S+' 약 33:07 「32도 이상 올라갔는데도 계속 어레스트… 그때는 멈출 수」 → ② 즉시 제세동 후 CPR 그대로.',
+ 'phys-snakefa': _E+'p.24 immobilization below heart / p.25 suction·incision dangerous / p.27 tourniquets not indicated / p.21 grade 2부터 antivenum(전신 증상 grade 3)'+_S+' 약 07:46–11:30 → ④ 그대로.',
+ 'phys-snakeband': _E+'p.25 suction·incision dangerous, ice therapy × / p.27 tourniquets – not indicated, constriction band – may useful'+_S+' 약 11:30–12:30 「손가락 하나가 왔다 갔다 할 수 있을 정도」 → ⑤ 그대로.',
+ 'phys-snakeg1': _E+'p.21 grade 2(점상출혈) → antivenum(필기 표시)'+_S+' 약 07:46 「그레이드 2부터 안티베이넘… 그레이드 1까지는 지켜볼 수는 있겠습니다마는… 그레이드 1부터는 쓰지 않냐 또 그렇지는 않습니다」 → 경한 국소부종만(grade 1)이면 ① 항생제·파상풍(2023·2021·2017 학습지 답) – ② 기록 카드(2016·2014·2011·2010)는 ①로 수정, 「관찰 후 결정」 선지 있는 정연준 버전(2016 객20·2012 객78)은 ①/⑤가 갈려 채점 제외(ansfix_env.py). 학습지 해설·항생제 자체는 강의록 뱀교상 슬라이드엔 없음.',
+ 'phys-snakecoag': _E+'p.8 국내 독사 혈액독 – 응고장애 / p.21 grade 4 DIC / p.23 coagulopathy / p.28 antivenin'+_S+' 약 04:22 → ① 항독소 그대로.',
+ 'phys-snakemisc': _E+'p.4 두경부 – 세척·변연절제 후 1차 봉합(손만 개방) / p.7 팔다리 3~5일 관찰 후 봉합 / p.17 25% 이상 증상 없음(fang mark만으로 확진 못 함) / p.28 end point – stop of progression or improvement'+_S+' 약 13:24 「진행이 멈추거나 증상이 좋아지거나… 정해진 건 없습니다」 → ④ 그대로.',
+ 'phys-snakeshock': _E+'p.20 저혈압과 쇼크 – 혈관외 누출로 인한 저혈량증 → ① hypovolemic 그대로.',
+ 'phys-snakepep': _E+'p.12–15 뱀독 성분(단백질 – 혈관 내피 손상, 펩티드 – 「신경독·혈액독… 구분하는 것은 큰 의의가 없다」, 단백분해효소 – 혈관 투과성 변화로 부종)'+_S+' 약 05:16 「단백질, 펩타이드 이런 것들이… 아실 필요는 없죠」 → 학습지 정답(peptides) 그대로 두나 올해 강의록으론 protease도 부종 설명이 있어 애매(📚 예전 정연준 해설 기준). 교수님이 「아실 필요 없다」고 함.',
+ 'phys-snakehyal': _E+'p.14 표에 히알루론산분해효소가 있다는 것만 – spreading factor 설명은 올해 강의록에 없음(📚 학습지 기준) → ④ 그대로.',
+ 'phys-snakeuo': '🔎 쇼크 수액 반응 지표(소변량)는 올해 정태오 강의록 뱀교상 부분엔 없음(예전 정연준 쇼크 강의록 근거) → 학습지 정답 ③ 그대로(📚 학습지에만).',
+ 'phys-snakefield': _E+'p.24 retreat beyond striking range, remain calm, immobilization, activity minimal, transport / p.25 suction·incision·ice × / p.27 tourniquet ×'+_S+' 약 07:46–08:42 → 2011 ④(세척·부목 고정), 2010 ④(빨리 후송) 그대로.',
+ 'phys-rabies': _E+'p.6–7 광견병 – 최소 10일 관찰, 인혈청 백신 면역제'+_S+' 약 01:47–03:24 「10일 정도 관찰하면… 개가 먼저 증상」, 발생 지역(휴전선 위쪽) 아니면 관찰 → HDCV·HRIG 용량·횟수·부위는 올해 강의록에 없음(📚 학습지·예전 정연준 기준) → 학습지 정답 그대로.',
+})
 EXP = {}
 # 🔎 윤재철 12/1 「익수 및 질식」(2025 한국 CPR 가이드라인) 메모 – 정답은 그대로, 구조자에 따라 순서가 다르다는 점만 덧붙임.
 CLS['phys-drown'] += ' 🔎 윤재철 12/1: 강의록 「2026.12.01. 익수 및 질식」 p.29 – 익수에 대응하는 일차반응자·응급의료종사자는 「인공호흡부터」 시작하는 CPR이지만, 인공호흡 훈련된 일반인은 가슴압박부터 시작하는 표준 CPR, 교육 못 받았거나 꺼리면 가슴압박소생술(STT 약 30:54). 문제에 구조자가 정해져 있지 않으면 「흉부압박부터」 선지가 일반인에게는 맞을 수 있음 – 교수님 예시 문제(p.34)는 「응급의료종사자로서」를 명시. 일상적 복부 밀어내기·경추 고정 안 함, AED는 CPR 후 신속히(p.29–30)는 같음.'
