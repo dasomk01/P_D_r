@@ -54,3 +54,12 @@ CLS.update({
 EXP = {}
 # 🔎 윤재철 12/1 「익수 및 질식」(2025 한국 CPR 가이드라인) 메모 – 정답은 그대로, 구조자에 따라 순서가 다르다는 점만 덧붙임.
 CLS['phys-drown'] += ' 🔎 윤재철 12/1: 강의록 「2026.12.01. 익수 및 질식」 p.29 – 익수에 대응하는 일차반응자·응급의료종사자는 「인공호흡부터」 시작하는 CPR이지만, 인공호흡 훈련된 일반인은 가슴압박부터 시작하는 표준 CPR, 교육 못 받았거나 꺼리면 가슴압박소생술(STT 약 30:54). 문제에 구조자가 정해져 있지 않으면 「흉부압박부터」 선지가 일반인에게는 맞을 수 있음 – 교수님 예시 문제(p.34)는 「응급의료종사자로서」를 명시. 일상적 복부 밀어내기·경추 고정 안 함, AED는 CPR 후 신속히(p.29–30)는 같음.'
+
+# ✂️ 나뉜 카드 자체 점검(부모 카드와 증례가 달라 따로 씀)
+EXP['y-phys-ams2800-2016'] = {'cls': '🔎 이 해는 「해발 2,400 m」(2018 객29·강의록 p.50 증례는 2,800 m) – 나머지 증상(피곤·기침·호흡곤란·빈맥감·어지럼)과 선지는 같음. 강의록 p.41·48 「None of these agents is as effective as oxygen administration or descent」·STT 5교시 약 48:30 「답은 네, 3번이에요. 내려가라고 얘기해야 합니다」 → 신속하강 ③ 그대로.'}
+EXP['y-phys-frost-2021'] = {'cls': _E+'p.45 Field: friction massage ×, dry heat ×, rapid rewarming 40~42°C water / p.46 ED thaw 40~42°C 10~30분 / p.47 post-thaw: clear blister No touch, hemorrhagic blister debridement, penicillin G 고려'+_S+' 약 19:11–21:06. 이 해는 「검붉은 수포」(학습지 219쪽 원문, 2025는 「맑은 수포」) = 출혈성 수포·깊은 동상(학습지 해설 grade 3) – 그래도 「처음에」 할 처치는 40°C 물 급속 해동 ④, 수포 처치·항생제는 해동 후. 학습지 정답 ④ 그대로.'}
+EXP['y-phys-heatexh-2012'] = {'cls': _E+'p.81–82 heat exhaustion – core <40°C, weakness·fatigue·frontal headache·vertigo·nausea, No CNS symptoms / p.85 heat stroke >40°C·CNS·anhidrosis / p.80 heat cramp 근육연축'+_S+' 약 48:28. 이 해는 「가벼운 두통과 무력감」(오심·구토 없음, 지붕 작업 아님) – 체온 37.4°C·의식·지남력 정상·근육통 없음·점막 건조 → heat exhaustion ③ 그대로(무력감·두통도 p.81–82 증상).'}
+_SG = _E+'p.21 grade 2(점상출혈) → antivenum(필기 표시)'+_S+' 약 07:46 「그레이드 2부터 안티베이넘… 그레이드 1까지는 지켜볼 수는 있겠습니다마는… 그레이드 1부터는 쓰지 않냐 또 그렇지는 않습니다」. '
+EXP['y-phys-snakeg1-2014'] = {'cls': _SG+'이 해는 「5세」(부모 2016 객19는 52세) – 등급은 나이가 아니라 국소 소견으로 정함: 2군데 fang wound·경한 국소부종·신경혈관검사 정상·전신 증상 없음 = grade 1 → ① 항생제·파상풍(학습지 기록 ②는 ansfix_env.py로 ①).'}
+EXP['y-phys-snakeg1-2011'] = {'cls': _SG+'이 해는 「5세·살모사·손」(부모 2016 객19는 52세) – 등급은 나이가 아니라 국소 소견으로 정함: 경한 국소부종·신경혈관검사 정상·전신 증상 없음 = grade 1 → ① 항생제·파상풍(학습지 기록 ②는 ansfix_env.py로 ①).'}
+EXP['y-phys-snakeg1-2010'] = {'cls': _SG+'이 해만 「주위로 심한 국소부종」·「fang mark」(다른 해는 「경한 정도의 국소부종」) – 국소에 그치면 grade 1(①), 부종이 심해 grade 2 이상으로 보면 ② antivenin(학습지 답)이라 해석이 갈려 채점 제외(ansfix_env.py).'}

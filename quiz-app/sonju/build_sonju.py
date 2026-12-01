@@ -160,7 +160,8 @@ for i in items:
     i['ans'],_r=AF[_k]; _r=_r+(' (원래 함께 묶였던 '+_k[2:]+' 카드 판정을 그대로 적용)' if _k!=i['k'][L:] else ''); i['excl']=not i['ans']; i['notes']=[n for n in i['notes'] if not n.startswith(('✏️ 정답 수정(강의록 점검','✏️ 맞는 답이 없는'))]; i['notes']=[('✏️ 정답 수정(강의록·수업 기준): ' if i['ans'] else '⚖️ 해석이 갈려 채점 안 함: ')+_r]+list(i['notes'])
 for i in items:
   if i['k'][L:] in MA: i['notes']=list(i['notes'])+['💬 메모 답 – \n'+MA[i['k'][L:]]]
-  if own(i['k'][L:]) in INOTE: i['notes']=list(i['notes'])+[INOTE[own(i['k'][L:])]]
+  _nk=i['k'][L:] if i['k'][L:] in INOTE else own(i['k'][L:])   # 나뉜 카드는 자기 그림 노트가 있으면 그것을, 없으면 부모 것을
+  if _nk in INOTE: i['notes']=list(i['notes'])+[INOTE[_nk]]
   if i['k'][L:] in NOINH: i['notes']=['⚖️ '+NOINH[i['k'][L:]]]+list(i['notes'])
 keys=[i['k'] for i in items]; dup=[k for k,c in collections.Counter(keys).items() if c>1]
 lost=[s for s in Y if s not in YSEC and s not in PRE]

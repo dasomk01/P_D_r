@@ -100,7 +100,7 @@ X = {
  ('phys-nuke',2017,'객33'):_a(_NK17,5), ('phys-nuke',2016,'객13'):_a(_NK16,5), ('phys-nuke',2015,'객36'):_a(_NK16,5),
  ('phys-lympho',2017,'객34'):_a(_LY1,4), ('phys-lympho',2016,'객15'):_a(_LY1,4), ('phys-lympho',2014,'객103'):_a(_LY1,4), ('phys-lympho',2013,'객40'):_a(_LY2,5),
  ('phys-jelly',2023,'객57'):_a(_JEL,4),
- ('phys-frost',2025,'객23'):_a(_FR25,4), ('phys-frost',2021,'객19'):_a(_FR25,4), ('phys-frost',2022,'객34'):_a(_FR22,1), ('phys-frost',2017,'객35'):_a(_FR22,1),
+ ('phys-frost',2025,'객23'):_a(_FR25,4), ('phys-frost',2022,'객34'):_a(_FR22,1), ('phys-frost',2017,'객35'):_a(_FR22,1),
  ('phys-frost',2016,'객17'):_a(_FR16,3), ('phys-frost',2014,'객107'):_a(_FR16,3), ('phys-frost',2011,'객28'):_a(_FR16,3), ('phys-frost',2012,'객76'):_a(_FR12,3),
  ('phys-frost',2010,'객53'):_a(_FR10,1),
  ('phys-frostfield',2013,'객12'):_FF, ('phys-frostfield',2012,'객35'):_FF, ('phys-frostfield',2011,'객7'):_FF, ('phys-frostfield',2010,'객35'):_FF,
@@ -118,7 +118,7 @@ X = {
  ('phys-snakefa',2025,'객26'):_a(_SNF,4), ('phys-snakefa',2019,'객1'):_a(_SNF,4), ('phys-snakefa',2010,'객58'):_a(_SNF,4),
  ('phys-snakeband',2023,'객60'):_a(_SNB,5), ('phys-snakeband',2021,'객22'):_a(_SNB,5), ('phys-snakeband',2020,'객21'):_a(_SNB,5), ('phys-snakeband',2015,'객27'):_a(_SNB,5),
  ('phys-snakeg1',2023,'객59'):_a(_SNG1,1), ('phys-snakeg1',2021,'객21'):_a(_SNG1,1), ('phys-snakeg1',2017,'객37'):_a(_SNG1,1),
- ('phys-snakeg1',2016,'객19'):_a(_SNG1,1), ('phys-snakeg1',2014,'객109'):_a(_SNG1,1), ('phys-snakeg1',2011,'객30'):_a(_SNG1,1), ('phys-snakeg1',2010,'객55'):_a(_SNG1,1),  # ansfix_env ② → ①
+ ('phys-snakeg1',2016,'객19'):_a(_SNG1,1), ('phys-snakeg1',2014,'객109'):_a(_SNG1,1), ('phys-snakeg1',2011,'객30'):_a(_SNG1,1),  # ansfix_env ② → ①
  ('phys-snakeg1',2016,'객20'):_SNG2, ('phys-snakeg1',2012,'객78'):_SNG2,  # ansfix_env 채점 제외(①/⑤)
  ('phys-snakecoag',2017,'객38'):_a(_SNC,1), ('phys-snakecoag',2015,'객29'):_a(_SNC,1),
  ('phys-snakemisc',2018,'객4'):_SNM,
@@ -128,3 +128,9 @@ X = {
  ('phys-snakefield',2011,'객22'):_a(_SNFD11,4), ('phys-snakefield',2010,'객72'):_a(_SNFD10,4),
  ('phys-rabies',2014,'객38'):_a(_RB14,4), ('phys-rabies',2013,'객54'):_RB13, ('phys-rabies',2012,'객61'):_RB12, ('phys-rabies',2011,'객23'):_RB11, ('phys-rabies',2010,'객73'):_RB10,
 }
+
+# ✂️ 나뉜 카드 자체 해설(부모 카드와 문제 뜻이 달라 따로 씀)
+# 2021 객19: 「검붉은 수포」(학습지 219쪽 페이지 이미지로 확인 – 2025는 「맑은 수포」) = 출혈성 수포(hemorrhagic blister, grade 3 deep frostbite)
+X[('phys-frost',2021,'객19')]=[('눈으로 비빈다 – friction massage 효과 없고 조직 손상↑(p.45)','c'),('물집 터트림 – 검붉은(출혈성) 수포 처치(p.47)는 해동 후 단계, 처음 처치 아님','c'),('난로 – dry heat 금지(p.45)','c'),('정답 – 40°C 물 – rapid rewarming 40~42°C(p.45–46), 깊은 동상이라도 해동이 먼저','c'),('항생제 – 해동 후 처치(p.47 penicillin G 고려), 처음 처치 아님','c')]
+# 2010 객55: 「주위로 심한 국소부종」 – 채점 제외 카드(ansfix_env.py)라 「정답」 표시 없이 두 해석을 적음
+X[('phys-snakeg1',2010,'객55')]=[('항생제·파상풍 – 부종이 국소에 그치면 grade 1로 보아 이 답(다른 해 「경한 부종」 버전의 답)','w'),('antivenin – 2010 학습지 답. 「심한」 국소부종이면 grade 2 이상으로 볼 여지, STT 약 07:46 「그레이드 1부터는 쓰지 않냐 또 그렇지는 않습니다」','c'),('압박붕대 – 강의록은 constriction band may useful(현장), 치료 아님','c'),('절개배농 – incision dangerous(p.25)','c'),('fasciotomy – 구획압 >30 mmHg 지속 시(p.30), 신경혈관검사 정상','c')]
