@@ -9,7 +9,7 @@ _TX='하기원 강의록 p.9: 보존적 치료 – 장관 천공 없이 혈종�
 _DEC='복부 손상으로 서 있을 수 없는 환자에서 기복증(pneumoperitoneum, 위장관 천공에 의한 free air)을 보려면 측와위(lateral decubitus) 촬영 – 좌측 측와위(오른쪽이 위)에서 간 위쪽으로 공기가 모임. 측위(lateral)는 앉혀서 옆으로 찍는 것. (유희철 강의록 – 측와위 사진이 돌려서 출제)'
 _COL='오염이 심한 외상성 대장 천공·지연(2일)·저혈압 → high-risk colonic injury → 일차봉합 불가, resection & colostomy(Lt side: resection & end-colostomy). 하기원 강의록 p.24: 혈역학적 상태가 장루형성·문합여부 결정에 가장 중요, 단순 일차봉합은 대개 권유되지 않음.'
 _NOM='간·비장 등 복부 고형장기 손상의 비수술적 치료 결정에 가장 중요한 2가지 = 생체 징후(혈역학)의 안정 및 지속적 출혈 여부 + 복강 내 동반된 타 장기 손상 여부(유희철 교수님 설명, 16–18년 반복 출제). 강의록 「Classic criteria for nonoperative treatment of liver injuries」: hemodynamic stability, normal mental status, absence of a clear indication for laparotomy(peritoneal signs), low-grade(1–3), transfusion < 2 units.'
-_FASTF='복부 손상 의심 시 혈역학적으로 안정이든 불안정이든 가장 먼저 = FAST(직접외상초음파) – 외상센터 내에서 즉시 시행. CT는 FAST 양성인 안정 환자에서 그 다음(유희철 강의록 p.13·18–19). DPL은 요새 안 함, MRI는 후복막·췌장 의심 시.'
+_FASTF='복부 손상 의심 시 혈역학적으로 안정이든 불안정이든 가장 먼저 = FAST(직접외상초음파) – 외상센터 내에서 즉시 시행. CT는 FAST 양성인 안정 환자에서 그 다음(유희철 강의록(2026) p.14·21·26–27). DPL은 요새 안 함, MRI는 후복막·췌장 의심 시.'
 _FASTS='FAST 4 site: ① subxiphoid(pericardial – cardiac tamponade) ② RUQ(Morison pouch) ③ LUQ(splenorenal) ④ pelvis(Douglas cul-de-sac). 췌장·후복막강은 FAST로 보지 않음.'
 _AAA='복부대동맥류 파열(극심한 등·복부 통증, 쇼크, 대퇴동맥 맥박 약화/소실, CT상 거대한 대동맥과 후복막 혈종). 2025: REBOA(Zone I) ⑤ / 2023: 쇄골하정맥·대퇴정맥 카테터 삽입(신속한 대량 수액·수혈 통로) ④ – 과거 야마 답은 응급개복술이었으나 2023 ②는 「응급실에서」 개복이라 틀림. 수축기 100 이상 유지는 permissive hypotension에 반함.'
 Y=[
