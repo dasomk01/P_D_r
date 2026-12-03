@@ -121,9 +121,9 @@ def tiya(m):
     tb=TYB.get(k)
     if not tb and src.startswith('티야방'): tb=(src.split()[1],'')
     if tb and tb[1]: basis='📌 티야방('+tb[0]+'): '+tb[1]+'\n\n'+basis
-    topic=area if area not in ('티야','형성평가','출제경향') else ''
+    topic=area if area not in ('티야','형성평가','출제경향','탈야') else ''
     cg=area=='출제경향' or src.startswith('🔥') or k in CGK
-    if area!='형성평가': area='티야'   # 영역은 티야·야마·형성평가만(이과 앱과 같음). 소주제는 근거 줄 앞에 표시
+    if area not in ('형성평가','탈야'): area='티야'   # 탈야 = 강의록 전체 커버(강조 안 한 것까지) 문제   # 영역은 티야·야마·형성평가만(이과 앱과 같음). 소주제는 근거 줄 앞에 표시
     if k in CGK: basis='🔥 출제경향: '+CGK[k]+'\n\n'+basis   # 🔥 출제경향 예상문제 – 수업 티야 안에 두고 칩으로도 모음
     cg=False   # 출제경향 예상문제도 그냥 티야(사용자 요청 12/3) – 🔥 표시·칩 없음, 근거 줄의 교수 발언은 그대로
     items.append(dict(k=P+k,area=area,prof=prof,sec=sec,cg=cg,meta=('📌티야방 · ' if tb else '')+(topic+' · ' if topic else '')+'근거: '+src,tyb=bool(tb),
