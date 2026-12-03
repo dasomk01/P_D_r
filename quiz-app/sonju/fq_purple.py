@@ -1,6 +1,6 @@
 # 💜 「손상과 주술기의학 형성평가 15문항」 원문(사용자 업로드 PDF, 12/3) – 문항·선지 순서 그대로, 정답은 PDF 표기(빨강).
 # 형성평가는 출제경향 근거로 쓰지 않는다. 각 문항은 담당 수업 섹션에 붙임.
-S='💜 형성평가 15문항 원문(사용자 업로드 PDF) '
+S='💜 12/2(수) 손상과주술기의학 형성평가 원문(사용자 업로드 PDF·6번은 실제 시험 화면) '
 def T(n,mod,q,ch,a,why,ex): return (mod,('형성평가','fh-p%02d'%n,'💜형성평가 '+str(n)+'. '+q,ch,a,why,ex,S+'%d번'%n))
 _L=[
 T(1,'q03_pbls','3세 남아가 호흡곤란과 의식저하로 응급실에 왔다. 수축기 혈압 60 mmHg, 맥박 40회/분. 신체진찰 상 입술에 청색증. 기도를 확보하고 백밸브 환기를 시행했다. 이후에도 맥박 40회/분이고, 의식은 통증자극에 반응하는 정도였다. 처치는?',
@@ -27,10 +27,10 @@ T(5,'q13_chest','외상성 횡격막손상에 대한 설명은? a. 우측 손상
  ['b,d','a,b,c','a,b,c,d','a,c','d'],2,
  'PDF 답 b – 강의록 34쪽: Left > right(우측은 liver가 buffer), 좌측은 bowel herniation 쉬워 urgent, 우측은 urgent or elective. 횡격막손상은 severe multisystem trauma 동반 위험이 큼 → d ×.',
  ['d 틀림.','정답.','d 틀림.','b도 맞음.','d 틀림.']),
-T(6,'q02_acls','100J synchronized cardioversion 실시 이후 갑자기 다음 심전도(VF)가 발생하였다. 가장 먼저 해야 하는 조치는?',
- ['Amiodarone 150mg IV','즉시 chest compression 실시','즉시 synchronizer switch를 끄고 unsynchronized shock 시행','즉각적으로 같은 에너지로 synchronized cardioversion 반복','Epinephrine 1mg IV'],3,
- 'PDF 답 c – ACLS 강의록 151쪽 킹야(2020·2024·2018·2016 반복). 그림 리듬 = unstable polymorphic VT/VF → 143쪽 「treat as VF, high-energy unsynchronized shock」. sync 켜진 상태에선 QRS를 못 잡아 shock이 안 나감. 압박(b)보다 shock이 먼저. (PDF에 심전도 그림 없음)',
- ['약물은 shock 뒤.','VF는 즉시 제세동이 먼저.','정답.','sync 상태로는 VF에서 방전 안 됨.','약물은 shock 뒤.']),
+T(6,'q02_acls','100J Synchronized cardioversion 실시 이후 갑자기 다음과 같은 심전도가 발생하였다. 다음 단계 중 가장 먼저 해야 하는 조치를 고르시오.',
+ ['Epinephrine 1mg IV','즉시 chest compression실시','Amiodarone을 150mg IV','즉각적으로 같은 에너지로 synchronized cardioversion 반복시행','즉시 synchronizer switch를 끄고 unsynchronized shock시행'],5,
+ '원문 정답 e(12/2 실제 형성평가 화면 기준 – 업로드 PDF는 선지 순서가 달라 c로 적혀 있었음). ACLS 강의록 151쪽 킹야(2020·2024·2018·2016 반복). 리듬 = unstable polymorphic VT/VF → 143쪽 「treat as VF, high-energy unsynchronized shock」. sync 켜진 상태에선 QRS를 못 잡아 shock이 안 나감. 압박(b)보다 shock이 먼저.',
+ ['약물은 shock 뒤.','VF는 즉시 제세동이 먼저.','약물은 shock 뒤.','sync 상태로는 VF에서 방전 안 됨.','정답.']),
 T(14,'q19_env','겨울 산행 후 55세 남자가 손이 아프다고 한다. 손가락과 손등에 여러 개의 맑은 수포가 생겼다. 처음에 해야 하는 처치로 적절한 것은?',
  ['예방적 항생제 투여','40°C 물에 손 담금','눈으로 비빈다','난로에 손 녹임','물집 터뜨림'],2,
  'PDF 답 b – Environmental injury 강의록 45·46쪽: rapid rewarming 40~42°C circulating water 10~30분. Friction massage 효과 없음·조직손실↑(c ×), dry heat 금지(d ×), 47쪽 clear blister No touch(e ×), 항생제는 1차 처치 아님(a ×).',
