@@ -125,6 +125,7 @@ def tiya(m):
     if tb and tb[1]: basis='📌 티야방('+tb[0]+'): '+tb[1]+'\n\n'+basis
     topic=area if area not in ('티야','형성평가','출제경향','탈야') else ''
     if k in OVR: area=OVR[k][0]   # area_*.py: 티야(교수님이 강조한 것) / 탈야(강조 안 한 나머지 강의록) 판정
+    if area!='형성평가' and (src.startswith('티야방') or k in TYB): area='티야'   # 티야방에 나온 건 모두 티야(사용자 12/5)
     elif area not in ('형성평가','탈야'): area='탈야' if AREA_DEFAULT_TAL else area
     cg=area=='출제경향' or src.startswith('🔥') or k in CGK
     if area not in ('형성평가','탈야'): area='티야'   # 탈야 = 강의록 전체 커버(강조 안 한 것까지) 문제   # 영역은 티야·야마·형성평가만(이과 앱과 같음). 소주제는 근거 줄 앞에 표시
