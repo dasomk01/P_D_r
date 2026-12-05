@@ -56,7 +56,7 @@ CLS = {
  'acls-ihgasp': L + 'p.8 · ' + S + '약 03:57(가장 중요한 건 빠른 인지·심정지팀 activation) → ② 일치.',
  'acls-etco2': L + 'p.71–72(ETCO2 정상 35–45, CPR 중 10·7·8 → 압박 질) · ' + KA.replace('🔎 ','') + 'p.35(10 미만이면 압박을 더 효과적으로, ROSC는 갑자기 30–40) – 학습지 정답 없음, 확인 필요.',
  'acls-vf2': '학습지 정답 없음(복원 정정 필요) – 두 번째 심전도 없어 판정 불가.',
- 'acls-vtunst': S + '약 01:03:18(흉통 동반 VT → unstable → synchronized cardioversion) vs 학습지 ③ → 사용자 검증으로 ④ 채점(ansfix_user), 학습지 ③은 오류로 판단.',
+ 'acls-vtunst': L + 'p.143(야첵: 같은 sine-wave 그림 Y18-32·Y16-9·Y15-23, 2016 교수님 피드백 「irregular」 → 고에너지 unsynchronized)·p.21(1-shock) · ' + S + '약 55:44·01:01:19·01:10:13(polymorphic → 비동기 제세동) vs 01:03:18(전형적 monomorphic VT + 흉통 → synchronized) → ①(3회 제세동)·④(sync)·③(학습지) 어느 것도 딱 맞지 않아 채점 제외(ansfix_memo3).',
  'acls-drown': N + '시험범위 밖 출제(Environmental injury, 학습지 해설) – 올해 ACLS 강의에 익수 내용 없음.',
  'acls-tdpdrug': L + 'p.113·117·137 · ' + S + '약 40:39(vasopressin 거의 안 씀) vs 강의록 p.137·139 procainamide 「Avoid if prolonged QT」 → ③·⑤ 둘 다 근거 – 채점 제외(ansfix_memo2).',
  'acls-flow': L + 'p.12(CPP = Ao–RA) → ⑤ 일치.',

@@ -65,8 +65,8 @@ _VF25 = [('에피네프린 – 재가온 전 약물 반응 없음','w'),('흉부
 _VF29 = [('Pacing – 비교적 저항(p.67)','c'),('즉시 제세동 후 CPR – 1 shock, 실패하면 CPR 지속(p.67)','c'),('33°C – 강의록은 30°C(p.67)','c'),('재가온을 CPR보다 먼저 – CPR & active rewarming 함께(p.61)','c'),('30분 CPR 후 사망선언 – 재가온 전 사망선언 안 함(p.62, STT 약 33:07)','c')]
 _SNF = [('절개 – dangerous(p.25)','c'),('입으로 흡인 – dangerous(p.25)','c'),('심장보다 높게 – below heart(p.24)','c'),('전신증상이면 항독소 – grade 2부터(p.21)','c'),('지혈대 – not indicated(p.27)','c')]
 _SNB = [('흡인 – dangerous(p.25)','c'),('절개술 – dangerous(p.25)','c'),('얼음찜질 – ice therapy ×(p.25)','c'),('지혈대 – not indicated(p.27)','c'),('constriction band – may useful(p.27)','c')]
-_SNG1 = [('항생제·파상풍 – grade 1(경한 국소부종·점상출혈 없음)은 항독소 없이 「지켜볼 수 있다」(올해 정태오 STT 12/1 약 07:46) → 동물교상 기본 처치(항생제·파상풍, 학습지 2023·2021·2017 답)','c'),('antivenin – grade 2(점상출혈)부터(p.21, STT 약 07:46)','c'),('압박붕대 – 강의록은 constriction band may useful(현장), 치료 아님','c'),('절개배농 – incision dangerous(p.25)','c'),('fasciotomy – 구획압 >30 mmHg 지속 시(p.30)','c')]
-_SNG2 = [('항생제·파상풍 – grade 1이면 가능(2023 학습지 답과 같은 선지)','w'),('antivenin – grade 2부터(p.21) – 예전 정연준 해설 기준 답','c'),('근위부 압박붕대 – 치료 아님','c'),('절개배농 – dangerous(p.25)','c'),('관찰 후 결정 – 「그레이드 1까지는 지켜볼 수는 있겠습니다」(STT 약 07:46)','c')]
+_SNG1 = [('해석 1 – 항생제·파상풍: grade 1은 「지켜볼 수는 있겠습니다」(STT 12/1 약 07:46) → 교상 기본 처치(학습지 2023·2021·2017 답). 단 「항생제·파상풍」이라는 말은 올해 뱀교상 강의에 없음','w'),('해석 2 – antivenin: 강의록 p.21 「→ antivenum」은 grade 2부터지만 「그레이드 1부터는 쓰지 않냐 또 그렇지는 않습니다」(STT 약 07:46, 학습지 2016·2014·2011·2010 답)','c'),('압박붕대 – 강의록은 constriction band may useful(현장), 치료 아님','c'),('절개배농 – incision dangerous(p.25)','c'),('fasciotomy – 구획압 >30 mmHg 지속 시(p.30)','c')]
+_SNG2 = [('항생제·파상풍 – grade 1이면 가능(2023 학습지 답과 같은 선지)','w'),('antivenin – 이 해 학습지 답. p.21 「→ antivenum」은 grade 2부터지만 「그레이드 1부터는 쓰지 않냐 또 그렇지는 않습니다」(STT 약 07:46)','c'),('근위부 압박붕대 – 치료 아님','c'),('절개배농 – dangerous(p.25)','c'),('관찰 후 결정 – 「그레이드 1까지는 지켜볼 수는 있겠습니다」(STT 약 07:46)','c')]
 _SNC = [('항독소 – 혈액독 응고장애(p.8, p.21 grade 4 DIC)','c'),('혈소판 – 근본 치료 아님','k'),('동결침전물 – 근본 치료 아님','k'),('Factor VIII – 아님','k'),('FFP – 근본 치료 아님','k')]
 _SNM = [('틀림 – 두경부는 세척·변연절제 후 1차 봉합(p.4)','c'),('틀림 – 팔다리는 3~5일 관찰 후 봉합(p.7)','c'),('틀림 – 25% 이상 증상 없음(p.17)','c'),('맞음 – end point 진행 정지·호전(p.28)','c'),('틀림 – grade 2부터(p.21)','c')]
 _SNS = [('저혈량 쇼크 – 혈관외 누출(p.20)','c'),('신경성 – 아님','k'),('심인성 – 아님','k'),('패혈성 – 아님','k'),('아나필락시스 – 드물게 뱀독소 과민(p.20), 학습지 답 아님','c')]
@@ -117,9 +117,9 @@ X = {
  ('phys-hypovf',2025,'객25'):_a(_VF25,3), ('phys-hypovf',2019,'객4'):_a(_VF25,3), ('phys-hypovf29',2018,'객7'):_a(_VF29,2),
  ('phys-snakefa',2025,'객26'):_a(_SNF,4), ('phys-snakefa',2019,'객1'):_a(_SNF,4), ('phys-snakefa',2010,'객58'):_a(_SNF,4),
  ('phys-snakeband',2023,'객60'):_a(_SNB,5), ('phys-snakeband',2021,'객22'):_a(_SNB,5), ('phys-snakeband',2020,'객21'):_a(_SNB,5), ('phys-snakeband',2015,'객27'):_a(_SNB,5),
- ('phys-snakeg1',2023,'객59'):_a(_SNG1,1), ('phys-snakeg1',2021,'객21'):_a(_SNG1,1), ('phys-snakeg1',2017,'객37'):_a(_SNG1,1),
- ('phys-snakeg1',2016,'객19'):_a(_SNG1,1), ('phys-snakeg1',2014,'객109'):_a(_SNG1,1), ('phys-snakeg1',2011,'객30'):_a(_SNG1,1),  # ansfix_env ② → ①
- ('phys-snakeg1',2016,'객20'):_SNG2, ('phys-snakeg1',2012,'객78'):_SNG2,  # ansfix_env 채점 제외(①/⑤)
+ ('phys-snakeg1',2023,'객59'):_SNG1, ('phys-snakeg1',2021,'객21'):_SNG1, ('phys-snakeg1',2017,'객37'):_SNG1,
+ ('phys-snakeg1',2016,'객19'):_SNG1, ('phys-snakeg1',2014,'객109'):_SNG1, ('phys-snakeg1',2011,'객30'):_SNG1,  # ansfix_memo3 채점 제외(①/②)
+ ('phys-snakeg1',2016,'객20'):_SNG2, ('phys-snakeg1',2012,'객78'):_SNG2,  # ansfix_memo3 채점 제외(①/②/⑤)
  ('phys-snakecoag',2017,'객38'):_a(_SNC,1), ('phys-snakecoag',2015,'객29'):_a(_SNC,1),
  ('phys-snakemisc',2018,'객4'):_SNM,
  ('phys-snakeshock',2015,'객43'):_a(_SNS,1), ('phys-snakeshock',2014,'객35'):_a(_SNS,1), ('phys-snakeshock',2013,'객50'):_a(_SNS,1),
@@ -133,4 +133,4 @@ X = {
 # 2021 객19: 「검붉은 수포」(학습지 219쪽 페이지 이미지로 확인 – 2025는 「맑은 수포」) = 출혈성 수포(hemorrhagic blister, grade 3 deep frostbite)
 X[('phys-frost',2021,'객19')]=[('눈으로 비빈다 – friction massage 효과 없고 조직 손상↑(p.45)','c'),('물집 터트림 – 검붉은(출혈성) 수포 처치(p.47)는 해동 후 단계, 처음 처치 아님','c'),('난로 – dry heat 금지(p.45)','c'),('정답 – 40°C 물 – rapid rewarming 40~42°C(p.45–46), 깊은 동상이라도 해동이 먼저','c'),('항생제 – 해동 후 처치(p.47 penicillin G 고려), 처음 처치 아님','c')]
 # 2010 객55: 「주위로 심한 국소부종」 – 채점 제외 카드(ansfix_env.py)라 「정답」 표시 없이 두 해석을 적음
-X[('phys-snakeg1',2010,'객55')]=[('항생제·파상풍 – 부종이 국소에 그치면 grade 1로 보아 이 답(다른 해 「경한 부종」 버전의 답)','w'),('antivenin – 2010 학습지 답. 「심한」 국소부종이면 grade 2 이상으로 볼 여지, STT 약 07:46 「그레이드 1부터는 쓰지 않냐 또 그렇지는 않습니다」','c'),('압박붕대 – 강의록은 constriction band may useful(현장), 치료 아님','c'),('절개배농 – incision dangerous(p.25)','c'),('fasciotomy – 구획압 >30 mmHg 지속 시(p.30), 신경혈관검사 정상','c')]
+X[('phys-snakeg1',2010,'객55')]=[('해석 1 – 항생제·파상풍: 부종이 국소에 그치면 grade 1로 보아 이 답(다른 해 「경한 부종」 버전의 학습지 답)','w'),('antivenin – 2010 학습지 답. 「심한」 국소부종이면 grade 2 이상으로 볼 여지, STT 약 07:46 「그레이드 1부터는 쓰지 않냐 또 그렇지는 않습니다」','c'),('압박붕대 – 강의록은 constriction band may useful(현장), 치료 아님','c'),('절개배농 – incision dangerous(p.25)','c'),('fasciotomy – 구획압 >30 mmHg 지속 시(p.30), 신경혈관검사 정상','c')]

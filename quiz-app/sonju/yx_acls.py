@@ -116,7 +116,7 @@ X = {
 ('acls-etco2',2017,'객10'):[X_('ETCO2가 나오면 기도 안에 있음'),X_('과환기 위험'),('가능 – CPR 질 점검(학습지 정답 없음)','k'),X_('CPR 중 ABGA로 판단하지 않음','k'),('복원자 추정 – ROSC는 보통 갑작스런 30–40 이상 상승','k')],
 ('acls-vf2',2017,'객11'):[('두 번째가 non-shockable이면 맞음','k'),('VF 3번째 shock 후','c'),('TdP일 때','c'),('두 번째가 VF면 맞음','k'),X_('arrest에서 빠짐')],
 ('acls-drown',2017,'객13'):[X_('AED 사용 가능','k'),O('익수는 traditional ABC – 구조호흡 우선','w'),X_('복부 밀치기 routine 아님','w'),X_('척추 손상 의심 없으면 routine 고정 안 함','w'),X_('익수는 ABC','w')],
-('acls-vtunst',2017,'객15'):[X_('3-shock은 옛 방식(p.21)'),X_('맥박 있는 빈맥'),('틀림(학습지 복원 답) – 항부정맥제는 stable VT일 때, 흉통 = 불안정','w'),O('흉통 = unstable → synchronized cardioversion(STT 01:03:18)'),('③과 겹침 – amiodarone도 항부정맥제','c')],
+('acls-vtunst',2017,'객15'):[('제세동이라는 점은 올해 기준(불안정 polymorphic VT → 고에너지 unsynchronized, p.143)과 맞지만 「최대 3회까지」는 옛 3-shock 방식(p.21 1-shock protocol) – 해석이 갈림','c'),X_('vasopressor는 맥박 있는 빈맥 처치가 아님'),('학습지 복원 답 – 항부정맥제는 불안정 polymorphic VT에 「먼저」 할 처치가 아님','w'),('사용자 검증 답 – 흉통 = 불안정 → cardioversion. 단 그림을 교수님은 irregular(polymorphic)로 봄 → 동기화 불가(STT 01:01:19) – 해석이 갈림','c'),('③과 겹침 – amiodarone도 항부정맥제','c')],
 ('acls-tdpdrug',2017,'객16'):[('TdP 1차 – 권장(p.117)','c'),('무맥이면 심정지 약으로 사용(p.87)','c'),('추천 안 함 – 「Avoid if prolonged QT」(강의록 p.137·139), TdP = QT 연장 – 올해 기준 가장 강한 답','c'),('사용 가능하나 QT 연장 약(p.159 「normal QT」의 polymorphic VT용)','c'),('추천 안 함(학습지 정답) – 2015 AHA부터 알고리즘에서 빠짐, STT 약 40:39 「거의 안 씀」','c')],
 ('acls-flow',2016,'객3'):[('맞음 – CO 20–30%','w'),('맞음 – 심장 10–20%','w'),('맞음 – CPP = Ao–RA(p.12)','c'),('맞음 – 뇌는 압박기','w'),O('모두 맞음','w')],
 ('acls-hcp',2016,'객4'):[('맞음','c'),('맞음','c'),('맞음','c'),O('틀린 설명 – 분석 중엔 접촉·압박 중단'),('맞음','c')],
