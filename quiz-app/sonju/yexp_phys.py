@@ -30,7 +30,7 @@ CLS.update({
  'phys-frostworst': _E+'p.43 Fourth – deep layer damage, little edema, mottled·cyanotic, dry black mummified → ⑤(부종 별로 없음·나무 만지는 느낌) 그대로.',
  'phys-frostmass': _E+'p.45 friction massage – not effective, increase tissue loss / immobilization → 틀린 것 ① 마사지 그대로. (③ 「30~60분」은 올해 강의록 10~30분)',
  'phys-frostwrong': _E+'p.36 chilblain 만성 노출 / p.37 trench foot 군인·뱃사람 / p.41 frostnip 재가온 시 정상화 / p.39 hunting response – to protect extremities / p.47 clear blister – No touch!!'+_S+' 약 21:06 → 틀린 것 ⑤ 그대로.',
- 'phys-hunter': _E+'p.39 Hunting response – to protect extremities, below 10°C vasodilatation and vasoconstriction(5~10 min cycle)'+_S+' 약 17:19 「바스 딜라테이션과 컨스트릭션이 계속 교대로」 → ①(체온유지 위한 수축)·③(소동맥 확장) 모두 강의록 설명과 딱 맞지 않아 채점 제외 유지.',
+ 'phys-hunter': _E+'p.39 Hunting response – to protect extremities, below 10°C vasodilatation and vasoconstriction(5~10 min cycle)'+_S+' 약 17:19 「바스 딜라테이션과 컨스트릭션이 계속 교대로」 → ①(체온유지 위한 수축)·③(소동맥 확장) 모두 강의록 설명과 딱 맞지 않음 → 사용자 검증으로 ③(소동맥 확장 = cold-induced vasodilation) 채점(ansfix_user).',
  'phys-heatexh': _E+'p.81–82 heat exhaustion – core <40°C, weakness·fatigue·frontal headache·vertigo·nausea, No CNS symptoms / p.85 heat stroke >40°C·CNS·anhidrosis / p.80 heat cramp 근육연축'+_S+' 약 48:28 → ③ heat exhaustion 그대로.',
  'phys-heatstroke': _E+'p.85 classic – core >40°C, CNS dysfunction, anhidrosis'+_S+' 약 50:20–51:15 → 41.2°C·혼수 ④ heat stroke 그대로.',
  'phys-heatcramp': _E+'p.80 heat cramp – painful, involuntary, spasmodic contraction(calves·thigh·shoulder)'+_S+' 약 46:36 → ① 열경련 그대로. 열테타니·열피로는 강의록에 없음.',

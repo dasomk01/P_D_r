@@ -29,6 +29,7 @@ TYB=opt('tyb','TYB',{})
 IMG=gl('yimg_*.py','IMG'); INOTE=gl('yimg_*.py','NOTE')
 YX=gl('yx_*.py','X')
 AF=gl('ansfix*.py','F'); MA=gl('memo_ans*.py','A')
+DROPN=gl('ansfix*.py','DROP')   # {카드키:[지울 노트 머리말]} – 정답 수정 뒤 앞뒤가 안 맞게 된 옛 노트 정리
 def imgs(k): return ['data:image/'+('png' if f.endswith('png') else 'jpeg')+';base64,'+base64.b64encode(open(D+'/'+f,'rb').read()).decode() for f in IMG.get(k,[])]
 P='sj-'
 
@@ -163,6 +164,12 @@ for i in items:
   _k=own(i['k'][L:])
   if _k in AF:   # 수동 정답 수정 {카드키:([새 정답],사유)} – 정답 [] = 해석이 갈려 채점 제외 (나뉜 카드는 부모 판정을 물려받음)
     i['ans'],_r=AF[_k]; _r=_r+(' (원래 함께 묶였던 '+_k[2:]+' 카드 판정을 그대로 적용)' if _k!=i['k'][L:] else ''); i['excl']=not i['ans']; i['notes']=[n for n in i['notes'] if not n.startswith(('✏️ 정답 수정(강의록 점검','✏️ 맞는 답이 없는'))]; i['notes']=[('✏️ 정답 수정(강의록·수업 기준): ' if i['ans'] else '⚖️ 해석이 갈려 채점 안 함: ')+_r]+list(i['notes'])
+for i in items:   # 정답 수정으로 다시 채점하게 된 카드: 옛 「채점 제외」 안내가 남아 헷갈리지 않게 정리
+  _k=own(i['k'][L:])
+  if _k in DROPN: i['notes']=[n for n in i['notes'] if not any(n.startswith(x) for x in DROPN[_k])]
+  if _k in AF and i['ans']:
+    i['notes']=[n for n in i['notes'] if n!='학습지 정답 그대로는 채점하지 않고, 확인되면 반영할게요.']
+    i['notes']=[n+' (→ 지금은 위 ✏️ 정답 수정대로 채점해요)' if '채점 제외' in n and not n.startswith('✏️') else n for n in i['notes']]
 for i in items:
   if i['k'][L:] in MA: i['notes']=list(i['notes'])+['💬 메모 답 – \n'+MA[i['k'][L:]]]
   _nk=i['k'][L:] if i['k'][L:] in INOTE else own(i['k'][L:])   # 나뉜 카드는 자기 그림 노트가 있으면 그것을, 없으면 부모 것을
