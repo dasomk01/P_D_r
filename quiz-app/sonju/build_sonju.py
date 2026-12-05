@@ -19,7 +19,9 @@ def gll(pat,name):   # {모듈:[튜플]} 을 파일끼리 이어 붙임(같은 �
       for k,v in getattr(importlib.import_module(os.path.basename(p)[:-3]),name,{}).items(): o.setdefault(k,[]).extend(v)
     except Exception as e: print('⚠ 읽기 실패(건너뜀)',os.path.basename(p),repr(e)[:120])
   return o
-TQ=gll('tq_*.py','TQ'); CGK=gl('tq_*.py','CGK')     # 티야방 내용을 문제로 만든 티야 {수업 모듈:[튜플]}
+TQ=gll('tq_*.py','TQ'); CGK=gl('tq_*.py','CGK')
+OVR=gl('area_*.py','OVR')   # {티야키:('티야'|'탈야', 근거)}
+AREA_DEFAULT_TAL=False     # 티야방 내용을 문제로 만든 티야 {수업 모듈:[튜플]}
 FQ=gll('fq_*.py','FQ')      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
 FIX=gl('fix_choices*.py','FIX')   # 길이로 정답이 티 나지 않게 다시 쓴 선지 {키:[선지5]}
 EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS')
@@ -122,6 +124,8 @@ def tiya(m):
     if not tb and src.startswith('티야방'): tb=(src.split()[1],'')
     if tb and tb[1]: basis='📌 티야방('+tb[0]+'): '+tb[1]+'\n\n'+basis
     topic=area if area not in ('티야','형성평가','출제경향','탈야') else ''
+    if k in OVR: area=OVR[k][0]   # area_*.py: 티야(교수님이 강조한 것) / 탈야(강조 안 한 나머지 강의록) 판정
+    elif area not in ('형성평가','탈야'): area='탈야' if AREA_DEFAULT_TAL else area
     cg=area=='출제경향' or src.startswith('🔥') or k in CGK
     if area not in ('형성평가','탈야'): area='티야'   # 탈야 = 강의록 전체 커버(강조 안 한 것까지) 문제   # 영역은 티야·야마·형성평가만(이과 앱과 같음). 소주제는 근거 줄 앞에 표시
     if k in CGK: basis='🔥 출제경향: '+CGK[k]+'\n\n'+basis   # 🔥 출제경향 예상문제 – 수업 티야 안에 두고 칩으로도 모음
