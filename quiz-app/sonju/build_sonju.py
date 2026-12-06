@@ -195,4 +195,18 @@ print('형성평가',sum(bool(i.get('fh')) and not i.get('ks') for i in items),'
 if os.environ.get('DUMP'): json.dump(items,open(os.environ['DUMP'],'w'),ensure_ascii=False)
 if not items:   # 빈 앱: 안내 카드 하나
   items=[dict(k=P+'hello',area='안내',prof='',sec='시작',meta='',year='',type='주',rep=1,stem='손상과 주술기의학 문풀 앱이 준비됐어요. 수업이 끝날 때마다 티야(수업 기반)·야마(학습지 기출)를 채워 갈게요.',choices=[],ans=[],imgs=[],vis=[],notes=[],basis='',exps=[],ai='')]
-print(build(items,'손상과 주술기의학 문풀','sonju-app',D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/sonju-app.html')))
+SG=gl('sg_*.py','SG')   # 섹션별 티야 출제경향 상자(사용자 12/6) – 티야 첫 카드 위에 펼쳐서 보여 줌
+_tc={}
+for i in items:
+  if i['area']!='티야': continue
+  c=_tc.setdefault(i['sec'],collections.Counter()); c['n']+=1
+  m=re.search(r'📍티야 출처: (.*?) · ',i['meta'])
+  for t in set(re.findall(r'\[([^\]]+)\]',m.group(1)) if m else []): c[t]+=1
+  if i.get('tyb'): c['티야방']+=1
+SGO={}
+for s,g in SG.items():
+  c=_tc.get(s,collections.Counter()); g=dict(g)
+  g['tags']=['티야 %d문제'%c['n']]+['%s %d'%(t,c[t]) for t in ('STT','필기','강의록★','강의록 빨강','예제','계산','티야방','형성평가 변형') if c[t]]
+  SGO[s]=g
+print('출제경향 상자',len(SGO),'/',len(_tc),'섹션없음',[s for s in SG if s not in _tc],'상자없음',[s for s in _tc if s not in SG])
+print(build(items,'손상과 주술기의학 문풀','sonju-app',D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/sonju-app.html'),sg=SGO))

@@ -1,7 +1,7 @@
 import json,re,sys
 import os
 D=os.path.dirname(os.path.abspath(__file__))
-def build(items,title,appkey,out):
+def build(items,title,appkey,out,sg=None):
   Q=[]
   for o in items:
     notes=[n for n in o.get('notes',[]) if not n.startswith('🔁 원래 주관식')] if o.get('area')!='야마' else o.get('notes',[])
@@ -17,7 +17,7 @@ def build(items,title,appkey,out):
       exps=o.get('exps',[]),ai=o.get('ai',''),pick=(len(o.get('ans',[])) if len(o.get('ans',[]))>1 else 0),pc=(1 if re.search(r'지시하는 수만큼|\d\s*(가지|개)\)?|\((두|세) 가지\)',o['stem']) else 0),fl={k:1 for k,v in fl.items() if v}))
   t=open(D+'/app.html',encoding='utf-8').read()
   data=json.dumps(Q,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-  t=t.replace('__TITLE__',title).replace('__APPKEY__',appkey).replace('__DATA__',data).replace('__BUILD__',__import__('datetime').datetime.now(__import__('datetime').timezone(__import__('datetime').timedelta(hours=9))).strftime('%m/%d %H:%M'))
+  t=t.replace('__TITLE__',title).replace('__APPKEY__',appkey).replace('__DATA__',data).replace('__SG__',json.dumps(sg or {},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')).replace('__BUILD__',__import__('datetime').datetime.now(__import__('datetime').timezone(__import__('datetime').timedelta(hours=9))).strftime('%m/%d %H:%M'))
   open(out,'w',encoding='utf-8').write(t); return len(Q),len(t.encode())
 if __name__=='__main__':
   it=json.load(open(D+'/neuro_items.json'))
