@@ -175,6 +175,9 @@ for i in items:
   _nk=i['k'][L:] if i['k'][L:] in INOTE else own(i['k'][L:])   # 나뉜 카드는 자기 그림 노트가 있으면 그것을, 없으면 부모 것을
   if _nk in INOTE: i['notes']=list(i['notes'])+[INOTE[_nk]]
   if i['k'][L:] in NOINH: i['notes']=['⚖️ '+NOINH[i['k'][L:]]]+list(i['notes'])
+from terms import fixall   # STT 음차어 → 한글(영어) (사용자 12/6)
+for i in items:
+  for f in ('meta','basis','notes','exps')+(('stem','choices') if i['area']!='야마' else ()): i[f]=fixall(i[f])
 keys=[i['k'] for i in items]; dup=[k for k,c in collections.Counter(keys).items() if c>1]
 lost=[s for s in Y if s not in YSEC and s not in PRE]
 print(len(items),collections.Counter(i['area'] for i in items),'errs',errs,'dup',dup,'구역누락',lost)
@@ -207,6 +210,6 @@ SGO={}
 for s,g in SG.items():
   c=_tc.get(s,collections.Counter()); g=dict(g)
   g['tags']=['티야 %d문제'%c['n']]+['%s %d'%(t,c[t]) for t in ('STT','필기','강의록★','강의록 빨강','예제','계산','티야방','형성평가 변형') if c[t]]
-  SGO[s]=g
+  SGO[s]=fixall(g)
 print('출제경향 상자',len(SGO),'/',len(_tc),'섹션없음',[s for s in SG if s not in _tc],'상자없음',[s for s in _tc if s not in SG])
 print(build(items,'손상과 주술기의학 문풀','sonju-app',D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/sonju-app.html'),sg=SGO))
