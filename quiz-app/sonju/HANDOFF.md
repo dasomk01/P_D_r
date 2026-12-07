@@ -90,3 +90,4 @@
 - 새 음차어가 보이면 terms.py 에 줄 추가(긴 구절을 위에).
 - v54: terms.py 2차 정리(747항목 – 데미지 컨트롤 서저리→손상 통제 수술(damage control surgery) 등). 조사 정리는 영어 2글자 이상 괄호 뒤만. 일부러 남긴 것: 굳은 외래어(볼륨·타이밍·포인트 등)·상표명·뜻 불확실(리전·에로우 등).
 - v55 (12/6): 🔍 두아람식 함정 변형 45문제 `tq_dv_duaram.py`(dv-aw-01–20 기도, dv-mon-01–25 감시) + `area_dv.py`. 티야 안, 칩 「🔍 두아람식 함정 변형」(fl.cg = 키가 dv- 로 시작). 12/7 마취 후 합병증(두아람) 수업 오면 같은 방식 추가.
+- v56 (12/7): 두아람 강의록 ★·빨간 글씨 전수 → 티야. 기도 59쪽(audit/star_aw.md, tq_star_aw.py st-aw-01–23, 사진 20) · 감시 63쪽(audit/star_mon.md, tq_star_mon.py st-mon-01–28, 사진 20). 그림 img/st-*.jpg(정답 라벨 가림), yimg_star_*.py, area_star_*.py. 빠진 ★·빨간 글씨 0.
