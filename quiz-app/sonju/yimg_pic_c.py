@@ -1,0 +1,22 @@
+# 사진 티야(묶음 c) 그림 연결
+IMG={
+'pic-c-01':['img/pic-c-01.jpg'],
+'pic-c-02':['img/pic-c-02.jpg'],
+'pic-c-03':['img/pic-c-03.jpg'],
+'pic-c-04':['img/pic-c-04.jpg'],
+'pic-c-05':['img/pic-c-05.jpg'],
+'pic-c-06':['img/pic-c-06.jpg'],
+'pic-c-07':['img/pic-c-07.jpg'],
+'pic-c-08':['img/pic-c-08.jpg'],
+'pic-c-09':['img/pic-c-09.jpg'],
+'pic-c-10':['img/pic-c-10.jpg'],
+'pic-c-11':['img/pic-c-11.jpg'],
+'pic-c-12':['img/pic-c-12.jpg'],
+'pic-c-13':['img/pic-c-13.jpg'],
+'pic-c-14':['img/pic-c-14.jpg'],
+'pic-c-15':['img/pic-c-15.jpg'],
+'pic-c-16':['img/pic-c-16.jpg'],
+'pic-c-17':['img/pic-c-17.jpg'],
+'pic-c-18':['img/pic-c-18.jpg'],
+}
+NOTE={}
