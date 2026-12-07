@@ -91,3 +91,4 @@
 - v54: terms.py 2차 정리(747항목 – 데미지 컨트롤 서저리→손상 통제 수술(damage control surgery) 등). 조사 정리는 영어 2글자 이상 괄호 뒤만. 일부러 남긴 것: 굳은 외래어(볼륨·타이밍·포인트 등)·상표명·뜻 불확실(리전·에로우 등).
 - v55 (12/6): 🔍 두아람식 함정 변형 45문제 `tq_dv_duaram.py`(dv-aw-01–20 기도, dv-mon-01–25 감시) + `area_dv.py`. 티야 안, 칩 「🔍 두아람식 함정 변형」(fl.cg = 키가 dv- 로 시작). 12/7 마취 후 합병증(두아람) 수업 오면 같은 방식 추가.
 - v56 (12/7): 두아람 강의록 ★·빨간 글씨 전수 → 티야. 기도 59쪽(audit/star_aw.md, tq_star_aw.py st-aw-01–23, 사진 20) · 감시 63쪽(audit/star_mon.md, tq_star_mon.py st-mon-01–28, 사진 20). 그림 img/st-*.jpg(정답 라벨 가림), yimg_star_*.py, area_star_*.py. 빠진 ★·빨간 글씨 0.
+- v57 (12/7): 형성평가 변형 티야 – 윤재철 🤍 예시 28문항 변형 59(tq_fhvar_yoon.py fv-yj-01–59, 10선 LR·C-spine은 올해 기준) + 💜 12/2 형성평가 15문항 변형 28(tq_fhvar_purple.py fv-p-01–28, 각 모듈). OVR area_fv_yoon.py / area_fv_purple.py. 근거 문자열에 「원문」 쓰지 말 것(빌드가 선지 안 섞음).
