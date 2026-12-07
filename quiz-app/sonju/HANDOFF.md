@@ -96,3 +96,4 @@
 - 용량: 앱이 16MB 한도를 넘어(22MB) 빌드가 그림을 폭 1000px·JPEG 62로 줄여 넣고(`_small`), 같은 그림은 한 번만(`mk.py` IM 표 → app `__IMGS__`, 카드엔 #n). 현재 약 14MB – 그림 더 늘면 폭·품질을 더 낮추거나 files 로 분리.
 - 12/7: 1교시 정태오·4교시 손지선·5–6교시 강상율 자료 없음. 2–3교시 두아람 마취 후 합병증(q28_pc): 티야 39 + ★/빨간 글씨 사진·글 14(st-pc, 사진 12) + 🔍 함정 변형 22(dv-pc) + 탈야 30, 출제경향 상자; postop2 13장 PRE→q28_pc (정답 변경 없음, yx w→c). audit/star_pc.md. st-pc-10 Events 「ST elevation」 가림 → publish v59 (2999문항).
 - 메모 4차(12/7): 21개 답(memo_ans4a/4b.py, 총 81). transf-gen-2021 채점 제외(「10단위의 농축혈소판」 – 양재도 p.25 정의는 pRBC 10단위, 오타 해석 갈림, ansfix_memo4a.py). preop-mall-2025·2022 참고 그림 제거(답 힌트). yx fluid-blood-2023 k→c → publish v60.
+- 수업 옮기기(12/7 사용자 「맞는 수업으로 옮길래?」, PREFAM): mon-allen·trauma-subclav → 신현백 쇼크(q05, 올해 신현백 강의록 p.31–33·STT 47:54/49:53), fluid-blood → 김연동 수혈(q07). transf-gen은 수혈 전반이라 김연동 그대로 → publish v61.

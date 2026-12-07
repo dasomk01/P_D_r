@@ -5,4 +5,4 @@ YMODS = ['y_transf']
 YSEC  = {'transf':'q07_transf'}
 YSRC  = {'transf':'학습지 「2026 손상과 주술기의학 학습지」 「수혈(마취통증의학과)」 305–326쪽'}
 PRE   = {}
-PREFAM= {}
+PREFAM= {'fluid-blood': 'transf'}   # 12/7 메모: 혈액제제·5% dextrose 용혈 = 김연동 수혈 강의록 p.8–16
