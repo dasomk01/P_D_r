@@ -30,7 +30,15 @@ IMG=gl('yimg_*.py','IMG'); INOTE=gl('yimg_*.py','NOTE')
 YX=gl('yx_*.py','X')
 AF=gl('ansfix*.py','F'); MA=gl('memo_ans*.py','A')
 DROPN=gl('ansfix*.py','DROP')   # {카드키:[지울 노트 머리말]} – 정답 수정 뒤 앞뒤가 안 맞게 된 옛 노트 정리
-def imgs(k): return ['data:image/'+('png' if f.endswith('png') else 'jpeg')+';base64,'+base64.b64encode(open(D+'/'+f,'rb').read()).decode() for f in IMG.get(k,[])]
+_IC={}
+def _small(f):   # 앱 용량(16MB 한도) 때문에 그림을 폭 1000px·JPEG 품질 62로 줄여 넣음(원본 img/는 그대로)
+  if f in _IC: return _IC[f]
+  from PIL import Image; import io
+  im=Image.open(D+'/'+f).convert('RGB')
+  if im.width>1000: im=im.resize((1000,round(im.height*1000/im.width)),Image.LANCZOS)
+  bf=io.BytesIO(); im.save(bf,'JPEG',quality=62,optimize=True,progressive=True)
+  _IC[f]='data:image/jpeg;base64,'+base64.b64encode(bf.getvalue()).decode(); return _IC[f]
+def imgs(k): return [_small(f) for f in IMG.get(k,[])]
 P='sj-'
 
 def N(t): return re.sub(r'[\s\W_]+','',t.lower())
