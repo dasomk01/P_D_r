@@ -1,0 +1,100 @@
+{
+ "move": [
+  {
+   "fam": "trauma-diaph",
+   "from": "11/26 · 외상학총론(다발성 외상 초기 평가·처치)",
+   "to_code": "chest",
+   "to_sec": "11/27 · 흉부 손상(Chest Trauma)",
+   "evidence": "김태윤 흉부손상 강의록 「1117 3교시 김태윤」 p.34–39(7. Diaphragm – Left>right, 좌측 장 탈장 → urgent repair, 위·장이 흉강으로 올라간 X선·CT 사진) · STT 11/27 4교시 약 14:00–15:15 「좌측이 더 잘 생기고 위·대장 탈장 → strangulation」; 현재 섹션 윤재철 외상학총론엔 없음(yexp_trauma 「올해 윤재철 강의록·STT에 직접 나오지 않음」, p.26은 대량혈흉 감별만). 참고: 유희철 복부손상 p.18에도 「abdominal contents in the chest(ruptured hemidiaphragm)」 한 줄. 흉부 섹션에 같은 개념 묶음 chest-dia·chest-diarup 있음."
+  },
+  {
+   "fam": "trauma-tbi",
+   "from": "11/26 · 외상학총론(다발성 외상 초기 평가·처치)",
+   "to_code": "chest",
+   "to_sec": "11/27 · 흉부 손상(Chest Trauma)",
+   "evidence": "김태윤 흉부손상 강의록 「1117 3교시 김태윤」 p.27 tracheobronchial injury – typical: respiratory distress, dyspnea, air leak, hoarseness, subcutaneous emphysema, pneumothorax, hemoptysis(p.3 표 tracheobronchial rupture – bronchoscopy, operative repair) · STT 11/27 4교시 약 03:50–05:31 「어느 위치가 좀 더 많이 다치느냐 그게 중요」; 현재 섹션 윤재철엔 없음(yexp_trauma 「직접 나오지 않음」)."
+  },
+  {
+   "fam": "trauma-head17",
+   "from": "11/26 · 외상학총론(다발성 외상 초기 평가·처치)",
+   "to_code": "head",
+   "to_sec": "11/27 · 두부외상(GCS·동공·CT 지침·경막외/경막하 혈종)",
+   "evidence": "박정수 두부외상 강의록 「2026.9.22 두부외상 – 박정수」 p.13 CPP = MAP − ICP, p.24 적절한 CPP(70 mmHg) 유지, p.10·12 2차 손상(저산소·저혈압) 예방 · STT 11/27 2교시 약 04:56–05:48 「뇌는 hypoxia·hypotension에 취약 … 1차 손상은 되돌릴 수 없지만 2차 손상 예방」; 현재 섹션 윤재철엔 없음(yexp_trauma 「직접 나오지 않음」)."
+  },
+  {
+   "fam": "trauma-headsign",
+   "from": "11/26 · 외상학총론(다발성 외상 초기 평가·처치)",
+   "to_code": "head",
+   "to_sec": "11/27 · 두부외상(GCS·동공·CT 지침·경막외/경막하 혈종)",
+   "evidence": "박정수 두부외상 강의록 「2026.9.22 두부외상 – 박정수」 p.18 동공(뇌탈출 신호), p.49–50 두개저 골절 징후(raccoon eyes·CSF rhinorrhea / Battle sign·hemotympanum·otorrhea) · STT 11/27 2교시 약 04:03 「동공 … 가장 직관적인」, 약 09:20 「배틀사인이나 너구리 눈 … 스컬 베이스가 깨졌다 … CSF가 샌다」; 현재 섹션 윤재철엔 없음(yexp_trauma 「직접 나오지 않음」)."
+  },
+  {
+   "fam": "trauma-head13",
+   "from": "11/26 · 외상학총론(다발성 외상 초기 평가·처치)",
+   "to_code": "head",
+   "to_sec": "11/27 · 두부외상(GCS·동공·CT 지침·경막외/경막하 혈종)",
+   "evidence": "박정수 두부외상 강의록 「2026.9.22 두부외상 – 박정수」 p.58 혈종 수술 기준(SDH ≥10 mm·MLS ≥5 mm / EDH), p.10·13 저산소·MAP(CPP) 2차 손상, p.19·31 CT 정상이어도 관찰·증상(구토 등) 시 재평가 · STT 11/27 2교시 약 04:56–05:48, 07:36, 08:32 「에피드랄은 30cc, 서브드랄은 두께 10 mm … 무조건 수술을 고려」; 현재 섹션 윤재철엔 없음(yexp_trauma·카드 메모 「올해 윤재철 강의록에는 두부손상 처치 내용 없음」). 단 ② 과호흡 PaCO2(ICP 단계 치료 p.21–27)는 박정수 수업에서도 설명 안 함."
+  },
+  {
+   "fam": "trauma-mildtbi",
+   "from": "11/26 · 외상학총론(다발성 외상 초기 평가·처치)",
+   "to_code": "head",
+   "to_sec": "11/27 · 두부외상(GCS·동공·CT 지침·경막외/경막하 혈종)",
+   "evidence": "박정수 두부외상 강의록 「2026.9.22 두부외상 – 박정수」 p.31(뇌진탕 – 초기 CT 정상 가능, 증상 지속·악화 시 재평가) · STT 11/27 2교시 약 07:36 「CT가 정상이어도 바로 퇴원 아님 → observation, 구토·두통·seizure 지속 시 재CT」, 약 10:16 「환자 증상을 더 중요하게 … 어떤 약을 먹고 있느냐(아스피린·항혈소판·와파린)」; 현재 섹션 윤재철엔 없음(yexp_trauma 「직접 나오지 않음」). double ring test는 어디에도 없음."
+  },
+  {
+   "fam": "trauma-triage",
+   "from": "11/26 · 외상학총론(다발성 외상 초기 평가·처치)",
+   "to_code": "disaster",
+   "to_sec": "11/26 · 응급의료체계 · 재난의료",
+   "evidence": "김소은 강의록 「본2-5 재난의료 2026」 p.51–54(트리아지 – 자원 한계, 반복 분류), p.53·59·97 4단계 색(긴급 빨강·응급 노랑·비응급 초록·사망 검정), p.93 현장응급의료소 처치는 「현장에서 처치 가능한 범위 안에서만」 · STT 11/26 4교시 약 24:28–26:22, 37:37–39:35; 현재 섹션 윤재철은 p.6 Mass casualties 원칙(생존 가능성 높은 환자부터, STT 약 14:37)만 – 색 분류·재해현장 처치소는 없음(yexp_trauma 「김소은 교수님 재난의료 범위」)."
+  },
+  {
+   "fam": "anes-cuff",
+   "from": "12/3 · 흡입마취제·국소마취제 – MAC·분배계수·악성고열·국소마취제 기전·최대용량·LAST·PDPH",
+   "to_code": "mon",
+   "to_sec": "12/4 · 마취 중 환자 감시 – ASA 감시 표준·맥박산소포화도·ETCO2·혈압·CVP·체온·BIS·TOF",
+   "evidence": "두아람 「마취 중 환자 감시」 강의록 p.46(★, 손글씨 「★기출★」) bladder 길이 상완둘레 80%·너비 40% · STT 12/4 4교시 약 04:43; 현재 섹션 김연동 12/3 강의록(70쪽)·STT엔 없음(yexp_anes 「올해 수업 범위 밖」). 감시 섹션에 같은 문제 묶음 mon-cuff(2021 객13·2020 객34) 있음 – 합칠 수 있음."
+  }
+ ],
+ "unsure": [
+  {
+   "fam": "trauma-esoph",
+   "why": "윤재철엔 없음. 김태윤 흉부손상 p.40·STT 11/27 4교시 약 16:41–17:14가 외상성 식도 손상(드묾·Boerhaave 유사 파열·수술)을 다루지만, 이 문제가 묻는 「의심 소견」(늑골골절 없는 기흉·혈흉, 종격동 공기, 상복부 가격, 증상 과다)은 김태윤 수업에도 없음 → 흉부 섹션으로 옮길 후보지만 근거가 약해 보류."
+  },
+  {
+   "fam": "trauma-spine15",
+   "why": "보기 복원 안 됨(「척추손상에 대해 옳은 것은」 질문만) – 개념을 알 수 없어 판정 불가. 윤재철엔 없음, 오영민 경부손상이 척추손상 수업이지만 어떤 내용인지 몰라 그대로 둠."
+  },
+  {
+   "fam": "abd2-aaa",
+   "why": "대동맥류 파열·REBOA는 유희철 수업에 없음(p.88 논문 제목만). REBOA는 한영민 외상 인터벤션 강의록 p.34·STT 12/2 약 44:03–45:53(zone I = 복강 내 출혈)이 다루지만 AAA 자체는 한영민도 「올해 수업에 없음」, 또 2023 객48은 학습지 정답이 ④(O형 전혈)로 해마다 답이 갈림 → vasc 로 옮길지 판단 보류."
+  },
+  {
+   "fam": "abd2-ivaccess",
+   "why": "유희철엔 정맥로 확보 내용 없음. 윤재철 외상학총론 p.20(큰 구경·짧은 말초정맥로 2개)·양재도 수액 쪽이 관련되지만 한 수업이 이 문제(대퇴동맥 수혈 vs 18G NS)를 분명히 다룬 건 아니고, 채점 제외 문항 → 그대로."
+  },
+  {
+   "fam": "phys-snakeuo",
+   "why": "뱀교상 지문이지만 핵심은 「수액 충분 판정 지표 = 소변량」. 정태오 환경손상엔 없음; 윤재철 외상학총론 STT 11/26 약 44:36 「관류량이 적절한지는 소변량 … 시간당 50 cc」(강의록 p.24·77)와 정태오 쇼크 강의록 p.24 Endpoints(소변 >0.5 mL/kg/h) 두 수업이 다룸 → 한 곳으로 정하기 애매해 그대로."
+  }
+ ],
+ "not_taught": [
+  "trauma-pericent",
+  "trauma-neck",
+  "trauma-spineop",
+  "trauma-cord",
+  "trauma-csx",
+  "trauma-abruption",
+  "trauma-transfer",
+  "trauma-limb",
+  "phys-dcsrisk",
+  "anes-spci",
+  "anes-sevo",
+  "anes-regional",
+  "anes-cspine",
+  "anes-absorb",
+  "anes-total"
+ ],
+ "stay_count": 150
+}

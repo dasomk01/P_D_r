@@ -97,3 +97,4 @@
 - 12/7: 1교시 정태오·4교시 손지선·5–6교시 강상율 자료 없음. 2–3교시 두아람 마취 후 합병증(q28_pc): 티야 39 + ★/빨간 글씨 사진·글 14(st-pc, 사진 12) + 🔍 함정 변형 22(dv-pc) + 탈야 30, 출제경향 상자; postop2 13장 PRE→q28_pc (정답 변경 없음, yx w→c). audit/star_pc.md. st-pc-10 Events 「ST elevation」 가림 → publish v59 (2999문항).
 - 메모 4차(12/7): 21개 답(memo_ans4a/4b.py, 총 81). transf-gen-2021 채점 제외(「10단위의 농축혈소판」 – 양재도 p.25 정의는 pRBC 10단위, 오타 해석 갈림, ansfix_memo4a.py). preop-mall-2025·2022 참고 그림 제거(답 힌트). yx fluid-blood-2023 k→c → publish v60.
 - 수업 옮기기(12/7 사용자 「맞는 수업으로 옮길래?」, PREFAM): mon-allen·trauma-subclav → 신현백 쇼크(q05, 올해 신현백 강의록 p.31–33·STT 47:54/49:53), fluid-blood → 김연동 수혈(q07). transf-gen은 수혈 전반이라 김연동 그대로 → publish v61.
+- 수업 배치 전수 점검(12/7, 야마 629묶음, audit/mv/out0–3.json): 27묶음 이동(L_zz_move.py PREFAM) – 외상 기출 → 박정수 두부·김태윤 흉부·김소은 재난, 신현백 섹션 정연준 쇼크 치료 5 → 정태오 쇼크, 대량수혈 정의 → 양재도, 9의 법칙·수부 화상 → 김찬영, 커프 → 두아람 감시 등. asph-dry 는 근거 약해 그대로. 올해 수업 없음 ~120묶음(SSI·창상 일부·혈관·수혈 일부 등)은 그대로 → publish v62.

@@ -1,0 +1,92 @@
+{
+ "move": [
+  {
+   "fam": "face-chronic",
+   "from": "성형외과 입문 – 노시균 담당분 (자료 올라오기 전)",
+   "to_code": "wound",
+   "to_sec": "11/26 · 창상 치유, 소독과 멸균, principle of operative surgery(+외과 감염)",
+   "evidence": "STT 11/26 창상치유(강상율, 사용자 업로드) 약 02:03 「통상 3개월을 기준으로 해서 3개월이 넘어서도 운드가 힐링이 되지 않는다 – 크로닉 운드」·03:00–04:41 venous ulcer(판막 부전)·diabetic ulcer·pressure sore(예방이 최선) – 만성창상 정의·원인·욕창 모두 다룸(티야 s10-32~34). 현재 섹션(노시균 PRE)은 자료·수업 없음."
+  },
+  {
+   "fam": "wound-perfclose",
+   "from": "11/26 · 창상 치유, 소독과 멸균, principle of operative surgery(+외과 감염)",
+   "to_code": "abd",
+   "to_sec": "11/30 · 위장관 손상",
+   "evidence": "강의록 「2026 손상과 주술기학_ 위장관손상 하기원」 p.30 Case 2 · STT 11/30 3교시(하기원) 약 33:17–35:13 「피부(skin) 레벨은 바로 닫으면 무조건 감염 … 파샤 레벨, 머슬 레벨까지는 닫아주더라도 피부 레벨은 나중에 지연(delay)으로 치료」(티야 s16-29) = 근막만 봉합·피부 지연봉합. 현재 섹션엔 없음(yexp_wound _NR: 7교시·창상치유 STT 둘 다 없음, 창상치유 STT 08:28은 colon perforation = dirty 분류만)."
+  },
+  {
+   "fam": "hand-burn",
+   "from": "11/30 · 수부·상지 손상",
+   "to_code": "burn",
+   "to_sec": "11/30 · 화상 진단과 초기 치료(깊이·9의 법칙·ABA 수액·흡입 손상)",
+   "evidence": "강의록 「화상 진단과 초기 치료」 p.15(손 깊은 화상은 면적이 작아도 전원 검토 – 구축)·p.28(임의로 수포를 터뜨리지 않음, 큰·관절부는 의료진 판단)·p.30–31(절제 → 자가피부이식, 손 이식 후 ROM·구축 예방·단계적 재활) · STT 11/30 2교시(김찬영) 약 20:42·38:05–38:53·40:28–41:20. 현재 섹션(이내호)엔 수부 화상 없음(yexp_hand). 단 선지 ⑤(공여피부 두께)·①(2주)는 어느 수업에도 없음, 학습지 정답 미기재 카드."
+  },
+  {
+   "fam": "asph-dry",
+   "from": "12/01 · 익수 및 질식(질식 분류·이물 기도폐쇄·목맴·외상성 질식·익수)",
+   "to_code": "phys",
+   "to_sec": "11/30 · 물리적 손상(잠수·고산병·익수·방사선·버섯·해파리)",
+   "evidence": "강의록 「손상과 주술기학_물리적 손상 20261130」 p.53 「Dry drowning 10–20%, occurs when there is laryngospasm / more commonly wet drowning」 · STT 11/30 6교시(김소은) 약 08:05–09:03 「약 10%에서 20%는 폐로 물이 들어가지 않는 드라이 드라우닝 … 라링고스파즘 … 폐에는 건조」. 현재 섹션(윤재철)엔 dry/wet drowning 없음(yexp_asph, 윤재철 p.30은 물 성상이 예후 인자 아님만). 주의: 「소생술에 가장 잘 반응」이라는 예후 문장은 김소은 수업에도 없음(진영호 옛 강의록) – 개념(dry drowning)만 김소은."
+  }
+ ],
+ "unsure": [
+  {
+   "fam": "airway-vq",
+   "why": "션트(shunt) 개념은 손지선 「마취 후 호흡기계 합병증」 p.12(폐내 션트 정의·원인)와 두아람 「환자 감시」 p.34(TABLE 13.1 V/Q mismatch·shunt, STT 52:44 「그냥 보고 넘어가게」) 두 곳에 조금씩 있으나, 문제 핵심인 V/Q 비 값(0<V/Q<1)은 어디에도 없음 → 그대로(올해 수업에 사실상 없음)."
+  },
+  {
+   "fam": "wound-ssi-dpc",
+   "why": "delayed primary closure 정의 문제(학습지 정답 미기재). 현재 섹션엔 없음. 지연봉합은 하기원 위장관손상 STT 33:17–35:13(피부 지연봉합)·정태오 environmental injury p.6–7(교상 지연봉합) 두 수업에서 쓰임만 나옴 – 정의 설명은 없음 → 그대로."
+  },
+  {
+   "fam": "asph-patho",
+   "why": "정답 ③(liquid-air interface → laryngospasm이 일차 기여 인자)은 김소은 물리적 손상 p.53·STT 6교시 08:05(dry drowning = laryngospasm)과 닿지만, 현재 섹션 윤재철 p.29–30이 익수 병태(저산소증이 핵심, 물 성상 무관)를 다룸 → 두 수업 모두 일부 → 그대로."
+  },
+  {
+   "fam": "face-sore",
+   "why": "PRE(노시균). 욕창 자체는 강상율 창상치유 STT 03:47–04:41(예방이 최선)에 있지만 문제 핵심(욕창 수술 후 합병증 1위 = 재발)은 없음 → 그대로."
+  }
+ ],
+ "not_taught": [
+  "airway-infant",
+  "airway-narrow",
+  "airway-o2dev",
+  "airway-aado2",
+  "airway-ards",
+  "airway-asthma",
+  "wound-submuc",
+  "wound-abxtime",
+  "wound-debr",
+  "wound-irrig",
+  "wound-contract",
+  "wound-rate",
+  "wound-intent",
+  "wound-tgf",
+  "wound-prevent",
+  "wound-saureus",
+  "wound-ssi-surg",
+  "wound-ssi-surg2",
+  "wound-ssi-fever",
+  "wound-ssi-def",
+  "wound-ssi-ok",
+  "wound-ssi-prep",
+  "wound-ssi-abxtime",
+  "wound-ssi-risk",
+  "wound-ssi-sa",
+  "wound-ssi-abxno",
+  "wound-ssi-abxno2",
+  "wound-ssi-risk2",
+  "wound-ssi-seroma",
+  "wound-ssi-abscess",
+  "wound-ssi-strep",
+  "wound-ssi-endo",
+  "wound-ssi-turn",
+  "wound-ssi-preop",
+  "hand-rom",
+  "hand-cong",
+  "hand-tumor",
+  "hand-infect",
+  "asph-pulm"
+ ],
+ "stay_count": 153
+}

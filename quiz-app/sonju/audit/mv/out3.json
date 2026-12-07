@@ -1,0 +1,146 @@
+{
+ "move": [
+  {
+   "fam": "acls-atls",
+   "from": "11/24 · ACLS (전문심폐소생술)",
+   "to_code": "trauma",
+   "to_sec": "11/26 · 외상학총론(다발성 외상 초기 평가·처치)",
+   "evidence": "윤재철 외상학총론 강의록 p.20(대량의 지속적 수액 투여 X, 정질액 제한 1 L)·p.37(Class III 30–40%)·p.81(ATLS 2 L→1 L)·p.84(허용적 저혈압) · STT 11/26 5–6교시 약 39:46–40:44·1:23:41 「2L 이거는 … 탈락」; 정태오 ACLS 강의록·STT엔 외상 수액 없음(yexp_acls 「2012 ATLS(이재백) 문항, 범위 밖」). ⑤ 1:1:1은 양재도 p.26도 다룸"
+  },
+  {
+   "fam": "acls-tbi",
+   "from": "11/24 · ACLS (전문심폐소생술)",
+   "to_code": "head",
+   "to_sec": "11/27 · 두부외상(GCS·동공·CT 지침·경막외/경막하 혈종)",
+   "evidence": "박정수 두부외상 강의록 p.12(TBI 치료 목표 = secondary injury prevention)·p.24(ICP 단계적 치료: normoxia·normocapnia, CPP 70 유지, mannitol 등) · STT 11/27 2교시 약 04:56–05:48 「1차 손상은 되돌릴 수 없지만 2차 손상 예방」; 정태오 ACLS엔 없음(yexp_acls 범위 밖). 주의: p.21–27 세부는 STT에서 거의 설명 안 함(cg_parkjungsoo)"
+  },
+  {
+   "fam": "acls-gcs",
+   "from": "11/24 · ACLS (전문심폐소생술)",
+   "to_code": "head",
+   "to_sec": "11/27 · 두부외상(GCS·동공·CT 지침·경막외/경막하 혈종)",
+   "evidence": "박정수 두부외상 강의록 p.17 GCS 표·p.4 중증도 · STT 11/27 2교시 약 00:30·03:01 「시험 문제는 GCS에 관한 문제 한 문제 … 말로 풀어서」; 정태오 ACLS엔 없음(카드 판정 「올해 수업엔 없음」)"
+  },
+  {
+   "fam": "acls-fast",
+   "from": "11/24 · ACLS (전문심폐소생술)",
+   "to_code": "trauma",
+   "to_sec": "11/26 · 외상학총론(다발성 외상 초기 평가·처치)",
+   "evidence": "윤재철 외상학총론 강의록 p.38(FAST positive)·p.42(eFAST 부위: pericardium·RUQ·LUQ·pelvis·pleural) · STT 11/26 5–6교시 약 54:26–1:01:31; 정태오 ACLS엔 없음. (유희철 복부손상 p.21·STT 12/1 약 12:35도 FAST 다룸 – 외상 총론 쪽이 부위 목록 그대로)"
+  },
+  {
+   "fam": "acls-tdpmgfail",
+   "from": "11/24 · ACLS (전문심폐소생술)",
+   "to_code": "tox",
+   "to_sec": "12/03 · 중독학 총론 및 각론(톡시드롬·해독제·오염제거·농약·CO·독성알코올·부식제)",
+   "evidence": "윤재철 중독학 강의록 p.12–13 「QTc 연장·torsades → magnesium sulfate, 불응성이면 overdrive pacing」 · STT 12/03 3–4교시 약 39:36; 정태오 ACLS 강의록은 Mg까지만(yexp_acls 「정태오 강의록은 Mg까지」), overdrive pacing 없음"
+  },
+  {
+   "fam": "shk-brady",
+   "from": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
+   "to_code": "acls",
+   "to_sec": "11/24 · ACLS (전문심폐소생술)",
+   "evidence": "정태오 ACLS 강의록 p.126(서맥 1차 atropine) · STT 11/24 약 47:43(증상 서맥 → atropine 1 mg); 신현백 쇼크 강의록·STT엔 서맥 약물 없음(yexp_shock). 같은 문제 acls-brady40(2013 객55)이 이미 ACLS 섹션"
+  },
+  {
+   "fam": "shk-comp",
+   "from": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
+   "to_code": "shock",
+   "to_sec": "11/25 · 쇼크의 응급 진단과 치료",
+   "evidence": "정태오 쇼크 강의록 p.2 빨강 「autonomic responses」·Understanding Shock(SNS → 카테콜아민 → 혈관수축·HR↑) · STT 11/25 5교시 약 01:46; 신현백은 「정의와 종류만, 병태생리·치료는 다른 교수님」(STT 약 05:05), 보상기전 설명 없음(s05 전체 grep)"
+  },
+  {
+   "fam": "shk-redis",
+   "from": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
+   "to_code": "shock",
+   "to_sec": "11/25 · 쇼크의 응급 진단과 치료",
+   "evidence": "정태오 쇼크 STT 11/25 5교시 약 01:46–02:54 「무조건 먼저 살리는 건 뇌와 심장 – 내장·근골격·신장 혈관 수축」; 신현백 강의록·STT엔 재분배 없음(s05 grep·yexp_shock)"
+  },
+  {
+   "fam": "shk-fluidhv",
+   "from": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
+   "to_code": "shock",
+   "to_sec": "11/25 · 쇼크의 응급 진단과 치료",
+   "evidence": "정태오 쇼크 강의록 p.55 「NS … *** hyperchloremia deleterious」→ balanced crystalloid(LR·하트만), 교질액 이득 없음 · STT 11/25 5교시 약 16:32–19:20·28:29; 신현백은 수액 종류 안 다룸(STT 약 05:05 치료는 다른 교수님)"
+  },
+  {
+   "fam": "shk-tx16",
+   "from": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
+   "to_code": "shock",
+   "to_sec": "11/25 · 쇼크의 응급 진단과 치료",
+   "evidence": "정태오 쇼크 STT 11/25 5교시 약 18:24–19:20 교질액 「더 이상 필요 없다」, 약 21:08 NE 1차·도파민 「거의 안 씀」, 강의록 p.21 Dopamine 「사용 강하게 자제」(빨강); 신현백엔 수액·승압제 치료 없음"
+  },
+  {
+   "fam": "shk-dopa",
+   "from": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
+   "to_code": "shock",
+   "to_sec": "11/25 · 쇼크의 응급 진단과 치료",
+   "evidence": "정태오 쇼크 강의록 p.21 승압제 표(Dopamine α1·β1·DA 수용체, 용량 의존) · STT 11/25 5교시 약 21:08; 신현백 강의록·STT엔 승압제 없음(s05 grep)"
+  },
+  {
+   "fam": "transf-mtdef",
+   "from": "11/26 · 수혈 – 혈액제제 적응증·금기·합병증·안전 수혈 술기·급성 용혈성 수혈반응",
+   "to_code": "fluid",
+   "to_sec": "11/27 · 외상 환자의 수액 요법(출혈성 쇼크·소생술·수혈 비율·체액·유지 수액)",
+   "evidence": "양재도 외상 환자의 수액 요법 강의록 p.25 「Massive Transfusion Protocol – 10 units of pRBC in 24 hrs」·p.26 1:1:1 · STT 11/27 1교시 약 02:58; 김연동 수혈 강의록 38쪽에 대량수혈 정의 없음(yexp_transf)"
+  }
+ ],
+ "unsure": [
+  {
+   "fam": "shk-neuro",
+   "why": "신경성 쇼크 진단(저혈압·서맥·따뜻한 사지, 출혈 감별)은 신현백 p.25–26·STT 약 41:05–43:19, 하지만 정답 「수액 후에도 BP↓ → norepinephrine」 처치는 정태오 쇼크 STT 약 55:34–56:33에만 있음. 두 수업 모두 신경성 쇼크를 다뤄 그대로 둠"
+  },
+  {
+   "fam": "acls-tdpcase",
+   "why": "약물(ketoconazole+TCA) 유발 TdP – Mg는 정태오 ACLS p.117·175(STT 약 56:33), overdrive pacing은 윤재철 중독 p.12–13(STT 12/03 약 39:36)에만. 두 수업이 반씩 다뤄 그대로"
+  },
+  {
+   "fam": "transf-gen",
+   "why": "선지 ①③은 김연동 p.33·p.8, 쟁점인 ④ 대량수혈 정의는 양재도 p.25 – 섞여 있어 그대로(이미 채점 제외 카드)"
+  },
+  {
+   "fam": "postop-common",
+   "why": "「회복실 가장 흔한 문제 = 통증」은 손지선 p.4 목록(통증 없음)·두아람 12/7(약 25:30 통증 관리 중요만) 어디에도 「가장 흔한」으로는 없음 – 그대로, 사실상 올해 수업 없음"
+  },
+  {
+   "fam": "vasc-ad",
+   "why": "Stanford type A 대동맥 박리 CT는 한영민 외상 인터벤션에 없음. 김태윤 흉부손상 p.28–30 외상성 isthmus 박리·TEVAR와는 다른 개념이라 옮기지 않음(올해 수업 없음 쪽)"
+  },
+  {
+   "fam": "shk-comp/shk-redis/shk-fluidhv",
+   "why": "2017–2019 정연준 공통 증례(교통사고 복부팽만 60세) 묶음 일부만 정태오로 옮김 – 같은 증례의 shk-hypo·shk-cvp·shk-uo 등은 신현백에 남아 증례가 두 섹션에 나뉨(메인 확인)"
+  }
+ ],
+ "not_taught": [
+  "acls-cannon",
+  "acls-vtecg",
+  "acls-brugada",
+  "acls-crush",
+  "shk-drunk",
+  "shk-ag",
+  "shk-gut",
+  "shk-biochem",
+  "shk-headinj",
+  "transf-bmt",
+  "transf-ugib",
+  "transf-irr",
+  "transf-immu",
+  "transf-gvhd",
+  "transf-abscr",
+  "transf-ret",
+  "burn-death",
+  "burn-topi",
+  "burn-phys",
+  "burn-brk",
+  "vasc-abi1",
+  "vasc-abi2",
+  "vasc-abi3",
+  "vasc-aaa",
+  "vasc-dvt",
+  "vasc-ras",
+  "vasc-ad",
+  "vasc-avm",
+  "vasc-mod"
+ ],
+ "stay_count": 146
+}

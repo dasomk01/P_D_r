@@ -1,0 +1,83 @@
+{
+ "move": [
+  {
+   "fam": "face-r9",
+   "from": "12/3 · 안면 손상",
+   "to_code": "burn",
+   "to_sec": "11/30 · 화상 진단과 초기 치료(깊이·9의 법칙·ABA 수액·흡입 손상)",
+   "evidence": "강의록 「화상 진단과 초기 치료」(화상_2026_) p.10 9의 법칙·p.12 면적 계산 연습 · STT 11/30 2교시(김찬영) 약 15:24 「변함없이 지금도 쓰고 있어요」; 현재 섹션(신진용 안면 손상 강의록·STT)엔 rule of nines 없음(yexp_face 「올해 수업엔 없음」, 2019 옛 성형외과 입문 창상 수업 문항)"
+  },
+  {
+   "fam": "abd-decub",
+   "from": "11/30 · 위장관 손상",
+   "to_code": "abd2",
+   "to_sec": "12/1 · 복부 손상(실질장기·혈관)",
+   "evidence": "강의록 「[2026 야첵] 복부손상(1T)_유희철」 p.18 「chest x-ray … pneumoperitoneum – free gas shadow」·p.19–20(이 2021 문제가 강의록에 실림, 반달모양 free air 해설)·p.33 증례 2(측와위 X선 free air) · STT 12/1 4교시(유희철) 약 09:59–11:38 「hollow viscus 천공에서 뉴모페리토니움 … 유리 공기」; 현재 하기원 수업은 free air 일반(p.7·19)만, 측와위 촬영법 없음(yexp_abd). 출제도 유희철"
+  },
+  {
+   "fam": "mon-inv",
+   "from": "12/4 · 마취 중 환자 감시 – ASA 감시 표준·맥박산소포화도·ETCO2·혈압·CVP·체온·BIS·TOF",
+   "to_code": "shockped",
+   "to_sec": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
+   "evidence": "강의록 「Shock (소아외과 신현백)」 p.22 PCWP(폐동맥 쐐기압) · STT 11/25 3교시(신현백) 약 37:22–38:20 「침습적이라 실제로 잘 하진 않지만(본인도 한두 번)」, p.34 CVP vs PCWP(약 49:53 「PCWP는 되게 힘듦」); 현재 두아람 강의록 p.27엔 동맥압·CVP·심박출량만, 폐동맥압 슬라이드 없음(yexp_mon·q27_mon 「폐동맥 카테터 – 강의 내용 아님」). Allen test 옮김과 같은 경우"
+  },
+  {
+   "fam": "chest-tampsign",
+   "from": "11/27 · 흉부 손상(Chest Trauma)",
+   "to_code": "shock",
+   "to_sec": "11/25 · 쇼크의 응급 진단과 치료",
+   "evidence": "강의록 「Shock(손주의학) 2026」 p.79–80 폐쇄성 쇼크 – tamponade: Beck 삼징(저혈압·심음 감소·JVD), 심초음파, 심낭천자 · STT 11/25 5교시(정태오) 약 1:00:24 「같은 50 cc라도 갑자기 … Beck 삼징」(+ p.43 맥압: 넓은 맥압은 패혈성, 심장성은 좁음, STT 약 41:14); 현재 김태윤 수업은 tamponade 진찰 소견(Beck·Kussmaul·맥압) 없음(강의록 p.3 표·p.8·p.31 진행만, yexp_chest). 단 pulsus paradoxus·Kussmaul은 정태오 강의록에도 명시 없음"
+  }
+ ],
+ "unsure": [
+  {
+   "fam": "face-blister",
+   "why": "화상 수포 처치는 김찬영 화상 강의록 p.28 「수포와 창상 평가」(큰·긴장성 수포는 의료진이 제거 판단 = bullotomy/bullectomy)·p.29 드레싱, STT 11/30 2교시 약 38:05에서 다룸 → burn 섹션 후보. 그러나 정답 핵심(화상 물집에 hydrocolloid 금지)은 어디에도 없고 교수님이 「드레싱 피복제 종류는 성형외과에서 더 자세히」(약 39:37)라고 함. 신진용 올해 수업엔 화상 물집 없음(p.10 찰과상 hydrocolloid만)."
+  },
+  {
+   "fam": "fluid-nutscr / fluid-nutsup / fluid-gln / fluid-energy / fluid-dz",
+   "why": "영양 문항 – 올해 11/27 양재도 수액 수업엔 없음. cg_yangjaedo: 「영양은 12/9 양재도 교수님 수업(학습지 431–433쪽) 예정」인데 codes.json에 12/9 섹션이 없음 → 그 수업이 생기면 그쪽으로 옮길 후보. 지금은 그대로."
+  }
+ ],
+ "not_taught": [
+  "fluid-nutscr",
+  "fluid-nutsup",
+  "fluid-gln",
+  "fluid-energy",
+  "fluid-dz",
+  "fluid-peddh",
+  "fluid-pedtx",
+  "fluid-hyperk",
+  "fluid-abg",
+  "fluid-pedmt",
+  "fluid-insens",
+  "fluid-loss",
+  "fluid-isot",
+  "fluid-ors",
+  "fluid-pediso",
+  "fluid-nahco3",
+  "chest-pcc",
+  "chest-stern",
+  "chest-ng",
+  "chest-multirib",
+  "face-npwt",
+  "face-intent",
+  "face-debr",
+  "face-rstl",
+  "face-fxgen",
+  "face-pedfx",
+  "tox-dose",
+  "tox-abuse",
+  "tox-paraurine",
+  "tox-paraurine2",
+  "tox-pqlung",
+  "tox-pqlung2",
+  "tox-pqlung3",
+  "tox-pqprog",
+  "tox-suspect",
+  "tox-suspect2",
+  "tox-suspect3",
+  "mon-bpind"
+ ],
+ "stay_count": 152
+}
