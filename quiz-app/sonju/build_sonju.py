@@ -12,6 +12,14 @@ def gl(pat,name):
     except Exception as e: print('⚠ 읽기 실패(건너뜀)',os.path.basename(p),repr(e)[:120])
   return o
 from lessons import MODS,YMODS,YSEC,YSRC,PRE,PREFAM   # 수업 순서·야마 구역 배치(lessons.py)
+# 범위외 재검토(사용자 12/8 「범위외 한 번 더 – 다른 교수님 문제면 그 수업으로, 애매한 옛 문제는 정답·해설 보기로」): audit/mv/rv_*.json
+RVF={};RVK={}
+for _f in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__))+'/audit/mv/rv_*.json')):
+  for _e in json.load(open(_f)):
+    if _e.get('keys'):
+      for _k in _e['keys']: RVK[_k if _k.startswith('sj-') else 'sj-'+_k]=_e
+    else: RVF[_e['fam']]=_e
+def rvdec(f,k): return RVK.get(k) or RVF.get(f)
 def gll(pat,name):   # {모듈:[튜플]} 을 파일끼리 이어 붙임(같은 모듈 키가 여러 파일에 있어도 안 덮어씀)
   o={}
   for p in sorted(glob.glob(D+'/'+pat)):
@@ -96,6 +104,9 @@ def yama():
     k='y-'+c['f']+'-'+c['ys'][0].split()[0]
     if k in seen: k+='-'+c['ys'][0].split()[1]
     seen.add(k); c['k']=k
+  for c in cards:
+    d=rvdec(c['f'],'sj-'+c['k'])
+    if d and d['act']=='move': c['sec']=d['to_code']
   for c in cards:
     allys=[y for d in fam[c['f']] for y in d['ys']]
     rep=len({y.split()[0] for y in allys})
@@ -194,8 +205,12 @@ OOSF={f for f in OOSF if not f.startswith(('fluid-','wound-'))}
 for _f in sorted(glob.glob(D+'/audit/mv/recheck_*.json')): OOSF-={e['fam'] for e in json.load(open(_f)) if e.get('move')}   # 새 수업이 다룬 묶음은 범위 안으로   # wound-: 강상율 11/26 7–10교시는 STT 2개(53분+36분)만 있고 강의록 PDF가 없어(8교시 주제가 「소독과 멸균, 수술부위 감염 및 예방」) 범위외로 단정 못 함
 for i in items:
   if i['area']=='야마' and i.get('fam') in OOSF:
+    d=rvdec(i['fam'],i['k'])
+    if d and d['act'] in ('move','back'):
+      i['notes']=list(i['notes'])+['🔁 범위외 재검토(12/8) – 올해 수업에서 다룸: '+d.get('evidence','')]; continue
+    if d and d['act']=='read': i['rd']=True
     i['oos']=True; i['notes']=list(i['notes'])+['🚫 범위 외 – 올해 수업(강의록·STT)에서 다루지 않은 내용(12/7 전수 점검). 「범위외 빼기」로 숨길 수 있어요.']
-print('범위외', sum(1 for i in items if i.get('oos')), '장 /', len(OOSF), '묶음')
+print('범위외', sum(1 for i in items if i.get('oos')), '장 /', len(OOSF), '묶음', '읽기카드', sum(1 for i in items if i.get('rd')), '재검토 묶음',len(RVF),'카드',len(RVK))
 # 🧭 교수별 출제 방식 노트(pnote_*.py PN)
 PN=gl('pnote_*.py','PN')
 for i in items:
