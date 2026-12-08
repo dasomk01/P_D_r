@@ -108,7 +108,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 <div class="wrap">
   <h1 id="ttl">손상과 주술기의학 문풀</h1>
   <div class="stats" id="stats"></div>
-  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/08 12:32</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
+  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/08 12:36</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
   <div class="grid">
     <select id="fProf" aria-label="교수"></select>
     <select id="fSec" aria-label="섹션"></select>
@@ -207,6 +207,7 @@ function stats(){var n=0,ok=0,wrong=0,memo=0;Q.forEach(function(q){var a=S.a[q.k
 /* ---------- 문제 카드 ---------- */
 function sgBox(q,i){var g=SG[q.sec];if(!g||q.area!=='티야')return '';var p=i>0?L[i-1]:null,first=!(p&&p.area==='티야'&&p.sec===q.sec);
   var li=function(t,a){return a&&a.length?'<h4>'+t+'</h4><ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':''};
+  if(g.brief)return '<details class="sg"'+(first?' open':'')+'><summary>📈 출제경향 · '+esc(q.prof)+'</summary><ul class="br">'+g.brief.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+(g.tags&&g.tags.length?'<div class="tg">'+g.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>':'')+'</details>';
   return '<details class="sg"'+(first?' open':'')+'><summary>📈 출제경향 · '+esc(q.prof)+(g.one?' <span class="o">– '+esc(g.one)+'</span>':'')+'</summary>'+
     li('🗣 시험에 대해 직접 한 말',g.say)+li('🖍 슬라이드 표시(빨간 글씨·별·화살표·필기)',g.mark)+li('⭐ 수업 중 강조',g.stt)+li('📌 티야방',g.tyb)+(g.fh?'<h4>🤍 형성평가·예제</h4><div>'+esc(g.fh)+'</div>':'')+li('⏭ 넘어감·안 낸다',g.skip)+
     (g.tags&&g.tags.length?'<div class="tg">'+g.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>':'')+'</details>'}
@@ -317,7 +318,7 @@ function merge(o){['a','f','m'].forEach(function(x){var src=(o&&o[x])||{};Object
 var DB=null,UID=null,pt=null,dirty=false,busy=false,again=false,fails=0;
 // 진단 기록: 최근 40개 동작을 st/<UID>~log 에 남겨 Claude가 읽을 수 있게(오답노트 빼기 문제 추적)
 var DBG=[];function dlog(m){DBG.push(new Date().toISOString().slice(11,19)+' '+m);if(DBG.length>40)DBG.shift()}
-function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/08 12:32',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
+function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/08 12:36',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
 function changed(){lsSet(LK,S);dirty=true;clearTimeout(pt);pt=setTimeout(push,2500)}
 // 메모는 문서 하나에 256KB까지라 4개 문서로 나눠 저장(memo/UID, memo/UID~1~3). 기록(st)은 한 문서.
 var MB=4;function mdoc(i){return 'memo/'+UID+(i?'~'+i:'')}

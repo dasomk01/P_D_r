@@ -205,6 +205,10 @@ print('교수별 노트', sum(1 for i in items if any(x.startswith('🧭') for x
 from terms import fixall   # STT 음차어 → 한글(영어) (사용자 12/6)
 for i in items:
   for f in ('meta','basis','notes','exps')+(('stem','choices') if i['area']!='야마' else ()): i[f]=fixall(i[f])
+# ✂ 티야 정리(사용자 12/8 「티야 양이 많다 – 중복·쓸데없는 것 점검」): audit/trim/drop*.json 의 키를 뺀다(사유 기록).
+DROP={e['k']:e.get('why','') for f in sorted(glob.glob(D+'/audit/trim/drop*.json')) for e in json.load(open(f))}
+_nb=len(items); items=[i for i in items if not (i['area']=='티야' and i['k'][3:] in DROP)]
+print('티야 정리', _nb-len(items), '/', len(DROP), '키없음', [k for k in DROP if not k.startswith(('y-',))][:0])
 keys=[i['k'] for i in items]; dup=[k for k,c in collections.Counter(keys).items() if c>1]
 lost=[s for s in Y if s not in YSEC and s not in PRE]
 print(len(items),collections.Counter(i['area'] for i in items),'errs',errs,'dup',dup,'구역누락',lost)
@@ -216,7 +220,7 @@ long=[i['k'] for i in ny if len(i['choices'][i['ans'][0]-1])>1.6*max(len(c) for 
 print('answer-much-longer',len(long),long)
 print('야마 선지별 해설',sum(bool(i['exps']) for i in ym if i['choices']),'/',sum(1 for i in ym if i['choices']))
 noimg=[i['k'] for i in items if not i['imgs'] and any('그림 문항' in n for n in i['notes'])]
-print('그림',sum(bool(i['imgs']) for i in items),'주관식',len([i for i in ym if not i['choices']]),'IMG키없음',[k for k in IMG if P+k not in keys],'그림문항인데그림없음',noimg)
+print('그림',sum(bool(i['imgs']) for i in items),'주관식',len([i for i in ym if not i['choices']]),'IMG키없음',[k for k in IMG if P+k not in keys and k not in DROP],'그림문항인데그림없음',noimg)
 for i in items:
   if i['area']=='형성평가': i['fh']=True
   if i['area']!='야마' and any(n.startswith('국시 기출') for n in i['notes']): i['fh']=i['ks']=True
@@ -233,10 +237,12 @@ for i in items:
   m=re.search(r'📍티야 출처: (.*?) · ',i['meta'])
   for t in set(re.findall(r'\[([^\]]+)\]',m.group(1)) if m else []): c[t]+=1
   if i.get('tyb'): c['티야방']+=1
+SGB=gl('sgb_*.py','SGB')   # 짧은 출제경향(사용자 12/8 「너무 길다 – 별표·화살표·티야 확실·탈야 예상 같은 경향만 근거와 짧게」)
 SGO={}
 for s,g in SG.items():
   c=_tc.get(s,collections.Counter()); g=dict(g)
   g['tags']=['티야 %d문제'%c['n']]+['%s %d'%(t,c[t]) for t in ('STT','필기','강의록★','강의록 빨강','예제','계산','티야방','형성평가 변형') if c[t]]
+  if s in SGB: g['brief']=SGB[s]
   SGO[s]=fixall(g)
-print('출제경향 상자',len(SGO),'/',len(_tc),'섹션없음',[s for s in SG if s not in _tc],'상자없음',[s for s in _tc if s not in SG])
+print('출제경향 상자',len(SGO),'/',len(_tc),'섹션없음',[s for s in SG if s not in _tc],'상자없음',[s for s in _tc if s not in SG],'짧은 경향',sum(1 for s in SGO if 'brief' in SGO[s]),'짧은없음',[s[:12] for s in _tc if s not in SGB])
 print(build(items,'손상과 주술기의학 문풀','sonju-app',D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/sonju-app.html'),sg=SGO))

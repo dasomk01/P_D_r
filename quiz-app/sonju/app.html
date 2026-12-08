@@ -207,6 +207,7 @@ function stats(){var n=0,ok=0,wrong=0,memo=0;Q.forEach(function(q){var a=S.a[q.k
 /* ---------- 문제 카드 ---------- */
 function sgBox(q,i){var g=SG[q.sec];if(!g||q.area!=='티야')return '';var p=i>0?L[i-1]:null,first=!(p&&p.area==='티야'&&p.sec===q.sec);
   var li=function(t,a){return a&&a.length?'<h4>'+t+'</h4><ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':''};
+  if(g.brief)return '<details class="sg"'+(first?' open':'')+'><summary>📈 출제경향 · '+esc(q.prof)+'</summary><ul class="br">'+g.brief.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+(g.tags&&g.tags.length?'<div class="tg">'+g.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>':'')+'</details>';
   return '<details class="sg"'+(first?' open':'')+'><summary>📈 출제경향 · '+esc(q.prof)+(g.one?' <span class="o">– '+esc(g.one)+'</span>':'')+'</summary>'+
     li('🗣 시험에 대해 직접 한 말',g.say)+li('🖍 슬라이드 표시(빨간 글씨·별·화살표·필기)',g.mark)+li('⭐ 수업 중 강조',g.stt)+li('📌 티야방',g.tyb)+(g.fh?'<h4>🤍 형성평가·예제</h4><div>'+esc(g.fh)+'</div>':'')+li('⏭ 넘어감·안 낸다',g.skip)+
     (g.tags&&g.tags.length?'<div class="tg">'+g.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>':'')+'</details>'}
