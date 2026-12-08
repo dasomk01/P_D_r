@@ -170,34 +170,9 @@
 "why": "섬망 위험인자 고령 – 섬망 「시험에 내진 않았습니다」, 섬망 문제 3개 남음(키 dv-pc-16가 남음)"
 },
 {
-"k": "fv-sh-02",
-"sec": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
-"why": "후부하 감소 쇼크 = 패혈성·신경성 – 문제·답 동일(키 s05-02가 남음)"
-},
-{
-"k": "fv-sh-03",
-"sec": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
-"why": "심인성 CVP↑ – 같은 사실 3중복(cg-a-49도 있음)(키 s05-03가 남음)"
-},
-{
 "k": "s05-05",
 "sec": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
 "why": "출혈 가장 빠른 신호 = 빈맥 – 같은 사실·같은 각도(키 fv-sh-05가 남음)"
-},
-{
-"k": "fv-sh-06",
-"sec": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
-"why": "Hb 정상이어도 출혈 배제 X – 증례 문제가 같은 사실(키 cg-a-50가 남음)"
-},
-{
-"k": "fv-sh-12",
-"sec": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
-"why": "수혈 기준 Hb 7/10 – 문제·답 동일(키 s05-06가 남음)"
-},
-{
-"k": "fv-sh-07",
-"sec": "11/25 · Shock – 정의·종류·중환자 모니터링 · Global pediatric surgery",
-"why": "Class II 소견 – 같은 사실·같은 각도(키 s05-08가 남음)"
 },
 {
 "k": "s05-07",

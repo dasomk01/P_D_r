@@ -141,8 +141,9 @@ def tiya(m):
     if k in CGK: basis='🔥 출제경향: '+CGK[k]+'\n\n'+basis   # 🔥 출제경향 예상문제 – 수업 티야 안에 두고 칩으로도 모음
     cg=k.startswith('dv-')   # 🔍 두아람식 함정 변형(사용자 12/6) – 티야 안에 두고 칩으로 모음. (예전 🔥 출제경향 칩은 12/3에 없앰)
     if cg: src='🔍 함정 변형 · '+src
+    fv=k.startswith('fv-')   # 🤍 형성평가 변형 태그(사용자 12/8 「안 헷갈리게」)
     # cg=False   # 출제경향 예상문제도 그냥 티야(사용자 요청 12/3) – 🔥 표시·칩 없음, 근거 줄의 교수 발언은 그대로
-    items.append(dict(k=P+k,area=area,prof=prof,sec=sec,cg=cg,meta=('📍티야 출처: '+OVR[k][1]+' · ' if area=='티야' and k in OVR and not tb else '')+('📌티야방 · ' if tb else '')+(topic+' · ' if topic else '')+'근거: '+src,tyb=bool(tb),
+    items.append(dict(k=P+k,area=area,prof=prof,sec=sec,cg=cg,fv=fv,meta=('📍티야 출처: '+OVR[k][1]+' · ' if area=='티야' and k in OVR and not tb else '')+('📌티야방 · ' if tb else '')+(topic+' · ' if topic else '')+'근거: '+src,tyb=bool(tb),
       year='',type='객',rep=1,stem=stem,choices=ch,ans=[ans],imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=exps,ai=''))
 for m in MODS:
   tiya(m)
