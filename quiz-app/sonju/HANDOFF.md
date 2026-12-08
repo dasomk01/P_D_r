@@ -108,3 +108,4 @@
 - ✏️ 예상 주관식(subj_0.py → SG.subj): 출제경향 상자에 주관식 가능성(🔴김소은 / 🟡정태오·김찬영·김태윤·윤재철·양재도 / ⚪오래된 기출 / ❌박정수) + 예상 문항 접기(답 숨김) → publish v71
 - 메모 5차(memo_ans5.py 6개), pain-disc/tpi/mps 범위외(audit/mv/out4.json) → publish v72
 - tox-apaptox-2018 채점 제외(올해 100–150 mg/kg, 체중 없음) → publish v73
+- 범위외 재검토(rv_oos0-2) + 선지 범위 점검(rvh0-3, 창상·감염·수액 보류): 📖 읽기 카드(fl.rd, 정답·선지해설 바로) 165, 범위외 111, 옮김 다수 → publish v74

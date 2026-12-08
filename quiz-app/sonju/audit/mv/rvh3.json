@@ -1,0 +1,278 @@
+[
+ {
+  "k": "sj-y-phys-rabies-2014",
+  "fam": "phys-rabies",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "HDCV·HRIG 용량·횟수·노출 전/후 접종은 올해 정태오 12/1 강의록 p.6–7·STT 01:47–03:24(10일 관찰·발생지역만)에 없음, 다른 수업에도 없음"
+ },
+ {
+  "k": "sj-y-phys-rabies-2013",
+  "fam": "phys-rabies",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "HDCV·HRIG 용량·횟수·노출 전/후 접종은 올해 정태오 12/1 강의록 p.6–7·STT 01:47–03:24(10일 관찰·발생지역만)에 없음, 다른 수업에도 없음"
+ },
+ {
+  "k": "sj-y-phys-rabies-2012",
+  "fam": "phys-rabies",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "①(봉합 대신 팔다리 3–5일 관찰 후 봉합)만 정태오 12/1 강의록 p.7·STT 01:47, 나머지(백신 부위·HRIG·노출 전 능동면역)는 올해 수업에 없음"
+ },
+ {
+  "k": "sj-y-phys-rabies-2011",
+  "fam": "phys-rabies",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "①(봉합 대신 팔다리 3–5일 관찰 후 봉합)만 정태오 12/1 강의록 p.7·STT 01:47, 나머지(백신 부위·HRIG·노출 전 능동면역)는 올해 수업에 없음"
+ },
+ {
+  "k": "sj-y-phys-rabies-2010",
+  "fam": "phys-rabies",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "①(봉합 대신 팔다리 3–5일 관찰 후 봉합)만 정태오 12/1 강의록 p.7·STT 01:47, 나머지(백신 부위·HRIG·노출 전 능동면역)는 올해 수업에 없음"
+ },
+ {
+  "k": "sj-y-shk-first-2020",
+  "fam": "shk-first",
+  "act": "move",
+  "n_in": 5,
+  "evidence": "정답(창백·차가운 피부)은 윤재철 11/26 외상학총론 강의록 p.8·18 「피부가 차갑고 빈맥이면 쇼크로 간주」, 의식 변화 진행(anxiety→confusion→lethargy) p.9; 저혈압(late)·소변량·호흡수는 신현백 p.7–8 출혈 분류표",
+  "to_code": "trauma",
+  "note": "신현백 수업은 저혈압·소변량·호흡수만 판단 가능하고 피부 소견은 없음 – 정답 근거는 윤재철 외상학총론"
+ },
+ {
+  "k": "sj-y-shk-first-2016",
+  "fam": "shk-first",
+  "act": "move",
+  "n_in": 5,
+  "evidence": "정답(창백·차가운 피부)은 윤재철 11/26 외상학총론 강의록 p.8·18 「피부가 차갑고 빈맥이면 쇼크로 간주」, 의식 변화 진행(anxiety→confusion→lethargy) p.9; 저혈압(late)·소변량·호흡수는 신현백 p.7–8 출혈 분류표",
+  "to_code": "trauma",
+  "note": "신현백 수업은 저혈압·소변량·호흡수만 판단 가능하고 피부 소견은 없음 – 정답 근거는 윤재철 외상학총론"
+ },
+ {
+  "k": "sj-y-shk-first-2015",
+  "fam": "shk-first",
+  "act": "move",
+  "n_in": 5,
+  "evidence": "정답(창백·차가운 피부)은 윤재철 11/26 외상학총론 강의록 p.8·18 「피부가 차갑고 빈맥이면 쇼크로 간주」, 의식 변화 진행(anxiety→confusion→lethargy) p.9; 저혈압(late)·소변량·호흡수는 신현백 p.7–8 출혈 분류표",
+  "to_code": "trauma",
+  "note": "신현백 수업은 저혈압·소변량·호흡수만 판단 가능하고 피부 소견은 없음 – 정답 근거는 윤재철 외상학총론"
+ },
+ {
+  "k": "sj-y-shk-first-2013",
+  "fam": "shk-first",
+  "act": "move",
+  "n_in": 5,
+  "evidence": "정답(창백·차가운 피부)은 윤재철 11/26 외상학총론 강의록 p.8·18 「피부가 차갑고 빈맥이면 쇼크로 간주」, 의식 변화 진행(anxiety→confusion→lethargy) p.9; 저혈압(late)·소변량·호흡수는 신현백 p.7–8 출혈 분류표",
+  "to_code": "trauma",
+  "note": "신현백 수업은 저혈압·소변량·호흡수만 판단 가능하고 피부 소견은 없음 – 정답 근거는 윤재철 외상학총론"
+ },
+ {
+  "k": "sj-y-acls-tdpcase-2013",
+  "fam": "acls-tdpcase",
+  "act": "move",
+  "n_in": 5,
+  "evidence": "②MgSO4·④overdrive pacing 둘 다 윤재철 12/3 중독 강의록 p.12–13(QTc 연장·TdP → MgSO4, 불응 시 overdrive pacing); ①atropine(서맥)·③adenosine·⑤제세동(VF/pVT)은 정태오 ACLS STT 47:43·56:33",
+  "to_code": "tox",
+  "note": "약물(케토코나졸·TCA) 유발 TdP 증례 – 두 정답의 짝이 중독 강의록에 그대로 있음"
+ },
+ {
+  "k": "sj-y-acls-tdpcase-2013-객25",
+  "fam": "acls-tdpcase",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "⑤ 삼환계 항우울제 심독성만 윤재철 12/3 중독 STT 40:33–44:15(Na 채널 차단·QRS 넓어짐); 케토코나졸 QT 연장·ARB·CCB는 올해 수업에 없음",
+  "note": "짝 카드(객24)를 tox로 옮기면 같이 tox로 두는 것 고려"
+ },
+ {
+  "k": "sj-y-chest-tampsign-2021",
+  "fam": "chest-tampsign",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "②CVP 상승(JVD)·⑤심음 약화 = 정태오 11/25 쇼크 강의록 p.79–80 Beck 삼징·STT 1:00:24; ③맥압은 STT 41:14 「심장성은 narrow, 패혈성 wide」로 판단 가능; ①pulsus paradoxus·④Kussmaul은 없음",
+  "note": "태그가 Beck 삼징(정태오)을 놓침. 2020은 Kussmaul 해석 충돌로 이미 채점 제외"
+ },
+ {
+  "k": "sj-y-chest-tampsign-2020",
+  "fam": "chest-tampsign",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "②CVP 상승(JVD)·⑤심음 약화 = 정태오 11/25 쇼크 강의록 p.79–80 Beck 삼징·STT 1:00:24; ③맥압은 STT 41:14 「심장성은 narrow, 패혈성 wide」로 판단 가능; ①pulsus paradoxus·④Kussmaul은 없음",
+  "note": "태그가 Beck 삼징(정태오)을 놓침. 2020은 Kussmaul 해석 충돌로 이미 채점 제외"
+ },
+ {
+  "k": "sj-y-transf-gen-2012",
+  "fam": "transf-gen",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "③Hb 10 이하 절대 수혈 → 김연동 11/26 「혈색소 수치에만 의존하면 안 된다」·p.7; ④대량수혈 정의 → 윤재철 12/8 DCR 강의록 p.28·STT 29:35(24시간 8–10단위 또는 1시간 4–5단위)",
+  "note": "정답 ④의 정의(총혈액량 1–2배·5분 500 mL)는 올해 윤재철 p.28 정의와 표현이 다름 – 충돌 여부 확인 필요"
+ },
+ {
+  "k": "sj-y-transf-gen-2011",
+  "fam": "transf-gen",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "③「Hb 10 이하면 수혈 필요 없다」 → 김연동 11/26 「혈색소 수치에만 의존 안 됨」·p.7 실혈량 기준; ④대량수혈 정의 → 윤재철 12/8 p.28·STT 29:35",
+  "note": "정답 ④ 정의가 올해 윤재철 p.28(단위 기준)과 표현이 다름 – 충돌 여부 확인 필요"
+ },
+ {
+  "k": "sj-y-burn-elec-2013",
+  "fam": "burn-elec",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "⑤근육손상·신손상 수액 → 김찬영 p.26·STT 36:09 + 정태오 12/1 p.111; ④고압 심장 모니터 → 정태오 p.109·116; ①조직 저항(V=IR, resistance of tissues) → 정태오 p.105–106; ②입·출구 크기 ≠ 손상 → 김찬영 p.26",
+  "note": "정답 ③(건조 피부가 더 심함)은 직접 근거 없음. 전기손상은 정태오 12/1 environmental(p.105–118)이 더 자세함"
+ },
+ {
+  "k": "sj-y-burn-elec-2010",
+  "fam": "burn-elec",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "①심장 손상만 김찬영 p.26(ECG·심근)·정태오 p.109; 백내장·편마비·실어증·Marjolin은 올해 수업에 없음",
+  "note": "이미 정답 칸 비어 있음(채점 제외)"
+ },
+ {
+  "k": "sj-y-anes-pdphdx-2017",
+  "fam": "anes-pdphdx",
+  "act": "keep",
+  "n_in": 1,
+  "evidence": "⑤경막천자후두통만 김연동 12/3 강의록 p.69 ★·STT 55:49; 지주막하출혈·편두통·마미총·근근막은 올해 수업에 없음",
+  "note": "증례 문장(체위성 두통)만으로 강의록 p.69 ★ PDPH를 고를 수 있어 풀게 둠(메인 판단)"
+ },
+ {
+  "k": "sj-y-anes-pdphdx-2016",
+  "fam": "anes-pdphdx",
+  "act": "keep",
+  "n_in": 1,
+  "evidence": "⑤경막천자후두통만 김연동 12/3 강의록 p.69 ★·STT 55:49; 지주막하출혈·편두통·마미총·근근막은 올해 수업에 없음",
+  "note": "증례 문장(체위성 두통)만으로 강의록 p.69 ★ PDPH를 고를 수 있어 풀게 둠(메인 판단)"
+ },
+ {
+  "k": "sj-y-face-free-2015",
+  "fam": "face-free",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "노시균 12/2 성형외과 입문 강의록·STT·학습지 모두 Somed 미업로드(NOTES_src.md) – 판단 불가, 다른 수업(이내호 국소피판·신진용 국소피판)에는 유리피판·미세문합 원칙 없음",
+  "note": "애매: 수업은 했으나 자료가 없어 확인 못 함 → 풀게 둠. 자료 올라오면 재점검"
+ },
+ {
+  "k": "sj-y-face-free-2014",
+  "fam": "face-free",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "노시균 12/2 성형외과 입문 강의록·STT·학습지 모두 Somed 미업로드(NOTES_src.md) – 판단 불가, 다른 수업(이내호 국소피판·신진용 국소피판)에는 유리피판·미세문합 원칙 없음",
+  "note": "애매: 수업은 했으나 자료가 없어 확인 못 함 → 풀게 둠. 자료 올라오면 재점검"
+ },
+ {
+  "k": "sj-y-acls-cavb-2014",
+  "fam": "acls-cavb",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "③atropine(1 mg, 3–5분, 최대 3 mg)·④경피 pacing·⑤영구 심박동기 → 정태오 11/24 ACLS STT 47:43–49:36, 강의록 p.121·126",
+  "note": "올해 서맥 알고리즘은 atropine 먼저 → 무효 시 pacing·dopamine/epi – 정답 ④(pacing 먼저)와 순서 해석 갈릴 수 있음"
+ },
+ {
+  "k": "sj-y-airway-vq-2014",
+  "fam": "airway-vq",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "손지선 「마취 후」 강의록 p.12 폐내 션트(관류 O·환기 X)만 – 「션트 효과」 V/Q 값(0<V/Q<1, 참 단락 0)은 올해 수업에 없음",
+  "note": "충돌: 올해 정의(단락 = 환기 0 → V/Q 0)대로면 ⑤가 답처럼 보임, 학습지 정답 ④(0~1 「션트 효과」)와 어긋남. 두아람 기도 수업(cg_duaram)은 V/Q 범위 밖"
+ },
+ {
+  "k": "sj-y-transf-abo-2016",
+  "fam": "transf-abo",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "①O형에게 A형 적혈구 금기 → 김연동 11/26 STT 05:47; ③O형 적혈구·④AB형 혈장·⑤Rh+ → 윤재철 12/8 DCR STT 21:03–22:02(universal donor pRBC O·FFP AB, Rh+ 가능)"
+ },
+ {
+  "k": "sj-y-trauma-ps15-2015",
+  "fam": "trauma-ps15",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "복원된 선지 ②(혈압 안정 후 개복 → 틀림, 바로 지혈)만 윤재철 11/26 강의록 p.19; 나머지 선지 복원 안 됨"
+ },
+ {
+  "k": "sj-y-trauma-headabd-2011",
+  "fam": "trauma-headabd",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "나(지혈 우선 – ABCDE C가 D보다 먼저) 윤재철 11/26 외상학총론; 다(신경 손상·불확실한 복부진찰 → 불안정이면 DPL, 안정이면 CT) 유희철 12/1 p.27·29; 라(DPL 양성 → 개복) 한영민 12/2 p.8 알고리즘",
+  "note": "정답 칸 비어 있음(채점 제외) – 다는 올해 기준 CT 적응증(closed head injury)과 섞임"
+ },
+ {
+  "k": "sj-y-trauma-headsign-2014",
+  "fam": "trauma-headsign",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "①의식·동공 변화 박정수 11/27 p.15–18·STT 04:03; ②편측마비(uncal) p.11·18·23; ③CSF 누출·④raccoon eyes·Battle sign = 두개저 골절 p.49–50·STT 09:20",
+  "note": "태그가 박정수 수업 근거를 놓침"
+ },
+ {
+  "k": "sj-y-burn-major-2011",
+  "fam": "burn-major",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "①흡입 손상·②성인 30%·④3도 10%·⑤골절(동반 외상) → 김찬영 11/30 p.15 화상센터 전원 기준(≥10% TBSA, 흡입·동반 외상, 소아는 문턱 낮춤)·STT 19:56–21:41",
+  "note": "충돌: 올해 p.15 기준(≥10% → 전원 검토, 소아 문턱 낮춤)대로면 ③소아 15% 2도도 해당 – 정답 ③과 어긋남. 「중증 화상」 분류표 자체는 올해 강의록에 없음"
+ },
+ {
+  "k": "sj-y-hand-ext-2021",
+  "fam": "hand-ext",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "이내호 11/30 강의록 p.10 손등 신전건 구획 그림(4구획 EDC·EI, 5구획 EDM) → EDM이 척측이므로 ②·④(EDM 요측)·⑤ 판단 가능",
+  "note": "EI 위치 해석은 이의제기로 ①·③ 복수정답"
+ },
+ {
+  "k": "sj-y-phys-cspine-2025",
+  "fam": "phys-cspine",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "④경추 중립·jaw thrust → 김소은 11/30 p.54(다이빙 병력 경추 보호) + 두아람 11/25 기도 p.14 「기출 – 경추손상 확인 안 되고 head tilt 하면 X」·STT 37:10; ⑤head tilt-chin lift 금지 → 두아람 p.14",
+  "note": "핵심은 두아람 기도 수업이 더 분명함(옮길지 검토 가능)"
+ },
+ {
+  "k": "sj-y-abd2-sepsis-2025",
+  "fam": "abd2-sepsis",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "⑤복부구획증후군 감압 개복 → 유희철 12/1 p.81·STT 41:46; ④혈관조영은 출혈 지혈용(한영민 12/2) – 이 증례(누출·복막염·방광압 25)엔 아님",
+  "note": "①②③ 보조 치료는 직접 근거 약함"
+ },
+ {
+  "k": "sj-y-face-blister-2019",
+  "fam": "face-blister",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "③bullotomy·⑤bullectomy → 김찬영 11/30 p.28 「임의로 수포 터뜨리지 않음, 큰·긴장성은 의료진이 제거 판단」·STT 38:05; ①hydrocolloid → 신진용 12/3 p.10(찰과상 드레싱)",
+  "note": "정답 ①(hydrocolloid 부적절)은 올해 근거 없음. 손목 화상 수포라 내용상 김찬영 화상 수업에 더 가까움"
+ },
+ {
+  "k": "sj-y-tox-hx-2015",
+  "fam": "tox-hx",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "①중독 의심물질 확인만 윤재철 12/3 중독 STT 01:13:48 「병력 청취·구급대 정보로 추정」; 다른 병력 항목은 올해 수업에 없음"
+ },
+ {
+  "k": "sj-y-postop2-vt-2019",
+  "fam": "postop2-vt",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "②제세동·①β차단제 아님 → 두아람 12/7 p.27–28·STT 1:09:20(혈역학 불안정 → 심율동전환·제세동) + 정태오 11/24 ACLS(VF/pVT 제세동 먼저) → ③삽관·④심초음파·⑤검사보다 제세동 우선"
+ },
+ {
+  "k": "sj-y-face-micro-2015",
+  "fam": "face-micro",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "노시균 12/2 성형외과 입문 강의록·STT·학습지 모두 Somed 미업로드(NOTES_src.md) – 판단 불가, 다른 수업(이내호 국소피판·신진용 국소피판)에는 유리피판·미세문합 원칙 없음",
+  "note": "애매: 수업은 했으나 자료가 없어 확인 못 함 → 풀게 둠. 자료 올라오면 재점검"
+ }
+]
