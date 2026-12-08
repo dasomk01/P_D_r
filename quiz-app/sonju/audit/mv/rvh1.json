@@ -1,0 +1,186 @@
+[
+ {
+  "k": "sj-y-shk-comp-2018",
+  "fam": "shk-comp",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "① SNS(카테콜아민)·② RAAS(angiotensin) 보상 – 정태오 쇼크 강의록 Understanding Shock(STT 약 01:46), 양재도 수액 요법 STT 07:46–08:33; 간질액·세포내액 이동(③–⑤)은 없음"
+ },
+ {
+  "k": "sj-y-shk-comp-2017",
+  "fam": "shk-comp",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "① SNS(카테콜아민)·② RAAS(angiotensin) 보상 – 정태오 쇼크 강의록 Understanding Shock(STT 약 01:46), 양재도 수액 요법 STT 07:46–08:33; 간질액·세포내액 이동(③–⑤)은 없음"
+ },
+ {
+  "k": "sj-y-transf-mt-2018",
+  "fam": "transf-mt",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "① Whole blood – 대량 출혈(김연동 수혈 강의록 p.4 「1. 적응증」), ② 1:1:1은 RBC:plasma:platelet(양재도 p.26 「Start 1:1:1 ratio」·윤재철 12/8 p.21–23 PROPPR)"
+ },
+ {
+  "k": "sj-y-transf-mt-2017",
+  "fam": "transf-mt",
+  "act": "move",
+  "n_in": 5,
+  "to_code": "fluid",
+  "evidence": "①–⑤ 모두 양재도 수액 요법 강의록 p.22 DCR(permissive hypotension·minimize crystalloid·early blood products)·p.26–27 1:1:1(STT 약 15:08 「1대1대1이 가장 효과적」)에 있음, 윤재철 12/8 p.13·16·21–23도 같음; 김연동 수혈 수업엔 해당 내용 없음"
+ },
+ {
+  "k": "sj-y-trauma-triage-2011",
+  "fam": "trauma-triage",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "가(자원 한계·우선순위)·나/다(긴급·응급 분류)·라(응급처치반) – 김소은 재난의료 강의록 p.51–59(중증도 분류, 4단계 분류·분류표), STT 약 18:49–24:28",
+  "note": "색 표식(적/황) 자체는 강의록 grep에서 확인 못 함"
+ },
+ {
+  "k": "sj-y-trauma-triage-2010",
+  "fam": "trauma-triage",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "가(자원 한계)·나/다(긴급·응급 분류) – 김소은 재난의료 강의록 p.51–59, STT 약 18:49–24:28",
+  "note": "정답 없음(채점 제외)"
+ },
+ {
+  "k": "sj-y-anes-asthma-2015",
+  "fam": "anes-asthma",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "① 척추마취는 배꼽 이하(두아람 12/4 마취 중 환자감시 p.15, STT 약 12:24)·김연동 p.59 saddle/흉추 범위, ③ 미추 = 경막외 caudal(김연동 p.12·48 분류)",
+  "note": "정답 없음(채점 제외)·④⑤ 선지 복원 안 됨 – 객26과 같은 증례"
+ },
+ {
+  "k": "sj-y-anes-asthma-2015-객26",
+  "fam": "anes-asthma",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "⑤ 상완신경총 차단(김연동 p.12·48 Limb blocks, 두아람 12/4 p.15 팔신경얼기마취), ① 척추마취는 배꼽 이하(두아람 STT 약 12:24)",
+  "note": "②–④ 선지 복원 안 됨"
+ },
+ {
+  "k": "sj-y-face-flapdef-2012",
+  "fam": "face-flapdef",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "다른 올해 수업(신진용·이내호·김찬영)에도 피판 정의·tie-over 직접 근거 없음",
+  "note": "노시균 「성형외과 입문」(12/2) 강의록·STT가 아직 없어 확인 불가 – 올해 노시균 수업 주제라 판정 보류, 자료 올라오면 재확인 필요"
+ },
+ {
+  "k": "sj-y-face-flapdef-2011",
+  "fam": "face-flapdef",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "다른 올해 수업(신진용·이내호·김찬영)에도 피판 정의·tie-over 직접 근거 없음",
+  "note": "노시균 「성형외과 입문」(12/2) 강의록·STT가 아직 없어 확인 불가 – 올해 노시균 수업 주제라 판정 보류, 자료 올라오면 재확인 필요"
+ },
+ {
+  "k": "sj-y-airway-htcl-2018",
+  "fam": "airway-htcl",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "② head tilt–chin lift(두아람 기도 확보 강의록 p.11·14, 김소은 PBLS p.56), ④ jaw thrust = 경추 손상 시(두아람 p.14, STT 37:10), ⑤ triple maneuver 구성(p.15)",
+  "note": "「입-입 인공호흡 때 가장 효과적」 비교는 올해 없음(basis 그대로)"
+ },
+ {
+  "k": "sj-y-trauma-subclav-2014",
+  "fam": "trauma-subclav",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "③ 쇄골하정맥: 덜 불편하나 기흉 위험, ② 내경정맥 – 신현백 STT 약 49:53–53:14·강의록 p.35(현재 섹션 수업)"
+ },
+ {
+  "k": "sj-y-acls-fast-2012",
+  "fam": "acls-fast",
+  "act": "move",
+  "n_in": 5,
+  "to_code": "abd2",
+  "evidence": "FAST 4 site(검상하부 심낭·Morison·좌상복부 비장–신장·골반 Douglas) – 유희철 복부 손상 강의록 p.21·24, STT 약 13:15 → 췌장 아님; 윤재철 p.38·44는 FAST 양성 개념·심낭만"
+ },
+ {
+  "k": "sj-y-trauma-teamact-2014",
+  "fam": "trauma-teamact",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "① GCS 14는 외상팀 활성화 생리 기준(GCS <13)에 안 걸림 – 윤재철 외상학총론 p.6; 화상·대퇴 골절·차외 방출·추락 높이 기준은 올해 없음",
+  "note": "정답 없음(채점 제외)"
+ },
+ {
+  "k": "sj-y-acls-gcs-2012",
+  "fam": "acls-gcs",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "GCS E4V5M6 = 15 – 박정수 두부외상 STT 00:30–03:01 「시험 문제는 GCS 한 문제」·슬라이드 GCS 계산(현재 섹션 수업)"
+ },
+ {
+  "k": "sj-y-trauma-mildtbi-2011",
+  "fam": "trauma-mildtbi",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "①④ 귀가 후 두통·구토·의식변화 등 악화 시 재내원 – 김소은 진료접근 강의록 p.62, 박정수 STT 10:16–11:16(악화 시 재평가)",
+  "note": "정답 ③(진정제·aspirin 금지)은 올해 직접 근거 없음"
+ },
+ {
+  "k": "sj-y-face-r9-2019",
+  "fam": "face-r9",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "성인 9의 법칙(등 18%, 팔 9% → 앞면 4.5%) – 김찬영 화상 강의록 p.10·12 면적 계산 연습(현재 섹션 수업)"
+ },
+ {
+  "k": "sj-y-hand-edema-2011",
+  "fam": "hand-edema",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "④ 부종 빠지는 2주부터 six pack exercise(이내호 STT 약 29:36–31:29, p.62), ③ 3주 이상 고정하면 관절 강직 → 단기간 고정(STT 29:36)",
+  "note": "③은 간접 – 거상·압박은 올해 없음"
+ },
+ {
+  "k": "sj-y-phys-snakeuo-2014",
+  "fam": "phys-snakeuo",
+  "act": "move",
+  "n_in": 2,
+  "to_code": "trauma",
+  "evidence": "③ 수액 공급 충분 지표 = 소변량 – 윤재철 외상학총론 슬라이드 정답(tb10-08, STT 약 1:25:38)·소변 1 cc/kg/h(STT 44:36), ⑤ CVP 2는 낮음(정태오 쇼크 p.24 CVP 8–12); 정태오 교상 부분엔 없음"
+ },
+ {
+  "k": "sj-y-abd2-nom-2023",
+  "fam": "abd2-nom",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "유희철 p.40·56 비수술적 치료 기준 5가지(① hemodynamic stability 빨간 글씨, STT 약 25:11) → ⑤ 정답, ①–④(수술력·근골격·흉부 대칭·뇌파)는 기준에 없음으로 판단 가능"
+ },
+ {
+  "k": "sj-y-tox-apaptox-2018",
+  "fam": "tox-apaptox",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "올해 윤재철 p.95는 성인 100–150 mg/kg만 – g 단위 최소용량 선지(7.5·5·10·12.5·15)는 판단 불가(②만 mg/kg 환산 가능)"
+ },
+ {
+  "k": "sj-y-anes-cuff-2021",
+  "fam": "anes-cuff",
+  "act": "move",
+  "n_in": 5,
+  "to_code": "shockped",
+  "evidence": "커프 길이 = 팔 둘레 80%·폭 40%(L=0.8C, W=0.4C), 작은 커프 → 높게 측정 – 신현백 Shock·중환자 모니터링 강의록 p.29–30, STT 약 45:16; 두아람 12/4 강의록·STT엔 없음"
+ },
+ {
+  "k": "sj-y-face-tieover-2023",
+  "fam": "face-tieover",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "다른 올해 수업(신진용·이내호·김찬영)에도 피판 정의·tie-over 직접 근거 없음",
+  "note": "노시균 「성형외과 입문」(12/2) 강의록·STT가 아직 없어 확인 불가 – 올해 노시균 수업 주제라 판정 보류, 자료 올라오면 재확인 필요"
+ },
+ {
+  "k": "sj-y-face-sore-2011",
+  "fam": "face-sore",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "강상율 STT 03:47 욕창은 「고치기도 어렵고 낫기도 어렵다, 예방이 최선」(간접)뿐, 수술 후 합병증 빈도는 없음",
+  "note": "노시균 「성형외과 입문」(12/2) 강의록·STT가 아직 없어 확인 불가 – 올해 노시균 수업 주제라 판정 보류, 자료 올라오면 재확인 필요"
+ }
+]
