@@ -108,7 +108,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 <div class="wrap">
   <h1 id="ttl">손상과 주술기의학 문풀</h1>
   <div class="stats" id="stats"></div>
-  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/08 12:40</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
+  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/08 17:18</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
   <div class="grid">
     <select id="fProf" aria-label="교수"></select>
     <select id="fSec" aria-label="섹션"></select>
@@ -243,7 +243,7 @@ function render(){stats();var i=idx(),v=$('view');
     if(q.exps&&q.exps.length&&!q.choices.length)h+='<h3>선지별 해설</h3><ol>'+q.exps.map(function(e){return '<li>'+esc(e)+'</li>'}).join('')+'</ol>';
     h+='</div>'}
   h+='<div class="acts"><button class="chip" id="tConf" aria-pressed="'+!!f.conf+'">🟡 헷갈림</button>'+(done?'<button class="chip" id="redo">↺ 다시 풀기</button>':'')+(inWrong(k)?'<button class="chip" id="tOut">오답노트에서 빼기</button>':'')+'<button class="chip" id="tErr" aria-pressed="'+!!f.err+'">⚑ 문제오류</button><button class="chip" id="tOos" aria-pressed="'+!!f.oos+'">범위외</button></div>';
-  if(done||rv)(q.notes||[]).forEach(function(n){if(n.indexOf('🧭')===0){var m=n.match(/^🧭 ([^–]+?) – ([\s\S]*)$/);h+='<div class="mans"><b>🧭 '+esc(m?m[1]:'출제 포인트')+'</b>'+esc(m?m[2]:n.slice(2))+'</div>'}});(q.notes||[]).forEach(function(n){if(n.indexOf('💬 메모 답')===0)h+='<div class="mans"><b>💬 내 메모에 대한 답</b>'+esc(n.replace(/^💬 메모 답 – /,''))+'</div>'});h+='<div class="memo"><label for="memo">내 메모 · 뭐가 헷갈렸는지, 외울 포인트</label><textarea id="memo" placeholder="예: 3번이랑 헷갈림. A는 급성, B는 만성!">'+esc(memoOf(k))+'</textarea><div class="saved" id="memoSt"></div></div>';
+  if(done||rv)(q.notes||[]).forEach(function(n){if(n.indexOf('🧭')===0){var m=n.match(/^🧭 ([^–]+?) – ([\s\S]*)$/);h+='<div class="mans"><b>🧭 '+esc(m?m[1]:'출제 포인트')+'</b>'+esc(m?m[2]:n.slice(2))+'</div>'}});if(memoOf(k))(q.notes||[]).forEach(function(n){if(n.indexOf('💬 메모 답')===0)h+='<div class="mans"><b>💬 내 메모에 대한 답</b>'+esc(n.replace(/^💬 메모 답 – /,''))+'</div>'});h+='<div class="memo"><label for="memo">내 메모 · 뭐가 헷갈렸는지, 외울 포인트</label><textarea id="memo" placeholder="예: 3번이랑 헷갈림. A는 급성, B는 만성!">'+esc(memoOf(k))+'</textarea><div class="saved" id="memoSt"></div></div>';
   h+='<div class="bottomnav"><button class="btn" id="prev2"'+(i<=0?' disabled':'')+'>이전</button><button class="btn pri" id="next2"'+(i>=L.length-1?' disabled':'')+'>다음</button></div>';
   h+='</article>';v.innerHTML=h;
   [].forEach.call(v.querySelectorAll('.ch'),function(b){b.onclick=function(){var n=+b.getAttribute('data-n');if(!multi)return answer(q,n);var p=(PK[k]||[]).slice(),j=p.indexOf(n);if(j>=0)p.splice(j,1);else p.push(n);PK[k]=p;render()}});
@@ -318,7 +318,7 @@ function merge(o){['a','f','m'].forEach(function(x){var src=(o&&o[x])||{};Object
 var DB=null,UID=null,pt=null,dirty=false,busy=false,again=false,fails=0;
 // 진단 기록: 최근 40개 동작을 st/<UID>~log 에 남겨 Claude가 읽을 수 있게(오답노트 빼기 문제 추적)
 var DBG=[];function dlog(m){DBG.push(new Date().toISOString().slice(11,19)+' '+m);if(DBG.length>40)DBG.shift()}
-function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/08 12:40',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
+function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/08 17:18',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
 function changed(){lsSet(LK,S);dirty=true;clearTimeout(pt);pt=setTimeout(push,2500)}
 // 메모는 문서 하나에 256KB까지라 4개 문서로 나눠 저장(memo/UID, memo/UID~1~3). 기록(st)은 한 문서.
 var MB=4;function mdoc(i){return 'memo/'+UID+(i?'~'+i:'')}
