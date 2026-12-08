@@ -123,5 +123,19 @@
   "act": "read",
   "n_in": 1,
   "evidence": "p.14 표에 hyaluronidase 이름만 – spreading factor 설명은 학습지에만 (사용자 메모 12/8 「이것도」)"
+ },
+ {
+  "k": "sj-y-burn-major-2011",
+  "fam": "burn-major",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "옛 기준(소아 2도 ≥20%) 정답 ③ – 올해 김찬영 p.15·STT 「가이드라인에 의하면 10%」 기준이면 다섯 개 다 해당(사용자 12/8 정답보기)"
+ },
+ {
+  "k": "sj-y-fluid-isot-2014",
+  "fam": "fluid-isot",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "학습지 정답 ⑤ D5NS – 올해 윤재철 12/8 p.26은 dextrose water·half saline을 저장성으로 분류해 ①·④도 등장성 아님(사용자 12/8 정답보기)"
  }
 ]
