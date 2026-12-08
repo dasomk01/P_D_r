@@ -14,9 +14,10 @@ def gl(pat,name):
 from lessons import MODS,YMODS,YSEC,YSRC,PRE,PREFAM   # 수업 순서·야마 구역 배치(lessons.py)
 # 범위외 재검토(사용자 12/8 「범위외 한 번 더 – 다른 교수님 문제면 그 수업으로, 애매한 옛 문제는 정답·해설 보기로」): audit/mv/rv_*.json
 RVF={};RVK={}
-for _f in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__))+'/audit/mv/rv_*.json')):
+for _f in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__))+'/audit/mv/rv*.json')):
   for _e in json.load(open(_f)):
-    if _e.get('keys'):
+    if _e.get('k'): RVK[_e['k'] if _e['k'].startswith('sj-') else 'sj-'+_e['k']]=_e
+    elif _e.get('keys'):
       for _k in _e['keys']: RVK[_k if _k.startswith('sj-') else 'sj-'+_k]=_e
     else: RVF[_e['fam']]=_e
 def rvdec(f,k): return RVK.get(k) or RVF.get(f)
@@ -203,12 +204,19 @@ OOSF=set()
 for _f in sorted(glob.glob(D+'/audit/mv/out*.json')): OOSF|=set(json.load(open(_f))['not_taught'])
 OOSF={f for f in OOSF if not f.startswith(('fluid-','wound-'))}
 for _f in sorted(glob.glob(D+'/audit/mv/recheck_*.json')): OOSF-={e['fam'] for e in json.load(open(_f)) if e.get('move')}   # 새 수업이 다룬 묶음은 범위 안으로   # wound-: 강상율 11/26 7–10교시는 STT 2개(53분+36분)만 있고 강의록 PDF가 없어(8교시 주제가 「소독과 멸균, 수술부위 감염 및 예방」) 범위외로 단정 못 함
+_RDN='📖 읽기 카드 – 선지 중 하나 정도만 올해 수업에 나와서 풀지 않고 정답·선지 해설만 보고 넘어가게 했어요(12/8 재검토). '
 for i in items:
-  if i['area']=='야마' and i.get('fam') in OOSF:
-    d=rvdec(i['fam'],i['k'])
-    if d and d['act'] in ('move','back'):
-      i['notes']=list(i['notes'])+['🔁 범위외 재검토(12/8) – 올해 수업에서 다룸: '+d.get('evidence','')]; continue
-    if d and d['act']=='read': i['rd']=True
+  if i['area']!='야마': continue
+  inO=i.get('fam') in OOSF; d=rvdec(i.get('fam'),i['k'])
+  if d:
+    a=d['act']
+    if a in ('move','back','keep'):
+      if inO: i['notes']=list(i['notes'])+['🔁 범위외 재검토(12/8) – 올해 수업에서 다룸: '+d.get('evidence','')]
+      continue
+    if a=='read' and d.get('n_in',0 if inO else 1)>=1:
+      i['rd']=True; i['notes']=list(i['notes'])+[_RDN+d.get('evidence','')]; continue
+    if a in ('read','oos'): i['rd']=True; inO=True
+  if inO:
     i['oos']=True; i['notes']=list(i['notes'])+['🚫 범위 외 – 올해 수업(강의록·STT)에서 다루지 않은 내용(12/7 전수 점검). 「범위외 빼기」로 숨길 수 있어요.']
 print('범위외', sum(1 for i in items if i.get('oos')), '장 /', len(OOSF), '묶음', '읽기카드', sum(1 for i in items if i.get('rd')), '재검토 묶음',len(RVF),'카드',len(RVK))
 # 🧭 교수별 출제 방식 노트(pnote_*.py PN)
