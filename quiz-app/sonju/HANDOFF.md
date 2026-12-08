@@ -121,3 +121,7 @@
 - memo_ans7.py 답 10개 / rvz_user: shk-comp·shk-redis(2장씩)·trauma-neurosx(2) 읽기 카드, shk-fluidhv 2016–2019 → trauma(윤재철 p.78)
 - build: read + to_code면 구역 이동도 함
 - ansfix_memo7: chest-tampsign-2020 → ③ (2021 공개 정답·정태오 STT 41:14) / yx_zz_memo7: tampsign·neurosx 선지 태그 정태오 기준으로
+
+## v79 (12/8) 메모 8차
+- 뱀 3문제(phys-snakeshock·snakepep·snakehyal) 읽기 카드(rvz_user) / cg-a-37에 2023 객13 TdP 심전도(yimg_usernote2) / memo_ans8 답 8개
+- WPW+AF 심전도는 정태오 강의록(p.145–152·171)·학습지에 없음 → 그림 못 넣음, 말로 설명

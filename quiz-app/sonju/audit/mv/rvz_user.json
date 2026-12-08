@@ -102,5 +102,26 @@
   "n_in": 5,
   "evidence": "같은 증례(보행자 교통사고·복부팽만·쇼크)가 윤재철 외상학총론 강의록 p.78 예시문제 – STT 11/26 5교시 약 1:26:38 「수액을 투여하면서 일단 응급수혈을 바로 시행」 (사용자 메모 12/8 「윤재철로 해봐」)",
   "to_code": "trauma"
+ },
+ {
+  "k": "sj-y-phys-snakeshock-2015",
+  "fam": "phys-snakeshock",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "① 저혈량 쇼크(혈관외 누출)·⑤ 아나필락시스만 정태오 환경손상 p.20 – 신경성·심인성·패혈성 쇼크 비교는 수업에 없음 (사용자 메모 12/8 「이것도」)"
+ },
+ {
+  "k": "sj-y-phys-snakepep-2015",
+  "fam": "phys-snakepep",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "뱀독 성분별 작용은 STT 12/1 약 05:16 「아실 필요는 없죠」 – 정답 peptides는 학습지(정연준) 해설 (사용자 메모 12/8 「이것도」)"
+ },
+ {
+  "k": "sj-y-phys-snakehyal-2014",
+  "fam": "phys-snakehyal",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "p.14 표에 hyaluronidase 이름만 – spreading factor 설명은 학습지에만 (사용자 메모 12/8 「이것도」)"
  }
 ]
