@@ -1,0 +1,20 @@
+[
+{"fam":"transf-ret","evidence":"강의록 p.26 「30분 이상 실온에 방치하면 안 됨, 4시간 이내 수혈 완료」(p.27 보존 표 운반 30분 이내) · STT 약 25:48 (수혈 원칙 – 30분·4시간)","move":true},
+{"fam":"transf-ugib","evidence":"강의록 p.33 Hb trigger 7·손글씨 「7~9」 · STT 약 36:28 – restrictive 기준만 나오고 위장관 출혈 연구(7 vs 9 outcome)는 없음","move":false},
+{"fam":"transf-immu","evidence":"STT 약 21:03–22:02 「RH negative 남자는 이전에 수혈을 받은 적이 없으면 항체 자체는 없습니다」(universal donor, 강의록 p.19) – RhD 감작만, 항원별 상대적 면역원성은 없음","move":false},
+{"fam":"shk-headinj","evidence":"STT 약 51:00 (예시 문제 풀이 끝) 저혈압 + 의식 저하 외상 환자는 두부 손상보다 출혈을 먼저 생각 · 강의록 p.8 「출혈은 외상환자 쇼크의 가장 흔한 원인」 – 두부손상+저혈량 쇼크의 혈압·맥박 변화 자체는 없음","move":false},
+{"fam":"fluid-hyperk","evidence":"강의록 p.45 10% calcium gluconate(저칼슘혈증 치료) · STT 약 44:38 – 고칼륨혈증 치료로서의 칼슘은 아님(다른 개념)","move":false},
+{"fam":"fluid-isot","evidence":"강의록 p.26 저장성 수액 금기·NS/Plasma solution · STT 약 12:50 「셀라인이나 크리스탈로이드, 플라즈마 솔루션 … ECF」 – 수혈 때 같이 줄 수 있는지만, D5NS 등장성 여부는 없음","move":false},
+{"fam":"transf-mtdef","note":"이미 범위 안","evidence":"강의록 p.28(형광) 「대량수혈은 24시간 이내에 8~10단위 이상 또는 1시간 이내에 4~5단위」 · STT 약 29:35 「pRBC를 보통 하루에 10단위 정도를 줄 때 대량수혈」 – 지금 L_zz_move PREFAM 'fluid'(양재도) → 오늘 q31_yj8 뒤로 옮기는 것이 더 맞음(제안만)","move":true},
+{"fam":"transf-gen","note":"이미 범위 안","evidence":"강의록 p.28 대량수혈 정의 · STT 약 29:35 – 2021 객1 ④(혈소판 10단위·30분 4단위)는 오늘 정의와 달라 채점 제외 그대로, 2011–2019 ④ 유지(yexp_yj8)","move":false},
+{"fam":"transf-iv","note":"이미 범위 안","evidence":"강의록 p.26 빨간 「알아야할것」 NS·Plasma solution·albumin·ABO 동형 OK, LR·저장성 X · STT 약 26:46 「학생들이 알아야 될 것은」 – albumin 정답(기존 ansfix) 확인","move":false},
+{"fam":"transf-mt","note":"이미 범위 안","evidence":"강의록 p.13 손글씨 「PRBC:FFP=1:1」·p.21–23 PROPPR·p.28 전혈 vs 성분 · STT 약 15:38·24:51","move":false},
+{"fam":"trauma-dcr","note":"이미 범위 안","evidence":"강의록 p.16 「가장 중요한 개념. CAB」 손상통제소생술 · STT 약 16:38–17:35 – 오늘 수업의 중심 주제(q09_trauma 에 이미 있음, 옮기기는 선택)","move":false},
+{"fam":"trauma-triad","note":"이미 범위 안","evidence":"강의록 p.18 lethal diamond(Hypocalcemia 추가) · STT 약 19:07–20:03","move":false},
+{"fam":"trauma-mortality","note":"이미 범위 안","evidence":"강의록 p.16 허용적 저혈압·p.18 lethal diamond · STT 약 16:38","move":false},
+{"fam":"trauma-misc15","note":"이미 범위 안","evidence":"강의록 p.13·19 PRBC:FFP 1:1 · STT 약 14:49–15:38","move":false},
+{"fam":"trauma-circ13","note":"이미 범위 안","evidence":"강의록 p.13 정질액 1 L(2 L는 ATLS 8판) · STT 약 15:38 「수액의 투여는 2L를 투여한다 … 이런 거는 없다」","move":false},
+{"fam":"trauma-circ14","note":"이미 범위 안","evidence":"강의록 p.13 · STT 약 05:27 「신속한 투여를 할 때는 길이가 짧아야 되고 구경이 커야」","move":false},
+{"fam":"trauma-ps13","note":"이미 범위 안","evidence":"강의록 p.16–17 CAB·RSI 연구 · STT 약 16:38–17:35","move":false},
+{"fam":"acls-atls","note":"이미 범위 안","evidence":"강의록 p.13 ATLS 8판 aggressive → 9판 balanced(1 L) · STT 약 11:53–15:38 – 2012 객29 ④ 확인","move":false}
+]

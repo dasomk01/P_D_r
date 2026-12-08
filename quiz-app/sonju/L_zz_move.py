@@ -28,5 +28,5 @@ PREFAM={
  'shk-fluidhv':'shock',   # → 정태오 · 정태오 쇼크 강의록 p.55 「NS … *** hyperchloremia deleterious」→ balanced crystalloid(LR·하트만), 교질액 이득 없음 · STT 11/25 5교시 약 16:32–19:20·28:29; 신현백은 수액 종류 안 다룸(ST
  'shk-tx16':'shock',   # → 정태오 · 정태오 쇼크 STT 11/25 5교시 약 18:24–19:20 교질액 「더 이상 필요 없다」, 약 21:08 NE 1차·도파민 「거의 안 씀」, 강의록 p.21 Dopamine 「사용 강하게 자제」(빨강); 신현백엔 수액·승압제 치료 없음
  'shk-dopa':'shock',   # → 정태오 · 정태오 쇼크 강의록 p.21 승압제 표(Dopamine α1·β1·DA 수용체, 용량 의존) · STT 11/25 5교시 약 21:08; 신현백 강의록·STT엔 승압제 없음(s05 grep)
- 'transf-mtdef':'fluid',   # → 양재도 · 양재도 외상 환자의 수액 요법 강의록 p.25 「Massive Transfusion Protocol – 10 units of pRBC in 24 hrs」·p.26 1:1:1 · STT 11/27 1교시 약 02:58; 김연동 수혈 강의록 38쪽에 대량수혈 정의 없음(y
+ # 'transf-mtdef':'fluid',  → 12/8 윤재철 수업(L_yj8.py)으로 다시 옮김   # → 양재도 · 양재도 외상 환자의 수액 요법 강의록 p.25 「Massive Transfusion Protocol – 10 units of pRBC in 24 hrs」·p.26 1:1:1 · STT 11/27 1교시 약 02:58; 김연동 수혈 강의록 38쪽에 대량수혈 정의 없음(y
 }
