@@ -116,3 +116,8 @@
 - ansfix_wound_pdf.py: 3주 문제(3wk-2020·2017, tensile-2021) → ③ (WH p.42 빨간 글씨), prolif-2025 채점 제외(p.34 vs p.27·39), ssi-abxno-2013 → ① (p.19 ★ 항생제 칸)
 - sgb_0.py: 강상율 「강의록 없음」 줄 → ★·빨간 글씨 쪽 목록(WH p.12·19·20·27·30·31·42·64)
 - 미결: burn-major-2011, 등장성 용액 2014
+
+## v78 (12/8) 메모 7차 – 쇼크·외상·흉부 10개
+- memo_ans7.py 답 10개 / rvz_user: shk-comp·shk-redis(2장씩)·trauma-neurosx(2) 읽기 카드, shk-fluidhv 2016–2019 → trauma(윤재철 p.78)
+- build: read + to_code면 구역 이동도 함
+- ansfix_memo7: chest-tampsign-2020 → ③ (2021 공개 정답·정태오 STT 41:14) / yx_zz_memo7: tampsign·neurosx 선지 태그 정태오 기준으로

@@ -26,5 +26,81 @@
   "act": "oos",
   "n_in": 0,
   "evidence": "심전도 그림 복원 안 되고 정답 칸도 비어 있음 – 사용자 메모 12/9 「범위외로 빼」"
+ },
+ {
+  "k": "sj-y-shk-comp-2018",
+  "fam": "shk-comp",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "정답 ① adrenergic discharge(교감신경·카테콜아민, 정태오 STT 약 01:46)만 수업으로 판단 – 간질액·세포내액 이동·transcapillary refilling은 올해 수업에 없음 (사용자 메모 12/8 「정답보기 처리」)"
+ },
+ {
+  "k": "sj-y-shk-comp-2017",
+  "fam": "shk-comp",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "정답 ① adrenergic discharge(교감신경·카테콜아민, 정태오 STT 약 01:46)만 수업으로 판단 – 간질액·세포내액 이동·transcapillary refilling은 올해 수업에 없음 (사용자 메모 12/8 「정답보기 처리」)"
+ },
+ {
+  "k": "sj-y-shk-redis-2019",
+  "fam": "shk-redis",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "정답 뇌(·심장) 관류 유지만 정태오 STT 약 01:46로 확실 – 장기별 수축 정도 비교는 학습지 해설 (사용자 메모 12/8 「정답보기 처리」)"
+ },
+ {
+  "k": "sj-y-shk-redis-2017",
+  "fam": "shk-redis",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "정답 뇌(·심장) 관류 유지만 정태오 STT 약 01:46로 확실 – 장기별 수축 정도 비교는 학습지 해설 (사용자 메모 12/8 「정답보기 처리」)"
+ },
+ {
+  "k": "sj-y-trauma-neurosx-2021",
+  "fam": "trauma-neurosx",
+  "act": "read",
+  "n_in": 3,
+  "evidence": "신경성 쇼크: 정태오 STT 약 55:34(수액만 몽땅 주면 폐부종 → 바로 승압제, MAP 85–90)·신현백 p.25–26(저혈압·서맥) – 저체온·기계환기 등 나머지는 학습지 (사용자 메모 12/8 「이것도」)",
+  "to_code": "shock"
+ },
+ {
+  "k": "sj-y-trauma-neurosx-2016",
+  "fam": "trauma-neurosx",
+  "act": "read",
+  "n_in": 3,
+  "evidence": "신경성 쇼크: 정태오 STT 약 55:34(수액만 몽땅 주면 폐부종 → 바로 승압제, MAP 85–90)·신현백 p.25–26(저혈압·서맥) – 저체온·기계환기 등 나머지는 학습지 (사용자 메모 12/8 「이것도」)",
+  "to_code": "shock"
+ },
+ {
+  "k": "sj-y-shk-fluidhv-2019",
+  "fam": "shk-fluidhv",
+  "act": "move",
+  "n_in": 5,
+  "evidence": "같은 증례(보행자 교통사고·복부팽만·쇼크)가 윤재철 외상학총론 강의록 p.78 예시문제 – STT 11/26 5교시 약 1:26:38 「수액을 투여하면서 일단 응급수혈을 바로 시행」 (사용자 메모 12/8 「윤재철로 해봐」)",
+  "to_code": "trauma"
+ },
+ {
+  "k": "sj-y-shk-fluidhv-2018",
+  "fam": "shk-fluidhv",
+  "act": "move",
+  "n_in": 5,
+  "evidence": "같은 증례(보행자 교통사고·복부팽만·쇼크)가 윤재철 외상학총론 강의록 p.78 예시문제 – STT 11/26 5교시 약 1:26:38 「수액을 투여하면서 일단 응급수혈을 바로 시행」 (사용자 메모 12/8 「윤재철로 해봐」)",
+  "to_code": "trauma"
+ },
+ {
+  "k": "sj-y-shk-fluidhv-2017",
+  "fam": "shk-fluidhv",
+  "act": "move",
+  "n_in": 5,
+  "evidence": "같은 증례(보행자 교통사고·복부팽만·쇼크)가 윤재철 외상학총론 강의록 p.78 예시문제 – STT 11/26 5교시 약 1:26:38 「수액을 투여하면서 일단 응급수혈을 바로 시행」 (사용자 메모 12/8 「윤재철로 해봐」)",
+  "to_code": "trauma"
+ },
+ {
+  "k": "sj-y-shk-fluidhv-2016",
+  "fam": "shk-fluidhv",
+  "act": "move",
+  "n_in": 5,
+  "evidence": "같은 증례(보행자 교통사고·복부팽만·쇼크)가 윤재철 외상학총론 강의록 p.78 예시문제 – STT 11/26 5교시 약 1:26:38 「수액을 투여하면서 일단 응급수혈을 바로 시행」 (사용자 메모 12/8 「윤재철로 해봐」)",
+  "to_code": "trauma"
  }
 ]

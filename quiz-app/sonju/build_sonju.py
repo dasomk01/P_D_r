@@ -107,7 +107,7 @@ def yama():
     seen.add(k); c['k']=k
   for c in cards:
     d=rvdec(c['f'],'sj-'+c['k'])
-    if d and d['act']=='move': c['sec']=d['to_code']
+    if d and (d['act']=='move' or (d['act']=='read' and d.get('to_code'))): c['sec']=d['to_code']
   for c in cards:
     allys=[y for d in fam[c['f']] for y in d['ys']]
     rep=len({y.split()[0] for y in allys})
