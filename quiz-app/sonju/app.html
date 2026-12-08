@@ -123,7 +123,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
   </div>
   <div style="margin-top:8px"><input type="search" id="fQ" placeholder="검색 (지문·정답·연도 예: 2023 객12)" aria-label="검색"></div>
   <div class="chips" id="chips">
-    <button class="chip" data-v="">전체</button><button class="chip" data-v="new">안 푼 것</button><button class="chip" data-v="wrong">오답노트</button><button class="chip" data-v="conf">헷갈림</button><button class="chip" data-v="memo">메모 있음</button><button class="chip" data-v="fh">🤍💜 형성평가·🏥국시</button><button class="chip" data-v="cd">🔍 두아람식 함정 변형</button><button class="chip" data-v="fam">🔁 비슷한 문제 합쳐 보기</button><button class="chip" id="shuf" aria-pressed="false">섞기</button><button class="chip" id="rvAll" aria-pressed="false">👀 정답 다 보기</button>
+    <button class="chip" data-v="">전체</button><button class="chip" data-v="new">안 푼 것</button><button class="chip" data-v="wrong">오답노트</button><button class="chip" data-v="conf">헷갈림</button><button class="chip" data-v="memo">메모 있음</button><button class="chip" data-v="fh">🤍💜 형성평가·🏥국시</button><button class="chip" data-v="cd">🔍 두아람식 함정 변형</button><button class="chip" data-v="fam">🔁 비슷한 문제 합쳐 보기</button><button class="chip" id="oosx" aria-pressed="false">🚫 범위외 빼기</button><button class="chip" id="shuf" aria-pressed="false">섞기</button><button class="chip" id="rvAll" aria-pressed="false">👀 정답 다 보기</button>
   </div>
   <div class="tools">
     <button class="btn" id="bSync">기록 새로고침</button><button class="btn" id="bBak">기록 백업</button><button class="btn" id="bRes">백업 불러오기</button><button class="btn" id="bExpF">지금 보는 범위만 내보내기</button><button class="btn" id="bExp">오답·헷갈림·메모 내보내기(전체)</button>
@@ -170,10 +170,10 @@ secOpts();
 opts($('fArea'),'전체 영역',areas.map(function(a){return[a,a]}));
 if(areas.length<2)$('fArea').hidden=true;
 if(!Q.some(function(q){return q.rep>1}))$('fRep').hidden=true;
-var F={prof:'',sec:'',area:'',type:'',rep:'',st:'',q:'',chip:'',shuf:false,seed:1};
+var F={prof:'',sec:'',area:'',type:'',rep:'',st:'',q:'',chip:'',shuf:false,seed:1,oosx:false};try{F.oosx=localStorage.getItem('sonju-oosx')==='1'}catch(e){}
 Object.keys(F).forEach(function(k){if(U.f&&U.f[k]!=null)F[k]=U.f[k]});
 function syncCtl(){$('fProf').value=F.prof;secOpts();$('fSec').value=F.sec;$('fArea').value=F.area;$('fType').value=F.type;$('fRep').value=F.rep;$('fSt').value=F.st;$('fQ').value=F.q;
-  [].forEach.call(document.querySelectorAll('#chips .chip[data-v]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-v')===F.chip))});$('shuf').setAttribute('aria-pressed',String(!!F.shuf))}
+  [].forEach.call(document.querySelectorAll('#chips .chip[data-v]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-v')===F.chip))});$('shuf').setAttribute('aria-pressed',String(!!F.shuf));$('oosx').setAttribute('aria-pressed',String(!!F.oosx))}
 function solved(a){return !!(a&&(a.c!=null||a.self))}
 // 오답노트 = 틀린 적 있음 또는 🟡헷갈림 (빼기 누르면 제외)
 function wasWrong(k){var a=S.a[k];return !!(a&&a.w>0)}
@@ -185,7 +185,7 @@ var FAM={};Q.forEach(function(q){if(q.fam)(FAM[q.fam]=FAM[q.fam]||[]).push(q)});
 function pass(q){var k=q.k,f=S.f[k]||{},a=S.a[k];
   if(F.prof&&q.prof!==F.prof)return false;if(F.sec&&q.sec!==F.sec)return false;if(F.area&&q.area!==F.area)return false;if(F.type&&q.type!==F.type)return false;
   if(F.rep){var r=q.rep||1;if(F.rep==='3'&&r<3)return false;if(F.rep==='2'&&r!==2)return false;if(F.rep==='23'&&r<2)return false;if(F.rep==='1'&&r!==1)return false}
-  var fl=q.fl||{};
+  var fl=q.fl||{};if(F.oosx&&(fl.oos||f.oos))return false;
   switch(F.st){case'inscope':if(fl.oos||f.oos)return false;break;case'tyb':if(!fl.tyb)return false;break;case'nowarn':if(fl.warn)return false;break;case'chk':if(!fl.chk)return false;break;case'inc':if(!fl.inc)return false;break;case'ydiff':if(!fl.ydiff)return false;break;
     case'img':if(!q.imgs||!q.imgs.length)return false;break;case'noimg':if(q.imgs&&q.imgs.length)return false;break;case'myerr':if(!f.err)return false;break;case'myoos':if(!f.oos)return false;break}
   switch(F.chip){case'new':if(solved(a))return false;break;case'wrong':if(!inWrong(k))return false;break;case'conf':if(!f.conf)return false;break;case'memo':if(!memoOf(k))return false;break;case'fh':if(!(q.fl&&q.fl.fh))return false;break;case'cd':if(!(q.fl&&q.fl.cg))return false;break;case'fam':if(q.fam&&FAM[q.fam][0]!==q)return false;break}
@@ -284,6 +284,7 @@ var qt=null;$('fQ').oninput=function(){clearTimeout(qt);var v=this.value;qt=setT
 [].forEach.call(document.querySelectorAll('#chips .chip[data-v]'),function(b){b.onclick=function(){F.chip=b.getAttribute('data-v');syncCtl();refilter()}});
 var RV=false;try{RV=localStorage.getItem('sonju-rv')==='1'}catch(e){}
 $('rvAll').setAttribute('aria-pressed',String(RV));$('rvAll').onclick=function(){RV=!RV;try{localStorage.setItem('sonju-rv',RV?'1':'0')}catch(e){}this.setAttribute('aria-pressed',String(RV));render()};if(RV)try{render()}catch(e){}
+$('oosx').onclick=function(){F.oosx=!F.oosx;try{localStorage.setItem('sonju-oosx',F.oosx?'1':'0')}catch(e){}syncCtl();refilter()};
 $('shuf').onclick=function(){F.shuf=!F.shuf;F.seed=Math.floor(Math.random()*1e9)+1;syncCtl();refilter()};
 
 /* ---------- 시트(목록·백업·내보내기) ---------- */

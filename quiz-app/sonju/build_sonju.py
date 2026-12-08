@@ -185,6 +185,15 @@ for i in items:
   _nk=i['k'][L:] if i['k'][L:] in INOTE else own(i['k'][L:])   # 나뉜 카드는 자기 그림 노트가 있으면 그것을, 없으면 부모 것을
   if _nk in INOTE: i['notes']=list(i['notes'])+[INOTE[_nk]]
   if i['k'][L:] in NOINH: i['notes']=['⚖️ '+NOINH[i['k'][L:]]]+list(i['notes'])
+# 🚫 범위외: 야마 수업 배치 전수 점검(12/7, audit/mv/out*.json)에서 「올해 어느 수업(강의록·STT)에서도 안 다룸」으로 나온 묶음.
+# 수액(fluid-*)은 12/9 양재도 수액치료·영양 수업 뒤 다시 판정하려고 아직 뺌.
+OOSF=set()
+for _f in sorted(glob.glob(D+'/audit/mv/out*.json')): OOSF|=set(json.load(open(_f))['not_taught'])
+OOSF={f for f in OOSF if not f.startswith('fluid-')}
+for i in items:
+  if i['area']=='야마' and i.get('fam') in OOSF:
+    i['oos']=True; i['notes']=list(i['notes'])+['🚫 범위 외 – 올해 수업(강의록·STT)에서 다루지 않은 내용(12/7 전수 점검). 「범위외 빼기」로 숨길 수 있어요.']
+print('범위외', sum(1 for i in items if i.get('oos')), '장 /', len(OOSF), '묶음')
 from terms import fixall   # STT 음차어 → 한글(영어) (사용자 12/6)
 for i in items:
   for f in ('meta','basis','notes','exps')+(('stem','choices') if i['area']!='야마' else ()): i[f]=fixall(i[f])

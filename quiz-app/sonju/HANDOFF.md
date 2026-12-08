@@ -98,3 +98,4 @@
 - 메모 4차(12/7): 21개 답(memo_ans4a/4b.py, 총 81). transf-gen-2021 채점 제외(「10단위의 농축혈소판」 – 양재도 p.25 정의는 pRBC 10단위, 오타 해석 갈림, ansfix_memo4a.py). preop-mall-2025·2022 참고 그림 제거(답 힌트). yx fluid-blood-2023 k→c → publish v60.
 - 수업 옮기기(12/7 사용자 「맞는 수업으로 옮길래?」, PREFAM): mon-allen·trauma-subclav → 신현백 쇼크(q05, 올해 신현백 강의록 p.31–33·STT 47:54/49:53), fluid-blood → 김연동 수혈(q07). transf-gen은 수혈 전반이라 김연동 그대로 → publish v61.
 - 수업 배치 전수 점검(12/7, 야마 629묶음, audit/mv/out0–3.json): 27묶음 이동(L_zz_move.py PREFAM) – 외상 기출 → 박정수 두부·김태윤 흉부·김소은 재난, 신현백 섹션 정연준 쇼크 치료 5 → 정태오 쇼크, 대량수혈 정의 → 양재도, 9의 법칙·수부 화상 → 김찬영, 커프 → 두아람 감시 등. asph-dry 는 근거 약해 그대로. 올해 수업 없음 ~120묶음(SSI·창상 일부·혈관·수혈 일부 등)은 그대로 → publish v62.
+- 🚫 범위외 빼기 버튼(12/8 사용자 요청): 칩 #oosx(localStorage sonju-oosx 유지) – fl.oos(빌드: audit/mv/out*.json not_taught 묶음, fluid-* 는 12/9 뒤 재판정이라 제외) 또는 내가 범위외 표시한 카드 숨김. 105묶음 210장, 카드에 「🚫 범위 외」 노트 → publish v63.
