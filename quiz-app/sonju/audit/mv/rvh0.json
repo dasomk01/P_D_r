@@ -1,0 +1,246 @@
+[
+ {
+  "k": "sj-y-abd-decub-2019",
+  "fam": "abd-decub",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "유희철 강의록 p.33 증례2(측와위 X선 free air → 장관 천공)·p.18, 김태윤 p.38 횡격막 탈장 → ⑤ 및 혈복강·횡격막 선지 판단"
+ },
+ {
+  "k": "sj-y-abd-decub-2018",
+  "fam": "abd-decub",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "유희철 p.33·p.18: 서 있을 수 없으면 측와위로 free air 확인(sj-s21-25) → 측와위 ②, 직립위 ③, 앙와위 ⑤ 판단"
+ },
+ {
+  "k": "sj-y-abd-decub-2017",
+  "fam": "abd-decub",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "유희철 p.33·p.18: 기립 불가 → 측와위로 pneumoperitoneum(⑤), 앙와위로는 안 보임 → ① 등 판단"
+ },
+ {
+  "k": "sj-y-shk-redis-2019",
+  "fam": "shk-redis",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "정태오 STT 약 01:46·강의록: 뇌·심장 관류 유지 위해 내장·근골격·신장(피부) 혈관 수축 → 모든 선지 판단 가능"
+ },
+ {
+  "k": "sj-y-shk-redis-2017",
+  "fam": "shk-redis",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "정태오 STT 약 01:46·강의록: 뇌·심장 관류 유지 위해 내장·근골격·신장(피부) 혈관 수축 → 모든 선지 판단 가능"
+ },
+ {
+  "k": "sj-y-transf-pretest-2013",
+  "fam": "transf-pretest",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "김연동 강의록 p.21 수혈전검사 = 혈액형·비예기(불규칙)항체·교차시험 → ABO·교차·불규칙항체 맞음, DAT 없음으로 판단",
+  "note": "약 D 검사는 강의록에 명시 없음"
+ },
+ {
+  "k": "sj-y-transf-pretest-2012",
+  "fam": "transf-pretest",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "김연동 강의록 p.21 수혈전검사 = 혈액형·비예기(불규칙)항체·교차시험 → ABO·교차·불규칙항체 맞음, DAT 없음으로 판단",
+  "note": "약 D 검사는 강의록에 명시 없음"
+ },
+ {
+  "k": "sj-y-trauma-esoph-2021",
+  "fam": "trauma-esoph",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "김태윤 강의록 p.40: Boerhaave 유사 파열 – 복압 상승, EG junction 위에서 좌측 흉강으로 → 늑골골절 없는 (좌측) 기흉·혈흉·상복부 가격 선지 판단 가능",
+  "note": "애매 – 의심 소견 목록 자체는 올해 수업에 없음; 윤재철 수업엔 없고 김태윤 p.40만 관련(옮긴다면 chest)"
+ },
+ {
+  "k": "sj-y-trauma-esoph-2010",
+  "fam": "trauma-esoph",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "김태윤 강의록 p.40: Boerhaave 유사 파열 – 복압 상승, EG junction 위에서 좌측 흉강으로 → 늑골골절 없는 (좌측) 기흉·혈흉·상복부 가격 선지 판단 가능",
+  "note": "애매 – 의심 소견 목록 자체는 올해 수업에 없음; 윤재철 수업엔 없고 김태윤 p.40만 관련(옮긴다면 chest)"
+ },
+ {
+  "k": "sj-y-trauma-diaph-2019",
+  "fam": "trauma-diaph",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "김태윤 강의록 p.38 좌측 흉강으로 위 탈장=횡격막 파열(정답), p.14 동요흉 역설운동, p.28 대동맥 손상, STT 3교시 38:52 폐좌상 → 대부분 판단"
+ },
+ {
+  "k": "sj-y-trauma-diaph-2018",
+  "fam": "trauma-diaph",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "김태윤 강의록 p.38 좌측 흉강으로 위 탈장=횡격막 파열(정답), p.14 동요흉 역설운동, p.28 대동맥 손상, STT 3교시 38:52 폐좌상 → 대부분 판단"
+ },
+ {
+  "k": "sj-y-face-pano-2015",
+  "fam": "face-pano",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "신진용 강의록 p.60 하악골 골절에 파노라마 사진만(설명은 CT) → ④만 연결; Towne·SMV·Caldwell·TMJ view는 올해 수업에 없음",
+  "note": "근거 약함 – 사진뿐이라 oos에 가까움"
+ },
+ {
+  "k": "sj-y-face-pano-2013",
+  "fam": "face-pano",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "신진용 강의록 p.60 하악골 골절에 파노라마 사진만(설명은 CT) → ④만 연결; Towne·SMV·Caldwell·TMJ view는 올해 수업에 없음",
+  "note": "근거 약함 – 사진뿐이라 oos에 가까움"
+ },
+ {
+  "k": "sj-y-face-mflap-2015",
+  "fam": "face-mflap",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "노시균 「성형외과 입문」(12/2 6교시) 강의록·STT 미확보 → 판단 불가; 신진용·이내호 수업엔 근피판 특성 없음",
+  "note": "자료 없음 – 범위 안 강의라 풀게 둠(애매→keep), 자료 올라오면 재확인"
+ },
+ {
+  "k": "sj-y-face-mflap-2015-객31",
+  "fam": "face-mflap",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "노시균 「성형외과 입문」(12/2 6교시) 강의록·STT 미확보 → 판단 불가; 신진용·이내호 수업엔 근피판 특성 없음",
+  "note": "자료 없음 – 범위 안 강의라 풀게 둠(애매→keep), 자료 올라오면 재확인"
+ },
+ {
+  "k": "sj-y-acls-flow-2016",
+  "fam": "acls-flow",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "정태오 강의록 p.12·STT 04:54–06:15: CPP = Ao–RA(③), 압박기에 뇌 관류·이완기에 관상동맥 관류(④ 후반) → 판단",
+  "note": "CO 20–30%·심장 10–20% 수치는 수업에 없음"
+ },
+ {
+  "k": "sj-y-acls-tdpcause-2012",
+  "fam": "acls-tdpcause",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "윤재철 중독 강의록 p.12–13 QTc 연장·torsades → Mg(⑤ short QT ×, ② 저Mg 추론), 정태오 STT 약 56:33 TdP는 마그네슘 추가",
+  "note": "애매 – K·Ca·β-agonist 관련은 수업에 없음"
+ },
+ {
+  "k": "sj-y-shk-neurotx-2011",
+  "fam": "shk-neurotx",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "신현백 강의록 p.25–26·정태오 강의록 Neurogenic shock: 출혈성과 감별(출혈 없으면 혈액 불필요 ①), 혈관확장 → 수액·승압제(②), 따뜻한 사지"
+ },
+ {
+  "k": "sj-y-acls-atls-2012",
+  "fam": "acls-atls",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "윤재철 11/26 p.37 Class III(31–40%, HR↑·BP↓) ③, p.88 Plasma:PRBC 1:1 ⑤, 12/8 p.13·STT 11:53 대량 수액으로 혈압 안정화 안 함 ④(정답)"
+ },
+ {
+  "k": "sj-y-trauma-endpt-2014",
+  "fam": "trauma-endpt",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "윤재철 STT 약 44:36 소변 1 mL/kg/h(③), 신현백 p.39·양재도 p.11–13 lactate·base deficit 정상화, 신현백 p.6 SvO2 → ①②③ 판단",
+  "note": "CI·의식 기준은 직접 언급 약함, 정답 「모두」는 학습지 추측"
+ },
+ {
+  "k": "sj-y-trauma-flail-2011",
+  "fam": "trauma-flail",
+  "act": "move",
+  "n_in": 4,
+  "to_code": "chest",
+  "evidence": "김태윤 강의록 p.14·p.3 표: flail – paradoxic motion·hypoventilation·early intubation, pain control, fluid restriction(①②④), 윤재철 p.27은 흡기 시 함몰만",
+  "note": "학습지 정답 칸 ⑤는 수치 기준(강의록에 없음) – 정답 미확정(채점 제외 유지), ④는 김태윤 강의록 기준 틀린 선지"
+ },
+ {
+  "k": "sj-y-face-chronic-2013",
+  "fam": "face-chronic",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "강상율 창상치유 STT 02:03 만성창상 기준 3개월(② 6개월 ×), 03:00–04:41 venous/diabetic ulcer·욕창(압력, 예방), 29:38 저해인자(혈류) → ②④⑤ 판단",
+  "note": "정답 ②는 STT와 일치(학습지 정답칸 ③과 충돌은 이미 처리됨)"
+ },
+ {
+  "k": "sj-y-acls-tbi-2012",
+  "fam": "acls-tbi",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "박정수 강의록 p.11·13·24(ICP 감소, CPP 유지, 2차 손상 예방, 저산소·저혈압 회피)·p.21–27 ICP 단계 치료, 두아람 STT 26:23 PaCO2 너무 낮으면 뇌혈류↓ → 전 선지"
+ },
+ {
+  "k": "sj-y-trauma-head13-2013",
+  "fam": "trauma-head13",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "박정수 p.13·24·58(CPP·MAP 유지, SDH/EDH 수술 기준)·p.21–27 ICP 치료, 윤재철 p.31 두부외상 퇴원 기준 → ①②③④ 판단",
+  "note": "선지 복원 불완전, 학습지 정답 ③은 맞는 문장 – ②가 틀린 문장으로 보임(기존 채점 메모 유지)"
+ },
+ {
+  "k": "sj-y-hand-burn-2010",
+  "fam": "hand-burn",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "김찬영 강의록 p.28: 큰·긴장성·관절부 수포는 의료진이 제거 필요성 판단(③ 「반드시 제거」 ×), p.8 표재성 → 보습·통증(②) , p.15 손 깊은 화상 화상센터",
+  "note": "정답 미확정(채점 제외 유지); 피부이식 두께·수배부 선지는 수업에 없음"
+ },
+ {
+  "k": "sj-y-hand-mallet-2019",
+  "fam": "hand-mallet",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "이내호 강의록 p.36·73·STT 20:26 mallet finger만; boutonniere·swan neck·Camper’s chiasm은 올해 수업에 없음"
+ },
+ {
+  "k": "sj-y-phys-snakecoag-2017",
+  "fam": "phys-snakecoag",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "정태오 12/1 강의록 p.8·21·28 혈액독 응고장애·DIC → antivenin(①)만; 혈소판·cryo·FVIII·FFP는 수업에 없음"
+ },
+ {
+  "k": "sj-y-abd2-sma-2025",
+  "fam": "abd2-sma",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "유희철 p.14·40 불안정+복막자극 → 개복(⑤), 유희철 p.44·한영민 IR: 색전술은 출혈 조절용 → 코일 색전(③) 부적절 판단",
+  "note": "LMWH·tPA·angioplasty는 수업에 없음"
+ },
+ {
+  "k": "sj-y-acls-tdpmgfail-2015",
+  "fam": "acls-tdpmgfail",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "윤재철 중독 강의록 p.12–13: torsades → MgSO4, 불응성이면 overdrive pacing(⑤); ICD·복원 안 된 선지는 판단 불가",
+  "note": "정답 근거가 현재 섹션(윤재철) 강의록에 있음"
+ },
+ {
+  "k": "sj-y-tox-ims2-2011",
+  "fam": "tox-ims2",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "윤재철 강의록 p.63 IMS 24–96 hr, 목굽힘근·근위부·호흡근 약화(①)만; GBS·myasthenia·재흡수·지연 신경병증은 수업에 없음"
+ },
+ {
+  "k": "sj-y-face-ftsg-2023",
+  "fam": "face-ftsg",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "노시균 「성형외과 입문」 강의록·STT 미확보 → 판단 불가(신진용 p.15는 skin graft 언급만)",
+  "note": "자료 없음 – 범위 안 강의라 풀게 둠(애매→keep), 자료 올라오면 재확인"
+ },
+ {
+  "k": "sj-y-face-skinbs-2011",
+  "fam": "face-skinbs",
+  "act": "keep",
+  "n_in": 0,
+  "evidence": "노시균 「성형외과 입문」 강의록·STT 미확보 → 판단 불가",
+  "note": "자료 없음 + 정답 미확정·원문 빈칸 – 자료 올라오면 재확인(oos 후보)"
+ }
+]
