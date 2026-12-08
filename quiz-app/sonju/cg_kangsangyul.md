@@ -1,5 +1,6 @@
 # 강상율 교수님 – 출제경향
 
+> 12/8: 강의록 2개(Principle of Operative Surgery · Wound Healing-1) 사용자 드라이브로 받음 – NOTES_src.md·audit/kang/. 아래 「강의록 없음」 문구는 그 전 기록.
 ## 11/26 7–10교시 창상 치유, 소독과 멸균, principle of operative surgery (STT 「1126 7교시 강상율.txt」, 강의록 없음)
 
 자료: STT는 00:17–52:54 한 개(약 53분 = 7교시분, principle of operative surgery + 소독·멸균 개념)뿐이고 강의록은 Somed에 올라오지 않았다(11/29 7–10교시 다시 확인).

@@ -91,3 +91,4 @@
 - 1–2교시 손지선: 강의록 「마취 전 환자관리」 7dbf5344-7545-4bf5-ae0c-cdf3bc05c315 (30p), 「마취 후 호흡기계 합병증」 9cba3497-12bf-47e6-965f-6424336f1170 (12p) / STT 1교시 26d4bd23-9072-4579-80f2-84bd0729fc63, 2교시 4a2f182c-6991-4348-965f-6eb462bbfad3 / 학습지 연결 없음 → 마취 전 345–358, 마취 후 합병증 359–376
 - 3–4교시 두아람 환자 감시: 강의록 bca0abf8-b61a-431c-b969-4e80d64fa0c1 (63p) / STT 3교시 abf24dcd-28b4-4cdd-b486-a07d1521f92c, 4교시 dee4d2c8-3f2d-4005-8dfb-2145b7ef8a96 / 학습지 277–287 (match)
 - 12/2 6교시 노시균: 여전히 자료 없음
+- 12/8 사용자 제공 강상율 강의록(구글 드라이브): 「Principle of Operative Surgery.pdf」 1wz346ZCYKJkORg58lCtoFurl_HGvVUZw(약 82쪽) · 「Wound Healing-1.pdf」 1HI1eZSaDXKIDrJj5NkySNGfKGBAPG5pB(약 79쪽). 텍스트 추출본 audit/kang/(쪽 번호는 추정). Somed엔 여전히 없음.

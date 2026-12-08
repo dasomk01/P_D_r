@@ -1,0 +1,97 @@
+# Wound Healing-1.pdf (강상율, 전북대) — Google Drive fileId 1HI1eZSaDXKIDrJj5NkySNGfKGBAPG5pB
+# 원문 텍스트에 쪽 구분·머리글 없음. [p.N] = 슬라이드 제목 기준으로 나눈 추정 쪽 번호(±몇 쪽 오차 가능).
+
+[p.1] Wound Healing — Sang Yull Kang M.D, Ph.D. Division of Breast and thyroid surgery, Department of Surgery, Jeonbuk National University Medical School.
+
+[p.2] Contents
+I. 정의 II. 종류 III. 창상치유 단계 IV. 위장관에서의 창상치유 V. 창상치유에 영향을 주는 인자 VI. 만성창상 VII. 과다 창상치유 VIII. 태아창상 치유 IX. 창상치료의 원칙
+
+[p.3] Wound definition • disruption of the normal structure and function of the skin with its associated underlying soft tissue structures.
+
+[p.4] Classification 1. 발생-회복 기간에 따른 분류 2. 발생 원인 및 깊이에 따른 분류 3. 오염정도에 따른 분류
+[p.5] 1. 발생-회복 기간에 따른 분류 • Acute wounds • Chronic wounds
+[p.6] Acute wounds • Cause : usually trauma • Easily identifiable mechanism of injury leading to disruption of skin — Traumatic wounds / Surgical wounds (✓ Clean ✓ Clean-contaminated ✓ Contaminated ✓ Dirty)
+[p.7] Chronic wounds • 정상 상처치유 단계에 따라 치유 되지 않은 상처 • 통상 3개월 이내 치유되지 않은 상처
+[p.8] Chronic wounds • 원인: - Acute traumatic wound or surgical wound가 정상적으로 치유되지 않고 chronic wound로 변환 (by infection, technical failure, systemic disease, drug, etc) - Chronic disease : diabetic ulcer, venous ulcer, pressure ulcer
+[p.9] Pressure ulcer (sore) / Venous ulcer / Diabetic ulcer (그림)
+[p.10] Chronic wounds • Chronic wound는 예방이 최선 • 한번 발생하면 normal skin으로 회복되기 어렵다. • 삶의 질과 깊은 관련
+[p.11] 2. 깊이 및 발생 원인에 따른 분류 ∙ 피부 상피세포의 결손 유무에 따라 - 폐쇄창 : 좌상이 대표적 - 개방창 : 찰과상, 열상, 결출상, 관통상, 총상 등 ∙ 창상의 깊이 및 원인에 따라 창상 처치의 방법이 바뀔 수 있다.
+[p.12-14] contusion / Abrasion / Laceration / Penetrating injury / Gunshot wound (그림)
+[p.15] 3. 오염 정도에 따른 분류 - 청결창상 clean - 청결-오염창상 clean-contaminated - 오염창상 contaminated - 불결창상 dirty ∙ 오염도가 심할수록 창상치유과정 단계에서 지연 및 정체가 있을 수 있다.
+[p.16] (1) 청결창상 (Clean wound) ∙ 비외상성 창상이며, 주로 수술적 조작에 의하여 발생 ∙ 수술적 조작의 실수가 없는 상처이며 위장관, 호흡기도, 비뇨생식기관이 열리지 않는 상처 ∙ 창상의 감염율은 5%이하 ex) Breast, thyroid, hernia surgery
+[p.17] (2) 청결-오염창상 ∙ 위장관 또는 호흡기도의 수술 시 내용물의 심한 누출 없이 열린 수술적 상처, 인후강, 감염이 없는 비뇨생식기관, 감염이 없는 담도의 열린 상처 ∙ 수술 수기상 작은 실수가 있는 상처 ∙ 감염율은 10%이하
+[p.18] (3) 오염창상 ∙ 수술 수기상 큰 실수가 있었거나, 외상성 창상, 위장관으로부터 많은 누출이 있었던 경우, 감염된 비뇨생식기나 담도로부터 누출이 있었던 상처 ∙ 감염율은 15%이하
+[p.19] (4) 불결창상 (dirty wound) ∙ 오염 물질이 심각하게 유출되었거나 계속 유출되는 경우, 오염된 외상성 창상이 4~6시간 경과한 경우 ∙ 대장 게실염 천공이나 천공성 충수돌기염의 창상 ∙ 감염율은 15%이상 ex) panperitonitis due to stomach or colon perforation
+
+[p.20] Surgical wound classification according to contamination (표)
+ Clean: 위장관에 들어가지 않음, 일차 봉합, 염증 없음, 무균술 지켜짐, 예정된(elective) 수술 — 예: 유방절제술 갑상샘절제술 탈장봉합술 뇌종양절제술 — 항생제: 사용하지 않음(주1,2)
+ Clean-contaminated: 위장관에 들어갔으나 통제됨(controlled), 염증 없음, 일차봉합, 무균술의 작은 결함, 기계적 배액(mechanical drain), 수술 전 장 정결 — 예: 위절제술 담낭절제술 폐절제술 자궁절제술 — 수술 전 예방적(single dose of cefazolin)
+ Contaminated: 위장관에서 통제되지 않은 유출, 분명한 염증, 개방성·외상성 상처, 무균술의 큰 결함 — 예: 화농충수염에 대한 충수절제술, 위장관 대량 유출, 급성담관염에서 CBD exploration — 수술 후 치료적
+ Dirty: 위장관에서 치료되지 않고 통제되지 않은 유출, 수술 상처부위의 고름, 개방성 화농성 상처, 심한 염증 — 예: 충수염 천공, 복강내농양 배액, 소화성궤양 천공 — 수술 후 치료적
+ 주1 인공물질(prosthesis)이 있거나, 수술시간이 긴 경우(>2시간) 마취 유도 시 항생제 사용할 수 있습니다.
+ 주2 뇌종양절제술의 경우 clean wound이긴 하지만 craniotomy를 필요로 하므로 수술 전 예방적 항생제가 필요합니다.
+
+[p.21] III. 창상치유 단계: Inflammatory phase / Proliferative phase / Maturation phase
+[p.22] Resolution — Some tissues gain their original structure after healing; Ideal outcome; requires cells capable of regeneration, intact ECM framework, no fibrosis — 예: mild-moderate liver injury, skin abrasions, gastric erosions, acute tubular necrosis
+[p.23] Repair — Occurs when resolution is not possible, involves fibrous (scar) tissue formation. Tissues capable of regeneration: fibrosis & regeneration (massive liver injury, gastric ulcers, skin wounds). Tissues unable to regenerate: fibrosis only (except brain) — following MI
+[p.24] Wound healing process — 순차적으로 일어나는 것이 아닌 동시적으로 일어나는 과정 / 조직 손상 정도, 손상의 원인, 조직의 종류에 따라 차이 (Inflammatory–Proliferative–Remodeling 시간 그래프, days)
+[p.25] WOUND HEALING 그림: Hemostasis(blood clot) – Inflammatory(macrophage, fibroblast) – Proliferative(fibroblasts proliferating, scab) – Remodeling(freshly healed epidermis/dermis)
+ * Chemotaxis: 세포가 화학유인물질 농도 기울기를 감지하여 이동. 호중구 등 염증세포가 감염·염증 장소에서 방출되는 화학유인물질의 농도 기울기를 감지하여 이동
+[p.26] The four phases of acute wound healing:
+ Hemostasis (seconds to hours): vasoconstriction, platelet aggregation, leucocyte migration
+ Inflammatory (hours to days): growth factor release, early-neutrophil chemoattract, phagocytosis and removal of foreign body/bacteria
+ Proliferative (days to week): fibroblast proliferation, collagen synthesis, ECM, angiogenesis, granulation tissue formation, epithelialization
+ Remodeling (week to months): ECM remodeling, strength of wound
+[p.27] Relative number of cells vs days postwounding: Neutrophils → Macrophages → Fibroblasts, Lymphocytes (Inflammation / Proliferation / Maturation)
+[p.28] Inflammatory phase (염증기) (그림)
+[p.29] Inflammatory phase (염증기) • 손상 직후 발생~6th day • Platelet에 의해 지혈 • 다형핵 백혈구 (일반적으로 Neutrophil)에 의해 세균증식 억제 (14h~48h) • Macrophage에 의해 wound healing을 위한 기초공사
+[p.30] Macrophage • 두 번째로 창상에 결집하는 염증세포 - 창상치유에 절대적으로 필요한 역할을 수행 - 호중구와 마찬가지로 창상에서 포식작용과 활성산소 및 산화질소 합성을 통하여 괴사조직제거의 역할을 함 - 수상 후 1주경 그 수가 정점에 달함 - 창상치유의 염증기에서 증식기로 연결하는 역할을 수행
+[p.31] Proliferative phase • 수상 후 3일~14일 • 이 기간 동안 조직의 연속성이 재건됨. • REGENERATION (재생)
+[p.32] Proliferative phase • Some tissues – Regenerations only • Some – Regenerations + fibrosis • Some – Fibrosis only
+[p.33] Proliferative phase Main two mechanism 1) Regeneration 2) Organization (scar tissue formation); 3 steps (1) Granulation tissue formation (2) Collagen synthesis & laydown (breakdown) (3) Remodeling of the scar; Metabolically active- Need a good blood supply
+[p.34] Blood supply • New Blood vessel formation – Angiogenesis 1. Sprouting out from already existing vessel 2. Formation of new capillary network from endothelial precursor cell of bone marrow • VEGF • Angiopoietin
+[p.35] • Collagen synthesis & lay down : fibroblasts • Start within 3-5 days after injury • Continues for weeks • With increasing collagen mass, cellularity and vascularity reduces • Other proteins : Glycosaminoglycans, Proteoglycans ∙ 창상치유에 있어서 중요한 역할을 수행하는 것은: I 형과 III 형 콜라겐임
+[p.36] Scar tissue formation • TGF beta - Fibroblast proliferation and migration - Collagen synthesis - Reduce ECM breakdown • PDGF • FGF • IL-1 • TNF alpha
+[p.37] Collagen synthesis — 창상치유 과정과 시간경과에 따른 교원질 발현정도와 창상장력의 변화 • 수술 후 6주 후 정상 skin의 80% 장력이 가능해짐. • 이후 점점 더 장력이 강해지나 절대 100%에 이르지 않음.
+[p.38] Maturation (remodeling) • 긴 시간동안 지속됨 ~1년 • Wound contraction and Collagen remodeling
+[p.39] Maturation (remodeling) ∙ 섬유화기에 반흔은 성숙과 리모델링의 과정을 거치며 기존의 형성된 교원질의 재배열이 일어나게 됨 ∙ 교원질은 matrix metalloproteinase(MMP)에 의하여 분해되며, 창상 내부의 전체적인 교원질의 양은 교원질 분해와 생성간의 균형에 의하여 결정됨
+[p.40] 시간 경과에 따른 교원질 침착량의 변화와 창상장력의 변화 (그래프)
+[p.41] Maturation ∙ 수상 후 3주가 지나면 창상 내 교원질의 침착 정도는 편평해지지만 창상의 장력은 수개월에 걸쳐서 점점 증가함 ∙ 일상적인 생활에서 창상 장력은 수상 전 정상 조직의 30%정도가 필요하므로 수술한 환자에게 3주 동안은 창상의 정상적인 회복을 위하여 주의를 주어야 함 (과격한 운동, 흡연, 음주 금지)
+[p.42] Maturation ∙ 창상의 리모델링은 수상 후 6~12개월에 걸쳐서 일어나며, 더 성숙되고 혈관 및 세포가 결여된 상처로 변하게 됨 ∙ 성숙과 리모델링의 과정을 통하여 창상이 완성되더라도 수상 전의 조직이 가지는 장력을 절대로 회복하지 못함 ∙ TGF-β 등에 의한 교원질의 침착과 분해과정의 균형은 창상의 장력과 완성을 이루는 가장 중요한 과정임
+[p.43] 상피화 ∙ 창상의 재상피화는 외과적 수술에 의하여 이루어진 경우 48시간 내에 이루어지지만 심각한 상피세포 및 진피의 소실이 있는 경우에는 심각한 지연이 있음 ∙ 상피와 표재성 진피만 손상된 경우 또는 표재성 2도 화상인 경우는 육아조직의 증식이 없거나 미약한 상태로 재상피화에 의하여 창상이 치유될 수 있음 ∙ 상피화가 지연되는 경우 closed dressing 을 하여 barrier를 유지
+[p.44] 성장인자의 역할 ∙ 성장인자, 사이토카인, 폴리펩티드는 정상조직과 창상에서 세포의 이동, 증식, 기능을 유지하는데 필요한 인자들임 (표 — 텍스트 없음)
+[p.45] 위장관에서 창상치유 • Anastomosis site leak : wound healing failure
+[p.46] 위장관에서 창상치유 ∙ 위장관 창상치유의 실패는 봉합 부위의 열개나 누출 누공 등 심각한 병적 상태나 사망으로 진행될 수 있고, 반대로 과잉의 창상치유는 장관의 협착을 야기할 수 있음 ∙ 점막하층 - 장관 구조의 가장 강한 장력을 유지해 주는 구조물 - 장관 문합 시 봉합사의 장력을 유지해 줄 수 있는 능력을 가진 층임 — 봉합시 포함되어야 할 부분
+[p.47] 창상치유에 영향을 주는 인자 1. 고연령 2. 저산소증, 빈혈, 조직관류 3. 약제 4. 대사질환 5. 영양 6. 전리방사선 7. 감염
+[p.48] 1. 고연령 ∙ 자체가 창상치유를 방해하거나 저해하는 요인
+[p.49] 2. 저산소증, 빈혈, 조직관류 ∙ 국소적인 40mmHg 미만의 저산소 상태는 섬유화기를 심각하게 결여시킬 수 있음 ∙ 수술 중과 직후 일정기간 흡인되는 산소의 분압을 높여주면 교원질 침착이 증가되며 창상의 감염률이 떨어짐
+[p.50] 3. 약제 (1) 스테로이드: 장기간에 걸친 고용량의 사용은 교원질 생성을 감소시켜 창상의 장력을 약화시킴 (2) 항암화학요법제 ∙ 세포의 증식 및 창상 내의 DNA와 단백질 합성을 저해함으로서 창상 치유를 방해 ∙ adriamycin - 가장 강력한 창상 치유 억제제 (3) 타목시펜: 섬유아세포에서 TGF-β1의 생성을 감소시켜 교원질 형성을 감소시킴
+[p.51] 3. 약제 (4) 항응고제: 창상의 출혈이 쉽게 되므로 피부연에 긴장력을 증가시키고 리모델링의 시간을 연장할 수 있음 (5) 비스테로이드성 소염제: COX-2 억제제는 뼈와 건 손상에서 창상 치유를 약화시킴
+[p.52] 4. 대사질환 (1) 당뇨 ∙ 조절되지 않는 당뇨(고혈당)는 감염률을 높임 ∙ 혈당이 250mg/mL 이상이 되면 과립구의 기능이 저하 (2) 요독증 ∙ 동물실험 모델 - 교원질 생성과 창상 장력의 감소를 유발 ∙ 동반된 영양 결핍이 악영향을 미칠 수 있음
+[p.53] 5. 영양 (1) 칼로리와 단백질 : 육아 조직 생성과 기질 침착이 감소 (2) 아미노산 : arginine이 창상 내 섬유화를 촉진해 창상 치유를 활성화함 (3) 비타민 C : 괴혈병 등의 비타민 C 결핍은 교원질 합성과 결합에 결함을 가져와 창상 치유 실패의 원인이 됨
+[p.54] 5. 영양 (4) 비타민 A ∙ 심각한 손상이나 스트레스가 있는 경우 보충이 필요 ∙ 매일 25,000~100,000 IU의 보충이 권장됨 (5) 아연 ∙ 창상 치유에 관계되는 것으로 알려진 대표적 미세 영양소 ∙ 결핍되면 섬유아세포의 증식 및 교원질 합성의 감소가 일어나고 창상의 장력이 약해지며, 상피화가 지연됨
+[p.55] 6. 전리방사선 ∙ 섬유아세포 증식에 영구적인 손상을 입힘 ∙ 교원질 침착의 감소와 창상 장력의 감소를 야기함
+[p.56] 7. 감염 ∙ 정상 피부에는 10^3/mg의 세균이 존재하며, 창상의 감염은 10^5/mg이상이 될 때 발생 ∙ 감염이 발생하면 염증기를 지속시키며, 호중구와 대식세포의 작용을 약화시키고, 조직의 pH와 산소 분압을 낮춤 ∙ 교원질의 분해가 가속되어 창상의 장력이 감소함
+[p.57] 창상치유에 관여하는 인자 (그림)
+[p.58] VI. 만성창상 ∙ 창상의 치유과정이 정상적으로 진행하지 못하여 적절한 해부학적 구조와 기능을 달성하지 못한 창상 · 3개월 이상이 지나도 치유되지 못한 창상으로 연부조직에 피부 궤양을 동반하는 창상 · 원인: 반복되는 외상이나 빈약한 혈류공급, 저산소상태, 과도한 염증반응, 성장인자의 생성 결여 또는 과도한 분해, 창상 내 단백분해효소의 과도한 발현 및 단백분해효소 저해제의 기능결여
+[p.59] 1. 동맥허혈성 궤양 ∙ 혈액 공급의 결여에서 기인하며 발현 당시 통증을 동반 ∙ 주로 족부의 지간과 같은 말단부에서 발생 ∙ 혈액의 재관류와 상처 치유의 두 가지 방향
+[p.60] 2. 정맥정체성 궤양 ∙ 만성창상의 많은 부분을 차지 ∙ 지속적인 정맥의 정체 → 부종, 작은 정맥 파열, 혈액 유출 및 혈철소침착증 → 과색소 침착과 피부 파괴
+[p.61] 3. 당뇨성 창상 ∙ 당뇨성 신경병증, 족부 변형, 허혈 ∙ 당뇨성 신경병증 - 증가된 혈당에 의하여 발생 - 감각 및 운동 신경 장애, 소실된 감각 때문에 외부 손상을 인지하지 못하여 상처 발생
+[p.62] 4. 욕창 ∙ 장기간 침상에 누워 있거나 자세 변화가 없는 경우 지속적인 압박에 의하여 피부와 피부 조직이 파괴된 상태 ∙ 치료- 괴사된 모든 조직의 제거 - 정상피부는 건조시키되 창상부분은 습윤을 유지하고, 압력을 제거하며, 영양학적·대사적·순환기적 문제 해결 - 근본적인 문제 해결이 어려워 치료 후 재발률이 높음
+[p.63] VII. 과다 창상치유 ∙ 피부: 과다한 반흔 및 화상으로 인한 구축 · 위장관: 협착 및 유착 · 내부 장기: 간경변, 폐섬유화 · 복강 내: 유착
+[p.64] 1. 비후성 반흔, 켈로이드 (구별이 중요) ∙ 피부 창상치유에서 과도한 섬유증식의 결과 — excessive collagen deposition ∙ 외상에 의하여 발생하며 통증, 가려움증, 열감 동반 가능 ∙ 비후성 반흔이 창상의 변연부를 넘지 않으며 피부 위로 4mm 이상 자라지 않고 자연적으로 퇴행할 수 있는 것에 비하여 켈로이드는 변연부를 넘어 자라며 거의 퇴행하지 않음
+[p.65] (1) 비후성 반흔 ∙ 수상 후 4주 이내에 발생 ∙ 연령과 인종에 관계없이 상피화기가 3주 이상이 되면 발생 위험도가 높아지며 주로 피부나 근육, 건의 장력이 작용하는 부위에 발생 ∙ 처음에는 발적과 융기가 현저하다가 시간 경과에 따라 평평해지며 창백해짐 — 예방가능 — Trigger factor 1. Excessive stretching 2. Thermal injury 3. Young
+[p.66] (2) 켈로이드 ∙ 검은 피부를 가진 인종에서 15배 이상 호발 (아프리카, 스페인, 일부 아시아 인종) ㆍ여성과 남성의 발생 빈도는 동일하며 상염색체 우성 유전 ㆍ주로 귓불, 전흉골 부위, 삼각건부위, 상부 등쪽에 호발; 눈꺼풀, 성기, 손발바닥, 관절부위에서는 잘 발생하지 않음 ㆍ수상 후 3개월에서 수년이 경과한 후 발생하고 유경성으로 자라기도 함 — 예방하기 어려움
+[p.67] 비후성 반흔과 켈로이드 (비교 그림/표)
+[p.68] 2. 복막 유착 ∙ 정상적으로 분리되어 있어야 할 장기와 장기, 장기와 내복벽에 섬유밴드가 형성되어 유착 ㆍ대부분 유착은 수술적 처치나 복강내 감염에 의해 발생 ㆍ소장 유착의 가장 흔한 요인은 복강내 유착 65-75%, 특히 회장에서 호발
+[p.69] 2. 복막 유착 ∙ 예방 - 조심스런 조직 조작, 탈수와 허혈 방지, 소작기·레이저·견인기 사용을 줄여 조직 손상 최소화 - 복강경 수술은 조직 손상이 적어 유착 감소 - 장벽막(barrier membrane)이나 겔 - 변형된 산화재생 셀룰로오스와 히알루론산(HA)으로 만든 막이나 용액
+[p.70] VIII. 태아창상 치유 ∙ 성인과 달리 반흔 형성이 현저하게 적다 · 이유를 알게되면 간경변·폐섬유화 같은 섬유화 반응과 반흔을 줄이는데 도움 · 이행기창상: 임신 3기부터 시작 — 반흔은 발생하지 않더라도 피부 부속물 재생 능력은 결여됨
+[p.71] VIII. 태아창상 치유 ∙ 성인과의 차이 - 창상의 환경: 태아는 무균이며 일정 온도의 수분 환경 - 염증 반응: 태아는 호중구가 결여, 다핵형백혈구와 대식세포의 수가 적다 - 성장 인자: 태아 창상에는 TGF-β가 결여 - 창상 기질: 대부분의 기질을 합성하나 그 시간상과 유형에 차이
+[p.72] IX. 창상 치료의 원칙 1. 국소치료 ∙ 손상의 원인, 꼼꼼한 시진으로 깊이·모양, 괴사조직, 이물질, 오염물질 확인 ∙ 국소마취 후 괴사조직 제거, 생리식염수 세척 ∙ 파상풍 예방, 항생제 투여 후 창상 상태에 따라 봉합 시기와 방법 계획
+[p.73] 1. 국소치료 ∙ 창상 세척시 포비돈, 요오드, 과산화수소 및 유기화된 소독액 등의 사용은 창상 내 호중구와 대식세포의 손상을 가져와 창상치유를 방해하므로 사용하여서는 안됨 ㆍ창상 내 모든 혈종을 조심스럽게 제거하며 출혈 부위는 결찰이나 소작으로 지혈
+[p.74] 1. 국소치료 ㆍ혈류 공급이 나빠져 피부·조직의 생존여부가 불확실한 경우는 봉합 전 제거하거나 혈류가 재공급될 수 있는 상황이 된 후 봉합 ㆍ이후 드레싱 필요
+[p.75] 창상드레싱이 갖추어야 할 요건 (그림/표 — 텍스트 없음)
+[p.76] 2. 항생제 ∙ 명확한 창상 감염이 있는 경우에서만 사용 ∙ 대부분의 창상은 오염되어 있고 세균이 증식하고 있지만, 생체의 반응이 중요하며, 발적, 부종, 화농성 분비물 등 염증의 증후가 있는 경우에만 항생제 사용이 정당화됨 ∙ 다약제 저항성 세균의 발현을 막기 위하여 무분별한 항생제 사용 금지
+[p.77] Perfect Wound Healing — Incision / Suture / Dressing
+[p.78] Perfect wound healing 1. Sterile 2. Tension free (approximation)-Not too tight, not too loose 3. Good blood supply 4. Anatomically similar (size, kind of tissue)
+[p.79] Incision / Suture

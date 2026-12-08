@@ -1,0 +1,1071 @@
+[
+ {
+  "k": "sj-y-wound-infl-2025",
+  "fam": "wound-infl",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.29(염증기 손상 직후~6일, platelet 지혈, neutrophil 14–48h 세균증식 억제), p.26·33–34(육아조직·angiogenesis=증식기), p.30(macrophage 두 번째) + STT 창상치유 16:24–20:47"
+ },
+ {
+  "k": "sj-y-wound-chronic-2025",
+  "fam": "wound-chronic",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①③⑤ 「Wound Healing-1」 p.7·10·58(3개월, 예방 최선, 회복 어려움), ②④ STT 창상치유 02:03–03:47 + p.8(원인 질환)"
+ },
+ {
+  "k": "sj-y-wound-chronic-2025-객53",
+  "fam": "wound-chronic",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "①③④⑤: 「Wound Healing-1」 p.6–8·58(acute=trauma, 3개월, 혈류·DM·venous), STT 창상치유 01:05–03:47. ②(상피화) 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-clean-2025",
+  "fam": "wound-clean",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.15–20(오염도 분류·감염률·표) – 감염 없는 담도·비뇨생식기·소량 누출=청결-오염(p.17), 위장관 유출 외상=오염(p.18), 갑상선=청결(p.16·20)"
+ },
+ {
+  "k": "sj-y-wound-clean-2025-객54",
+  "fam": "wound-clean",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.16–19(게실 천공=불결, 외상성·감염 담도·위장관 많은 누출=오염, thyroid=청결)"
+ },
+ {
+  "k": "sj-y-wound-prolif-2025",
+  "fam": "wound-prolif",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①②③ 「Wound Healing-1」 p.33–35(granulation·collagen·angiogenesis), ④ p.38(wound contraction=maturation), ⑤ p.33",
+  "note": "정답 충돌 소지: 강의록 p.33은 증식기 3단계에 「(3) Remodeling of the scar」를 넣고, p.38은 「Wound contraction」을 maturation에 둠 → 강의록대로면 ⑤가 아니라 ④가 「옳지 않은 것」으로 읽힘. 정답 ⑤ 유지, 확인 필요"
+ },
+ {
+  "k": "sj-y-wound-skinprep-2025",
+  "fam": "wound-skinprep",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①④ 「Principle of Operative Surgery」 p.25(수술 전일 샤워 CHG, 제모 당일 아침), ②③ p.27–28 + STT 12:07–12:44, ⑤ p.29(자연건조 2분 이상) + STT 18:57"
+ },
+ {
+  "k": "sj-y-wound-steril-2025",
+  "fam": "wound-steril",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Principle of Operative Surgery」 p.10–11(살균·소독·멸균·정균·방부 정의)"
+ },
+ {
+  "k": "sj-y-wound-mono-2025",
+  "fam": "wound-mono",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "①②③④: STT 38:23–39:38(mono/multi, knot security, foreign body reaction). ⑤ stitch abscess 근거 없음. 강의록 텍스트에 봉합사 재료 없음"
+ },
+ {
+  "k": "sj-y-wound-nonabs-2025",
+  "fam": "wound-nonabs",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "③ Silk만 STT 40:33. Nylon·Prolene·Vicryl·steel 흡수 여부는 강의록 텍스트·STT 없음(봉합사 슬라이드 p.71–74는 그림/동영상)"
+ },
+ {
+  "k": "sj-y-wound-hts-2025",
+  "fam": "wound-hts",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66(변연부·발생 시기·호발 부위·4주 이내·상염색체 우성) + STT 창상치유 27:33"
+ },
+ {
+  "k": "sj-y-wound-keloid-2025",
+  "fam": "wound-keloid",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66"
+ },
+ {
+  "k": "sj-y-wound-lac-2023",
+  "fam": "wound-lac",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.11–14(폐쇄창=좌상, 개방창=찰과·열상·관통·총상, 사진 예시) + STT 창상치유 05:40",
+  "note": "사진 판독형 – 강의록 p.12–14 사진 예시로 판단"
+ },
+ {
+  "k": "sj-y-wound-lactx-2023",
+  "fam": "wound-lactx",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "②④ STT 33:20·40:33, ③ 「Principle of Operative Surgery」 p.75–77(오염 → delayed primary closure) + 「Wound Healing-1」 p.18(외상성=오염), ⑤ 「Wound Healing-1」 p.16(청결=비외상성). ① 근거 약함"
+ },
+ {
+  "k": "sj-y-wound-macro-2023",
+  "fam": "wound-macro",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①②⑤ STT 창상치유 15:25, ③ 「Wound Healing-1」 p.27(lymphocyte), ④ p.35(collagen은 단백)"
+ },
+ {
+  "k": "sj-y-wound-phinfl-2023",
+  "fam": "wound-phinfl",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①④⑤ STT 창상치유 14:37–20:47, ②③ 「Wound Healing-1」 p.26·38(maturation, wound contraction)"
+ },
+ {
+  "k": "sj-y-wound-keloid-2023",
+  "fam": "wound-keloid",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.66(관절엔 잘 안 생김, 검은 피부 15배, 3개월–수년, 유경성), p.64(변연부 넘음), p.66(예방 어려움)"
+ },
+ {
+  "k": "sj-y-wound-perfcls-2023",
+  "fam": "wound-perfcls",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.15–19(4분류, 괴사창상 없음, 대장 천공=불결)"
+ },
+ {
+  "k": "sj-y-wound-submuc-2023",
+  "fam": "wound-submuc",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.46(점막하층 – 가장 강한 장력, 봉합 시 포함)"
+ },
+ {
+  "k": "sj-y-wound-or-2023",
+  "fam": "wound-or",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "①②③⑤: STT 06:48–07:29(양압+HEPA, 온도·습도, 청소). ④(문 자주 열지 않기)는 근거 없음(수술실 환경 p.13–17 그림만)"
+ },
+ {
+  "k": "sj-y-wound-scrub-2023",
+  "fam": "wound-scrub",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "②③: 「Principle of Operative Surgery」 p.23(수술실 출입 시 매번 갈아입기, 상의를 하의 안에) + STT 10:13–11:07. ①④⑤ 손씻기 시간·범위는 p.21–22 그림만"
+ },
+ {
+  "k": "sj-y-wound-steril-2023",
+  "fam": "wound-steril",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①② 「Principle of Operative Surgery」 p.11(정균·방부), ③⑤ p.18(비위험 기구 낮은 수준 소독) + STT 08:24, ④ p.10–11(멸균·무균)"
+ },
+ {
+  "k": "sj-y-wound-thyprep-2023",
+  "fam": "wound-thyprep",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "① 「Wound Healing-1」 p.20 + STT 07:31, ②⑤ 「Principle of Operative Surgery」 p.25, ③ p.36 + STT 13:52, ④ p.29(자연건조 2분)"
+ },
+ {
+  "k": "sj-y-wound-hts-2022",
+  "fam": "wound-hts",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66(비후성: 연령·인종 무관, 변연부 안, 퇴행 / 켈로이드: 우성 유전, 귓불·전흉골)"
+ },
+ {
+  "k": "sj-y-wound-heal-2022",
+  "fam": "wound-heal",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "① 「Wound Healing-1」 p.26, ② STT 19:04, ③ p.35(I·III형), ④ p.37·42(절대 100% 안 됨), ⑤ STT 16:24"
+ },
+ {
+  "k": "sj-y-wound-lac-2021",
+  "fam": "wound-lac",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.11–14 + STT 창상치유 05:40",
+  "note": "사진 판독형"
+ },
+ {
+  "k": "sj-y-wound-lactx-2021",
+  "fam": "wound-lactx",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "②④ STT 33:20·40:33, ①⑤ STT 42:31–43:25(몸통 약 2주), ③ 근거 약함",
+  "note": "정답 ①(7–10일)은 학습지 기준; STT는 몸통 「한 2주 정도」라 7–10일과 약간 어긋남"
+ },
+ {
+  "k": "sj-y-wound-factor-2021",
+  "fam": "wound-factor",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "② 「Wound Healing-1」 p.53(단백질은 도움), ④ STT 29:38(흡연), ⑤ p.48(고연령 – 40대는 해당 없음). ①③ 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-macro-2021",
+  "fam": "wound-macro",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①②④ STT 창상치유 15:25, ③ 「Wound Healing-1」 p.36(IL-1은 cytokine), ⑤ p.35(collagen)"
+ },
+ {
+  "k": "sj-y-wound-tensile-2021",
+  "fam": "wound-tensile",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "① 「Wound Healing-1」 p.37(6주 80%, 100% 안 됨), ② p.35(I·III형), ③ p.41(3주·30%·과격한 운동·흡연·음주 금지), ④ p.21, ⑤ p.39–41",
+  "note": "강의록 p.41이 ③(3주 주의, 30% 장력)을 그대로 적고 있음 – 올해 강의록 기준 ③ 정답 가능. 현재 「채점 제외」(STT 6주)와 충돌"
+ },
+ {
+  "k": "sj-y-wound-hts-2021",
+  "fam": "wound-hts",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66 + STT 창상치유 24:32–27:33"
+ },
+ {
+  "k": "sj-y-wound-thycls-2021",
+  "fam": "wound-thycls",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.16·20(갑상샘절제=청결)"
+ },
+ {
+  "k": "sj-y-wound-ssiprev-2021",
+  "fam": "wound-ssiprev",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "②③ 「Principle of Operative Surgery」 p.25(전일 CHG 샤워, 제모 당일 아침), ④ p.27–28 + STT 12:44, ⑤ 「Wound Healing-1」 p.20(예방 = single dose cefazolin, 1세대). ① 손씻기 시간 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-bovie-2021",
+  "fam": "wound-bovie",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "① 「Principle of Operative Surgery」 p.62 + STT 28:08, ② p.58 + STT 27:15, ③ p.57(대극판 필요), ④ p.58–59, ⑤ STT 28:08"
+ },
+ {
+  "k": "sj-y-wound-forcep-2021",
+  "fam": "wound-forcep",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "③ DeBakey만 STT 25:27. Adson·Babcock·Mosquito·Kocher는 강의록 텍스트(p.46 FORCEPS·p.48 CLAMPS 그림만)·STT 없음"
+ },
+ {
+  "k": "sj-y-wound-primary-2020",
+  "fam": "wound-primary",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.15–20(오염도 분류·감염률·표)(절제 생검=청결 비외상성 수술, 압착·칼 관통=외상성 오염, 농양 배액·천공 복막염=불결) + 「Principle of Operative Surgery」 p.75–77"
+ },
+ {
+  "k": "sj-y-wound-neut-2020",
+  "fam": "wound-neut",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.27(세포별 그래프), p.29(neutrophil 14–48h), p.30(macrophage 두 번째), p.34(내피=angiogenesis)"
+ },
+ {
+  "k": "sj-y-wound-hts-2020",
+  "fam": "wound-hts",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66"
+ },
+ {
+  "k": "sj-y-wound-perfcls-2020",
+  "fam": "wound-perfcls",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.15–19"
+ },
+ {
+  "k": "sj-y-wound-abxtime-2020",
+  "fam": "wound-abxtime",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "④⑤(절개 후 ×): 「Wound Healing-1」 p.20(수술 전 single dose), 주1(「마취 유도 시 항생제」). ①②③ 1시간 전/30분 전/직전 구별은 강의록으로 불가",
+  "note": "애매 – 마취 유도 시점만 있음"
+ },
+ {
+  "k": "sj-y-wound-babcock-2020",
+  "fam": "wound-babcock",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "③ DeBakey만 STT 25:27. Babcock 등 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-dirtysut-2020",
+  "fam": "wound-dirtysut",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "① Prolene(mono·비흡수) STT 39:13, ④ silk(multifilament) STT 38:23. chromic·dexon·vicryl 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-stitch-2020",
+  "fam": "wound-stitch",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "④⑤(몸통 – 약 2주) STT 42:31–43:25. 정답 ③(목 3–5일)은 학습지에만; STT는 eyelid 2–3일·「blood supply 좋은 조직이 빠름」 원칙만",
+  "note": "애매 – 원칙(혈류 좋은 곳이 빠름)으로 목 추론은 가능"
+ },
+ {
+  "k": "sj-y-wound-3wk-2020",
+  "fam": "wound-3wk",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "③ 「Wound Healing-1」 p.41(「3주 동안은 … 주의」 명시) → 나머지 선지 배제",
+  "note": "강의록 p.41이 3주를 그대로 적고 있음 – 올해 강의록 기준 정답 ③. 현재 「채점 제외」(STT 6주)와 충돌"
+ },
+ {
+  "k": "sj-y-wound-saureus-2020",
+  "fam": "wound-saureus",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "S. aureus 등 SSI 원인균 – 강의록 텍스트·STT·타 교수님 수업 없음"
+ },
+ {
+  "k": "sj-y-wound-debr-2020",
+  "fam": "wound-debr",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "①(염증 조직만 ×) 「Wound Healing-1」 p.62·72(괴사된 모든 조직 제거). 정답 ④(출혈하는 건강 조직까지)는 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-prevent-2020",
+  "fam": "wound-prevent",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "① 「Principle of Operative Surgery」 p.25(제모 당일 아침). ②③④⑤(손세척 시간·가운·경구식·배액) 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-phmat-2019",
+  "fam": "wound-phmat",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "① 「Wound Healing-1」 p.31·33(증식기 = scar tissue formation), ②③ p.21·26, ④ p.38–39(성숙기 scar remodeling), ⑤ 없는 단계",
+  "note": "강의록 p.33은 「Organization (scar tissue formation)」을 증식기 기전으로 둠 → ①(재생기=증식기) 쪽 근거. 현재 채점 제외 유지 적절"
+ },
+ {
+  "k": "sj-y-wound-pcell-2019",
+  "fam": "wound-pcell",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.27(그래프 – proliferation 시기 fibroblast 최다), p.29–30, p.34",
+  "note": "강의록 p.27 그래프는 ③ 섬유아세포(가장 많음) 쪽, STT 15:25는 ① 대식세포(가장 중요) – 채점 제외 유지"
+ },
+ {
+  "k": "sj-y-wound-tgf-2019",
+  "fam": "wound-tgf",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "① 「Wound Healing-1」 p.42·71(TGF-β 교원질 침착·분해 균형, 태아 창상엔 결여), ②③ p.36(FGF·PDGF 목록). ④⑤ 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-nsaid-2019",
+  "fam": "wound-nsaid",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "③ 「Wound Healing-1」 p.53(단백질), ④ p.49(산소분압↑ 좋음), ⑤ p.51(NSAID). ①② 근거 없음(p.47 목록에 없음)"
+ },
+ {
+  "k": "sj-y-wound-keloid-2019",
+  "fam": "wound-keloid",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66"
+ },
+ {
+  "k": "sj-y-wound-submuc-2019",
+  "fam": "wound-submuc",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.46"
+ },
+ {
+  "k": "sj-y-wound-gascls-2019",
+  "fam": "wound-gascls",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.20(위절제술=청결-오염)"
+ },
+ {
+  "k": "sj-y-wound-dirtysut-2019",
+  "fam": "wound-dirtysut",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "③ prolene STT 39:13, ④ silk STT 38:23. 나머지 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-irrig-2019",
+  "fam": "wound-irrig",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.72–73(생리식염수 세척, 포비돈·요오드·과산화수소·유기화 소독액 금지)",
+  "note": "③ 알코올은 「유기화된 소독액」으로 포함해 셈"
+ },
+ {
+  "k": "sj-y-wound-forcep-2019",
+  "fam": "wound-forcep",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "② DeBakey만 STT 25:27"
+ },
+ {
+  "k": "sj-y-wound-abxtime-2019",
+  "fam": "wound-abxtime",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "①②⑤ 배제: 「Wound Healing-1」 p.20(수술 전 single dose, 주1 마취 유도 시). ③ 1시간 전 vs ④ 절개 직전 구별 불가",
+  "note": "애매 – 마취 유도 시점만 있음"
+ },
+ {
+  "k": "sj-y-wound-stitch-2019",
+  "fam": "wound-stitch",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "②(얼굴 – 혈류 좋아 빠름) STT 41:33–43:25, ④(몸통 약 2주) STT 42:31. 정답 ③(관절 가장 늦음)은 학습지에만",
+  "note": "애매 – 정답 근거는 학습지"
+ },
+ {
+  "k": "sj-y-wound-phinfl-2018",
+  "fam": "wound-phinfl",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①④ STT 창상치유 19:57–20:47, ②③ 「Wound Healing-1」 p.38, ⑤ p.25–26(chemotaxis·early neutrophil chemoattract = 염증기)"
+ },
+ {
+  "k": "sj-y-wound-macro-2018",
+  "fam": "wound-macro",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "②④⑤ STT 15:25, ① 「Wound Healing-1」 p.34(내피 = angiogenesis). ③ 림프구 근거 약함"
+ },
+ {
+  "k": "sj-y-wound-primary-2018",
+  "fam": "wound-primary",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.15–20(오염도 분류·감염률·표) + STT 08:28"
+ },
+ {
+  "k": "sj-y-wound-3wk-2017",
+  "fam": "wound-3wk",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "③ 「Wound Healing-1」 p.41(3주 주의) 명시",
+  "note": "강의록 p.41 기준 정답 ③ – 현재 「채점 제외」(STT 6주)와 충돌"
+ },
+ {
+  "k": "sj-y-wound-htn-2017",
+  "fam": "wound-htn",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "② p.52 + STT 29:38, ③ 「Wound Healing-1」 p.55, ④ p.49, ⑤ STT 29:38. ① 고혈압은 p.47 인자 목록에 없음(부재로만 판단)"
+ },
+ {
+  "k": "sj-y-wound-gascls-2017",
+  "fam": "wound-gascls",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.20"
+ },
+ {
+  "k": "sj-y-wound-phmat-2016",
+  "fam": "wound-phmat",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "② 「Wound Healing-1」 p.38(Wound contraction = maturation), ①③④⑤ p.21·26"
+ },
+ {
+  "k": "sj-y-wound-pcell-2016",
+  "fam": "wound-pcell",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "주관식: 「Wound Healing-1」 p.27 그래프(증식기 fibroblast 최다)",
+  "note": "주관식 – STT 15:25는 대식세포를 「가장 중요」로, 강의록 그래프는 섬유아세포 「가장 많음」"
+ },
+ {
+  "k": "sj-y-wound-hts-2016",
+  "fam": "wound-hts",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66"
+ },
+ {
+  "k": "sj-y-wound-perfcls-2016",
+  "fam": "wound-perfcls",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.15–19"
+ },
+ {
+  "k": "sj-y-wound-irrig-2016",
+  "fam": "wound-irrig",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.72–73",
+  "note": "알코올은 「유기화된 소독액」으로 셈"
+ },
+ {
+  "k": "sj-y-wound-phinfl-2015",
+  "fam": "wound-phinfl",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①②⑤ STT 19:57–22:40, ③ 「Wound Healing-1」 p.38, ④ p.26·43",
+  "note": "강의록 p.26은 epithelialization을 Proliferative 칸에 둠(p.43: 수술 창상 재상피화는 48시간 내). 정답 ④(상피세포이동=염증기)와 어긋날 소지"
+ },
+ {
+  "k": "sj-y-wound-macro-2015",
+  "fam": "wound-macro",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "①②③ STT 15:25, ⑤ 「Wound Healing-1」 p.26·43(상피화). ④ 근거 약함"
+ },
+ {
+  "k": "sj-y-wound-primary-2015",
+  "fam": "wound-primary",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.15–20(오염도 분류·감염률·표) + STT 08:28"
+ },
+ {
+  "k": "sj-y-wound-nsaid-2015",
+  "fam": "wound-nsaid",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "③④⑤ 「Wound Healing-1」 p.49·51·53. ①② 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-keloid-2015",
+  "fam": "wound-keloid",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66(우성 유전, 남녀 동일, 거의 퇴행 안 함, 변연부 넘음, 귓불·전흉골·삼각건·상부 등)"
+ },
+ {
+  "k": "sj-y-wound-divcls-2015",
+  "fam": "wound-divcls",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.19(대장 게실염 천공=불결)"
+ },
+ {
+  "k": "sj-y-wound-phmat-2014",
+  "fam": "wound-phmat",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "① 「Wound Healing-1」 p.38–39(반흔 성숙·리모델링), ② p.26 + STT 14:37, ③⑤ p.26(증식기), ④ p.25–26(chemotaxis = 염증기)"
+ },
+ {
+  "k": "sj-y-wound-primary-2014",
+  "fam": "wound-primary",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.15–20(오염도 분류·감염률·표) + STT 08:28"
+ },
+ {
+  "k": "sj-y-wound-htn-2014",
+  "fam": "wound-htn",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "③ p.52 + STT 29:38, ①④ 「Wound Healing-1」 p.55·49, ⑤ STT. ② 고혈압은 p.47 목록에 없음(부재로만 판단)"
+ },
+ {
+  "k": "sj-y-wound-hts-2014",
+  "fam": "wound-hts",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66"
+ },
+ {
+  "k": "sj-y-wound-irrig-2014",
+  "fam": "wound-irrig",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.72–73"
+ },
+ {
+  "k": "sj-y-wound-debr-2014",
+  "fam": "wound-debr",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "① 「Wound Healing-1」 p.62·72(괴사 조직 모두 제거). 나머지 근거 없음",
+  "note": "데이터 이상: ans=④인데 exps[④]가 「틀림 – 중요 구조는 보호」로 적혀 있음(④⑤ 해설 복붙 오류로 보임)"
+ },
+ {
+  "k": "sj-y-wound-contract-2013",
+  "fam": "wound-contract",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "③ 「Wound Healing-1」 p.38(Wound contraction = maturation), ①② p.21, ④⑤ 다른 이름(regenerative=증식, reactive=염증)"
+ },
+ {
+  "k": "sj-y-wound-htsen-2013",
+  "fam": "wound-htsen",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "① 「Wound Healing-1」 p.65(장력 작용 부위), ② p.66(켈로이드), ③ p.64 + STT 27:33, ④ p.65(예방가능) + STT 24:32, ⑤ p.64(excessive collagen deposition)"
+ },
+ {
+  "k": "sj-y-wound-rate-2012",
+  "fam": "wound-rate",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.16–19(5%/10%/15% 이하/15% 이상)"
+ },
+ {
+  "k": "sj-y-wound-intent-2012",
+  "fam": "wound-intent",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "②④⑤ 「Principle of Operative Surgery」 p.75–76(primary·delayed primary closure = 봉합). ① granulation·③ 근거 약함",
+  "note": "강의록 「Wound Healing-1」 p.43: 표재성 손상은 「육아조직의 증식이 없거나 미약한 상태로 재상피화」 – 정답 ① granulation과 표현 어긋남 소지"
+ },
+ {
+  "k": "sj-y-wound-contract-2012",
+  "fam": "wound-contract",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "④ 「Wound Healing-1」 p.38, ①③ p.21, ② 상피화기 없음"
+ },
+ {
+  "k": "sj-y-wound-principle-2012",
+  "fam": "wound-principle",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "①③⑤ 「Wound Healing-1」 p.76·74·58, ② p.73(포비돈·과산화수소 금지). ④(변연절제술 single factor) 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-htsen-2012",
+  "fam": "wound-htsen",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66 + STT 24:32–27:33"
+ },
+ {
+  "k": "sj-y-wound-tgf-2012",
+  "fam": "wound-tgf",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "① 「Wound Healing-1」 p.71(태아 TGF-β 결여)·p.36(TGF-β 섬유화), ②③ p.36. ④⑤ 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-cbd-2012",
+  "fam": "wound-cbd",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.17(감염 없는 담도 = 청결-오염)"
+ },
+ {
+  "k": "sj-y-wound-principle-2012-객33",
+  "fam": "wound-principle",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.72–76"
+ },
+ {
+  "k": "sj-y-wound-chronic-2012",
+  "fam": "wound-chronic",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.58–62(3개월, 동맥허혈·정맥정체 궤양, 원인, 욕창 습윤·재발률 높음) + STT 02:03"
+ },
+ {
+  "k": "sj-y-wound-pcell-2011",
+  "fam": "wound-pcell",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.27 그래프 + STT 15:25",
+  "note": "강의록 그래프는 ③ fibroblast, STT는 ② macrophage – 채점 제외 유지"
+ },
+ {
+  "k": "sj-y-wound-contract-2011",
+  "fam": "wound-contract",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "③ 「Wound Healing-1」 p.38, ①② p.21, ④⑤ 없는 단계"
+ },
+ {
+  "k": "sj-y-wound-htsen-2011",
+  "fam": "wound-htsen",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.64–66 + STT 24:32–27:33"
+ },
+ {
+  "k": "sj-y-wound-tgf-2011",
+  "fam": "wound-tgf",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "① 「Wound Healing-1」 p.71·36, ②③ p.36"
+ },
+ {
+  "k": "sj-y-wound-saureus-2011",
+  "fam": "wound-saureus",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "SSI 원인균 – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-prev-2020",
+  "fam": "wound-ssi-prev",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "정답(하루 전 면도·포타딘): 「Principle of Operative Surgery」 p.25(제모는 수술 당일 아침), 공기청정/환기 선지: STT 06:48(양압+HEPA filter). 출입·대화 억제·원격 감염·수술시간 근거 없음",
+  "note": "애매 – 공기청정/환기 선지는 STT HEPA로 간접 판단"
+ },
+ {
+  "k": "sj-y-wound-ssi-prev-2019",
+  "fam": "wound-ssi-prev",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "정답(하루 전 면도·포타딘): 「Principle of Operative Surgery」 p.25(제모는 수술 당일 아침), 공기청정/환기 선지: STT 06:48(양압+HEPA filter). 출입·대화 억제·원격 감염·수술시간 근거 없음",
+  "note": "애매 – 공기청정/환기 선지는 STT HEPA로 간접 판단"
+ },
+ {
+  "k": "sj-y-wound-ssi-prev-2018",
+  "fam": "wound-ssi-prev",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "정답(하루 전 면도·포타딘): 「Principle of Operative Surgery」 p.25(제모는 수술 당일 아침), 공기청정/환기 선지: STT 06:48(양압+HEPA filter). 출입·대화 억제·원격 감염·수술시간 근거 없음",
+  "note": "애매 – 공기청정/환기 선지는 STT HEPA로 간접 판단"
+ },
+ {
+  "k": "sj-y-wound-ssi-prev-2017",
+  "fam": "wound-ssi-prev",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "정답(하루 전 면도·포타딘): 「Principle of Operative Surgery」 p.25(제모는 수술 당일 아침), 공기청정/환기 선지: STT 06:48(양압+HEPA filter). 출입·대화 억제·원격 감염·수술시간 근거 없음",
+  "note": "애매 – 공기청정/환기 선지는 STT HEPA로 간접 판단"
+ },
+ {
+  "k": "sj-y-wound-ssi-prev-2013",
+  "fam": "wound-ssi-prev",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "정답(하루 전 면도·포타딘): 「Principle of Operative Surgery」 p.25(제모는 수술 당일 아침), 공기청정/환기 선지: STT 06:48(양압+HEPA filter). 출입·대화 억제·원격 감염·수술시간 근거 없음",
+  "note": "애매 – 공기청정/환기 선지는 STT HEPA로 간접 판단"
+ },
+ {
+  "k": "sj-y-wound-ssi-prev-2012",
+  "fam": "wound-ssi-prev",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "정답(하루 전 면도·포타딘): 「Principle of Operative Surgery」 p.25(제모는 수술 당일 아침), 공기청정/환기 선지: STT 06:48(양압+HEPA filter). 출입·대화 억제·원격 감염·수술시간 근거 없음",
+  "note": "애매 – 공기청정/환기 선지는 STT HEPA로 간접 판단"
+ },
+ {
+  "k": "sj-y-wound-ssi-prev-2010",
+  "fam": "wound-ssi-prev",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "정답(하루 전 면도·포타딘): 「Principle of Operative Surgery」 p.25(제모는 수술 당일 아침), 공기청정/환기 선지: STT 06:48(양압+HEPA filter). 출입·대화 억제·원격 감염·수술시간 근거 없음",
+  "note": "애매 – 공기청정/환기 선지는 STT HEPA로 간접 판단"
+ },
+ {
+  "k": "sj-y-wound-ssi-prev-2008",
+  "fam": "wound-ssi-prev",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "① STT 06:48(HEPA), ② STT 06:48(양압), ④ 「Principle of Operative Surgery」 p.25(제모 당일), ⑤ p.29(세척액+brush 후 소독). ③ 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-surg-2020",
+  "fam": "wound-ssi-surg",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "외과적 vs 내과적 감염 비교 – 올해 강상율 강의록 2개·STT·타 교수님 수업 모두 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-surg-2019",
+  "fam": "wound-ssi-surg",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "외과적 vs 내과적 감염 비교 – 올해 강상율 강의록 2개·STT·타 교수님 수업 모두 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-surg-2018",
+  "fam": "wound-ssi-surg",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "외과적 vs 내과적 감염 비교 – 올해 강상율 강의록 2개·STT·타 교수님 수업 모두 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-surg-2015",
+  "fam": "wound-ssi-surg",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "외과적 vs 내과적 감염 비교 – 올해 강상율 강의록 2개·STT·타 교수님 수업 모두 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-surg2-2012",
+  "fam": "wound-ssi-surg2",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "외과적 vs 내과적 감염 비교 – 올해 강상율 강의록 2개·STT·타 교수님 수업 모두 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-surg2-2011",
+  "fam": "wound-ssi-surg2",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "외과적 vs 내과적 감염 비교 – 올해 강상율 강의록 2개·STT·타 교수님 수업 모두 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-surg2-2008",
+  "fam": "wound-ssi-surg2",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "외과적 vs 내과적 감염 비교 – 올해 강상율 강의록 2개·STT·타 교수님 수업 모두 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-fever-2020",
+  "fam": "wound-ssi-fever",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "수술 후 3일 이내 발열 원인 – 근거 없음(손지선 마취 강의의 무기폐는 저산소혈증 맥락, 발열 시기 아님)"
+ },
+ {
+  "k": "sj-y-wound-ssi-fever-2019",
+  "fam": "wound-ssi-fever",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "수술 후 3일 이내 발열 원인 – 근거 없음(손지선 마취 강의의 무기폐는 저산소혈증 맥락, 발열 시기 아님)"
+ },
+ {
+  "k": "sj-y-wound-ssi-fever-2017",
+  "fam": "wound-ssi-fever",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "수술 후 3일 이내 발열 원인 – 근거 없음(손지선 마취 강의의 무기폐는 저산소혈증 맥락, 발열 시기 아님)"
+ },
+ {
+  "k": "sj-y-wound-ssi-fever-2013",
+  "fam": "wound-ssi-fever",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "수술 후 3일 이내 발열 원인 – 근거 없음(손지선 마취 강의의 무기폐는 저산소혈증 맥락, 발열 시기 아님)"
+ },
+ {
+  "k": "sj-y-wound-ssi-fever-2011",
+  "fam": "wound-ssi-fever",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "수술 후 3일 이내 발열 원인 – 근거 없음(손지선 마취 강의의 무기폐는 저산소혈증 맥락, 발열 시기 아님)"
+ },
+ {
+  "k": "sj-y-wound-ssi-fever-2010",
+  "fam": "wound-ssi-fever",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "수술 후 3일 이내 발열 원인 – 근거 없음(손지선 마취 강의의 무기폐는 저산소혈증 맥락, 발열 시기 아님)"
+ },
+ {
+  "k": "sj-y-wound-ssi-def-2019",
+  "fam": "wound-ssi-def",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "SSI 빈도·원인균·사망 원인 – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-def-2018",
+  "fam": "wound-ssi-def",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "SSI 빈도·원인균·사망 원인 – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-def-2017",
+  "fam": "wound-ssi-def",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "SSI 빈도·원인균·사망 원인 – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-def-2015",
+  "fam": "wound-ssi-def",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "SSI 빈도·원인균·사망 원인 – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-ok-2012",
+  "fam": "wound-ssi-ok",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "SSI 분류·원인균 – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-prep-2018",
+  "fam": "wound-ssi-prep",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "① 「Principle of Operative Surgery」 p.25(제모 당일 아침). ②–⑤ 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-abxtime-2018",
+  "fam": "wound-ssi-abxtime",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "③ 「Wound Healing-1」 p.20 주1(마취 유도 시 항생제), ①②(전날) ④⑤(절개 후·수술 중) 배제 – p.20 「수술 전 single dose」",
+  "note": "애매 – 투여 시점은 표 각주 한 줄"
+ },
+ {
+  "k": "sj-y-wound-ssi-risk-2018",
+  "fam": "wound-ssi-risk",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "① 「Wound Healing-1」 p.48(고연령), ③ STT 창상치유 29:38(장기 스테로이드 – 면역억제 유추), ⑤ STT 29:38(흡연), ④ p.47 목록에 고혈압 없음",
+  "note": "애매 – 강의록은 「창상치유 저해 인자」이지 SSI 위험인자가 아님"
+ },
+ {
+  "k": "sj-y-wound-ssi-risk-2011",
+  "fam": "wound-ssi-risk",
+  "act": "keep",
+  "n_in": 3,
+  "evidence": "① 「Wound Healing-1」 p.48, ② STT 29:38, ④ STT 29:38(스테로이드). ③⑤ 근거 없음",
+  "note": "애매 – 창상치유 저해 인자로 간접. 정답 미정(학습지 상자 없음)"
+ },
+ {
+  "k": "sj-y-wound-ssi-sa-2018",
+  "fam": "wound-ssi-sa",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "SSI 원인균 – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-abxno-2017",
+  "fam": "wound-ssi-abxno",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "① 「Wound Healing-1」 p.20(농양 배액 = 불결 → 수술 후 치료적), ②③ p.20(대장·담낭 = 청결-오염 → 수술 전 single dose cefazolin), ⑤ p.20 주1(인공물 → 마취 유도 시 항생제). ④ 이식 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-abxno-2013",
+  "fam": "wound-ssi-abxno",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "① 「Wound Healing-1」 p.20(농양 배액 = 불결 → 수술 후 치료적), ②③ p.20(대장·담낭 = 청결-오염 → 수술 전 single dose cefazolin), ⑤ p.20 주1(인공물 → 마취 유도 시 항생제). ④ 이식 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-abxno2-2014",
+  "fam": "wound-ssi-abxno2",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①③⑤ 「Wound Healing-1」 p.20(청결-오염 → 예방적), ② p.20 + STT 07:31(유방 = 청결, 항생제 안 씀), ④ p.20(감염 상처 → 치료적)",
+  "note": "강의록 p.20 표대로면 ②(유방절제술, 항생제 사용하지 않음)가 가장 직접적 정답, ④도 「예방」 대상 아님 – 현재 채점 제외 유지 적절"
+ },
+ {
+  "k": "sj-y-wound-ssi-abxno2-2009",
+  "fam": "wound-ssi-abxno2",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "① 「Wound Healing-1」 p.20 주1(인공물), ③ p.20(화농충수염 = 오염 → 수술 후 치료적), ④⑤ p.20(청결-오염). ② 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-risk2-2014",
+  "fam": "wound-ssi-risk2",
+  "act": "keep",
+  "n_in": 4,
+  "evidence": "① 「Wound Healing-1」 p.53(영양), ② 「Principle of Operative Surgery」 p.25(제모 당일), ③ 「Wound Healing-1」 p.50(스테로이드) + STT 29:38, ④ 「Principle of Operative Surgery」 p.26–28(포비돈은 과거 소독제). ⑤ 근거 약함"
+ },
+ {
+  "k": "sj-y-wound-ssi-seroma-2014",
+  "fam": "wound-ssi-seroma",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "혈종·장액종 감별 – 근거 없음(「Principle of Operative Surgery」 p.75에 seroma·hematoma 단어만)"
+ },
+ {
+  "k": "sj-y-wound-ssi-local-2012",
+  "fam": "wound-ssi-local",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "② STT 39:13(monofilament가 감염에 유리), ③ 「Principle of Operative Surgery」 p.75–77(오염 → delayed primary closure). ①④⑤ 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-local-2011",
+  "fam": "wound-ssi-local",
+  "act": "keep",
+  "n_in": 2,
+  "evidence": "② STT 39:13(monofilament가 감염에 유리), ③ 「Principle of Operative Surgery」 p.75–77(오염 → delayed primary closure). ①④⑤ 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-abscess-2012",
+  "fam": "wound-ssi-abscess",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "abscess vs cellulitis – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-abscess-2011",
+  "fam": "wound-ssi-abscess",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "abscess vs cellulitis – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-abscess-2010",
+  "fam": "wound-ssi-abscess",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "abscess vs cellulitis – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-strep-2011",
+  "fam": "wound-ssi-strep",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "연쇄상구균 exotoxin – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-clean-2011",
+  "fam": "wound-ssi-clean",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "①–⑤: 「Wound Healing-1」 p.20(화농충수 충수절제=오염, 폐·대장·자궁 = 청결-오염, 갑상샘 = 청결)"
+ },
+ {
+  "k": "sj-y-wound-ssi-endo-2009",
+  "fam": "wound-ssi-endo",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "수술 스트레스 내분비 반응 – 근거 없음",
+  "note": "정태오 쇼크 강의(SNS·RAAS로 cortisol·renin·aldosterone↑)로 간접 유추만 가능"
+ },
+ {
+  "k": "sj-y-wound-ssi-turn-2009",
+  "fam": "wound-ssi-turn",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "수술 후 회복 turning point – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-preop-2009",
+  "fam": "wound-ssi-preop",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "술 전 평가(CHF·금연·핍뇨·VTE·TPN) – 근거 없음"
+ },
+ {
+  "k": "sj-y-wound-ssi-dpc-2008",
+  "fam": "wound-ssi-dpc",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "주관식: 「Principle of Operative Surgery」 p.75–77(세균 많으면 primary closure 피하고 delayed primary closure, permanent closure – primary / secondary(delayed))",
+  "note": "주관식"
+ },
+ {
+  "k": "sj-y-wound-perfclose-2017",
+  "fam": "wound-perfclose",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "⑤ 「Principle of Operative Surgery」 p.77(Heavily contaminated abdominal wounds: fascial closure alone, open … skin), ①② p.75(오염 → primary closure 피함), ③④ p.77"
+ },
+ {
+  "k": "sj-y-wound-perfclose-2011",
+  "fam": "wound-perfclose",
+  "act": "keep",
+  "n_in": 5,
+  "evidence": "⑤ 「Principle of Operative Surgery」 p.77(Heavily contaminated abdominal wounds: fascial closure alone, open … skin), ①② p.75(오염 → primary closure 피함), ③④ p.77"
+ }
+]
