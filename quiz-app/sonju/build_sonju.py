@@ -186,10 +186,10 @@ for i in items:
   if _nk in INOTE: i['notes']=list(i['notes'])+[INOTE[_nk]]
   if i['k'][L:] in NOINH: i['notes']=['⚖️ '+NOINH[i['k'][L:]]]+list(i['notes'])
 # 🚫 범위외: 야마 수업 배치 전수 점검(12/7, audit/mv/out*.json)에서 「올해 어느 수업(강의록·STT)에서도 안 다룸」으로 나온 묶음.
-# 수액(fluid-*)은 12/9 양재도 수액치료·영양 수업 뒤 다시 판정하려고 아직 뺌.
+# 강상율(wound-*)은 강의록 없이 STT로만 판정돼 범위외에서 뺌(12/8 사용자 「강상율 수업 몰아서 한 번에 다 했어」). 수액(fluid-*)은 12/9 양재도 수액치료·영양 수업 뒤 다시 판정하려고 아직 뺌.
 OOSF=set()
 for _f in sorted(glob.glob(D+'/audit/mv/out*.json')): OOSF|=set(json.load(open(_f))['not_taught'])
-OOSF={f for f in OOSF if not f.startswith('fluid-')}
+OOSF={f for f in OOSF if not f.startswith(('fluid-','wound-'))}   # wound-: 강상율 11/26 7–10교시는 STT 2개(53분+36분)만 있고 강의록 PDF가 없어(8교시 주제가 「소독과 멸균, 수술부위 감염 및 예방」) 범위외로 단정 못 함
 for i in items:
   if i['area']=='야마' and i.get('fam') in OOSF:
     i['oos']=True; i['notes']=list(i['notes'])+['🚫 범위 외 – 올해 수업(강의록·STT)에서 다루지 않은 내용(12/7 전수 점검). 「범위외 빼기」로 숨길 수 있어요.']
