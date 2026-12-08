@@ -195,6 +195,13 @@ for i in items:
   if i['area']=='야마' and i.get('fam') in OOSF:
     i['oos']=True; i['notes']=list(i['notes'])+['🚫 범위 외 – 올해 수업(강의록·STT)에서 다루지 않은 내용(12/7 전수 점검). 「범위외 빼기」로 숨길 수 있어요.']
 print('범위외', sum(1 for i in items if i.get('oos')), '장 /', len(OOSF), '묶음')
+# 🧭 교수별 출제 방식 노트(pnote_*.py PN)
+PN=gl('pnote_*.py','PN')
+for i in items:
+  k=i['k'][3:]; n=PN.get(k) or PN.get('fam:'+(i.get('fam') or ''))
+  if n: i['notes']=list(i['notes'])+[n]
+pnmiss=[k for k in PN if not any((i['k'][3:]==k or 'fam:'+(i.get('fam') or '')==k) for i in items)]
+print('교수별 노트', sum(1 for i in items if any(x.startswith('🧭') for x in i['notes'])), '장 키없음', pnmiss)
 from terms import fixall   # STT 음차어 → 한글(영어) (사용자 12/6)
 for i in items:
   for f in ('meta','basis','notes','exps')+(('stem','choices') if i['area']!='야마' else ()): i[f]=fixall(i[f])
