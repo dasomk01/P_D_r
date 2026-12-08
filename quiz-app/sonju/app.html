@@ -125,7 +125,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
   </div>
   <div style="margin-top:8px"><input type="search" id="fQ" placeholder="검색 (지문·정답·연도 예: 2023 객12)" aria-label="검색"></div>
   <div class="chips" id="chips">
-    <button class="chip" data-v="">전체</button><button class="chip" data-v="new">안 푼 것</button><button class="chip" data-v="wrong">오답노트</button><button class="chip" data-v="conf">헷갈림</button><button class="chip" data-v="memo">메모 있음</button><button class="chip" data-v="fh">🤍💜 형성평가·🏥국시</button><button class="chip" data-v="fv">🤍 형성평가 변형</button><button class="chip" data-v="cd">🔍 두아람식 함정 변형</button><button class="chip" data-v="fam">🔁 비슷한 문제 합쳐 보기</button><button class="chip" id="oosx" aria-pressed="false">🚫 범위외 빼기</button><button class="chip" id="shuf" aria-pressed="false">섞기</button><button class="chip" id="rvAll" aria-pressed="false">👀 정답 다 보기</button>
+    <button class="chip" data-v="">전체</button><button class="chip" data-v="new">안 푼 것</button><button class="chip" data-v="wrong">오답노트</button><button class="chip" data-v="conf">헷갈림</button><button class="chip" data-v="memo">메모 있음</button><button class="chip" data-v="fh">🤍💜 형성평가·🏥국시</button><button class="chip" data-v="fv">🤍 형성평가 변형</button><button class="chip" data-v="cd">🔍 두아람식 함정 변형</button><button class="chip" data-v="fam">🔁 비슷한 문제 합쳐 보기</button><button class="chip" id="oosx" aria-pressed="false">🚫 범위외 빼기</button><button class="chip" id="shuf" aria-pressed="false">섞기</button><button class="chip" id="rec" aria-pressed="false">🕒 최근순</button><button class="chip" id="rvAll" aria-pressed="false">👀 정답 다 보기</button>
   </div>
   <div class="tools">
     <button class="btn" id="bSync">기록 새로고침</button><button class="btn" id="bBak">기록 백업</button><button class="btn" id="bRes">백업 불러오기</button><button class="btn" id="bExpF">지금 보는 범위만 내보내기</button><button class="btn" id="bExp">오답·헷갈림·메모 내보내기(전체)</button>
@@ -172,10 +172,10 @@ secOpts();
 opts($('fArea'),'전체 영역',areas.map(function(a){return[a,a]}));
 if(areas.length<2)$('fArea').hidden=true;
 if(!Q.some(function(q){return q.rep>1}))$('fRep').hidden=true;
-var F={prof:'',sec:'',area:'',type:'',rep:'',st:'',q:'',chip:'',shuf:false,seed:1,oosx:false};try{F.oosx=localStorage.getItem('sonju-oosx')==='1'}catch(e){}
+var F={prof:'',sec:'',area:'',type:'',rep:'',st:'',q:'',chip:'',shuf:false,seed:1,oosx:false,rec:false};try{F.oosx=localStorage.getItem('sonju-oosx')==='1';F.rec=localStorage.getItem('sonju-rec')==='1'}catch(e){}
 Object.keys(F).forEach(function(k){if(U.f&&U.f[k]!=null)F[k]=U.f[k]});
 function syncCtl(){$('fProf').value=F.prof;secOpts();$('fSec').value=F.sec;$('fArea').value=F.area;$('fType').value=F.type;$('fRep').value=F.rep;$('fSt').value=F.st;$('fQ').value=F.q;
-  [].forEach.call(document.querySelectorAll('#chips .chip[data-v]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-v')===F.chip))});$('shuf').setAttribute('aria-pressed',String(!!F.shuf));$('oosx').setAttribute('aria-pressed',String(!!F.oosx))}
+  [].forEach.call(document.querySelectorAll('#chips .chip[data-v]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-v')===F.chip))});$('shuf').setAttribute('aria-pressed',String(!!F.shuf));$('oosx').setAttribute('aria-pressed',String(!!F.oosx));$('rec').setAttribute('aria-pressed',String(!!F.rec))}
 function solved(a){return !!(a&&(a.c!=null||a.self))}
 // 오답노트 = 틀린 적 있음 또는 🟡헷갈림 (빼기 누르면 제외)
 function wasWrong(k){var a=S.a[k];return !!(a&&a.w>0)}
@@ -196,7 +196,9 @@ function pass(q){var k=q.k,f=S.f[k]||{},a=S.a[k];
   return true}
 function rnd(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648}}
 var L=[],cur=U.cur||null;
-function refilter(keep){L=Q.filter(pass);if(F.shuf){var r=rnd(F.seed);for(var i=L.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var t=L[i];L[i]=L[j];L[j]=t}}
+function recT(k){var a=S.a[k],m=S.m[k],f=S.f[k],t=0,l='';if(a&&a.t&&a.ok===false&&(a.c!=null||a.self)){t=a.t;l='틀림'}if(m&&m.x&&m.x.trim()&&(m.t||0)>t){t=m.t;l='메모'}if(f&&f.conf&&(f.t||0)>t){t=f.t;l='헷갈림'}return {t:t,l:l}}
+function fmtT(t){var d=new Date(t);return (d.getMonth()+1)+'/'+d.getDate()+' '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}
+function refilter(keep){L=Q.filter(pass);if(F.rec){var R={};L.forEach(function(q,i){R[q.k]=[recT(q.k).t,i]});L.sort(function(x,y){return (R[y.k][0]-R[x.k][0])||(R[x.k][1]-R[y.k][1])})}else if(F.shuf){var r=rnd(F.seed);for(var i=L.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var t=L[i];L[i]=L[j];L[j]=t}}
   if(!keep||!L.some(function(q){return q.k===cur}))cur=L.length?L[0].k:null;saveUI();render()}
 function saveUI(){lsSet(UK,{f:F,cur:cur})}
 function idx(){for(var i=0;i<L.length;i++)if(L[i].k===cur)return i;return -1}
@@ -221,6 +223,7 @@ function render(){stats();var i=idx(),v=$('view');
   var q=L[i],k=q.k,a=SES[k]||null,f=S.f[k]||{},hasAns=!!(q.ans&&q.ans.length&&q.choices.length),done=!!(a&&(a.c!=null||a.self||a.pend)),multi=hasAns&&q.pick>1,pk=PK[k]||[],mine=function(n){return a&&(Array.isArray(a.c)?a.c.indexOf(n)>=0:a.c===n)},rd=!!(q.fl&&q.fl.rd),rv=(typeof RV!=='undefined'&&RV||rd)&&!done,sh=done||rv;
   var h=sgBox(q,i)+'<article class="card'+(done?' done':'')+'">';
   h+='<div class="head"><span class="pill">'+(q.type==='주'?'주관식':'객관식')+'</span>'+(areas.length>1?'<span class="pill area">'+esc(q.area==='형성평가'||(q.fl&&q.fl.ks)?lab(q):q.area)+'</span>':'')+(q.fl&&q.fl.fv?'<span class="pill fv">🤍 형성평가 변형</span>':'')+(q.fl&&q.fl.cg?'<span class="pill fv">🔍 함정 변형</span>':'')+(rd?'<span class="pill rd">📖 읽고 넘기기</span>':'')+(q.rep>1?'<span class="pill king">'+(q.rep>=3?'👑👑 킹킹야':'👑 킹야')+' · '+q.rep+'회</span>':'')+'<span>'+esc(q.prof)+(q.sec?' · '+esc(q.sec):'')+'</span></div>';
+  if(F.rec){var rt=recT(k);if(rt.t)h+='<div class="meta">🕒 '+fmtT(rt.t)+' '+rt.l+'</div>'}
   if(q.year||q.meta)h+='<div class="meta">'+esc(q.year?q.year+(q.repyears?' · 반복 '+q.repyears:''):q.meta)+'</div>';
   (q.notes||[]).forEach(function(n){if(n.indexOf('💬 메모 답')===0||n.indexOf('🧭')===0)return;h+='<div class="note'+(/범위\s?외/.test(n)?' oos':'')+'">'+esc(n)+'</div>'});
   if(f.err)h+='<div class="note">⚑ 내가 문제오류로 표시함</div>';if(f.oos)h+='<div class="note oos">내가 범위외로 표시함</div>';
@@ -289,6 +292,7 @@ var qt=null;$('fQ').oninput=function(){clearTimeout(qt);var v=this.value;qt=setT
 var RV=false;try{RV=localStorage.getItem('sonju-rv')==='1'}catch(e){}
 $('rvAll').setAttribute('aria-pressed',String(RV));$('rvAll').onclick=function(){RV=!RV;try{localStorage.setItem('sonju-rv',RV?'1':'0')}catch(e){}this.setAttribute('aria-pressed',String(RV));render()};if(RV)try{render()}catch(e){}
 $('oosx').onclick=function(){F.oosx=!F.oosx;try{localStorage.setItem('sonju-oosx',F.oosx?'1':'0')}catch(e){}syncCtl();refilter()};
+$('rec').onclick=function(){F.rec=!F.rec;try{localStorage.setItem('sonju-rec',F.rec?'1':'0')}catch(e){}syncCtl();refilter()};
 $('shuf').onclick=function(){F.shuf=!F.shuf;F.seed=Math.floor(Math.random()*1e9)+1;syncCtl();refilter()};
 
 /* ---------- 시트(목록·백업·내보내기) ---------- */

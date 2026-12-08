@@ -109,3 +109,4 @@
 - 메모 5차(memo_ans5.py 6개), pain-disc/tpi/mps 범위외(audit/mv/out4.json) → publish v72
 - tox-apaptox-2018 채점 제외(올해 100–150 mg/kg, 체중 없음) → publish v73
 - 범위외 재검토(rv_oos0-2) + 선지 범위 점검(rvh0-3, 창상·감염·수액 보류): 📖 읽기 카드(fl.rd, 정답·선지해설 바로) 165, 범위외 111, 옮김 다수 → publish v74
+- 메모 6차(memo_ans6 6개, ansfix_memo6 cavb 채점 제외, rvz_user 읽기·범위외 4장) + 🕒 최근순 칩(틀림·메모·헷갈림 시각 내림차순, 카드에 시각 표시) → publish v75

@@ -1,0 +1,30 @@
+[
+ {
+  "k": "sj-y-acls-flow-2016",
+  "fam": "acls-flow",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "③ CPP = 대동맥–우심방 압력차만 정태오 ACLS 강의록 p.12(STT 04:54). CO 20–30%·심장 10–20%·뇌 20–30% 수치는 올해 수업에 없음 (사용자 메모 12/9)"
+ },
+ {
+  "k": "sj-y-acls-defib16-2016",
+  "fam": "acls-defib16",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "정답 ④(1 shock 후 바로 가슴압박, 강의록 p.18·21)만 확실 – ⑤ 「CPR에 우선해 제세동」은 상황(목격·모니터 vs 비목격 CPR 먼저 may, p.19)에 따라 갈림 (사용자 메모 12/9)"
+ },
+ {
+  "k": "sj-y-acls-tdpcause-2012",
+  "fam": "acls-tdpcause",
+  "act": "read",
+  "n_in": 1,
+  "evidence": "TdP → Mg 치료만 윤재철 중독 p.12–13·정태오 STT 56:33. 칼륨·칼슘·β-agonist·short QT로 TdP 유발 여부는 올해 수업에 없음 (사용자 메모 12/9)"
+ },
+ {
+  "k": "sj-y-acls-vt21-2012",
+  "fam": "acls-vt21",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "심전도 그림 복원 안 되고 정답 칸도 비어 있음 – 사용자 메모 12/9 「범위외로 빼」"
+ }
+]
