@@ -51,6 +51,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 .sg summary .o{font-weight:400;color:var(--mute)}
 .sg h4{margin:10px 0 2px;font-size:13.5px;color:var(--warn)}
 .sg ul{margin:0;padding-left:18px}.sg li{margin:1px 0}
+.sg .sj{margin-top:8px;border-top:1px dashed var(--line,#ccc);padding-top:6px}.sg .sjh{font-size:13px}.sg .sjl>summary{cursor:pointer;font-weight:600;font-size:13.5px;margin:4px 0}.sg .sjq{margin:3px 0 3px 8px}.sg .sjq>summary{cursor:pointer;font-size:13.5px}.sg .sjq>div{margin:2px 0 4px 16px}.sg .sjq small,.sg .sjn{display:block;color:var(--mute);font-size:12px}
 .sg .tg{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:8px}.sg .tg span{background:var(--chip);border-radius:8px;padding:1px 8px;font-size:12.5px}
 .pill.king{background:var(--warn-soft);color:var(--warn)}
 .meta{color:var(--accent);font-size:14px;margin-top:8px;font-weight:500}
@@ -208,10 +209,11 @@ function stats(){var n=0,ok=0,wrong=0,memo=0;Q.forEach(function(q){var a=S.a[q.k
 /* ---------- 문제 카드 ---------- */
 function sgBox(q,i){var g=SG[q.sec];if(!g||q.area!=='티야')return '';var p=i>0?L[i-1]:null,first=!(p&&p.area==='티야'&&p.sec===q.sec);
   var li=function(t,a){return a&&a.length?'<h4>'+t+'</h4><ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':''};
-  if(g.brief)return '<details class="sg"'+(first?' open':'')+'><summary>📈 출제경향 · '+esc(q.prof)+'</summary><ul class="br">'+g.brief.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+(g.tags&&g.tags.length?'<div class="tg">'+g.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>':'')+'</details>';
+  var sj=g.subj?'<div class="sj"><div class="sjh">✏️ 주관식 '+esc(g.subj.lv)+' '+esc(g.subj.why)+'</div>'+(g.subj.qs.length?'<details class="sjl"><summary>✏️ 예상 주관식 '+g.subj.qs.length+'개 – 문제 보고 떠올린 뒤 눌러서 답</summary>'+g.subj.qs.map(function(x,n){return '<details class="sjq"><summary>'+(n+1)+'. '+esc(x[0])+'</summary><div><b>'+esc(x[1])+'</b><small>'+esc(x[2])+'</small></div></details>'}).join('')+'<small class="sjn">2024 학습지 없음 · 2025 복원 96문항은 전부 객관식 · 2022·2023 주관식은 김소은 1문항씩</small></details>':'')+'</div>':'';
+  if(g.brief)return '<details class="sg"'+(first?' open':'')+'><summary>📈 출제경향 · '+esc(q.prof)+'</summary><ul class="br">'+g.brief.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+sj+(g.tags&&g.tags.length?'<div class="tg">'+g.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>':'')+'</details>';
   return '<details class="sg"'+(first?' open':'')+'><summary>📈 출제경향 · '+esc(q.prof)+(g.one?' <span class="o">– '+esc(g.one)+'</span>':'')+'</summary>'+
     li('🗣 시험에 대해 직접 한 말',g.say)+li('🖍 슬라이드 표시(빨간 글씨·별·화살표·필기)',g.mark)+li('⭐ 수업 중 강조',g.stt)+li('📌 티야방',g.tyb)+(g.fh?'<h4>🤍 형성평가·예제</h4><div>'+esc(g.fh)+'</div>':'')+li('⏭ 넘어감·안 낸다',g.skip)+
-    (g.tags&&g.tags.length?'<div class="tg">'+g.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>':'')+'</details>'}
+    sj+(g.tags&&g.tags.length?'<div class="tg">'+g.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>':'')+'</details>'}
 function render(){stats();var i=idx(),v=$('view');
   $('pos').innerHTML=L.length?'<b>'+(i+1)+'</b> / '+L.length:'0 / 0';
   $('prev').disabled=i<=0;$('next').disabled=i<0||i>=L.length-1;

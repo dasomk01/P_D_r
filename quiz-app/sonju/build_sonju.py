@@ -239,11 +239,16 @@ for i in items:
   for t in set(re.findall(r'\[([^\]]+)\]',m.group(1)) if m else []): c[t]+=1
   if i.get('tyb'): c['티야방']+=1
 SGB=gl('sgb_*.py','SGB')   # 짧은 출제경향(사용자 12/8 「너무 길다 – 별표·화살표·티야 확실·탈야 예상 같은 경향만 근거와 짧게」)
+SUBJ=gl('subj_*.py','SUBJ')   # 예상 주관식(사용자 12/8)
+_sjm={k:[s for s in SG if s.startswith(k)] for k in SUBJ}
+print('주관식 섹션',len(SUBJ),'못찾음',[k for k,v in _sjm.items() if len(v)!=1])
 SGO={}
 for s,g in SG.items():
   c=_tc.get(s,collections.Counter()); g=dict(g)
   g['tags']=['티야 %d문제'%c['n']]+['%s %d'%(t,c[t]) for t in ('STT','필기','강의록★','강의록 빨강','예제','계산','티야방','형성평가 변형') if c[t]]
   if s in SGB: g['brief']=SGB[s]
+  sj=[v for k,v in SUBJ.items() if s.startswith(k)]
+  if sj: g['subj']=dict(lv=sj[0]['lv'],why=sj[0]['why'],qs=[list(q) for q in sj[0]['qs']])
   SGO[s]=fixall(g)
 print('출제경향 상자',len(SGO),'/',len(_tc),'섹션없음',[s for s in SG if s not in _tc],'상자없음',[s for s in _tc if s not in SG],'짧은 경향',sum(1 for s in SGO if 'brief' in SGO[s]),'짧은없음',[s[:12] for s in _tc if s not in SGB])
 print(build(items,'손상과 주술기의학 문풀','sonju-app',D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/sonju-app.html'),sg=SGO))
