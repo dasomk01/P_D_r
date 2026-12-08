@@ -1,0 +1,203 @@
+[
+ {
+  "fam": "burn-brk",
+  "keys": [
+   "sj-y-burn-brk-2019",
+   "sj-y-burn-brk-2018"
+  ],
+  "act": "read",
+  "evidence": "9의 법칙 면적 계산만 올해 김찬영 수업 범위, Brooke 수액량은 올해 강의록·STT에 없음(ABA 2 mL·Parkland 4 mL만)",
+  "n_in": 1
+ },
+ {
+  "fam": "burn-brk",
+  "keys": [
+   "sj-y-burn-brk-2017",
+   "sj-y-burn-brk-2016",
+   "sj-y-burn-brk-2015",
+   "sj-y-burn-brk-2014",
+   "sj-y-burn-brk-2013",
+   "sj-y-burn-brk-2013-주2",
+   "sj-y-burn-brk-2012",
+   "sj-y-burn-brk-2011",
+   "sj-y-burn-brk-2010"
+  ],
+  "act": "read",
+  "evidence": "Brooke 공식(crystalloid 1.5·colloid 0.5·free water 2,000)은 올해 어느 수업에도 없음 – 선지 모두 Brooke 계산값",
+  "n_in": 0
+ },
+ {
+  "fam": "vasc-aaa",
+  "keys": null,
+  "act": "read",
+  "evidence": "복부대동맥류·EVAR는 올해 어디에도 없음(한영민·김태윤은 외상성 흉부대동맥 TEVAR만)",
+  "n_in": 0
+ },
+ {
+  "fam": "shk-ag",
+  "keys": null,
+  "act": "move",
+  "to_code": "tox",
+  "evidence": "윤재철 중독 강의록 「2026.12.03. 중독학 총론 및 각론」 p.121 「Anion gap = Na⁺ − (Cl⁻ + HCO3⁻), >15 mEq/L 이상시 비정상」(p.119 「삼투압차와 음이온차의 계산」) · STT 약 01:48:24–01:50:19 삼투압차·음이온차 설명 – 신현백 쇼크 수업엔 AG 계산 없음"
+ },
+ {
+  "fam": "vasc-abi1",
+  "keys": null,
+  "act": "read",
+  "evidence": "ABI(발목-상완 지수)는 올해 어느 강의록·STT에도 없음 – 선지 모두 계산값",
+  "n_in": 0
+ },
+ {
+  "fam": "hand-tumor",
+  "keys": null,
+  "act": "read",
+  "evidence": "수부 종양(결절종·내연골종·편평세포암·흑색종)은 올해 이내호 수업 및 다른 수업 모두 없음(강의록 뒤 교과서 스캔만)",
+  "n_in": 0
+ },
+ {
+  "fam": "shk-biochem",
+  "keys": null,
+  "act": "read",
+  "evidence": "혐기성 대사·젖산 산증(⑤)만 올해 정태오·신현백 쇼크 수업에 있음; 정답 근거(insulin 항진 아님)·glycogenolysis·질소평형·고칼륨은 없음",
+  "n_in": 1
+ },
+ {
+  "fam": "trauma-cord",
+  "keys": null,
+  "act": "read",
+  "evidence": "신경성 쇼크(혈관확장·SVR↓, 수액+승압제) 선지만 올해 신현백·정태오·두아람(p.21) 수업에 있음; central cord는 오영민 강의록 p.51 AOSpine A0에 이름만, 척수로·증후군 설명 없음",
+  "n_in": 1
+ },
+ {
+  "fam": "face-npwt",
+  "keys": null,
+  "act": "read",
+  "evidence": "NPWT(VAC) 적응증·금기는 올해 어느 수업에도 없음(하기원 p.11 음압 임시폐복 그림만)",
+  "n_in": 0
+ },
+ {
+  "fam": "tox-pqprog",
+  "keys": null,
+  "act": "read",
+  "evidence": "파라쿼트는 윤재철 강의록 p.47–48 「2011년 생산 취소」뿐 – 예후 인자·dithionite 소변검사 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "acls-vtecg",
+  "keys": null,
+  "act": "read",
+  "evidence": "VT 심전도 감별(concordance·AV dissociation)은 올해 수업에 없고 선지 대부분 복원 안 됨",
+  "n_in": 0
+ },
+ {
+  "fam": "acls-crush",
+  "keys": null,
+  "act": "read",
+  "evidence": "정답(수액·소변 알칼리화)만 정태오 환경손상 강의록 p.111·STT 약 01:02:36에 나옴 – 나머지 선지는 올해 수업에 없음",
+  "n_in": 1
+ },
+ {
+  "fam": "airway-ards",
+  "keys": null,
+  "act": "read",
+  "evidence": "ARDS Berlin 정의(P/F 구간)는 올해 없음(TRALI P/F<300만, 김연동 p.35)",
+  "n_in": 0
+ },
+ {
+  "fam": "shk-headinj",
+  "keys": null,
+  "act": "read",
+  "evidence": "두부외상+저혈량 쇼크 동반 시 활력징후 변화는 올해 어느 수업에도 없음(주관식)",
+  "n_in": 0
+ },
+ {
+  "fam": "transf-abscr",
+  "keys": null,
+  "act": "read",
+  "evidence": "김연동 수혈 강의록 p.21에 「비예기항체 검사」 이름만 있고 방법·간접/직접 항글로불린·약D 설명 없음 – 이름 대응 1개뿐",
+  "n_in": 1
+ },
+ {
+  "fam": "trauma-abruption",
+  "keys": null,
+  "act": "read",
+  "evidence": "외상 산모의 태반조기박리 증상은 올해 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "trauma-pericent",
+  "keys": null,
+  "act": "read",
+  "evidence": "심초음파 진단(①)만 올해 정태오 RUSH p.9·유희철 FAST p.21에 있음; pulsus paradoxus·천자 방향·응고혈·EKG lead는 없음(심낭천자는 이름만)",
+  "n_in": 1
+ },
+ {
+  "fam": "chest-ng",
+  "keys": null,
+  "act": "read",
+  "evidence": "김태윤 p.34 횡격막 손상(좌측 장 탈장)·혈흉 흉관은 있으나 정답 근거(NG tube로 탈장 확인)는 올해 없음 – 판단 가능한 선지 1개 정도",
+  "n_in": 1
+ },
+ {
+  "fam": "chest-stern",
+  "keys": null,
+  "act": "read",
+  "evidence": "median sternotomy는 올해 어느 수업에도 없음(주관식)",
+  "n_in": 0
+ },
+ {
+  "fam": "hand-infect",
+  "keys": null,
+  "act": "read",
+  "evidence": "수부 감염 치료원칙은 올해 이내호 등 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "vasc-mod",
+  "keys": null,
+  "act": "read",
+  "evidence": "영상 modality 감별은 올해 없음(한영민 p.2 중재시술 정의만)",
+  "n_in": 0
+ },
+ {
+  "fam": "face-rstl",
+  "keys": null,
+  "act": "read",
+  "evidence": "RSTL은 올해 신진용 안면 손상·강상율 창상 수업 모두 없음(주관식)",
+  "n_in": 0
+ },
+ {
+  "fam": "tox-paraurine2",
+  "keys": null,
+  "act": "read",
+  "evidence": "sodium dithionite 소변검사는 올해 없음; 파라쿼트는 p.47 생산 취소 언급뿐이라 선지 판별 불가",
+  "n_in": 0
+ },
+ {
+  "fam": "tox-suspect3",
+  "keys": null,
+  "act": "read",
+  "evidence": "중독 의심 상황 목록은 올해 윤재철 강의록·STT(티야·탈야 전체)에서 확인 안 됨, 학습지 복원 답도 불확실",
+  "n_in": 0
+ },
+ {
+  "fam": "anes-total",
+  "keys": null,
+  "act": "back",
+  "evidence": "김연동 강의록 p.65(★) 「척추·경막외마취 – 교감신경 차단 → 혈관확장·저혈압이 가장 먼저」 · STT 약 50:32 「autonomic이 가장 먼저 떨어지기 때문에 혈압이 먼저 떨어져요」, p.59 hyperbaric 체위별 차단 높이, p.67(★) LAST 심혈관 독성 Early 고혈압·빈맥→Late 서맥·CNS 초기증상, 알레르기 rare(ester-PABA) → ①·②·③ 선지 판단 가능"
+ },
+ {
+  "fam": "anes-cspine",
+  "keys": null,
+  "act": "read",
+  "evidence": "경추 수술 마취법 선택은 올해 김연동·손지선·두아람 수업 모두 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "pain-disc",
+  "keys": null,
+  "act": "read",
+  "evidence": "대상포진(①)만 두아람 STT 약 19:35 신경병성 통증 예로 나옴; 목통증 원인질환·Spurling test는 올해 없음",
+  "n_in": 1
+ }
+]

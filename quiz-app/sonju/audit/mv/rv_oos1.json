@@ -1,0 +1,213 @@
+[
+ {
+  "fam": "tox-dose",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "정답 근거(Dose/Time principle)는 진영호 옛 총론 – 올해 윤재철 강의록·STT 없음. protein binding·Vd는 p.131·STT 약 59:17–1:00:16에 투석 제거 조건으로만 나와 오답 판정 근거로는 약함(선지 1개 수준)"
+ },
+ {
+  "fam": "hand-cong",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "수부 선천기형은 이내호 수업(STT)·슬라이드에 없음 – 강의록 PDF에 붙은 건 야첵(기출 모음) 스캔이지 강의 내용 아님. 다른 수업에도 없음"
+ },
+ {
+  "fam": "vasc-dvt",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "DVT·venography·IVC filter·May-Thurner는 올해 어느 수업에도 없음(한영민은 외상 중재시술만)"
+ },
+ {
+  "fam": "asph-pulm",
+  "keys": [
+   "sj-y-asph-pulm-2025",
+   "sj-y-asph-pulm-2023"
+  ],
+  "act": "back",
+  "evidence": "윤재철 12/1 강의록 p.31 알고리즘(rales·rhonchi → 산소·삽관·PEEP) · STT 약 38:12 「폐로 들어간 물은 흡수, 심하면 ARDS」 → pulmonary edema·fluid aspiration 판단 가능(+김소은 물리적 손상 강의록 p.53 「wet drowning: water is aspirated into the lungs」, p.60). 선지 2개 이상 올해 범위"
+ },
+ {
+  "fam": "asph-pulm",
+  "keys": [
+   "sj-y-asph-pulm-2021",
+   "sj-y-asph-pulm-2019"
+  ],
+  "act": "read",
+  "n_in": 0,
+  "evidence": "Bronchospasm·vasoconstriction·neurogenic/post-obstructive 폐부종·surfactant는 올해 윤재철·김소은(p.51–67) 강의록 어디에도 없음"
+ },
+ {
+  "fam": "burn-topi",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "국소항균제(silvadene·sulfamylon·질산은)는 올해 김찬영 강의록·STT 및 다른 수업 어디에도 없음"
+ },
+ {
+  "fam": "vasc-ras",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "신동맥 협착 원인(동맥경화·FMD·Takayasu) 혈관조영은 올해 어느 수업에도 없음"
+ },
+ {
+  "fam": "transf-irr",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "방사선 조사 대상(혈연 혈액·이식 환자) 목록은 김연동 강의록 없음(p.21 「특수제제 확인」 한 줄뿐) – 다른 수업에도 없음"
+ },
+ {
+  "fam": "burn-death",
+  "keys": [
+   "sj-y-burn-death-2018"
+  ],
+  "act": "back",
+  "evidence": "김찬영 11/30 화상 강의록 p.25 화학화상 「빨리 많은 물로 세척」, p.26 전기손상 색소뇨(myoglobin) 평가 → ①② 판단 가능, p.22 흡입 손상 진행성 부종(④)도 연결. 선지 2개 이상 올해 범위"
+ },
+ {
+  "fam": "burn-death",
+  "keys": [
+   "sj-y-burn-death-2017"
+  ],
+  "act": "read",
+  "n_in": 0,
+  "evidence": "화상 원인별 사망 비율(흡입화상이 사망 주원인)은 올해 수업에 없음 – 선지 전부 원인별 빈도"
+ },
+ {
+  "fam": "face-pedfx",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "소아 안면골 골절 치료 원칙은 신진용 강의록에 없음(p.49 trapdoor만) – 다른 수업에도 없음"
+ },
+ {
+  "fam": "anes-regional",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "부위마취 적응·금기 목록은 김연동 12/3 강의록·STT 및 손지선 마취 전 관리에 없음. p.65 교감차단 저혈압으로 저혈량·판막협착을 추론하는 정도뿐"
+ },
+ {
+  "fam": "acls-brugada",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "Brugada 치료(ICD)는 정태오 ACLS 및 다른 수업에 없음(이경석 옛 문항, 주관식)"
+ },
+ {
+  "fam": "airway-o2dev",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "산소 투여 기구별 FiO2 비교는 두아람 강의록에 없음. 윤재철 외상·중독에서 「비재호흡 마스크 = 고농도 산소」만 나옴(정답 선지 1개)"
+ },
+ {
+  "fam": "airway-asthma",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "천식 환자 기계환기·auto-PEEP 처치는 올해 어느 수업에도 없음(학습지 정답도 불확실)"
+ },
+ {
+  "fam": "transf-bmt",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "골수이식 환자의 혈연 지정수혈 금기는 올해 없음. ⑤ O형 Rh(-) universal donor 정도만 윤재철(11/26 약 41:40·12/8 p.19)에서 판단 가능"
+ },
+ {
+  "fam": "transf-immu",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "혈액형 항원별 상대적 면역원성은 올해 김연동 강의록·STT에 없음"
+ },
+ {
+  "fam": "trauma-transfer",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "이송 전 처치 목록은 올해 윤재철 강의록에 없음. ② SBP 90 유지는 올해 허용적 저혈압(p.84)과 오히려 어긋나 「모두 맞다」 정답이 애매"
+ },
+ {
+  "fam": "trauma-csx",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "의식 없는 환자의 경추손상 의심 소견(priapism·횡격막 호흡 등)은 윤재철·오영민 어디에도 없음. ③ 저혈압+서맥(신경성 쇼크)만 신현백 p.25·정태오 쇼크에서 판단 가능"
+ },
+ {
+  "fam": "chest-multirib",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "늑골골절의 흉부 경막외 진통·incentive spirometry·노인 예후는 김태윤·두아람 수업에 없음. ③ 예방적 흉관 X(김태윤 p.12 uncomplicated → pain control & conservative)만 판단 가능"
+ },
+ {
+  "fam": "burn-phys",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "화상의 소장·면역·대사 변화는 김찬영 강의록에 없음. ③ 혈액량 감소 → 신부전(p.16)만 판단 가능"
+ },
+ {
+  "fam": "vasc-abi3",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "ABI 계산은 올해 어느 수업에도 없음"
+ },
+ {
+  "fam": "face-intent",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "Primary/secondary/tertiary intention 분류·화상 치유법은 올해 신진용·강상율 수업에 없음(정태오 교상 p.5에 감염 시 secondary intention 언급뿐, 화상과 무관)"
+ },
+ {
+  "fam": "face-fxgen",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "안면골 골절 빈도(비골 최다)·수술 시기·소아 금속판은 신진용 강의록에 없음(p.33 유형 표만)"
+ },
+ {
+  "fam": "tox-suspect",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "중독 의심 임상상황 목록은 올해 윤재철 강의록에 없음. ③ 원인 미상 대사성 산증(독성 알코올 p.121)만 판단 가능"
+ },
+ {
+  "fam": "tox-pqlung",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "파라쿼트는 다루지만 폐손상 기전(active uptake·NADPH·ROS)은 올해 강의록·STT에 없음"
+ },
+ {
+  "fam": "anes-spci",
+  "keys": null,
+  "act": "read",
+  "n_in": 1,
+  "evidence": "척수마취 금기 목록은 김연동 12/3 강의록에 없음. ④ 혈소판 45,000은 11/26 수혈 강의록 p.9 「척추·경막외 8만 이상」으로만 판단 가능"
+ },
+ {
+  "fam": "anes-absorb",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "차단 부위별 국소마취제 혈중농도 순서(intercostal 최고)는 김연동 강의록에 없음(p.62·68 최대용량·분할주입만)"
+ },
+ {
+  "fam": "pain-mps",
+  "keys": null,
+  "act": "read",
+  "n_in": 0,
+  "evidence": "근근막통증 증후군·통증유발점 주사는 두아람 12/8 통증 강의록·STT 및 다른 수업에 없음"
+ }
+]

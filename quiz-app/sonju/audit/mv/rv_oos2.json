@@ -1,0 +1,196 @@
+[
+ {
+  "fam": "airway-infant",
+  "keys": [
+   "sj-y-airway-infant-2021",
+   "sj-y-airway-infant-2019",
+   "sj-y-airway-infant-2018",
+   "sj-y-airway-infant-2017"
+  ],
+  "act": "read",
+  "evidence": "유·소아 기도 해부(어깨받침·깔때기형·윤상연골)는 올해 어느 수업(두아람·김소은 PBLS·윤재철 포함)에도 없음, 직형날 선지 하나만 두아람 STT 50:52에 걸림(cg_duaram.md도 범위 밖 명시)",
+  "n_in": 1
+ },
+ {
+  "fam": "airway-infant",
+  "keys": [
+   "sj-y-airway-infant-2012"
+  ],
+  "act": "read",
+  "evidence": "선지 복원 안 됨 · 유·소아 기도 해부는 올해 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "airway-narrow",
+  "keys": null,
+  "act": "read",
+  "evidence": "유아 기도 최협부(윤상연골)는 올해 두아람·김소은 PBLS 강의록·STT 어디에도 없음(이상귀 옛 강의, cg_duaram.md 범위 밖)",
+  "n_in": 0
+ },
+ {
+  "fam": "vasc-abi2",
+  "keys": null,
+  "act": "read",
+  "evidence": "ABI 계산은 올해 한영민·윤재철·이내호 등 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "vasc-ad",
+  "keys": null,
+  "act": "read",
+  "evidence": "대동맥 박리 Stanford/DeBakey 분류·intimal flap 진단은 올해 수업에 없음(김소은 p.45·신현백 p.23은 감별 목록만, 한영민 p.12는 외상성 grade)",
+  "n_in": 0
+ },
+ {
+  "fam": "tox-paraurine",
+  "keys": null,
+  "act": "back",
+  "evidence": "윤재철 12/03 중독학 강의록에서 오답 선지 4개 판단 가능 – glyphosate 제초제 p.65–67, 유기인계(parathion) p.56–64(STT 약 01:07:32–01:09:28)·carbamate 콜린성 중독, 메탄올(wood alcohol) p.111–114·135, 파라쿼트(bipyridyl) p.47–48·STT 약 01:03:05–01:04:05 – 소거로 정답 도달 가능(dithionite 소변검사 자체는 없음)"
+ },
+ {
+  "fam": "acls-cannon",
+  "keys": null,
+  "act": "read",
+  "evidence": "VT의 cannon A wave(AV dissociation)는 올해 어느 수업에도 없음(이경석 옛 문항)",
+  "n_in": 0
+ },
+ {
+  "fam": "shk-gut",
+  "keys": null,
+  "act": "read",
+  "evidence": "「gut = central organ」은 올해 신현백·정태오·양재도 등 어느 수업에도 없음(정연준 옛 강의록)",
+  "n_in": 0
+ },
+ {
+  "fam": "transf-gvhd",
+  "keys": null,
+  "act": "read",
+  "evidence": "방사선 조사로 수혈 GVHD 예방은 올해 김연동(p.21 한 줄)·윤재철 12/8 등 어디서도 설명 없음(cg_kimyeondong.md 조용곤 문제 범위 밖)",
+  "n_in": 0
+ },
+ {
+  "fam": "phys-dcsrisk",
+  "keys": null,
+  "act": "read",
+  "evidence": "감압병 유발요인(비만·찬물·운동)은 올해 김소은 물리적 손상 강의록·STT에 없음(기전·type·치료만), 다른 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "tox-pqlung2",
+  "keys": null,
+  "act": "read",
+  "evidence": "파라쿼트 폐손상 기전(NADPH·superoxide·제2형 세포)은 올해 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "pain-tpi",
+  "keys": null,
+  "act": "read",
+  "evidence": "통증유발점 주사는 올해 두아람·김연동 등 어느 수업에도 없음(손지선 ~2021 만성통증, cg_pain.md 범위 밖)",
+  "n_in": 0
+ },
+ {
+  "fam": "airway-aado2",
+  "keys": null,
+  "act": "read",
+  "evidence": "폐포가스방정식·AaDO2 계산은 올해 어느 수업에도 없음(cg_duaram.md 범위 밖 명시)",
+  "n_in": 0
+ },
+ {
+  "fam": "shk-drunk",
+  "keys": null,
+  "act": "read",
+  "evidence": "음주 상태 쇼크 평가(혈압이 가장 도움)는 올해 신현백·정태오·양재도 등 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "transf-ugib",
+  "keys": null,
+  "act": "read",
+  "evidence": "상부위장관 출혈 restrictive vs liberal 연구 수치는 어느 수업에도 없고 학습지 정답도 없음 – 채점 불가",
+  "n_in": 0
+ },
+ {
+  "fam": "trauma-neck",
+  "keys": null,
+  "act": "read",
+  "evidence": "경부 손상 hard/soft sign은 올해 어느 수업에도 없음(유희철 p.12는 zone·platysma만 – 핵심 아님)",
+  "n_in": 0
+ },
+ {
+  "fam": "trauma-spineop",
+  "keys": null,
+  "act": "read",
+  "evidence": "척추손상 응급수술 적응증은 올해 윤재철·오영민(SLICS만) 수업에 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "trauma-limb",
+  "keys": null,
+  "act": "read",
+  "evidence": "사지손상 부목·견인 정렬 원칙은 올해 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "chest-pcc",
+  "keys": null,
+  "act": "read",
+  "evidence": "심막천자 술기(응고 혈액이면 open pericardiotomy)는 올해 김태윤·정태오·윤재철 수업에 없음(심낭천자 이름만)",
+  "n_in": 0
+ },
+ {
+  "fam": "hand-rom",
+  "keys": null,
+  "act": "read",
+  "evidence": "손 관절 ROM은 올해 이내호 등 어느 수업에도 없음(해부학 지식)",
+  "n_in": 0
+ },
+ {
+  "fam": "vasc-avm",
+  "keys": null,
+  "act": "read",
+  "evidence": "혈관 기형 영상 진단은 올해 한영민 등 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "face-debr",
+  "keys": null,
+  "act": "read",
+  "evidence": "괴사조직 제거의 효과(육아조직 bed·세균 부담)는 올해 신진용·강상율 등 수업에 없음(신진용 p.5 irrigation & debridement 한 줄뿐)",
+  "n_in": 0
+ },
+ {
+  "fam": "tox-abuse",
+  "keys": null,
+  "act": "read",
+  "evidence": "소아 중독의 아동학대·방임 의심 소견은 올해 윤재철·김소은 등 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "tox-suspect2",
+  "keys": null,
+  "act": "read",
+  "evidence": "중독 의심 상황 목록은 올해 수업에 없음, 대사성 산증 선지 하나만 윤재철 수업에 걸림",
+  "n_in": 1
+ },
+ {
+  "fam": "tox-pqlung3",
+  "keys": null,
+  "act": "read",
+  "evidence": "파라쿼트 폐손상 기전은 올해 어느 수업에도 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "anes-sevo",
+  "keys": null,
+  "act": "read",
+  "evidence": "흡입마취제의 장기별 효과(CO·뇌대사·신혈류·근이완 증강)는 올해 김연동·두아람·손지선 수업에 없음",
+  "n_in": 0
+ },
+ {
+  "fam": "mon-bpind",
+  "keys": null,
+  "act": "back",
+  "evidence": "두아람 12/4 환자 감시에서 오답 선지 3개 판단 가능 – 큰 커프가 오류 적음 STT 4교시 약 09:28–10:23 「큰 걸 쓴다고 해서 측정 오류가 많이 생기지는 않아요」, 불안정 환자는 직접 동맥압 강의록 p.48 ★, 수축기압 = 커프를 빼면서 처음 소리 STT 4교시 약 07:28 (정답 커프 높이는 강의록에 없음)"
+ }
+]
