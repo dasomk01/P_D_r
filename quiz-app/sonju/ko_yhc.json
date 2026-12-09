@@ -1,0 +1,266 @@
+{
+"s21-01": {
+"Hollow viscus injury": "위장관(hollow viscus) 손상",
+"Tension pneumothorax": "긴장성 기흉(tension pneumothorax)",
+"Intracranial mass lesion": "두개 내 종괴 병변(mass lesion)",
+"Urethral disruption": "요도 파열(urethral disruption)",
+"Facial fracture": "안면부 골절(facial fracture)"
+},
+"s21-02": {
+"E – Completely undress the patient, but prevent hypothermia": "E – 환자의 옷을 모두 벗기되 저체온은 예방한다",
+"A – Intubate first; C-spine protection can wait": "A – 경추 보호보다 기관삽관이 먼저이며 경추는 나중에 본다",
+"C – Fluid infusion takes priority over hemorrhage control": "C – 순환 평가에서는 지혈보다 수액 투여가 먼저다",
+"D – Evaluate solid organ injury with abdominal CT": "D – 복부 CT로 장기 손상을 평가하는 단계이다",
+"Head-to-toe examination is completed in the primary survey": "Head-to-toe 진찰은 primary survey에서 끝낸다"
+},
+"s21-03": {
+"Platysma penetration – consider surgical exploration": "Platysma 근육이 열린 상태면 수술(탐색)을 고려해야 한다",
+"Zone II injury – observe if stable after angiography": "Zone II 손상은 혈관조영 후 안정되면 경과 관찰한다",
+"Zone I/III injury – immediate surgery regardless of hemodynamics": "Zone I·III 손상은 혈역학 상태와 관계없이 즉시 수술한다",
+"Cervical collar should not be applied": "경부 관통상에서는 경추보호대를 채우지 않는다",
+"Platysma penetration – skin closure and outpatient follow-up": "Platysma가 열려도 피부만 봉합하고 외래에서 추시한다"
+},
+"s21-04": {
+"Intra-abdominal": "복강 내",
+"Intrathoracic": "흉강 내",
+"Intracranial": "두개 내",
+"Thigh soft tissue": "대퇴부 연부조직",
+"Face and scalp": "안면부·두피"
+},
+"s21-05": {
+"Spleen and liver injury": "비장·간 손상",
+"Pancreatic injury": "췌장 손상",
+"Duodenal injury": "십이지장 손상",
+"Bladder injury": "방광 손상",
+"Sigmoid colon injury": "S상 결장 손상"
+},
+"s21-06": {
+"Repeat every 30 minutes – early small bleeding may be missed": "초기 소량 출혈은 놓칠 수 있어 30분 간격으로 반복한다",
+"Examines 6 abdominal sites with a 7.5 MHz probe": "7.5 MHz 고주파 탐촉자로 복부 6부위를 검사한다",
+"Sensitivity for hemoperitoneum in blunt trauma is 95–100%": "둔상 혈복강 진단의 민감도는 95–100%이다",
+"Can be performed only by experienced radiologists": "숙련된 영상의학과 의사만 시행할 수 있다",
+"Most accurate test for pancreatic and retroperitoneal injury": "췌장·후복막 장기 평가에 가장 정확한 검사이다"
+},
+"s21-07": {
+"Total 250 cc, Morison pouch 100 cc": "전체 250 cc, Morison pouch 100 cc",
+"Total 100 cc, Morison pouch 50 cc": "전체 100 cc, Morison pouch 50 cc",
+"Total 500 cc, Morison pouch 250 cc": "전체 500 cc, Morison pouch 250 cc",
+"Total 1,000 cc, Morison pouch 500 cc": "전체 1,000 cc, Morison pouch 500 cc",
+"Total 50 cc, Morison pouch 10 cc": "전체 50 cc, Morison pouch 10 cc"
+},
+"s21-08": {
+"Morison pouch (hepatorenal space, RUQ)": "Morison pouch(간–신장 사이, 우상복부)",
+"Splenorenal space (LUQ)": "Splenorenal 공간(비장–신장 사이, 좌상복부)",
+"Douglas cul-de-sac (pelvis)": "Douglas cul-de-sac(골반)",
+"Pericardial space (subxiphoid)": "심낭(검상하부 pericardial space)",
+"Left pleural space": "좌측 늑막강"
+},
+"s21-09": {
+"Positive in a stable patient – usually followed by CT": "안정된 환자에서 초음파가 양성이면 보통 CT를 이어서 시행한다",
+"Negative in a stable patient – CT is still mandatory": "안정된 환자에서 초음파가 음성이어도 반드시 CT를 찍는다",
+"Not operator-dependent": "검사자의 숙련도에 영향을 받지 않는다",
+"Excellent for pancreatic and retroperitoneal injury": "췌장·후복막 장기 손상 평가에 우수하다",
+"Much less accurate than DPL for hemoperitoneum": "혈복강 검출 정확도가 DPL보다 크게 떨어진다"
+},
+"s21-10": {
+"Mesenteric, bowel or bladder injury": "장간막·장관·방광 손상",
+"Subcapsular hepatic hematoma": "간 피막하 혈종",
+"Splenic hilar vascular injury": "비장 문부 혈관 손상",
+"Subcapsular renal hematoma": "신장 피막하 혈종",
+"Adrenal hemorrhage": "부신 출혈"
+},
+"s21-11": {
+"Hemodynamically unstable blunt trauma": "혈역학적으로 불안정한 둔상 환자",
+"Stable patient with equivocal abdominal exam": "복부 진찰 소견이 애매한 혈역학적 안정 환자",
+"Closed head injury": "폐쇄성 두부 손상 환자",
+"Spinal cord injury": "척수 손상 환자",
+"Stable patient with hematuria": "혈뇨가 있는 안정 환자"
+},
+"s21-12": {
+"Laparotomy": "개복술(laparotomy)",
+"Abdominal CT for injury grading": "복부 CT로 손상 등급 확인",
+"More fluid and observation": "수액을 더 주며 경과 관찰",
+"Repeat FAST in 30 minutes": "30분 뒤 FAST 반복 후 결정",
+"Diagnostic peritoneal lavage (DPL)": "진단적 복강세척술(DPL)"
+},
+"s21-13": {
+"Hemostasis": "지혈(hemostasis)",
+"Debridement of devitalized tissue": "괴사 조직(devitalized tissue) 제거",
+"Drainage": "배액관 삽입(drainage)",
+"Restoration of bowel continuity": "장관 연속성 복원(문합)",
+"Broad-spectrum antibiotics": "광범위 항생제 투여"
+},
+"s21-15": {
+"Transfusion requirement < 4 units": "수혈 필요량 4 unit 미만",
+"No clear indication for laparotomy (e.g. peritoneal signs)": "복막자극징후 등 뚜렷한 개복 적응증이 없음",
+"Low-grade liver injury (grade 1–3)": "저등급 간 손상(grade 1–3)"
+},
+"s21-16": {
+"High-grade injury in a stable patient – nonoperative management with embolization": "고등급 손상도 혈역학적으로 안정되면 색전술을 더해 비수술적으로 치료할 수 있다",
+"Grade IV or higher – laparotomy regardless of hemodynamics": "Grade IV 이상은 혈역학 상태와 관계없이 반드시 수술한다",
+"During nonoperative management – vital signs once daily": "비수술적 치료 중에는 하루 1회 활력징후만 확인하면 된다",
+"Ongoing bleeding during nonoperative management – keep transfusing and observe": "비수술적 치료 중 출혈이 계속돼도 수혈하며 끝까지 관찰한다",
+"Pancreatic injury – same nonoperative criteria as liver/spleen": "췌장 손상도 간·비장과 같은 기준으로 비수술적 치료를 한다"
+},
+"s21-17": {
+"Added to nonoperative management to reduce transfusion and operations": "수혈 필요량과 수술 횟수를 줄이려고 비수술적 치료에 추가된다",
+"Most effective for portal and hepatic vein bleeding": "문맥·간정맥 출혈에서 가장 효과적인 지혈법이다",
+"Not indicated for hepatic arterial bleeding": "간 혈류의 75%를 차지하는 간동맥 출혈은 대상이 아니다",
+"Performed before laparotomy in unstable patients": "혈역학적으로 불안정한 환자에서 개복보다 먼저 한다",
+"No further observation needed after embolization": "색전술을 하면 이후 경과 관찰은 필요 없다"
+},
+"s21-19": {
+"Clamping the hepatoduodenal ligament (15 min on, 5 min off) to reduce hepatic inflow": "간십이지장인대를 15분 차단·5분 개방을 반복해 간 유입 혈류를 줄인다",
+"Clamping the hepatic veins and IVC to block hepatic outflow": "간정맥과 하대정맥을 차단해 간 유출 혈류를 막는다",
+"Used only in trauma, not in hepatectomy": "외상에서만 쓰고 간 절제 수술에는 쓰지 않는다",
+"Mobilizing the 2nd portion of the duodenum to expose the pancreatic head": "십이지장 2부를 박리해 췌두부 뒤쪽을 노출한다",
+"Permanent ligation of the celiac trunk at the aorta": "복강동맥을 대동맥 기시부에서 영구 결찰한다"
+},
+"s21-20": {
+"Used for hypothermia, coagulopathy or severe acidosis; removed within 48–72 hours": "저체온·응고병증·심한 산증 때 쓰고 48–72시간 내 제거한다",
+"Most effective for hepatic vein and retrohepatic IVC bleeding": "간정맥·간후방 대정맥 출혈에 가장 효과적이다",
+"Arterial bleeding is adequately controlled by packing alone": "동맥성 출혈은 패킹만으로 충분히 조절된다",
+"Pads can stay over 2 weeks without infection risk": "패드는 감염 위험이 없어 2주 이상 둔다",
+"Transfer to a general ward right after packing": "패킹 직후 일반 병동으로 옮겨 관찰한다"
+},
+"s21-21": {
+"Incidence 0.07%, mortality 50% (80% with associated injuries)": "발생 0.07%, 사망률 50%(동반 손상 시 80%)",
+"Incidence 7%, mortality 5% (8% with associated injuries)": "발생 7%, 사망률 5%(동반 손상 시 8%)",
+"Incidence 0.7%, mortality 10% (20% with associated injuries)": "발생 0.7%, 사망률 10%(동반 손상 시 20%)",
+"Incidence 0.07%, mortality 10% (15% with associated injuries)": "발생 0.07%, 사망률 10%(동반 손상 시 15%)",
+"Incidence 17%, mortality 80% (100% with associated injuries)": "발생 17%, 사망률 80%(동반 손상 시 100%)"
+},
+"s21-22": {
+"Grade II injury on anticoagulants": "항응고제를 복용 중인 grade II 손상 환자",
+"Grade I injury, stable, negative abdominal exam": "Grade I 손상, 혈역학 안정, 복부 진찰 음성인 환자",
+"Grade III injury, stable, no contrast extravasation on CT": "Grade III 손상, CT 조영제 유출 없는 안정된 환자",
+"Grade II injury, no associated injury requiring surgery": "Grade II 손상, 수술이 필요한 동반 손상이 없는 환자",
+"Grade I subcapsular hematoma, hemodynamically stable": "Grade I 피막하 혈종, 혈역학적으로 안정된 환자"
+},
+"s21-23": {
+"Stable patient with a repairable grade II laceration": "봉합 가능한 grade II 열상의 안정된 환자",
+"Hemodynamic instability": "혈역학적으로 불안정한 환자",
+"Other injuries requiring immediate treatment": "다른 손상에 즉각적인 처치가 필요한 경우",
+"Extensive injury with ongoing bleeding": "광범위 손상으로 출혈이 계속되는 경우",
+"Bleeding with hilar injury": "비문부(hilar) 손상과 동반된 출혈"
+},
+"s21-24": {
+"Nonoperative management with close observation; angioembolization if needed": "비수술적 치료로 면밀히 관찰하고 필요시 색전술",
+"Emergency department laparotomy for hemostasis": "응급실에서 즉시 개복해 지혈한다",
+"Immediate anatomical hepatectomy in the operating room": "바로 수술실에서 해부학적 간절제를 한다",
+"Diagnostic peritoneal lavage to confirm hemoperitoneum": "진단적 복강세척술로 혈복강을 확인한다",
+"Analgesics and outpatient follow-up": "진통제를 처방하고 외래에서 추시한다"
+},
+"s21-25": {
+"Peritonitis due to hollow viscus perforation": "위장관 천공에 의한 복막염",
+"Hemoperitoneum due to splenic rupture": "비장 파열에 의한 혈복강",
+"Hemoperitoneum due to liver laceration": "간 열상에 의한 혈복강",
+"Pancreatitis due to pancreatic injury": "췌장 손상에 의한 췌장염",
+"Herniation due to diaphragmatic rupture": "횡격막 파열에 의한 탈장"
+},
+"s21-26": {
+"Retroperitoneal location – delayed symptoms and delayed diagnosis": "후복막 장기라 증상이 늦게 나타나 진단이 늦어지기 쉽다",
+"A single elevated serum amylase confirms pancreatic injury": "혈중 아밀라제가 한 번 오르면 췌장 손상으로 확진한다",
+"Accounts for over 40% of all abdominal injuries": "전체 복부 손상의 40% 이상을 차지하는 흔한 손상이다",
+"Penetrating injury rarely involves major vascular injury": "관통상에서는 주요 혈관 손상이 거의 동반되지 않는다",
+"Plain abdominal X-ray is best for main duct injury": "주췌관 손상 확인에는 단순 복부 X선이 가장 좋다"
+},
+"s21-28": {
+"Observe 4–6 weeks; endoscopic drainage if not resolving": "4–6주 관찰 후 안 줄면 내시경 배액 등 치료",
+"Immediate laparotomy and cyst excision": "발견 즉시 개복해 낭종을 절제한다",
+"No treatment needed – no risk of rupture": "파열 위험이 없어 치료가 필요 없다",
+"Does not occur after pancreatic injury": "췌장 손상 후에는 생기지 않는다",
+"Percutaneous drainage within 1 week": "1주 안에 반드시 경피 배액을 한다"
+},
+"s21-30": {
+"Combined suprarenal aorta and IVC injury": "신상부 대동맥과 하대정맥의 동반 손상",
+"Isolated suprarenal aortic injury": "신상부 대동맥 단독 손상",
+"Infrarenal abdominal aortic injury": "신하부 복부 대동맥 손상",
+"Renal artery injury": "신동맥 손상",
+"Superior mesenteric vein injury": "상장간막정맥 손상"
+},
+"s21-32": {
+"Instill 25 mL saline into bladder; IAP ≥ 25–30 cmH₂O": "방광에 생리식염수 25 mL 주입, IAP 25–30 cmH₂O 이상",
+"Instill 250 mL saline into bladder; IAP ≥ 10 cmH₂O": "방광에 생리식염수 250 mL 주입, IAP 10 cmH₂O 이상",
+"Instill 5 mL saline into bladder; IAP ≥ 5 cmH₂O": "방광에 생리식염수 5 mL 주입, IAP 5 cmH₂O 이상",
+"Instill 100 mL saline into bladder; IAP ≥ 50 cmH₂O": "방광에 생리식염수 100 mL 주입, IAP 50 cmH₂O 이상",
+"Instill 500 mL saline into bladder; IAP ≥ 12 mmHg": "방광에 생리식염수 500 mL 주입, IAP 12 mmHg 이상"
+},
+"s21-33": {
+"Persistent bleeding · Coagulopathy · Abdominal compartment syndrome": "지속 출혈 · 응고병증 · 복부구획증후군",
+"Intra-abdominal infection · Wound dehiscence · ARDS": "복강 내 감염 · 창상 열개 · ARDS",
+"Persistent bleeding · Wound dehiscence · ARDS": "지속 출혈 · 창상 열개 · ARDS",
+"Coagulopathy · Intra-abdominal infection · ARDS": "응고병증 · 복강 내 감염 · ARDS",
+"Abdominal compartment syndrome · Wound dehiscence · Intra-abdominal infection": "복부구획증후군 · 창상 열개 · 복강 내 감염"
+},
+"s21-34": {
+"Damage control surgery": "손상통제수술(damage control surgery)",
+"Definitive surgery such as Whipple operation": "췌십이지장절제술(Whipple) 등 근치 수술",
+"Total pancreatectomy, splenectomy and vessel ligation": "췌장·비장 전적출 및 혈관 결찰 지혈술",
+"Splenectomy and primary repair of all injured organs": "비장 절제 후 모든 손상 장기의 일차 재건",
+"Foreign body removal and drainage only": "복강 내 이물질 제거 및 배액술만 시행"
+},
+"cg-l-01": {
+"Hemodynamic stability · No clear indication for laparotomy": "Hemodynamic stability · 복막자극징후 등 개복 적응증 없음",
+"Normal mental status · Transfusion < 2 units": "Normal mental status · 수혈 필요량 2 unit 미만",
+"Low grade (1–3) · Transfusion < 2 units": "Low grade(1–3) · 수혈 필요량 2 unit 미만",
+"Normal mental status · Low grade (1–3)": "Normal mental status · low grade(1–3)",
+"No contrast extravasation on CT · Low grade (1–3)": "CT 조영제 유출 없음 · low grade(1–3)"
+},
+"cg-l-02": {
+"Repeat FAST in 30–60 minutes to check for increasing fluid": "30분–1시간 뒤 FAST를 다시 해 저류액 증가를 확인한다",
+"Discharge – small amount needs no further evaluation": "소량이므로 더 볼 필요 없이 귀가시킨다",
+"Immediate laparotomy in the emergency department": "바로 응급실에서 개복술을 시행한다",
+"Diagnostic peritoneal lavage in all cases": "진단적 복강세척술을 반드시 시행한다",
+"Repeat ultrasound at the outpatient clinic in 1 week": "1주일 뒤 외래에서 초음파를 다시 본다"
+},
+"cg-l-04": {
+"Monitor vitals and labs every 30–60 minutes; operate if bleeding persists": "30분–1시간 간격으로 활력징후·검사를 보고 출혈이 계속되면 바로 수술한다",
+"If stable, general ward with vital signs once daily": "혈역학적으로 안정되면 일반 병동에서 하루 1회 활력징후만 확인한다",
+"Continue nonoperative management despite ongoing transfusion": "수혈이 계속 필요해도 비수술적 치료를 끝까지 유지한다",
+"Embolization is not allowed once nonoperative management starts": "비수술적 치료를 시작하면 색전술은 할 수 없다",
+"Nonoperative management even where close observation is impossible": "관찰이 어려운 병원이라도 비수술적 치료가 원칙이다"
+},
+"cg-l-05": {
+"Pringle – hepatic inflow occlusion / Kocher – exposure of duodenum and pancreatic head": "Pringle – 간 유입 혈류 차단 / Kocher – 십이지장·췌두부 뒤쪽 노출",
+"Pringle – exposure of duodenum and pancreatic head / Kocher – hepatic inflow occlusion": "Pringle – 십이지장·췌두부 뒤쪽 노출 / Kocher – 간 유입 혈류 차단",
+"Pringle – hepatic vein and IVC outflow occlusion / Kocher – splenic hilum exposure": "Pringle – 간정맥·하대정맥 유출 차단 / Kocher – 비장문 혈관 노출",
+"Pringle – celiac trunk ligation / Kocher – retrohepatic IVC exposure": "Pringle – 복강동맥 결찰 / Kocher – 간후방 하대정맥 노출",
+"Pringle – hepatic inflow occlusion / Kocher – pelvic retroperitoneum exposure": "Pringle – 간 유입 혈류 차단 / Kocher – 골반 후복막 노출"
+},
+"cg-l-06": {
+"Grade IV (> 25 mmHg) – decompression and tension-free temporary abdominal closure": "Grade IV(> 25 mmHg) – 감압술을 하고 복벽은 긴장 없이 임시 폐쇄",
+"Grade II (16–20 mmHg) – diuretics and observation": "Grade II(16–20 mmHg) – 이뇨제 투여 후 관찰",
+"Grade III (21–25 mmHg) – tight fascial closure": "Grade III(21–25 mmHg) – 복벽을 단단히 봉합",
+"Grade I (12–15 mmHg) – normal range, observation": "Grade I(12–15 mmHg) – 정상 범위로 관찰",
+"Grade IV (> 25 mmHg) – fluid restriction and 24-hour observation": "Grade IV(> 25 mmHg) – 수액 제한 후 24시간 관찰"
+},
+"pic-c-06": {
+"Mandatory surgical exploration": "반드시 열어서 탐색(exploration)한다",
+"Observe without opening if not expanding": "혈종이 커지지 않으면 열지 않고 관찰한다",
+"Angioembolization only, no surgery": "혈관조영 색전술만 하고 수술은 하지 않는다",
+"Pringle maneuver and observation": "Pringle 술기로 유입 혈류를 막고 관찰한다",
+"Pelvic fixation first, without exploration": "골반 골절 고정을 먼저 하고 열지 않는다"
+},
+"pic-c-07": {
+"Hepatic vein or retrohepatic IVC injury": "간정맥(hepatic vein) 또는 간후방 대정맥 손상",
+"Proper hepatic artery injury": "고유간동맥(proper hepatic artery) 손상",
+"Main portal vein injury": "문맥(portal vein) 본간 손상",
+"Small superficial parenchymal laceration": "간 실질의 작은 표재성 열상",
+"Cystic artery injury": "담낭동맥(cystic artery) 손상"
+},
+"tb2-yjc-02": {
+"Subxiphoid (pericardium) · RUQ · LUQ · Retroperitoneum": "심낭(subxiphoid) · 우상복부(RUQ) · 좌상복부(LUQ) · 후복막(retroperitoneum)",
+"Bilateral pleural spaces · RUQ · LUQ · Pelvis": "양측 흉막강 · 우상복부(RUQ) · 좌상복부(LUQ) · 골반(pelvic)",
+"Subxiphoid (pericardium) · Peripancreatic · LUQ · Pelvis": "심낭(subxiphoid) · 췌장 주위 · 좌상복부(LUQ) · 골반(pelvic)",
+"RUQ · LUQ · Pelvis · Periaortic": "우상복부(RUQ) · 좌상복부(LUQ) · 골반(pelvic) · 대동맥 주위",
+"Subxiphoid (pericardium) · RUQ · LUQ · Pelvis": "심낭(subxiphoid) · 우상복부(RUQ) · 좌상복부(LUQ) · 골반(pelvic)"
+},
+"tb2-yjc-03": {
+"Pancreatic fistula": "췌장 누공(pancreatic fistula)",
+"Pancreatic pseudocyst": "췌장 가성낭종(pancreatic pseudocyst)",
+"Acute acalculous cholecystitis": "급성 무결석 담낭염",
+"Duodenal obstruction from intramural hematoma": "십이지장 벽내 혈종에 의한 폐쇄",
+"Diabetes mellitus from endocrine insufficiency": "내분비 기능 저하에 의한 당뇨병"
+}
+}
