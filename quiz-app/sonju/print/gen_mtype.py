@@ -90,11 +90,12 @@ def card(tag, stem, ch, ans, basis, exps, k=None, full=True, note=''):
     s += '<div class="st">%s</div>' % e(stem)
     if k and not k.endswith('vf10d-2016'): s += img_tag(k)
     if ch: s += chgrid(ch)
-    s += '<div class="ans"><div class="al">정답 %s</div>' % anss(ans)
+    s += '<div class="ans"><div class="hl">해설</div>'
     if basis: s += '<div class="bs">%s</div>' % basis
     if note: s += '<div class="bs">%s</div>' % note
-    if k: s += yrbox(k)
     if exps: s += expl(ch, exps, ans, full)
+    if k: s += yrbox(k)
+    s += '<div class="al">정답 %s</div>' % anss(ans)
     s += '</div></div>'
     return s
 
@@ -142,8 +143,8 @@ for f in ['tq_rx_acls.py', 'tq_rx_shock.py']:
                 n = qno()
                 s = '<div class="q"><div class="qh"><span class="no">%d</span> <span class="tag">변형 · 공통 선지</span></div>' % n
                 s += '<div class="st">%s</div>' % e(stem)
-                s += '<div class="ans"><div class="al">정답 %s</div><div class="bs">%s</div>%s</div></div>' % (
-                    anss(ans), html.escape(clean(basis)), expl(list(ch2), exps, ans, False))
+                s += '<div class="ans"><div class="hl">해설</div><div class="bs">%s</div>%s<div class="al">정답 %s</div></div></div>' % (
+                    html.escape(clean(basis)), expl(list(ch2), exps, ans, False), anss(ans))
                 out.append(s)
 
 # ---------- 3. 다른 교수님 ----------
@@ -185,11 +186,12 @@ h3{font-size:9.8pt;margin:8px 0 3px;color:#1b4b8a;break-after:avoid}
 .common{background:#eef3fa;border:1px solid #9db3d3;border-radius:4px;padding:4px 6px;margin:2px 0 5px;break-inside:avoid}
 .cl{font-weight:bold;color:#1b4b8a;font-size:8pt}
 .ans{border-top:1px dashed #aaa;margin-top:2px;padding-top:2px;font-size:7.9pt}
-.al{font-weight:bold;color:#b00020}
+.al{font-weight:bold;color:#b00020;text-align:right;margin-top:1px}
+.hl{font-weight:bold;color:#555;font-size:7.6pt}
 .bs{color:#222}
 .ex{color:#333;margin-top:1px}
 .ex span{margin-right:5px}
-.ex .ok b{color:#b00020}.ex .xx b{color:#666}
+.ex .ok b{color:#666}.ex .xx b{color:#666}
 .fig{max-width:62%;max-height:120px;display:block;margin:2px 0}
 .vp{margin:0 0 5px;break-inside:avoid}
 .vph{font-weight:bold;font-size:9pt;border-left:3px solid #1b4b8a;padding-left:4px}
