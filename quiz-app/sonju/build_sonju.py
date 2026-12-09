@@ -139,8 +139,12 @@ def tiya(m):
     r=random.Random(int(hashlib.md5(k.encode()).hexdigest(),16)); idx=list(range(len(ch)))
     if area=='형성평가' and not stem.startswith(('🤍','💜')): stem='🤍형성평가 '+stem
     if '원문' not in src: r.shuffle(idx)   # 형성평가 원문은 선지 순서 그대로
-    ch=[ch[i] for i in idx]; exps=[exps[i] for i in idx]; ans=idx.index(ans-1)+1
-    if not (len(ch)==5 or '원문' in src and len(ch) in (4,5)) or len(exps)!=len(ch) or not 1<=ans<=len(ch): errs.append((k,len(ch),len(exps),ans))
+    multi=isinstance(ans,(list,tuple))   # R형(모두 고르기, 사용자 12/9 「정태오 M형 변형」): 정답 여러 개·선지 6–15개
+    ch=[ch[i] for i in idx]; exps=[exps[i] for i in idx]
+    ansL=sorted(idx.index(a-1)+1 for a in ans) if multi else [idx.index(ans-1)+1]; ans=ansL[0]
+    if multi:
+      if not (6<=len(ch)<=15 and len(exps)==len(ch) and 1<=len(ansL)<len(ch)): errs.append((k,len(ch),len(exps),ansL))
+    elif not (len(ch)==5 or '원문' in src and len(ch) in (4,5)) or len(exps)!=len(ch) or not 1<=ans<=len(ch): errs.append((k,len(ch),len(exps),ans))
     tb=TYB.get(k)
     if not tb and src.startswith('티야방'): tb=(src.split()[1],'')
     if tb and tb[1]: basis='📌 티야방('+tb[0]+'): '+tb[1]+'\n\n'+basis
@@ -156,7 +160,7 @@ def tiya(m):
     fv=k.startswith('fv-')   # 🤍 형성평가 변형 태그(사용자 12/8 「안 헷갈리게」)
     # cg=False   # 출제경향 예상문제도 그냥 티야(사용자 요청 12/3) – 🔥 표시·칩 없음, 근거 줄의 교수 발언은 그대로
     items.append(dict(k=P+k,area=area,prof=prof,sec=sec,cg=cg,fv=fv,meta=('📍티야 출처: '+OVR[k][1]+' · ' if area=='티야' and k in OVR and not tb else '')+('📌티야방 · ' if tb else '')+(topic+' · ' if topic else '')+'근거: '+src,tyb=bool(tb),
-      year='',type='객',rep=1,stem=stem,choices=ch,ans=[ans],imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=exps,ai=''))
+      year='',type='객',rep=1,stem=stem,choices=ch,ans=ansL,imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=exps,ai=''))
 for m in MODS:
   tiya(m)
   for ys,ym in YSEC.items():
@@ -240,7 +244,7 @@ ym=[i for i in items if i['area']=='야마']
 print('야마',len(ym),'킹야(2회)',sum(i['rep']==2 for i in ym),'킹킹야(3회+)',sum(i['rep']>=3 for i in ym),'확인필요',len([i for i in ym if i.get('excl')]))
 ny=[i for i in items if i['area'] not in ('야마','형성평가')]
 print('정답위치',sorted(collections.Counter(i['ans'][0] for i in ny).items()))
-long=[i['k'] for i in ny if len(i['choices'][i['ans'][0]-1])>1.6*max(len(c) for j,c in enumerate(i['choices']) if j!=i['ans'][0]-1)]
+long=[i['k'] for i in ny if len(i['ans'])==1 and len(i['choices'][i['ans'][0]-1])>1.6*max(len(c) for j,c in enumerate(i['choices']) if j!=i['ans'][0]-1)]
 print('answer-much-longer',len(long),long)
 print('야마 선지별 해설',sum(bool(i['exps']) for i in ym if i['choices']),'/',sum(1 for i in ym if i['choices']))
 STEMX=gl('stemfix_*.py','STEMX')   # {카드키(sj- 뺀 것): 새 문제 글} – 흐린 그림 등 보완(사용자 메모)
