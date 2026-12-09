@@ -1,0 +1,6 @@
+[
+ {"fam":"postop-woundser","keys":null,"act":"oos","n_in":0,"evidence":"12/9 정연준 재점검 – 장액종(seroma)·창상 열개·혈종 감별은 올해 정연준 강의록(51쪽, 수술 전 준비만)·STT 5–6교시, 양재도 「외과 수술후 관리」 어디에도 없음"},
+ {"fam":"postop-bowel","keys":null,"act":"oos","n_in":0,"evidence":"12/9 정연준 재점검 – 장 부위별 운동 회복 시간(소장·위·대장)은 올해 강의록·STT에 없음"},
+ {"fam":"postop-stress","keys":null,"act":"read","n_in":1,"evidence":"양재도 12/9 「외과 수술후 관리」 p.8 Effect of pain – Endocrine: catecholamine·cortisol·glucagon만(①④). renin·aldosterone·thyroxine은 올해 자료에 없어 학습지 정답 ③ 근거 확인 못 함"},
+ {"fam":"postop-hypo","keys":null,"act":"read","n_in":1,"evidence":"수술 중 저체온의 감염 증가(정답 ③)는 올해 정연준·양재도 자료에 없음 – 저체온의 혈관 수축·응고 저하만 다른 수업에서 다룸"}
+]
