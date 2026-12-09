@@ -7,7 +7,7 @@ CLS = {
  'face-parotid': '🔎 강의록 p.18 그림(같은 그림 – a 이주·b 윗입술 중간, 고근)·p.25 「middle third of a line from the tragus to the midpoint of the upper lip; crosses the masseter / Buccal branch … often injured together」·STT 약 08:06 「버칼 브랜치하고 … 페로티드 덕트 두 가지를 주의」 → 2023 ③·2022 ③ 그대로 맞음.',
  'face-mand': '🔎 강의록 p.61 「Condyle (36%) – Body – Angle – Symphysis – Ramus – Alveolus – Coronoid」 → 2022 ④(Condyle) 맞음 / 2023은 선지 ①이 condyle인데 학습지 정답 칸 ④ → ①로 수정(ansfix).',
  'face-npwt': '🔎 올해 12/3 「안면 손상」 수업엔 NPWT 없음(2019–2021 신진용 「성형외과 입문」 창상 수업 내용) – 학습지 정답 ③(괴사조직, VAC 금기) 유지.',
- 'face-blister': '🔎 올해 수업엔 화상 물집 없음. 강의록 p.10은 찰과상에 hydrocolloid·foam 사용(STT 약 03:46 「듀오덤같이 덤으로 끝나는」) – 화상 물집엔 쓰지 말라는 건 2019 수업 내용 → 학습지 ① 유지.',
+ 'face-blister': '🔎 올해 신진용 수업엔 화상 물집 없음(김찬영 화상 p.28은 수포 제거 판단만, STT 11/30 약 38:05). 신진용 강의록 p.10은 찰과상에 hydrocolloid·foam 사용(STT 약 03:46 「듀오덤같이 덤으로 끝나는」) – 화상 물집엔 쓰지 말라는 건 2019 수업 내용 → 학습지 ① 유지.',
  'face-intent': '🔎 올해 수업엔 없음(2019 티야) – 학습지 ② 유지.',
  'face-debr': '🔎 올해 강의록 p.5 「Irrigation and debridement: … meticulous removal of hematoma and embedded foreign material」만 – 학습지 ③ 유지.',
  'face-r9': '🔎 올해 수업엔 없음(2019 티야, 성인 rule of nines) – 등 18 + 한쪽 팔 앞 4.5 = 22.5%, 학습지 ④ 유지.',
