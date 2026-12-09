@@ -258,6 +258,12 @@ for i in items:
   if i['area']!='야마' and any(n.startswith('국시 기출') for n in i['notes']): i['fh']=i['ks']=True
 print('메모 답',sum(any(n.startswith('💬 메모 답') for n in i['notes']) for i in items),'/',len(MA),'키없음',[k for k in MA if P+k not in keys])
 print('형성평가',sum(bool(i.get('fh')) and not i.get('ks') for i in items),'국시',sum(bool(i.get('ks')) for i in items))
+try:
+  import jy4 as _J4   # 정연준 「시험 4문제」 주제 표시 → 칩 🎯
+  for i in items:
+    if i.get('fam') in _J4.FAMS or i['k'][len(P):] in _J4.KEYS: i['jy4']=True
+  print('정연준 4문제 주제',sum(bool(i.get('jy4')) for i in items))
+except ImportError: pass
 if os.environ.get('DUMP'): json.dump(items,open(os.environ['DUMP'],'w'),ensure_ascii=False)
 if not items:   # 빈 앱: 안내 카드 하나
   items=[dict(k=P+'hello',area='안내',prof='',sec='시작',meta='',year='',type='주',rep=1,stem='손상과 주술기의학 문풀 앱이 준비됐어요. 수업이 끝날 때마다 티야(수업 기반)·야마(학습지 기출)를 채워 갈게요.',choices=[],ans=[],imgs=[],vis=[],notes=[],basis='',exps=[],ai='')]
