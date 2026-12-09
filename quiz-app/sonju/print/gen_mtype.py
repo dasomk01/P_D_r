@@ -65,10 +65,10 @@ def qno():
     Q[0] += 1; return Q[0]
 
 CH = {
- 'y-acls-vf10c-2016': ('①②③⑤⑧⑫⑬', '①②③⑤⑧⑬', ['⑫ vasopressin 빠짐 – AHA 2015부터 심정지 알고리즘에서 삭제(epinephrine보다 이득 없음), 정태오 STT 약 40:39 「지금은 거의 안 씁니다」. 강의록 p.86–87 슬라이드엔 옛 알고리즘이라 아직 남아 있음', '⑧ amiodarone 200 mg은 복원 용량 – 올해 기준 300 mg, 다음 150 mg', '제세동 = 비동기 200 J(이상성). 동기화(⑪)·100 J(④)는 여전히 오답']),
+ 'y-acls-vf10c-2016': ('①②③⑤⑧⑫⑬', '①②③⑤⑧⑬', ['⑫ vasopressin 빠짐 – AHA 2015부터 심정지 알고리즘에서 삭제(epinephrine보다 이득 없음), 정태오 STT 약 40:39 「지금은 거의 안 씁니다」. 강의록 p.86–87 슬라이드엔 옛 알고리즘이라 아직 남아 있음', '⑧ amiodarone 200 mg은 복원 용량 – 올해 기준 300 mg, 다음 150 mg. 원래 교수님 정답에 들어 있어 정답 유지(다른 정리본은 용량 틀려서 오답 처리 – 시험지에 용량이 진짜 틀리게 나오면 빼기)', '제세동 = 비동기 200 J(이상성). 동기화(⑪)·100 J(④)는 여전히 오답']),
  'y-acls-vf10d-2016': ('⑤⑧⑫', '⑤⑧', ['⑫ vasopressin 빠짐(위와 같은 이유) → 10분 동안 쓴 약은 epinephrine + amiodarone만']),
  'y-acls-asys-2019': (None, None, ['답 그대로 – 무수축은 shock 없음, CPR + epinephrine 1 mg 3–5분마다(강의록 p.86–87)', '맥박 확인 반복은 압박 중단만 늘려 여전히 오답']),
- 'y-acls-vfcommon-2019': (None, None, ['답 그대로 ①③⑤⑦', '⑤ amiodarone 용량은 복원상 숫자 – 올해 기준 300 mg(다음 150 mg)']),
+ 'y-acls-vfcommon-2019': (None, None, ['답 그대로 ①③⑤⑦', '⑤ amiodarone 30 mg은 복원 숫자 오류로 봄 – 올해 기준 300 mg(다음 150 mg, STT 약 39:39). 시험지에 용량이 진짜 틀리게 나오면 빼기']),
  'y-acls-vf10b-2018': (None, None, ['답 그대로 ⑤⑧(epinephrine + amiodarone)', 'vasopressin은 올해 기준 안 씀(STT 약 40:39)']),
  'y-acls-vf45-2014': (None, None, ['답 그대로 ②⑦', '압박 속도: 당시 「분당 100회」 → 지금은 100–120회(STT 약 03:57·04:54). 100회도 범위 안이라 정답', '④ vasopressin: 당시 「epinephrine 대체 가능」 → 지금은 거의 안 씀']),
  'y-acls-pea-2014': (None, None, ['답 그대로 ②③', '전문기도 후 환기: 지금은 6초마다 1회(분당 10회) → ① 「10–12회」는 여전히 오답', '④ vasopressin·⑤ atropine은 지금 심정지 알고리즘에서 빠짐']),
@@ -87,6 +87,26 @@ CH = {
  'y-chest-tube-2014': ('b, e, f(?) – 복원자도 c·f 불확실', '채점 제외(앱) · 올해 기준 a·c·d는 확실히 틀림', ['a 틀림: 공기는 위·액체는 아래(STT 4교시 약 21:18) / c 틀림: 항응고제 꼭 확인(약 27:56) / d 틀림: 늑골 「위쪽」 가장자리(강의록 p.9)', 'b·e(시술 후 chest PA, 기계환기 중 긴장성 기흉)는 올해 수업엔 없음, f(재팽창 폐부종)는 「천천히 빼라」(3교시 약 09:07)와 맞음']),
  'y-abd2-nom-2021': (None, None, ['같은 문제 2019 객23(②④)·2017·2016 주관식(2가지 쓰기)로 반복 출제', '답 그대로 ②④ – 유희철 STT 약 25:11 「가장 중요한 게 빨간 걸로… 혈역학적 안정, 그다음에 복강 내 동반장기 손상」(강의록 p.40·56)']),
 }
+CH.update({
+ 'y-acls-tdpcase-2013': (None, None, ['답 그대로 ②④ – 지문이 「반복되었다」(저절로 멈췄다 다시 생김) → 재발 방지 = Mg + overdrive pacing',
+     '올해 윤재철 중독 강의록 p.12–13 「torsades → magnesium sulfate, 불응성이면 overdrive pacing」(STT 12/3 약 39:36) – overdrive pacing은 올해 수업에도 있음',
+     '정태오 STT 약 44:55 「마그네슘을 줘야 된다」, 약 56:33 「토사드 때는 똑같이 치료하되(무맥 VT처럼 제세동) 마그네슘을 더해서」 → 무맥으로 계속되는 TdP라면 ②⑤. 다른 정리본의 「②⑤」는 이 발언 기준',
+     '시험에서 「맥박 없음·지속」 단서가 있으면 ⑤ 제세동, 「반복·재발 방지」면 ④']),
+ 'tox30': ('ㄱ, ㄷ, ㅅ (학습지 복원 답)', 'ㄱ, ㄴ, ㅂ', ['학습지 p.144–145(2012 객17 해설, 진영호 ppt 12–13) 목록: unexplained change in mental status / psychiatric patient with sudden decompensation / trauma victim (설명 안 되는 교통사고·추락) / metabolic acidosis of unknown etiology',
+     'ㄷ 틀림: 목록은 원인 미상의 대사성 「산증」 – 알칼리증 아님 / ㅅ 틀림: 「과격해지기보다는 갑작스러운 decompensation」(학습지 해설)',
+     '올해 윤재철 강의록·STT엔 이 목록이 없음(앱에선 범위 외) – ']),
+ 'tox31': (None, None, ['답 그대로 ①④⑤⑥',
+     '올해 윤재철 STT 약 1:46:35–1:47:28 「anion gap 증가 대사성 산증 = 케톤산증, 젖산혈증, 독성물질, 신부전(STT엔 「심부전」으로 받아써짐) – 4가지 알아야」 → ① DKA',
+     '강의록 p.99 salicylate 「early respiratory alkalosis → elevated anion gap metabolic acidosis」 → ④ / p.9 isoniazid 「seizures, metabolic acidosis, protracted coma」 → ⑤',
+     '⑥ 에탄올은 올해 수업에선 해독제로만 나옴(AG 원인으론 학습지 MUDPILES) / ② 리튬 = 활성탄 무효·투석 대상 ③ 만니톨 = 삼투압차 ⑧ 파라쿼트 = AG 원인 아님']),
+ 'y-fluid-dz-2011': (None, None, ['답 ③⑤ – 학습지에 정답 상자 없음, 출제 교수 미상(2011)', '올해 수업엔 없는 역학 문제']),
+ 'cirr': (None, None, ['답 ②③④ – Child-Pugh: encephalopathy, ascites, total bilirubin, albumin, PT(INR) (학습지 p.441, 정연준 강의록 슬라이드 26)',
+     '⚠ 정연준 「수술 전 환자 관리」는 오늘(12/9) 5–6교시 – 강의록·STT 아직 안 올라옴 → 학습지 기준. 올라오면 다시 확인 필요',
+     '함정: ① direct bilirubin(× – total) ⑤ aPTT(× – PT)']),
+ 'wound': (None, None, ['④ 창상감염: POD 5–6 rubor·calor·tumor·dolor(발적·열감·종창·통증) / ③ 장액종: 술후 1–2주, 발적·압통 없음, fluctuation, 맑은 노란 액 → aspiration (학습지 p.449–450)',
+     '혈종: 통증 O 열감 X, 보라색 변색 / 창상열개: fascia 봉합 기술 오류 / 내장탈출: 응급',
+     '⚠ 정연준 「수술 전·후 관리」 12/9 수업 자료 아직 없음 → 학습지 기준. 「킹야마」(2010–2015 거의 매년)'])
+})
 def yrbox(k):
     if k not in CH: return ''
     o, n, L = CH[k]
@@ -114,7 +134,7 @@ out = []
 out.append('<h2>1. 정태오 M형·R형 기출 <small>(모두 고르기 · N가지)</small></h2>')
 J = [('y-acls-vf10c-2016', '2016 R38'), ('y-acls-vf10d-2016', '2016 R39'), ('y-acls-asys-2019', '2019 주1'),
      ('y-acls-vfcommon-2019', '2019 주2'), ('y-acls-vf10a-2018', '2018 객34 (공통 보기 8개, 답 1개)'), ('y-acls-vf10b-2018', '2018 객35'), ('y-acls-vf45-2014', '2014 객28'),
-     ('y-acls-pea-2014', '2014 객29'), ('y-acls-tdpcase-2013-객25', '2013 객25'), ('y-acls-hqcpr-2021', '2021 주1 · 2020 주2 · 2018 주36 (주관식 5가지)')]
+     ('y-acls-pea-2014', '2014 객29'), ('y-acls-tdpcase-2013', '2013 객24 (출제 이경석)'), ('y-acls-tdpcase-2013-객25', '2013 객25'), ('y-acls-hqcpr-2021', '2021 주1 · 2020 주2 · 2018 주36 (주관식 5가지)')]
 VB = {'y-acls-vf10c-2016': 'VF 지속 10분 = shock → CPR 2분 → shock + epinephrine 1 mg(3–5분마다) → shock + amiodarone 300 mg(다음 150 mg). 그동안 가슴압박·모니터·산소 계속, 제세동은 비동기 200 J(이상성). 동기화·100 J·atropine·adenosine·verapamil 오답(정태오 강의록 p.86–87, STT 약 37:51–40:39).',
       'y-acls-vf10d-2016': '10분 동안 쓴 약 = epinephrine + amiodarone. Mg는 TdP용, atropine은 arrest 알고리즘에서 빠짐, adenosine·verapamil은 SVT용(정태오 강의록 p.86–87, STT 약 40:39).'}
 for k, y in J:
@@ -167,6 +187,21 @@ out.append('<h3>M형 기출 (올해 담당 교수님 출제)</h3>')
 for k, y in O:
     o = items[k]
     out.append(card('기출 ' + y, o['stem'], o['choices'], o['ans'], basis_short(o['basis'], 300), o['exps'], k, True))
+out.append(card('기출 윤재철 단원 2014 객30 (출제 진영호 · 3가지)', '다음 증상이 나타난 경우 중, 일차적으로 약물 중독을 의심할 수 있는 것들을 고르시오. [3가지]',
+    ['ㄱ 갑작스럽게 의식이 변한 30대 남성', 'ㄴ 교통사고지만 사고 원인에 대한 설명이 신뢰가지 않는 20대 남성', 'ㄷ 원인을 알 수 없는 대사성 알칼리증이 나타난 30대 여성',
+     'ㄹ 절벽에서 떨어져 대퇴 골절이 나타난 40대 남성', 'ㅁ 갑작스럽게 복통을 호소하는 40대 여성', 'ㅂ 갑작스러운 decompensation 보이는 정신질환 환자 30대 남성', 'ㅅ 응급실에서 난동을 부리는 50대 남성'],
+    [1, 2, 6], '', [], 'tox30', True, alab='정답 ㄱ, ㄴ, ㅂ'))
+out.append(card('기출 윤재철 단원 2014 객31 (출제 진영호 · 4개)', '아래 설명된 상태나 약물들 중 음이온 간격이 크고 대사성 산증을 보이는 4개를 고르시오.',
+    ['당뇨병성 케톤산증', '리튬', '만니톨', '살리실레이트', '아이소나이아지드', '에탄올', '통풍', '파라쿼트'], [1, 4, 5, 6], '', [], 'tox31', True))
+o = items['y-fluid-dz-2011']
+out.append(card('기출 양재도 단원 2011 객13 (2가지)', o['stem'], o['choices'], o['ans'], '', o['exps'], 'y-fluid-dz-2011', True))
+out.append(card('기출 2019 객17 정연준 (모두 고르기)', '간경화 환자의 수술 전 확인해야 할 지표를 모두 고르시오.',
+    ['Direct bilirubin', 'Total bilirubin', 'Albumin', 'PT', 'aPTT'], [2, 3, 4], '', [], 'cirr', True))
+out.append('<div class="common"><div class="cl">R형 공통 답가지 – 정연준 (2015 객51·52 · 2013 주17 · 2012 주5·6 · 2011 주14·15 · 2010 주26·27)</div>%s</div>' % chgrid(
+    ['창상열개 (wound dehiscence)', '혈종 (hematoma)', '장액종 (seroma)', '창상감염 (surgical site infection)', '절개헤르니아 (incisional hernia)', '내장탈출 (evisceration)']))
+out.append(card('기출 정연준 R형 (2015 객51 외)', '수술 후 약 5일경 창상부위에 발적 및 열감이 있고 통증이 있는 종창이 발견되었다.', None, [4], '', [], 'wound', True))
+out.append(card('기출 정연준 R형 (2015 객52 외)', '수술 후 약 1–2주경 창상부위에 불편감과 종창이 관찰되고 발적이나 열감은 관찰되지 않았다. 종창부위의 촉진 시 출렁거림이 느껴졌다.', None, [3], '장액종 – 술후 1–2주 · 발적·열감 없음 · fluctuation (위 문제 해설 참고)', [], None, True))
+
 out.append('<h3>올해 형성평가 중 모두 고르기·N가지 (올해 교수님이 직접 낸 문제)</h3>')
 for k, y in [('fh-p04', '두아람 형성평가 4'), ('fh-p05', '김태윤 형성평가 5'), ('fh-yj-22', '윤재철 형성평가 (2가지)')]:
     o = items[k]
@@ -184,52 +219,6 @@ if vp and os.path.exists(vp):
             if p.get('trap'): s += ' <span class="trap">함정: %s</span>' % html.escape(clean(p['trap']))
             s += ' <span class="src">%s</span></li>' % html.escape(clean(p.get('src', '')))
         out.append(s + '</ul></div>')
-
-# ---------- 4. 교차검증 추가분 ----------
-out.append('<h2 class="pb">4. 업로드 PDF(M형·R형 완벽정리)와 교차검증해서 추가한 문제</h2>')
-out.append('<div class="yr"><b>답이 갈린 곳 – 이 PDF는 올해 수업(강의록·STT) 기준, 업로드 PDF는 2025 AHA 외부 기준</b><ul>'
-           '<li>2016 R38 / R39 · 2019 주2: 업로드 PDF는 amiodarone 「200 mg·30 mg」 용량이 틀려서 엄격히 오답 처리 → 이 PDF는 복원 숫자 오류로 보고 정답에 넣음(원래 교수님 정답에 포함, 올해 정태오 STT 약 39:39 「300 mg → 150 mg」). 시험지에 용량이 틀리게 나오면 빼야 함</li>'
-           '<li>2019 주1: 업로드 PDF 「③ 단독 최우선, 2가지면 ①③」 → 이 PDF ①③ (같은 결론)</li>'
-           '<li>vasopressin: 둘 다 빼는 쪽(업로드 PDF의 「2025 Class 3」 표현은 확인 못 함 – 이 PDF 근거는 정태오 STT 약 40:39)</li>'
-           '<li>2013 객24 TdP: 업로드 PDF는 「정태오 녹음 기준 ②⑤」도 같이 씀 → 아래 1번 문제 해설 참고</li></ul></div>')
-CH.update({
- 'y-acls-tdpcase-2013': (None, None, ['답 그대로 ②④ – 지문이 「반복되었다」(저절로 멈췄다 다시 생김) → 재발 방지 = Mg + overdrive pacing',
-     '올해 윤재철 중독 강의록 p.12–13 「torsades → magnesium sulfate, 불응성이면 overdrive pacing」(STT 12/3 약 39:36) – overdrive pacing은 올해 수업에도 있음',
-     '정태오 STT 약 44:55 「마그네슘을 줘야 된다」, 약 56:33 「토사드 때는 똑같이 치료하되(무맥 VT처럼 제세동) 마그네슘을 더해서」 → 무맥으로 계속되는 TdP라면 ②⑤. 업로드 PDF의 「②⑤」는 이 발언 기준',
-     '시험에서 「맥박 없음·지속」 단서가 있으면 ⑤ 제세동, 「반복·재발 방지」면 ④']),
- 'tox30': ('ㄱ, ㄷ, ㅅ (학습지 복원 답)', 'ㄱ, ㄴ, ㅂ', ['학습지 p.144–145(2012 객17 해설, 진영호 ppt 12–13) 목록: unexplained change in mental status / psychiatric patient with sudden decompensation / trauma victim (설명 안 되는 교통사고·추락) / metabolic acidosis of unknown etiology',
-     'ㄷ 틀림: 목록은 원인 미상의 대사성 「산증」 – 알칼리증 아님 / ㅅ 틀림: 「과격해지기보다는 갑작스러운 decompensation」(학습지 해설)',
-     '올해 윤재철 강의록·STT엔 이 목록이 없음(앱에선 범위 외) – 업로드 PDF 답 ㄱ,ㄴ,ㅂ과 같음']),
- 'tox31': (None, None, ['답 그대로 ①④⑤⑥ (업로드 PDF와 같음)',
-     '올해 윤재철 STT 약 1:46:35–1:47:28 「anion gap 증가 대사성 산증 = 케톤산증, 젖산혈증, 독성물질, 신부전(STT엔 「심부전」으로 받아써짐) – 4가지 알아야」 → ① DKA',
-     '강의록 p.99 salicylate 「early respiratory alkalosis → elevated anion gap metabolic acidosis」 → ④ / p.9 isoniazid 「seizures, metabolic acidosis, protracted coma」 → ⑤',
-     '⑥ 에탄올은 올해 수업에선 해독제로만 나옴(AG 원인으론 학습지 MUDPILES) / ② 리튬 = 활성탄 무효·투석 대상 ③ 만니톨 = 삼투압차 ⑧ 파라쿼트 = AG 원인 아님']),
- 'y-fluid-dz-2011': (None, None, ['답 ③⑤ – 학습지에 정답 상자 없음, 출제 교수 미상(2011)', '올해 수업엔 없는 역학 문제 – 업로드 PDF도 ③⑤']),
- 'cirr': (None, None, ['답 ②③④ – Child-Pugh: encephalopathy, ascites, total bilirubin, albumin, PT(INR) (학습지 p.441, 정연준 강의록 슬라이드 26)',
-     '⚠ 정연준 「수술 전 환자 관리」는 오늘(12/9) 5–6교시 – 강의록·STT 아직 안 올라옴 → 학습지 기준. 올라오면 다시 확인 필요',
-     '함정: ① direct bilirubin(× – total) ⑤ aPTT(× – PT)']),
- 'wound': (None, None, ['④ 창상감염: POD 5–6 rubor·calor·tumor·dolor(발적·열감·종창·통증) / ③ 장액종: 술후 1–2주, 발적·압통 없음, fluctuation, 맑은 노란 액 → aspiration (학습지 p.449–450)',
-     '혈종: 통증 O 열감 X, 보라색 변색 / 창상열개: fascia 봉합 기술 오류 / 내장탈출: 응급',
-     '⚠ 정연준 「수술 전·후 관리」 12/9 수업 자료 아직 없음 → 학습지 기준. 「킹야마」(2010–2015 거의 매년)'])
-})
-out.append('<h3 style="break-before:auto">윤재철 단원 (중독·ACLS) – 이전 PDF에서 빠졌던 것</h3>')
-o = items['y-acls-tdpcase-2013']
-out.append(card('기출 2013 객24 (출제 이경석)', o['stem'], o['choices'], o['ans'], basis_short(o['basis'], 300), o['exps'], 'y-acls-tdpcase-2013', True))
-out.append(card('기출 2014 객30 (출제 진영호 · 3가지)', '다음 증상이 나타난 경우 중, 일차적으로 약물 중독을 의심할 수 있는 것들을 고르시오. [3가지]',
-    ['ㄱ 갑작스럽게 의식이 변한 30대 남성', 'ㄴ 교통사고지만 사고 원인에 대한 설명이 신뢰가지 않는 20대 남성', 'ㄷ 원인을 알 수 없는 대사성 알칼리증이 나타난 30대 여성',
-     'ㄹ 절벽에서 떨어져 대퇴 골절이 나타난 40대 남성', 'ㅁ 갑작스럽게 복통을 호소하는 40대 여성', 'ㅂ 갑작스러운 decompensation 보이는 정신질환 환자 30대 남성', 'ㅅ 응급실에서 난동을 부리는 50대 남성'],
-    [1, 2, 6], '', [], 'tox30', True, alab='정답 ㄱ, ㄴ, ㅂ'))
-out.append(card('기출 2014 객31 (출제 진영호 · 4개)', '아래 설명된 상태나 약물들 중 음이온 간격이 크고 대사성 산증을 보이는 4개를 고르시오.',
-    ['당뇨병성 케톤산증', '리튬', '만니톨', '살리실레이트', '아이소나이아지드', '에탄올', '통풍', '파라쿼트'], [1, 4, 5, 6], '', [], 'tox31', True))
-out.append('<h3>양재도·정연준 단원 – 수액·수술 전후 관리</h3>')
-o = items['y-fluid-dz-2011']
-out.append(card('기출 2011 객13 (2가지)', o['stem'], o['choices'], o['ans'], '', o['exps'], 'y-fluid-dz-2011', True))
-out.append(card('기출 2019 객17 정연준 (모두 고르기)', '간경화 환자의 수술 전 확인해야 할 지표를 모두 고르시오.',
-    ['Direct bilirubin', 'Total bilirubin', 'Albumin', 'PT', 'aPTT'], [2, 3, 4], '', [], 'cirr', True))
-out.append('<div class="common"><div class="cl">R형 공통 답가지 – 정연준 (2015 객51·52 · 2013 주17 · 2012 주5·6 · 2011 주14·15 · 2010 주26·27)</div>%s</div>' % chgrid(
-    ['창상열개 (wound dehiscence)', '혈종 (hematoma)', '장액종 (seroma)', '창상감염 (surgical site infection)', '절개헤르니아 (incisional hernia)', '내장탈출 (evisceration)']))
-out.append(card('R형 (2015 객51 외)', '수술 후 약 5일경 창상부위에 발적 및 열감이 있고 통증이 있는 종창이 발견되었다.', None, [4], '', [], 'wound', True))
-out.append(card('R형 (2015 객52 외)', '수술 후 약 1–2주경 창상부위에 불편감과 종창이 관찰되고 발적이나 열감은 관찰되지 않았다. 종창부위의 촉진 시 출렁거림이 느껴졌다.', None, [3], '장액종 – 술후 1–2주 · 발적·열감 없음 · fluctuation (위 문제 해설 참고)', [], None, True))
 
 CSS = '''
 @page{size:A4;margin:11mm 10mm 12mm}
