@@ -9,7 +9,7 @@ def KS(q, t, p=None): return '🔥출제경향 강상율 – 「' + q + '」(STT
 YD = '🔥출제경향 양재도 – 「대면(대량) 수혈할 때 그다음에 환자가 안 좋아지는 사인 그다음에 락테이트의 중요성 그 정도만」(STT 11/27 약 18:43) · 강의록 「외상 환자의 수액 요법」 '
 PG = '🔥출제경향 박정수 – 「GCS에 관한 문제 한 문제 … 이걸 말로 풀어놨죠 … 이 환자에서 GCS는 몇 점」(STT 11/27 약 00:30·03:01) · 강의록 「두부외상」 p.4·17'
 PE = '🔥출제경향 박정수 – 「서브듀랄·에피듀랄 문제 하나 … 에피듀랄에 관한 문제 … 사진으로 내지는 않았고 말로만」(STT 11/27 약 01:02·07:36) · 강의록 「두부외상」 '
-KT = '🔥출제경향 김태윤 – 「23년과 똑같이 출제 … 문제 거의 안 바꾸심, 1T당 2문제」(학습지 2025 해설) – 강의록 영어 본문을 그대로 선지로 · '
+KT = '🔥출제경향 김태윤 – 「23년과 똑같이 출제 … 문제 거의 안 바꾸심, 1T당 2문제」(학습지 2025 해설) – 2023·2025 기출은 한글 문장(용어만 영어)으로 출제 · '
 def T2(t): return 'STT 11/27 4교시 약 ' + t
 def T1(t): return 'STT 11/27 3교시 약 ' + t
 LC = '강의록 「1117 3교시 김태윤」 '
@@ -18,7 +18,7 @@ GY = '🔥 예상 근거: 김연동 교수님 마무리(약 57:30) 「최소한 
 GD = '🔥 예상 근거: 양재도 교수님(약 18:43) 「대량 수혈할 때, 환자가 안 좋아지는 사인, 락테이트의 중요성 그 정도만 여러분들 알면」.\n'
 GG = '🔥 예상 근거: 박정수 교수님(약 00:30·03:01) 「시험 문제는 GCS에 관한 문제 한 문제 … 이걸 말로 풀어놨죠. 이 환자에서 GCS는 몇 점일 것이냐 … 회피했느냐, 보컬리자이션 했느냐 … 말의 의미를 정확히 알아야 돼요」.\n'
 GE = '🔥 예상 근거: 박정수 교수님(약 01:02·07:36) 「서브듀랄과 에피듀랄에 대한 문제가 하나인데 에피듀랄에 관한 문제가 나와요」, 「사진으로 내지는 않았고 말로만」 → CT 사진 없이 글로 된 EDH/SDH 문제.\n'
-GT = '🔥 예상 근거: 학습지 해설 – 김태윤 교수님은 「23년과 똑같이 출제 … 문제 거의 안 바꾸심」, 「수업 때 이야기한 것에서 낸다」. 2023·2025 기출(대동맥 isthmus 2회, 횡격막 2회, 다발성 늑골 골절 1회)은 강의록 영어 본문을 거의 그대로 선지로 씀.\n'
+GT = '🔥 예상 근거: 학습지 해설 – 김태윤 교수님은 「23년과 똑같이 출제 … 문제 거의 안 바꾸심」, 「수업 때 이야기한 것에서 낸다」. 2023·2025 기출(대동맥 isthmus 2회, 횡격막 2회, 다발성 늑골 골절 1회)은 강의록 내용을 한글 문장으로 바꿔 출제(용어만 영어).\n'
 
 TQ = {
 # ─────────────────────────── 김연동 · 수혈 ───────────────────────────
@@ -233,38 +233,38 @@ TQ = {
 ],
 # ─────────────────────────── 김태윤 · 흉부 손상 ───────────────────────────
 'q13_chest': [
-('대혈관 손상', 'cg-b-40', 'Traumatic aortic injury에 대한 강의록 설명으로 옳은 것을 모두 고르면?\na. The most lethal great vessel injury is descending aortic injury.\nb. It accounts for as much as 40% of fatalities.\nc. Most deaths are due to free intrapleural aortic rupture.\nd. The site of injury is usually the ascending aorta.',
+('대혈관 손상', 'cg-b-40', '외상성 대동맥 손상에 대한 설명으로 옳은 것을 모두 고르면?\na. 대혈관 손상 중 가장 치명적인 것은 하행 대동맥 손상이다.\nb. 외상 사망의 최대 40%를 차지한다.\nc. 사망은 대부분 대동맥이 흉막강 안으로 파열되어 생긴다.\nd. 손상 부위는 대개 상행 대동맥이다.',
  ['a, b, c', 'a, d', 'b, c, d', 'd', 'a, b, c, d'], 1,
  GT + '⭐ 교수님(4교시 약 05:31) 「여기는 이게 제일 중요하죠 … 어센딩 … 잘 생기거나 그러진 않아요」. 강의록 p.28: most lethal – descending aortic injury; as much as 40% of fatalities / most deaths due to free intrapleural aortic rupture / site usually the aortic isthmus / contained rupture or dissection → open surgical approach, endovascular stenting. 2023 객34·2025 객5 기출(aortic isthmus).',
  ['정답 – d만 틀림(isthmus).', 'd가 틀림, b·c 누락.', 'd가 틀림.', 'ascending이 아니라 isthmus.', 'd가 틀림.'],
  KT + '「여기는 이게 제일 중요하죠」(' + T2('05:31') + ') · ' + LC + 'p.28'),
-('횡격막 손상', 'cg-b-41', 'Traumatic diaphragmatic injury에 대한 강의록 설명으로 옳은 것을 모두 고르면?\na. It occurs in 0.8% to 8% of blunt chest trauma.\nb. Left > right, because the right side is buffered by the liver.\nc. Left-sided injury is easy to bowel herniation, so repair is urgent.\nd. Patients usually have an isolated diaphragmatic injury without other visceral injuries.',
+('횡격막 손상', 'cg-b-41', '외상성 횡격막 손상에 대한 설명으로 옳은 것을 모두 고르면?\na. 흉부 둔상의 0.8–8%에서 발생한다.\nb. 우측은 간이 완충 역할을 하므로 좌측 손상이 더 많다.\nc. 좌측 손상은 장의 탈출(감돈)이 잘 생겨 교정이 시급하다.\nd. 대개 다른 장기 손상 없이 횡격막 단독 손상으로 온다.',
  ['a, b, c', 'a, c', 'b, d', 'd', 'a, b, c, d'], 1,
  GT + '강의록 p.34: 0.8% to 8% of blunt chest trauma / at risk for severe multisystem trauma, especially visceral injuries / Left > right → buffered by the liver on the right / Tx surgical repair – left: easy to bowel herniation ⇒ urgent, right: buffered by the liver ⇒ urgent or elective. 교수님(4교시 약 14:00–15:15): 좌측이 더 잘 생기고 위·대장 탈장 → strangulation. 2023 객35·2025 객6 기출(「단독손상이 더 흔하다」가 오답).',
  ['정답 – d만 틀림.', 'b(좌>우)도 맞음.', 'd가 틀림, a·c 누락.', '단독보다 다발성(multisystem)·장기 손상 위험.', 'd가 틀림.'],
  KT + '「다이아프램 럭처 … 구별을 해야」(' + T2('14:00–15:15') + ') · ' + LC + 'p.34'),
-('흉벽 손상', 'cg-b-42', '20세 남자가 교통사고 후 X선에서 좌측 9–11번 늑골 골절이 보였고 기흉·혈흉은 없다. 강의록 내용으로 옳은 것을 모두 고르면?\na. Fractures below the 9th rib suggest spleen, hepatic, or renal injury.\nb. Uncomplicated rib fractures: pain control & conservative treatment.\nc. Simple rib fractures usually heal within 1 week.\nd. Bone scan should be routinely performed in every rib fracture.',
+('흉벽 손상', 'cg-b-42', '20세 남자가 교통사고 후 X선에서 좌측 9–11번 늑골 골절이 보였고 기흉·혈흉은 없다. 강의록 내용으로 옳은 것을 모두 고르면?\na. 9번 아래 늑골 골절은 비장·간·신장 손상을 시사한다.\nb. 합병증 없는 늑골 골절은 통증 조절과 보존적 치료를 한다.\nc. 단순 늑골 골절은 대개 1주 안에 붙는다.\nd. 모든 늑골 골절에서 뼈 스캔을 일상적으로 시행한다.',
  ['a, b', 'a, b, c', 'b, d', 'a, c, d', 'a, b, c, d'], 1,
  GT + '강의록 p.12: 4–9번 – lung, bronchus, pleura, heart / 9번 아래 – spleen, hepatic, renal injury 시사 / uncomplicated – pain control & conservative Tx / complicated or severe deformed – surgical fixation / simple rib fractures suffered an average over 50 days. 교수님(3교시 약 26:04–27:01) 「아홉 번째 밑에는 인트라 앱도미널 오르간 인저리 … 같이 확인」, (약 30:10–31:11) bone scan은 가장 정확하지만 「원하면 하고 그렇지 않으면 하지는 않습니다」. 2025 객94와 같은 출제 방식.',
  ['정답 – a·b만 맞음.', 'c: 평균 50일 넘게 감(over 50 days).', 'd: bone scan은 routine 아님, a 누락.', 'c·d가 틀림.', 'c·d가 틀림.'],
  KT + '「아홉 번째 밑에는 … 같이 확인해야」(' + T1('26:04–31:11') + ') · ' + LC + 'p.12–13'),
 ('흉벽 손상', 'cg-b-43', '늑골 골절 위치와 함께 의심해야 할 손상의 연결로 강의록(필기 포함)과 맞지 않는 것은?',
- ['11·12번(floating rib) – aortic isthmus 손상', '1번 늑골 – 쇄골 밑 subclavian vessel 손상', '4–9번 늑골 – lung·bronchus·pleura·heart 손상', '9번 아래 늑골 – spleen·liver·kidney 손상', '여러 늑골 다발성 골절 – flail chest(역행성 운동)'], 1,
+ ['11·12번(뜬갈비뼈) – 대동맥 협부 손상', '1번 늑골 – 쇄골하 혈관 손상', '4–9번 늑골 – 폐·기관지·흉막·심장 손상', '9번 아래 늑골 – 비장·간·신장 손상', '여러 늑골 다발성 골절 – flail chest(역행성 운동)'], 1,
  GT + '강의록 p.12: 4–9번 – lung, bronchus, pleura, heart / 9번 아래 – spleen, hepatic, renal injury. 필기: 1 rib – clavicle 밑 subclavian vessel injury(큰 힘), 11·12번 floating rib. p.14: flail chest – paradoxic motion. 교수님(3교시 약 26:04–27:01). aortic isthmus는 감속 손상(동맥관 인대 고정) – 늑골 위치와 짝지은 내용이 아님.',
  ['정답(맞지 않음).', '맞음 – 필기.', '맞음 – p.12.', '맞음 – p.12, STT 강조.', '맞음 – p.14.'],
  KT + '「아홉 번째 밑에는 인트라 앱도미널 오르간 인저리」(' + T1('26:04–27:01') + ') · ' + LC + 'p.12·14'),
-('기관기관지 손상', 'cg-b-44', '강의록 「Tracheobronchial injury」 본문으로 옳지 않은 것은?',
- ['Most injuries occur in the distal small bronchi, far from the carina.', 'Most occur within 2 cm of the main carina and the right main bronchus.', 'The carina is relatively fixed, so it is susceptible to shear forces.', 'Typical: dyspnea, air leak, hoarseness, subcutaneous emphysema, hemoptysis.', 'Treatment: primary surgical repair, lobectomy or pneumonectomy.'], 1,
+('기관기관지 손상', 'cg-b-44', '기관기관지 손상에 대한 설명으로 옳지 않은 것은?',
+ ['대부분 기관분기부(carina)에서 먼 원위부 작은 기관지에서 생긴다.', '대부분 기관분기부 2 cm 이내와 우측 주기관지에서 생긴다.', '기관분기부는 비교적 고정되어 있어 전단력에 약하다.', '전형적 소견은 호흡곤란, 공기 누출, 쉰 목소리, 피하기종, 객혈이다.', '치료는 일차 봉합, 폐엽절제 또는 전폐절제이다.'], 1,
  GT + '⭐ 교수님(4교시 약 03:50) 「뭐 알아야 될 게 어느 위치가 좀 더 많이 다치느냐 그게 중요한데 … 이쪽은 픽세이션이 좀 더 돼 있거든요. 그러면 흔들리면서 찢어지는 거예요」. 강의록 p.27: within 2 cm of the main carina and right main bronchus / carina relatively fixed → shear forces from rapid acceleration and deceleration / respiratory distress, dyspnea, air leak, hoarseness·dysphonia, subcutaneous emphysema, pneumothorax, hemoptysis / primary surgical repair, lobectomy or pneumonectomy.',
  ['정답(옳지 않음) – carina 근처가 호발.', '맞음.', '맞음.', '맞음.', '맞음.'],
  KT + '「어느 위치가 좀 더 많이 다치느냐 그게 중요한데」(' + T2('03:50') + ') · ' + LC + 'p.27'),
-('심장 손상', 'cg-b-45', 'Blunt cardiac injury에 대한 강의록·수업 내용으로 옳은 것을 모두 고르면?\na. Abnormal ECG → admitted for continuous ECG monitoring for at least 48 hours.\nb. Normal initial ECG and echo → admitted for at least 1 week.\nc. Operative intervention is required in 5–10%.\nd. The right ventricular free wall is the most common rupture site.',
+('심장 손상', 'cg-b-45', '둔상성 심장 손상에 대한 설명으로 옳은 것을 모두 고르면?\na. 심전도 이상이 있으면 입원하여 48시간 이상 지속 심전도 감시를 한다.\nb. 처음 심전도와 심초음파가 정상이어도 1주 이상 입원시킨다.\nc. 수술적 치료가 필요한 경우는 5–10%이다.\nd. 가장 흔한 파열 부위는 우심실 자유벽이다.',
  ['a, c', 'a, b, c', 'b, d', 'a, c, d', 'a, b, c, d'], 1,
  GT + '강의록 p.31: abnormal ECG(arrhythmia, ST changes, ischemic changes, heart block) → continuous ECG monitoring ≥ 48 hours / normal initial ECG and echo → prolonged stay no longer required, discharged after 12 hrs / operative intervention 5–10%. 교수님(4교시 약 11:02–14:00): 학생 답(우심실)을 고쳐 – 심실은 근육이 두꺼워 잘 안 터지고, auricle(LA·RA)과 SVC–RA junction이 잘 터짐.',
  ['정답 – a·c만 맞음.', 'b: 정상이면 12시간 뒤 퇴원.', 'b·d 모두 틀림.', 'd: auricle·SVC–RA junction.', 'b·d가 틀림.'],
  KT + '「우심실」 학생 답 교정(' + T2('11:02–14:00') + ') · ' + LC + 'p.31·33'),
-('폐좌상', 'cg-b-46', '강의록 「Pulmonary contusion」 내용으로 옳지 않은 것은?',
- ['It usually appears centrally, like aspiration, not peripherally.', 'It is the most common injury in blunt chest trauma.', 'All patients should be observed on supplementary oxygen in a hospital.', 'ATLS: PaO2 < 65 mmHg and SaO2 < 90% ⇒ intubation.', 'High risk of respiratory insufficiency and secondary pneumonia.'], 1,
+('폐좌상', 'cg-b-46', '폐좌상에 대한 설명으로 옳지 않은 것은?',
+ ['흡인처럼 주로 중심부에 보이고 말초에는 잘 안 보인다.', '흉부 둔상에서 가장 흔한 손상이다.', '모든 환자는 입원하여 산소를 주며 관찰한다.', 'ATLS 기준 PaO2 < 65 mmHg, SaO2 < 90%이면 기관삽관한다.', '호흡부전과 이차성 폐렴의 위험이 높다.'], 1,
  GT + '⭐ 교수님(3교시 약 38:52–41:45) 「트라우마 환자들에서 감별해야 될 거는 런 컨투전하고 아스피레이션 감별 잘해야 돼요」 – 폐좌상은 외부 충격이라 바깥쪽(말초), 흡인은 센터 쪽. 강의록 p.24: most common injury in blunt chest trauma / all patients observed on supplementary oxygen in a hospital setting / ATLS: PaO2 < 65 mmHg and SaO2 < 90% ⇒ intubation / high risk of respiratory insufficiency and secondary pneumonia.',
  ['정답(옳지 않음) – contusion은 말초, aspiration은 중심.', '맞음.', '맞음 – 급격히 나빠질 수 있음.', '맞음.', '맞음.'],
  KT + '「런 컨투전하고 아스피레이션 감별 잘해야」(' + T1('38:52–41:45') + ') · ' + LC + 'p.24'),
