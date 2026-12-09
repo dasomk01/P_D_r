@@ -137,5 +137,27 @@
   "act": "read",
   "n_in": 1,
   "evidence": "학습지 정답 ⑤ D5NS – 올해 윤재철 12/8 p.26은 dextrose water·half saline을 저장성으로 분류해 ①·④도 등장성 아님(사용자 12/8 정답보기)"
+ },
+ {
+  "k": "sj-y-phys-dcslaw-2020",
+  "fam": "phys-dcslaw",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "교수님 「법칙 외울 필요 없다」(김소은 STT 5교시 약 49:23)·보일/헨리 해석 갈림 – 사용자 메모 12/9 「빼버려 범위외로」"
+ },
+ {
+  "k": "sj-y-acls-pems-2013",
+  "fam": "acls-pems",
+  "act": "oos",
+  "n_in": 0,
+  "evidence": "옛 기준(소아 CPR 먼저) 문제로 해석이 갈려 채점 제외였음 – 사용자 메모 12/9 「빼버리자」"
+ },
+ {
+  "k": "sj-y-acls-fbao-2019",
+  "fam": "acls-fbao",
+  "act": "move",
+  "n_in": 1,
+  "to_code": "asph",
+  "evidence": "정답 ④ 「인공호흡 전 입안 확인」은 윤재철 12/1 익수 및 질식 STT 약 12:21–13:18·15:16–17:04 – 김소은 수업엔 5+5 반복만 (사용자 메모 12/9)"
  }
 ]
