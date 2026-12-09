@@ -38,10 +38,11 @@ def cols(ch):
     return 3 if L <= 24 else 2 if L <= 46 else 1
 
 def chgrid(ch, ans=None):
+    if not ch: return ''
     n = cols(ch)
     return '<div class="ch c%d">%s</div>' % (n, ''.join('<div><b>%s</b> %s</div>' % (CIR[i], e(c)) for i, c in enumerate(ch)))
 
-def anss(ans): return ''.join(CIR[a - 1] for a in sorted(ans))
+def anss(ans): return ''.join(CIR[a - 1] for a in sorted(ans)) if ans else '(주관식 – 위 「올해 vs 원형」 상자의 모범답)'
 
 def expl(ch, exps, ans, full=True):
     out = []
@@ -78,7 +79,13 @@ CH = {
  'y-chest-dia-2025': (None, None, ['답 그대로 ③(a,b,c) – 강의록 p.34 「7. Diaphragm」, STT 4교시 약 14:00–15:15', '왼쪽 > 오른쪽(간이 완충), 왼쪽은 장 탈장·감돈 → urgent, 오른쪽은 urgent or elective', '함정 d: 단독 손상보다 다발성 복합손상(특히 복부)이 흔함 – 2023 객35 선지 그대로 2025에 다시 냄']),
  'y-chest-rib-2025': (None, None, ['답 그대로 ⑤(a,b,c,d 전부) – 강의록 p.12–13, STT 3교시 약 26:04–31:11', '9번 아래 늑골 → 비장·간·신장(CT), uncomplicated → 보존적 치료, bone scan이 가장 정확(routine 아님, 약 31:11), 단순 늑골 골절 통증 평균 50일 넘게']),
  'y-abd2-prim-2025': (None, None, ['답 그대로 ①(a,c) – 유희철 강의록 p.8 ABCDE·p.26 초음파 검사자 숙련도·p.27 「CT should not be performed in unstable patients」, STT 약 14:53', '함정 b: 불안정하면 CT 아님(FAST) / d: 심부전·신부전 과거력 = 고위험군 → 외래추시 안 됨', '2023 같은 문제도 정답 ①']),
- 'y-abd2-nom-2021': (None, None, ['답 그대로 ②④ – 유희철 STT 약 25:11 「가장 중요한 게 빨간 걸로… 혈역학적 안정, 그다음에 복강 내 동반장기 손상」(강의록 p.40·56)']),
+ 'y-acls-vf10a-2018': (None, None, ['답 그대로 ⑥ 비동기 200 J – VF는 QRS를 못 잡아 동기화 불가(강의록 p.28), 이상성 120–200 J(p.87)', '같은 공통 보기 8개로 객35(10분 동안 쓴 약 = ⑤⑧)도 냄 – 정태오식 「공통 보기 여러 문제」']),
+ 'y-acls-hqcpr-2021': (None, None, ['모범답: ① 분당 100–120회 ② 깊이 5–6 cm ③ 매번 완전한 이완(full recoil) ④ 압박 중단 최소화 ⑤ 과환기 피하기', '올해 기준: 속도·깊이 숫자 그대로(STT 약 03:57·04:54, 강의록 p.10–11). 2018 주36은 다른 교수님 출제, 2020·2021은 정태오']),
+ 'fh-p04': (None, None, ['형성평가 = 올해 두아람 교수님 문제(원형 없음). 2025 객41과 같은 내용 – 함정 ⓓ carina 「아래」 → 위가 맞음']),
+ 'fh-p05': (None, None, ['형성평가 = 올해 김태윤 교수님 문제. 2025 객6·2023 객35와 같은 내용, 정답 a,b,c – 함정 d(단독 손상이 더 흔하다 ×)']),
+ 'fh-yj-22': (None, None, ['형성평가 = 올해 윤재철 교수님 슬라이드 문제(정답만 있고 선지는 앱에서 강의록으로 만듦)', '화재 + CO 정상 + 산증 → 시안화물: hydroxocobalamin + sodium thiosulfate, nitrite는 메트헤모글로빈 만들어 화재 현장 금지(STT 약 1:28:39·30:13)']),
+ 'y-chest-tube-2014': ('b, e, f(?) – 복원자도 c·f 불확실', '채점 제외(앱) · 올해 기준 a·c·d는 확실히 틀림', ['a 틀림: 공기는 위·액체는 아래(STT 4교시 약 21:18) / c 틀림: 항응고제 꼭 확인(약 27:56) / d 틀림: 늑골 「위쪽」 가장자리(강의록 p.9)', 'b·e(시술 후 chest PA, 기계환기 중 긴장성 기흉)는 올해 수업엔 없음, f(재팽창 폐부종)는 「천천히 빼라」(3교시 약 09:07)와 맞음']),
+ 'y-abd2-nom-2021': (None, None, ['같은 문제 2019 객23(②④)·2017·2016 주관식(2가지 쓰기)로 반복 출제', '답 그대로 ②④ – 유희철 STT 약 25:11 「가장 중요한 게 빨간 걸로… 혈역학적 안정, 그다음에 복강 내 동반장기 손상」(강의록 p.40·56)']),
 }
 def yrbox(k):
     if k not in CH: return ''
@@ -87,7 +94,7 @@ def yrbox(k):
     s += ('<span class="chg">원래 답(학습지) %s → 올해 답 %s</span>' % (o, n)) if o else '<span class="same">답 안 바뀜</span>'
     return s + '<ul>' + ''.join('<li>%s</li>' % html.escape(x) for x in L) + '</ul></div>'
 
-def card(tag, stem, ch, ans, basis, exps, k=None, full=True, note=''):
+def card(tag, stem, ch, ans, basis, exps, k=None, full=True, note='', alab=None):
     n = qno()
     s = '<div class="q"><div class="qh"><span class="no">%d</span> <span class="tag">%s</span></div>' % (n, html.escape(tag))
     s += '<div class="st">%s</div>' % e(stem)
@@ -98,7 +105,7 @@ def card(tag, stem, ch, ans, basis, exps, k=None, full=True, note=''):
     if note: s += '<div class="bs">%s</div>' % note
     if exps: s += expl(ch, exps, ans, full)
     if k: s += yrbox(k)
-    s += '<div class="al">정답 %s</div>' % anss(ans)
+    s += '<div class="al">%s</div>' % (alab or '정답 ' + anss(ans))
     s += '</div></div>'
     return s
 
@@ -106,8 +113,8 @@ out = []
 # ---------- 1. 정태오 M형 기출 ----------
 out.append('<h2>1. 정태오 M형·R형 기출 <small>(모두 고르기 · N가지)</small></h2>')
 J = [('y-acls-vf10c-2016', '2016 R38'), ('y-acls-vf10d-2016', '2016 R39'), ('y-acls-asys-2019', '2019 주1'),
-     ('y-acls-vfcommon-2019', '2019 주2'), ('y-acls-vf10b-2018', '2018 객35'), ('y-acls-vf45-2014', '2014 객28'),
-     ('y-acls-pea-2014', '2014 객29'), ('y-acls-tdpcase-2013-객25', '2013 객25')]
+     ('y-acls-vfcommon-2019', '2019 주2'), ('y-acls-vf10a-2018', '2018 객34 (공통 보기 8개, 답 1개)'), ('y-acls-vf10b-2018', '2018 객35'), ('y-acls-vf45-2014', '2014 객28'),
+     ('y-acls-pea-2014', '2014 객29'), ('y-acls-tdpcase-2013-객25', '2013 객25'), ('y-acls-hqcpr-2021', '2021 주1 · 2020 주2 · 2018 주36 (주관식 5가지)')]
 VB = {'y-acls-vf10c-2016': 'VF 지속 10분 = shock → CPR 2분 → shock + epinephrine 1 mg(3–5분마다) → shock + amiodarone 300 mg(다음 150 mg). 그동안 가슴압박·모니터·산소 계속, 제세동은 비동기 200 J(이상성). 동기화·100 J·atropine·adenosine·verapamil 오답(정태오 강의록 p.86–87, STT 약 37:51–40:39).',
       'y-acls-vf10d-2016': '10분 동안 쓴 약 = epinephrine + amiodarone. Mg는 TdP용, atropine은 arrest 알고리즘에서 빠짐, adenosine·verapamil은 SVT용(정태오 강의록 p.86–87, STT 약 40:39).'}
 for k, y in J:
@@ -160,6 +167,13 @@ out.append('<h3>M형 기출 (올해 담당 교수님 출제)</h3>')
 for k, y in O:
     o = items[k]
     out.append(card('기출 ' + y, o['stem'], o['choices'], o['ans'], basis_short(o['basis'], 300), o['exps'], k, True))
+out.append('<h3>올해 형성평가 중 모두 고르기·N가지 (올해 교수님이 직접 낸 문제)</h3>')
+for k, y in [('fh-p04', '두아람 형성평가 4'), ('fh-p05', '김태윤 형성평가 5'), ('fh-yj-22', '윤재철 형성평가 (2가지)')]:
+    o = items[k]
+    out.append(card(y, o['stem'], o['choices'], o['ans'], html.escape(clean(o['basis'])), o['exps'], k, True))
+out.append('<h3>참고 – 다른 교수님 출제지만 올해 담당 단원의 R형</h3>')
+o = items['y-chest-tube-2014']
+out.append(card('기출 2014 주27(R) 김태윤 단원 · 출제 구자홍', o['stem'], o['choices'], [2, 5, 6], basis_short(o['basis'], 380), o['exps'], 'y-chest-tube-2014', True, alab='학습지 답 ②⑤⑥(b,e,f?) – 불확실·채점 제외'))
 vp = os.path.join(SCR, 'vpoints.json') if SCR else ''
 if vp and os.path.exists(vp):
     out.append('<h3>교수님별 변형 포인트 <small>(모두 고르기로 바뀌기 쉬운 목록 – 교수님 발언·강의록 기준)</small></h3>')
