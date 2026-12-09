@@ -6,7 +6,7 @@
 # 434 = 「수술 전 관리, 수술 후 합병증」 표지(2010–2020 정연준, 2021– 정연준·양재도), 435–465 = 2025→2010, 466 = 다음 단원 간지.
 #   빠진 것: 464쪽 2010 객8(수술 후 3일 이내 발열 원인 아닌 것) = y_wound 「wound-ssi-fever」 2010 객8과 같은 문항 → 뺌.
 # 정연준 창상 R형(공통 답가지 1)–6))은 문항마다 6개 선지를 다 붙임. 정답 상자가 빈 2010 주26은 풀이로 ④(메모 표시).
-S='nutr'; T='postop'; U='preop2'
+S='nutr'; T='pop9'; U='preop2'
 YJ='양재도'; JY='정연준'; JK='정연준(김재천)'
 # ── 해설 요약(학습지 해설 상자 기준) ──
 _RAT='정연준 교수님 「영양수액」 강의록: 에너지·단백 지원의 목적 = 구조·기능 단백이 연료로 쓰이는 것을 최소화. 일반적 비단백질 칼로리 : 질소 = 100–150 : 1(질소 1 g = 단백질 6.25 g), 간부전 200 : 1, 신부전 300–400 : 1, 패혈증 80–100 : 1. → 비단백 칼로리 비중이 가장 큰 것(단백 제한) = 신부전 > 간부전, 단백 요구가 늘어나는 것 = 패혈증.'
@@ -222,7 +222,7 @@ Y=[
 (U,'preop-abx',2013,'객55','선택적인 개복수술을 할 때 예방적 항생제를 투여하고자 한다. 첫 투여시기로 가장 적절한 때는?',
  ['수술 2일전','수술 24시간 전','수술 30분 전','절개할 때','수술 중 오염 발생 후 즉시'],
  [3],_ABX+' (정연준 교수님 강의록 8쪽)',[],JY),
-(U,'preop-asa',2013,'객56',_ASAS,_ASA,[3],_MED+' (정연준 교수님 프린트 「principles of preoperative preparation」 12p)',[],JY),
+(U,'preop-aspirin',2013,'객56',_ASAS,_ASA,[3],_MED+' (정연준 교수님 프린트 「principles of preoperative preparation」 12p)',[],JY),
 (U,'preop-dayof',2013,'객57','대장암수술을 위해 내원한 환자가 복용하는 약물이다. 수술 당일 복용해도 되는 약물은?',
  ['Indomethacin','Clopidogrel(plavix)','Ibuprofen','Lipitor','Atenolol'],
  [5],_MED+' Lipitor = statin(lipid-lowering, 수술일 중지 가능), Atenolol = β-blocker.',[],JY),
@@ -240,7 +240,7 @@ Y=[
 # ── 2012 (455–458쪽) ──
 (U,'postop-ileus',2012,'객15','수술 후 장마비(postoperative ileus)가 지속될 수 있는 원인이 아닌 것은?',
  _ILECH,[5],_ILE+' (2013년 정연준 교수님 한글파일 강의록 23페이지)',['455쪽 – 연도 표기 없음(뒤 객16–20이 2012, 복원자 연번 49 → 2012로 둠)'],JY),
-(U,'preop-asa',2012,'객16',_ASAS,_ASA,[3],_MED,[],JY),
+(U,'preop-aspirin',2012,'객16',_ASAS,_ASA,[3],_MED,[],JY),
 (U,'preop-dayof',2012,'객17','위암수술을 받기위해 입원한 환자가 복용하는 약물이다. 수술당일 아침 복용해도 되는 약물은?',
  ['Propranolol','Clopidogrel(Plavix)','Ibuprofen','warfarin','estrogen'],
  [1],_MED,[],JY),
@@ -283,7 +283,7 @@ Y=[
 (U,'postop-ileus',2010,'객24','수술 후 장마비(postoperative ileus)가 지속될 수 있는 원인이 아닌 것은?',
  ['opioids의 사용','Nitroxide(N2O)','intraabdominal bleeding (복강내 출혈)','diabetic autonomic neuropathy','epidural analgesic agent'],
  [5],_ILE+' 수업 시간에 「epidural은 좋은 것, ileus 지속 원인 아님」이라고 말씀.',[],JY),
-(U,'preop-asa',2010,'객25','고혈압으로 치료 중인 65세 남자가 2년 전부터 매일 aspirin 100 mg를 복용해 왔다. 이 환자가 서혜부 탈장 교정수술을 받으려고 할 때 수술 준비에 대해 맞는 것은?',
+(U,'preop-aspirin',2010,'객25','고혈압으로 치료 중인 65세 남자가 2년 전부터 매일 aspirin 100 mg를 복용해 왔다. 이 환자가 서혜부 탈장 교정수술을 받으려고 할 때 수술 준비에 대해 맞는 것은?',
  ['수술 전날까지 aspirin을 복용시킨다.','aspirin을 끊고 warfarin을 복용한다.','수술 7일 전부터 aspirin을 끊는다.','수술 전날 Vitamin K를 투여한다.','수술 전날 프로타민 설페이트를 투여한다.'],
  [3],_MED+' (Sabiston 18th·Schwartz 8th 참고: warfarin은 가급적 1주 전 중단, 진통제 naproxen·sulindac 3일, ibuprofen·indomethacin 1일)',[],JY),
 (U,'postop-woundssi',2010,'주26','수술 후 약 5일경 창상 부위에 발적 및 열감이 있고 통증이 있는 종창이 발견되었다.',_WCH,[4],_WND,[_R+' (주26, 주27)','⚠️ 463쪽 정답 상자가 비어 있음(번호 「객26」) – 해설은 SSI cardinal symptoms(POD 5–6 rubor·calor·tumor·dolor)라 ④ 창상감염으로 풀어 채점(같은 문제 2011–2015 정답도 ④)'],JY),

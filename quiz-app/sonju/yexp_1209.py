@@ -26,7 +26,7 @@ CLS = {
  'preop-med': _J+'수술 당일 아침 복용 = 심장약·항고혈압제(CCB)·호흡기약·항경련제·정신과약 / 중지 = aspirin·clopidogrel 7–10일, metformin, NSAIDs, estrogen 4주. 올해 양재도 수업엔 없음.',
  'preop-dayof': _J+'β-blocker(propranolol·atenolol)는 당일 아침 복용. 올해 양재도 수업엔 없음.',
  'preop-stop': _J+'항혈소판제는 수술 전 중단, 항부정맥제는 당일 복용. 올해 양재도 수업엔 없음.',
- 'preop-asa': _J+'aspirin 7(–10)일 전 중지. 올해 양재도 수업엔 없음.',
+ 'preop-aspirin': _J+'aspirin 7(–10)일 전 중지. 올해 양재도 수업엔 없음.',
  'preop-cp': _J+'Child–Pugh = encephalopathy·ascites·total bilirubin·albumin·PT/INR(direct bilirubin·aPTT 아님). 학습지 「킹야」. 올해 양재도 수업엔 없음(12/8 윤재철·12/1 유희철 수업도 Child–Pugh 항목은 안 다룸 – 앱 검색 기준).',
  'preop-defer': _J+'(2022 교수님 해설강의로 답 공개) → ① 그대로.',
  'preop-goldman': _J+'S3 gallop/JVD 11점 > MI <6개월 10점. 매년 출제(학습지 「킹킹킹야」). 2017 객2는 학습지 정답 상자 ③이 해설 결론(②)과 달라 해설대로 ②.',
