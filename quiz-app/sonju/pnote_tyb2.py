@@ -5,3 +5,6 @@ PN['s10-46'] = ('🧭 강의록 확인(12/8 PDF) – Wound Healing p.42 빨간 �
 PN['s13-31'] = '🧭 티야방 문서는 「IVC–RA junction」이라고 적었지만, 김태윤 STT 4교시 약 11:02–14:00 「SVC하고 RA 만나는 접합부」와 강의록 p.33 필기 「svc-ra junction」이 SVC라 이 카드 정답(SVC–RA) 그대로.'
 PN['y-burn-major-2011'] = '📖 정답보기 – 옛 기준(양두현): 소아 2도 ≥20%·성인 2도 ≥25%·3도 ≥10%·흡입·골절 동반 → ③ 소아 15%만 중증 아님. 올해 김찬영 강의록 p.15·STT 「가이드라인에 의하면 10%」: 10% 이상이면 화상센터 전원 → 올해 기준이면 ③도 해당(답 없음). 올해 시험은 「10% 이상·얼굴/손/회음·흡입 → 전원」으로 기억.'
 PN['y-fluid-isot-2014'] = '📖 정답보기 – 학습지 정답 ⑤ D5NS(586 mOsm, 고장성). 올해 윤재철 12/8 p.26은 dextrose water·half saline을 「저장성」으로 분류(포도당이 대사되면 물만 남음) → 그 기준이면 ① D5W·④ 1/3NS도 등장성 아님. 올해 시험용: 등장성 = NS·RL(Hartmann)·Plasma solution, 저장성 = D5W·0.45% NaCl.'
+_E = ('🧭 ② ECG = 「심전도 모니터링」(찍는 12유도 아님) – 패드·전극 붙여 리듬 띠를 계속 보는 것. 심정지 알고리즘 첫 칸 「Start CPR – Give oxygen, Attach monitor/defibrillator」(강의록 p.86–87) → ①가슴압박·②ECG·③산소. '
+      '2분마다 「Rhythm shockable?」로 리듬 확인해야 shock 여부를 정하니 10분째에도 계속 필요. 12유도 심전도는 CPR 중엔 안 하고 자발순환 회복(ROSC) 후 원인(STEMI 등) 찾을 때 찍음.')
+PN['y-acls-vf10c-2016'] = _E
