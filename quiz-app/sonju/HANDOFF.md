@@ -137,7 +137,7 @@
 - area_zz_user2: s18-34 탈야(김소은 STT 「이게 나오진 않을 거예요」) / burn-major-2011·fluid-isot-2014 읽기 카드 + PN
 - stemfix_*.py STEMX(문제 글 덮어쓰기) 새 훅: vf10c/vf10d-2016 문제에 「초기 VF, 10분째 VF 지속」 명시, 그림 2018-34로, PN 「ECG = 모니터링」
 - build tiya(): 여러 답 TQ 지원(ans 리스트, 선지 6–15)
-- 미결: vf10c/vf10d 답의 ⑫ vasopressin(올해 기준이면 빼야 할 수도) – 현재 유지
+- vf10c/vf10d ⑫ vasopressin → v86에서 오답 처리(ansfix_memo10·yx_zz_memo10)
 
 ## v85 (12/9) 정태오 R형 변형 52장 + 메모 9차
 - tq_rx_acls.py rx-a-01~26(q02_acls), tq_rx_shock.py rx-s-01~26(q06_shock 15·q19_env 11), area_rx.py로 전부 티야. 짝수/홀수 섞어 「[N가지 고르기]…(N가지)」(pc=1) / 「[모두 고르기]」(pc=0)
