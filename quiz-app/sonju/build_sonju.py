@@ -243,6 +243,10 @@ print('정답위치',sorted(collections.Counter(i['ans'][0] for i in ny).items()
 long=[i['k'] for i in ny if len(i['choices'][i['ans'][0]-1])>1.6*max(len(c) for j,c in enumerate(i['choices']) if j!=i['ans'][0]-1)]
 print('answer-much-longer',len(long),long)
 print('야마 선지별 해설',sum(bool(i['exps']) for i in ym if i['choices']),'/',sum(1 for i in ym if i['choices']))
+STEMX=gl('stemfix_*.py','STEMX')   # {카드키(sj- 뺀 것): 새 문제 글} – 흐린 그림 등 보완(사용자 메모)
+for i in items:
+  if i['k'][len(P):] in STEMX: i['stem']=STEMX[i['k'][len(P):]]
+print('문제 글 보완',sum(1 for i in items if i['k'][len(P):] in STEMX),'/',len(STEMX))
 noimg=[i['k'] for i in items if not i['imgs'] and any('그림 문항' in n for n in i['notes'])]
 print('그림',sum(bool(i['imgs']) for i in items),'주관식',len([i for i in ym if not i['choices']]),'IMG키없음',[k for k in IMG if P+k not in keys and k not in DROP],'그림문항인데그림없음',noimg)
 for i in items:
