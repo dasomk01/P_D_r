@@ -1,8 +1,8 @@
 # 🎓 올해 수업 기준 점검(11/26 강상율) – 창상 치유·PoOS·외과 감염 야마 전부. 묶음별.
-# 올해 자료: 강의록 없음(Somed 미업로드), STT는 7교시(약 53분, principle of operative surgery + 소독·멸균)뿐.
-# 창상 치유(wound healing)는 사용자 업로드 STT 「1126 창상치유」(00:10–35:47)로 다시 점검(🔎 … 「STT 11/26 창상치유 약 mm:ss」). 외과 감염(SSI) 내용은 그 STT에도 없음.
-_NR='🔎 올해 창상 치유 STT(11/26 업로드)에 이 내용은 없음 – 학습지 해설(2021–2025 강상율 wound healing 강의록 인용) 기준으로 학습지 정답 그대로.'
-_SSI='🔎 외과 감염은 올해 강의록·STT 없음(2021부터 PoOS로 합쳐짐, 올해 녹음된 7교시엔 SSI 분류·발열·외과적 감염 비교 내용 없음) – 김종훈 교수님 옛 강의록 기준 학습지 해설로 판정.'
+# 올해 자료: 강의록 PDF 2개(12/9 사용자 업로드 – 「Wound Healing-1」 81쪽 · 「Principle of Operative Surgery」 118쪽, 쪽 번호는 PDF 실제 쪽) + STT 2개(7교시 약 53분 = PoOS·소독·멸균, 「1126 창상치유」 00:10–35:47).
+# 외과 감염(SSI) 원인균·외과적/내과적 감염 비교·발열 시기는 강상율 강의록·STT 어디에도 없음(8교시 「소독과 멸균, 수술부위 감염 및 예방」 강의록·STT는 Somed에 없음). 발열 시기는 12/9 양재도, 술 전 금연·항생제 시점은 12/9 정연준 강의록에 있음. 묶음별 범위 판정·근거: audit/mv/rv_wound.json
+_NR='🔎 올해 창상치유 STT엔 없지만 강의록 「Wound Healing-1」에 있음(쪽 근거: ✅ 범위 판정 줄) – 학습지 정답 그대로.'
+_SSI='🔎 외과 감염(원인균·외과적/내과적 감염 비교·SSI 분류)은 올해 강상율 강의록 2개(WH 81쪽·PoOS 118쪽)·STT 2개 어디에도 없음 – 김종훈 교수님 옛 강의록 기준 학습지 해설로 판정.'
 CLS = {
  'wound-infl': '🔎 STT 11/26 창상치유(사용자 업로드) 약 16:24–17:18: 「인플라메이터리 페이스 아주 초창기에 가장 중요한 것은 플래틀레트와 뉴트로필」, 혈소판이 지혈하고 neutrophil이 세균 증식을 직접 억제. angiogenesis·세포 증식은 증식기(20:47). → ② 그대로.',
  'wound-chronic': '🔎 STT 11/26 창상치유(사용자 업로드) 약 02:03: 「통상 3개월을 기준으로 해서 3개월이 넘어서도 운드가 힐링이 되지 않는다 – 크로닉 운드」, 기저질환(DM, venous ulcer = 판막 부전, pressure sore = 예방이 최선, 03:00–04:41). → 2025 ③ 그대로. 2012 객34(틀린 것)는 ②의 「6개월」이 틀린 설명 → ②로 정답 확정(ansfix).',
@@ -56,8 +56,8 @@ CLS = {
 # 판정 a 올해 STT로 정답 확인 / b 올해 STT 기준 정답 다름(ansfix) / c 해석 갈림·맞는 답 없음(채점 제외) / d 올해 수업 범위 밖(학습지 기준) / e 학습지 정답 칸 오류
 _P={'a':'✅ 판정 a(올해 STT로 정답 확인) · ','b':'✏️ 판정 b(올해 STT 기준 정답 바뀜) · ','c':'⚖️ 판정 c(올해 STT와 학습지 해석이 갈려 채점 제외) · ',
     'd':'📚 판정 d · 올해 수업 범위 밖(학습지 기준) – ','e':'✏️ 판정 e(학습지 정답 칸 오류 → 고침) · '}
-_D='올해 두 STT(7교시·창상치유)에 이 내용 없음 – 학습지 해설 기준 정답 유지.'
-_DS='외과 감염(SSI)은 올해 강의록·STT 모두 없음(창상치유 STT에도 SSI 분류·발열·외과적/내과적 감염 비교 없음) – 학습지 해설(옛 김종훈·정연준·윤현조 강의록) 기준 정답 유지.'
+_D='정답의 근거가 올해 강의록 2개·STT 2개에 없음 – 학습지 해설 기준 정답 유지.'
+_DS='외과 감염(SSI) 원인균·분류·외과적/내과적 감염 비교는 올해 강상율 강의록 2개·STT 2개 모두 없음 – 학습지 해설(옛 김종훈·정연준·윤현조 강의록) 기준 정답 유지.'
 _CONTR=(' ※ 「수축」 구분: 증식기 후반 myofibroblast가 상처 가장자리를 끌어당기는 wound contraction(2025 객52 ④처럼 증식기로 봄)과,'
         ' 성숙기에 흉터 자체가 줄어드는 scar contraction(성숙기)은 다른 개념 – 학습지는 「scar contraction·반흔 수축 = 성숙기」. 올해 STT엔 수축 언급 없음.')
 V = {
@@ -187,4 +187,59 @@ V['y-wound-ssi-clean-2011']=('a','🔎 STT 11/26 창상치유 약 07:31 「브�
 for _k in ['y-wound-ssi-surg-2019','y-wound-ssi-surg2-2008','y-wound-ssi-ok-2012','y-wound-ssi-risk-2011','y-wound-ssi-abxno-2013']:
   V[_k]=('c',_DS.replace(' – 학습지 해설(옛 김종훈·정연준·윤현조 강의록) 기준 정답 유지.','')+' 학습지 정답이 같은 학습지 해설과 어긋나거나 정답 상자가 없어 채점 제외(기존 판정 유지).')
 V['y-wound-ssi-abxno2-2014']=('c','학습지 정답 ④(이미 감염된 상처 → 예방이 아닌 치료적 항생제)와 ②(유방절제술 = clean) 해석이 갈림. 🔎 올해 STT 11/26 창상치유 약 07:31–09:16 ⭐ 「브레스트, 사이로이드, 헐니아 … 클린 운드에는 수술 전 항생제 필요 없습니다」「시험에 가장 많이 내는 거는 클린운드 … 항생제를 쓴다고 하면 오답」 → 올해 수업대로면 ②도 정답 – 채점 제외 유지.')
+
+# ── 12/9 강의록 PDF 대조(쪽 번호 = PDF 실제 쪽). 묶음별 범위 판정은 audit/mv/rv_wound.json(카드 노트 ✅/📖/🚫 줄).
+_P['a']='✅ 판정 a(올해 강의록·STT로 정답 확인) · '; _P['b']='✏️ 판정 b(올해 강의록 기준 정답 바뀜) · '
+_P['d']='📚 판정 d · 정답 근거가 올해 강의록·STT에 없음(학습지 기준) – '
+_KIN={'nonabs','keloid','submuc','hts','ssiprev','forcep','primary','abxtime','babcock','stitch','tgf','nsaid','gascls','irrig','phinfl','htn','perfclose','phmat','contract','rate','principle','cbd'}
+_KOK='🔎 이 내용은 올해 강의록에 있음(쪽 근거: ✅ 범위 판정 줄) → 학습지 정답 그대로.'
+for _k,(_v,_t) in list(V.items()):
+  _f=_k[len('y-wound-'):].split('-20')[0]
+  if _v=='d' and _f in _KIN and _f not in ('abxtime',): V[_k]=('a',_KOK)
+_WH='강의록 「Wound Healing-1」'; _PO='강의록 「Principle of Operative Surgery」'
+V['y-wound-abxtime-2020']=V['y-wound-abxtime-2019']=('d',_WH+' p.19 ★ 「수술 전, 예방적(single dose of cefazolin)」·주1 「마취 유도 시」, 12/9 정연준 강의록 p.47 「피부 절개 전 60분 이내」 → 절개 후·하루 전은 틀림. 1시간 전·30분 전·「직전」 중 하나만 고를 근거는 학습지뿐 → 학습지 정답 유지.')
+V['y-wound-ssi-abxtime-2018']=('a',_WH+' p.19 ★ 「수술 전, 예방적」·주1 「마취 유도 시」, 12/9 정연준 강의록 p.47 「피부 절개 전 60분 이내」 → ③ 절개 직전 그대로.')
+_P3='p.42(빨간 글씨) 「일상 생활에서 창상 장력은 정상 조직의 30%정도가 필요하므로 수술한 환자에게 3주 동안은 … 주의(과격한 운동·흡연·음주 금지)」'
+V['y-wound-3wk-2020']=V['y-wound-3wk-2017']=('b',_WH+' '+_P3+' → ③ 3주(STT 21:41–22:40의 「6주·80%」는 p.38 「6주 후 80%」 – 안정 권고 기간 3주와 다른 이야기).')
+V['y-wound-tensile-2021']=('b',_WH+' '+_P3+' → ③. ① 「완벽히 회복」은 p.38 「절대 100%에 이르지 않음」으로 틀림.')
+_PC=_WH+' p.28 ★★★ 세포 그래프(교수님 STT 15:25 「이 그래프가 가장 중요」): Proliferation(4–15일) 동안 Fibroblasts 곡선이 가장 높음, p.36(빨강) 「collagen by fibroblasts」. STT의 「증식기에서 가장 중요한 셀은 매크로파지」는 「중요」이지 「많이」가 아님.'
+V['y-wound-pcell-2019']=('b',_PC+' → ③ 섬유아세포.'); V['y-wound-pcell-2011']=('b',_PC+' → ③ fibroblast.')
+V['y-wound-pcell-2016']=('a',_PC+' → 주관식 답 섬유아세포(fibroblast).')
+V['y-wound-phmat-2019']=('c',_WH+' p.27 ★★★ Healing Responses 그림은 Scarring·Contraction·Remodeling of scar를 Maturational(remodeling)에 둠(→ ④ 성숙기), 그러나 p.34(빨강) 「Proliferative phase … Organization (scar tissue formation)」은 흉터 형성을 증식기(→ ① 재생기)에 둠 + STT 20:47 「증식기에서 스카가 생긴다」. 두 쪽이 갈려 채점 제외 유지.')
+V['y-wound-ssi-abxno-2013']=('b',_WH+' p.19 ★ 표(빨간 상자 항생제 칸): Dirty – 「복강내농양 배액」 = 수술 후 치료적(예방 대상 아님), 위·담낭·폐·자궁절제 = 수술 전 예방적, 주1 인공물 → ① 피하농양 배액술.')
+V['y-wound-ssi-abxno-2017']=('a',V['y-wound-ssi-abxno-2013'][1])
+V['y-wound-ssi-abxno2-2009']=('a',_WH+' p.19 ★ 표: 화농충수염 충수절제 = Contaminated → 「수술 후, 치료적」(예방적 이점 없음), 장절제·자궁절제 = 수술 전 예방적, 주1 인공물(대동맥판) → ③ 그대로.')
+V['y-wound-ssi-abxno2-2014']=('c',_WH+' p.19 ★ 표: ② 유방절제술 = Clean → 「사용하지 않음」, ④ 이미 감염된 상처 → 「수술 후, 치료적」 – 둘 다 「예방적 항생제가 필요 없는」 경우라 갈림 → 채점 제외 유지.')
+V['y-wound-ssi-clean-2011']=('a',_WH+' p.19 ★ 표: 갑상샘절제술 = Clean, 폐·자궁절제 = Clean-contaminated, 화농충수염 충수절제 = Contaminated + STT 창상치유 07:31 → ⑤ 그대로.')
+V['y-wound-ssi-risk-2018']=('a',_WH+' p.50 고연령, p.51 스테로이드, p.57 표(전신 요인: 연령·영양·대사성질환·면역억제·흡연·약제)에 고혈압 없음 → ④ 고혈압 그대로.')
+V['y-wound-ssi-risk-2011']=('c',_WH+' p.50·57: 65세(고연령)·흡연·면역억제는 저해 요인. 위암·음주는 강의록에 없어 「거리 먼 것」 하나를 못 고름, 학습지 정답 상자도 없음 → 채점 제외 유지.')
+V['y-wound-ssi-risk2-2014']=('a',_WH+' p.51 「스테로이드: 장기간에 걸친 고용량 사용은 교원질 생성을 감소」 → ③ 그대로. '+_PO+' p.25 제모 당일 아침, p.26–27 포비돈 → CHG.')
+V['y-wound-ssi-local-2012']=V['y-wound-ssi-local-2011']=('a',_PO+' p.82 「Multifilament … foreign body reaction이 심하고 감염빈도가 높음 / Monofilament … stitch abscess의 빈도가 낮음」 + STT 7교시 39:13 → ② 「단사보다 복사」가 틀림.')
+for _k in ['y-wound-ssi-prev-2020','y-wound-ssi-prev-2019','y-wound-ssi-prev-2018','y-wound-ssi-prev-2017','y-wound-ssi-prev-2013','y-wound-ssi-prev-2012','y-wound-ssi-prev-2010']:
+  V[_k]=('a',_PO+' p.25(빨강) 「수술 부위 제모 – 수술 당일 아침에 시행」 → 「하루 전 면도·포타딘」이 틀림. p.15 양압·HEPA·문닫기 + STT 7교시 06:48.')
+V['y-wound-ssi-prep-2018']=('d',_PO+' p.25 제모 당일 아침(① 틀림), p.108 「청결한 환자에게는 반드시 폐쇄성 배액관」(④ 틀림)까지 – 정답 ⑤ 빠른 경구식·손세척 시간·가운은 강의록·STT에 없음(학습지).')
+V['y-wound-prevent-2020']=('d',_PO+' p.25 제모 당일 아침(① 틀림), p.108 폐쇄성 배액(⑤ 틀림)까지 – 정답 ④ 빠른 경구식·손세척 시간·가운은 강의록·STT에 없음(윤현조 교수님 옛 문제, 학습지).')
+V['y-wound-debr-2020']=V['y-wound-debr-2014']=('d',_WH+' p.62 「괴사조직 모두 제거」, p.72·74 괴사·생존 불확실 조직 제거(① 틀림)까지 – 정답 「출혈하는 건강 조직이 나올 때까지」는 강의록·STT에 없음(학습지).')
+V['y-wound-intent-2012']=('d',_PO+' p.75 「Permanent closure – primary / secondary(delayed)」, '+_WH+' p.44 재상피화까지 – 정답 「granulation(봉합 없이 이차 유합)」은 강의록·STT에 없음(학습지).')
+V['y-wound-ssi-dpc-2008']=('a',_PO+' p.73 「세균수 10^9/g 이상: primary closure를 피하고 delayed primary closure」, p.75 「Permanent closure – primary / secondary(delayed)」.')
+V['y-wound-perfclose-2017']=V['y-wound-perfclose-2011']=('a',_PO+' p.76 「Heavily contaminated abdominal wounds: fascial closure alone, open with soaking in skin」 → ⑤ 근막만 봉합 후 지연 봉합 그대로.')
+for _k in ['y-wound-ssi-fever-2020','y-wound-ssi-fever-2019','y-wound-ssi-fever-2017','y-wound-ssi-fever-2013','y-wound-ssi-fever-2011','y-wound-ssi-fever-2010']:
+  V[_k]=('a','강상율 수업엔 없고 12/9 양재도 「외과 수술후 관리」 강의록 p.9–10(빨강·TY): 48시간 이내 – 무기폐(가장 많음)·수혈 후·이미 존재한 감염 / 3–7일 – 요로·상처감염·폐렴·문합부 누출 → 창상감염은 3일 이내 원인 아님(② 그대로).')
+V['y-wound-ssi-preop-2009']=('a','강상율 수업엔 없고 12/9 정연준 「수술 전 환자 관리」 강의록 p.16(TY) 「금연: 수술 2개월 전부터」 → ② 「1주일 전」이 틀림. p.13 울혈성 심부전 후 12개월(① 맞음).')
+V['y-wound-ssi-endo-2009']=('d','12/9 양재도 「외과 수술후 관리」 강의록 p.8 「Endocrine – catecholamine·cortisol·glucagon 분비↑」까지 – 정답 ④ insulin(증가 안 함)·GH·aldosterone·renin은 올해 강의록·STT에 없음(학습지).')
+V['y-wound-ssi-seroma-2014']=('d',_PO+' p.73·108엔 seroma·hematoma 단어만 – 장액종·혈종·감염 감별(열감·출렁임)은 올해 강의록·STT에 없음(학습지).')
+V['y-wound-ssi-turn-2009']=('d','수술 후 회복 「turning point」·이뇨기는 올해 강의록(강상율 2개·12/9 양재도·정연준)·STT 어디에도 없음 – 학습지 기준 정답 유지.')
+_OUTF={'saureus','ssi-surg','ssi-surg2','ssi-def','ssi-ok','ssi-sa','ssi-seroma','ssi-abscess','ssi-strep','ssi-turn'}
+_SUF=' (12/9 강의록 PDF 대조: 위에서 「학습지」라고 한 부분도 강의록에 있음 – 쪽은 ✅ 범위 판정 줄)'
+for _f in list(CLS):
+  _b=_f[len('wound-'):]
+  if _b in _OUTF: continue
+  if _b.startswith('ssi-'): CLS[_f]='🔎 강상율 STT엔 없음 – 강의록(강상율 PDF 2개 또는 12/9 다른 수업) 쪽 근거는 ✅/📖 범위 판정 줄.'
+  elif '학습지' in CLS[_f] and 'STT엔 없지만 강의록' not in CLS[_f] and _b not in ('debr','intent','abxtime','prevent'): CLS[_f]+=_SUF
+for _k,(_v,_t) in list(V.items()):
+  if _v=='a' and _t and _t!=_KOK and '학습지' in _t and _k in ('y-wound-skinprep-2025','y-wound-hts-2025','y-wound-keloid-2025','y-wound-lactx-2023','y-wound-ssi-prev-2008','y-wound-prolif-2025'): V[_k]=(_v,_t+_SUF)
+CLS['wound-debr']=CLS['wound-intent']=CLS['wound-abxtime']='🔎 정답 근거는 올해 강의록·STT에 없음(선지 일부만 있음 – 📖 범위 판정 줄) – 학습지 기준 정답 유지.'
+CLS['wound-3wk']=V['y-wound-3wk-2020'][1]; CLS['wound-tensile']=V['y-wound-tensile-2021'][1]; CLS['wound-pcell']=V['y-wound-pcell-2019'][1]
 EXP = {k:{'cls':_P[v]+(t if t else CLS.get(k[2:].rsplit('-',1)[0] if not k.endswith('-객53') and not k.endswith('-객54') and not k.endswith('-객33') else k[2:].rsplit('-',2)[0],''))} for k,(v,t) in V.items()}
+# face-chronic(정성후 2013, 11/26 창상 구역으로 옮김) – yexp_face의 「자료 없음·채점 제외」 대신 강의록 근거(ansfix_face가 ②로 고침)
+EXP['y-face-chronic-2013']={'cls':_P['b']+'강의록 「Wound Healing-1」 p.7 「3개월 이내 치유되지 않은」·p.58 「3개월 이상이 지나도 치유되지 못한 창상으로 연부조직에 피부 궤양을 동반 … 원인: 반복되는 외상이나 빈약한 혈류공급」 + STT 창상치유 02:03 「통상 3개월을 기준」 → ② 「6개월」이 틀린 설명(학습지 정답 칸 ③은 p.58 문장 그대로라 맞는 설명).'}

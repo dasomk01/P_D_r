@@ -143,3 +143,8 @@
 - tq_rx_acls.py rx-a-01~26(q02_acls), tq_rx_shock.py rx-s-01~26(q06_shock 15·q19_env 11), area_rx.py로 전부 티야. 짝수/홀수 섞어 「[N가지 고르기]…(N가지)」(pc=1) / 「[모두 고르기]」(pc=0)
 - 심정지 vasopressin·atropine은 오답, 쇼크 rx-s-08은 vasopressin 정답(2차 승압제 p.21)
 - 메모 9차: memo_ans9 / ansfix_memo9 triage-2010 → ③(김소은 STT 39:35 Treatment 최소한) / rvz_user dcslaw-2020·pems-2013 범위외, fbao-2019 → asph(윤재철 입안 확인) / pnote_memo9
+
+## (미배포, 12/9) 강상율 11/26 구역 – 강의록 PDF 실제 쪽으로 다시 판정
+- 범위 판정: audit/mv/rv_wound.json(74묶음 149장, fam·keys·verdict·evidence) – 카드마다 ✅ 범위 안 / 📖 일부만 / 🚫 범위 외 줄. 옛 rvw.json(추정 쪽) → audit/kang/rvw_v76.json. build: verdict 있는 rv 항목이 카드별 옛 판정보다 우선, OOSF에서 'wound-' 제외 풀고 recheck_wound.json(18묶음 범위 안)
+- ansfix_wound_pdf: pcell-2019·2011 → ③ fibroblast(WH p.28 ★★★ 그래프), phmat-2019 채점 제외 사유 p.27 vs p.34
+- q10_wound S()/W(), tq_cg_b KS()에 카드별 쪽(없으면 「강의록엔 없음(STT만)」), yexp_wound·yx_wound 강의록 쪽으로 재태깅, area_zz_kang([강의록★] 태그·탈야→티야 3장), tq_tal_kang(티야 14·탈야 39 새 카드)

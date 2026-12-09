@@ -16,10 +16,12 @@ from lessons import MODS,YMODS,YSEC,YSRC,PRE,PREFAM   # 수업 순서·야마 �
 RVF={};RVK={}
 for _f in sorted(glob.glob(os.path.dirname(os.path.abspath(__file__))+'/audit/mv/rv*.json')):
   for _e in json.load(open(_f)):
-    if _e.get('k'): RVK[_e['k'] if _e['k'].startswith('sj-') else 'sj-'+_e['k']]=_e
-    elif _e.get('keys'):
-      for _k in _e['keys']: RVK[_k if _k.startswith('sj-') else 'sj-'+_k]=_e
-    else: RVF[_e['fam']]=_e
+    if _e.get('k'): _ks=[_e['k']]
+    elif _e.get('keys'): _ks=_e['keys']
+    else: RVF[_e['fam']]=_e; continue
+    for _k in _ks:   # 판정(verdict)이 적힌 새 재판정(rv_wound.json, 12/9 강의록 PDF 대조)이 옛 카드별 판정보다 우선
+      _k=_k if _k.startswith('sj-') else 'sj-'+_k
+      if _e.get('verdict') or not RVK.get(_k,{}).get('verdict'): RVK[_k]=_e
 def rvdec(f,k): return RVK.get(k) or RVF.get(f)
 def gll(pat,name):   # {모듈:[튜플]} 을 파일끼리 이어 붙임(같은 모듈 키가 여러 파일에 있어도 안 덮어씀)
   o={}
@@ -203,15 +205,20 @@ for i in items:
   if _nk in INOTE: i['notes']=list(i['notes'])+[INOTE[_nk]]
   if i['k'][L:] in NOINH: i['notes']=['⚖️ '+NOINH[i['k'][L:]]]+list(i['notes'])
 # 🚫 범위외: 야마 수업 배치 전수 점검(12/7, audit/mv/out*.json)에서 「올해 어느 수업(강의록·STT)에서도 안 다룸」으로 나온 묶음.
-# 강상율(wound-*)은 강의록 없이 STT로만 판정돼 범위외에서 뺌(12/8 사용자 「강상율 수업 몰아서 한 번에 다 했어」). 수액(fluid-*)은 12/9 양재도 수액치료·영양 수업 뒤 다시 판정하려고 아직 뺌.
+# 강상율(wound-*)은 12/9 강의록 PDF 2개(「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽)를 실제 쪽까지 대조해 다시 판정 → out0의 28묶음 중 18개는 recheck_wound.json으로 범위 안, 나머지는 rv_wound.json 판정(범위 밖·읽기 카드)을 따름. 수액(fluid-*)은 12/9 양재도 수액치료·영양 수업 뒤 다시 판정하려고 아직 뺌.
 OOSF=set()
 for _f in sorted(glob.glob(D+'/audit/mv/out*.json')): OOSF|=set(json.load(open(_f))['not_taught'])
-OOSF={f for f in OOSF if not f.startswith(('fluid-','wound-'))}
-for _f in sorted(glob.glob(D+'/audit/mv/recheck_*.json')): OOSF-={e['fam'] for e in json.load(open(_f)) if e.get('move')}   # 새 수업이 다룬 묶음은 범위 안으로   # wound-: 강상율 11/26 7–10교시는 STT 2개(53분+36분)만 있고 강의록 PDF가 없어(8교시 주제가 「소독과 멸균, 수술부위 감염 및 예방」) 범위외로 단정 못 함
+OOSF={f for f in OOSF if not f.startswith('fluid-')}
+for _f in sorted(glob.glob(D+'/audit/mv/recheck_*.json')): OOSF-={e['fam'] for e in json.load(open(_f)) if e.get('move')}   # 새 수업이 다룬 묶음은 범위 안으로(recheck_wound.json = 강상율 강의록 PDF 대조)
 _RDN='📖 읽기 카드 – 선지 중 하나 정도만 올해 수업에 나와서 풀지 않고 정답·선지 해설만 보고 넘어가게 했어요(12/8 재검토). '
 for i in items:
   if i['area']!='야마': continue
   inO=i.get('fam') in OOSF; d=rvdec(i.get('fam'),i['k'])
+  if d and d.get('verdict'):   # 12/9 재판정(rv_wound.json): 판정과 근거를 모든 카드에 보여 줌
+    a=d['act']; _ev=d.get('evidence','')
+    if a=='keep': i['notes']=list(i['notes'])+['✅ 범위 안 – 올해 수업에서 다룸(12/9 강의록 PDF·STT 대조): '+_ev]; continue
+    if a=='read': i['rd']=True; i['notes']=list(i['notes'])+['📖 일부만(읽기 카드) – 선지 일부만 올해 수업에 나와 풀지 않고 정답·해설만 보고 넘어가게 했어요(12/9 강의록 PDF·STT 대조): '+_ev]; continue
+    i['rd']=True; i['oos']=True; i['notes']=list(i['notes'])+['🚫 범위 외 – 올해 수업(강의록·STT)에서 다루지 않은 내용(12/9 강의록 PDF·STT 대조): '+_ev+' 「범위외 빼기」로 숨길 수 있어요.']; continue
   if d:
     a=d['act']
     if a in ('move','back','keep'):

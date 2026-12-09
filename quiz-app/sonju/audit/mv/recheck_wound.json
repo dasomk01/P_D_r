@@ -1,0 +1,142 @@
+[
+{
+"fam": "wound-submuc",
+"evidence": "「Wound Healing-1」 p.47(빨강) 「점막하층 – 가장 강한 장력, 문합 시 봉합사 장력 유지」, p.48 빨간 동그라미 「봉합시 포함되어야 할 부분」",
+"move": true
+},
+{
+"fam": "wound-abxtime",
+"evidence": "「Wound Healing-1」 p.19 ★ 「수술 전, 예방적(single dose of cefazolin)」·주1 「마취 유도 시」, 12/9 정연준 「수술 전 환자 관리」 강의록 p.47 「피부 절개 전 60분 이내」 → 절개 후·하루 전·1주 전은 ×. 1시간 전·30분 전·「직전」 중 정답 「직전」 하나만 고를 근거는 학습지뿐",
+"move": true
+},
+{
+"fam": "wound-saureus",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – S. aureus 등 창상감염 원인균 언급 없음",
+"move": false
+},
+{
+"fam": "wound-debr",
+"evidence": "「Wound Healing-1」 p.62 「괴사조직 모두 제거」, p.72 괴사 조직 제거, p.74 「생존이 불확실한 조직 제거」 → ①(염증 조직만) ×. 정답 「출혈하는 건강 조직이 나올 때까지」와 혈관·신경 노출·감염 장기 선지는 강의록·STT에 없음",
+"move": true
+},
+{
+"fam": "wound-prevent",
+"evidence": "「Principle of Operative Surgery」 p.25(빨강) 「제모 – 수술 당일 아침」(① 전날 면도 ×), p.108 「청결한 환자에게는 반드시 폐쇄성 배액관」(⑤ ×). 정답 「빠른 경구식」·3분 손세척·땀 배출 가운은 강의록·STT에 없음",
+"move": true
+},
+{
+"fam": "wound-tgf",
+"evidence": "「Wound Healing-1」 p.37 「TGF-β – fibroblast 증식·collagen 합성」, p.43 「TGF-β 균형이 가장 중요」, p.71 태아 창상 「TGF-β 결여」",
+"move": true
+},
+{
+"fam": "wound-irrig",
+"evidence": "「Wound Healing-1」 p.72 「생리식염수로 세척」, p.73 「포비돈·요오드·과산화수소 … 사용 금지」",
+"move": true
+},
+{
+"fam": "wound-contract",
+"evidence": "「Wound Healing-1」 p.27 ★★★ 「Contraction」 = Maturational, p.39(빨강) 「wound contraction and collagen remodeling」 = 성숙기",
+"move": true
+},
+{
+"fam": "wound-rate",
+"evidence": "「Wound Healing-1」 p.17 Contaminated 「감염율 15% 이하」(p.15 5% 이하, p.16 10% 이하, p.18 15% 이상)",
+"move": true
+},
+{
+"fam": "wound-intent",
+"evidence": "「Principle of Operative Surgery」 p.75 「Permanent closure – primary / secondary(delayed)」, 「Wound Healing-1」 p.44 재상피화(48시간) → 봉합 방식 선지만 구별. 정답 「granulation(이차 유합, 봉합 없이 육아조직으로)」은 강의록·STT에 없음",
+"move": true
+},
+{
+"fam": "wound-ssi-surg",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – 외과적 vs 내과적 감염(혈류·혼합균·내인성·기계적 방어) 비교 없음",
+"move": false
+},
+{
+"fam": "wound-ssi-surg2",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – 외과적 vs 내과적 감염 비교 없음",
+"move": false
+},
+{
+"fam": "wound-ssi-fever",
+"evidence": "강상율 수업엔 없음. 12/9 양재도 「외과 수술후 관리」 강의록 p.9–10(빨강·TY) 「48시간 이내 – 무기폐(가장 많음)·수혈 후·이미 존재한 감염 / 3–7일 – 요로·상처감염·폐렴·문합부 누출」 → 창상감염 = 3일 이내 원인 아님 · STT 12/9 양재도 07:00–07:55",
+"move": true
+},
+{
+"fam": "wound-ssi-def",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – SSI 빈도(원내감염 1위)·incisional 60–80%·원인균·사망 원인 없음(양재도 p.3엔 「수술부위 감염 및 농양」 이름만)",
+"move": false
+},
+{
+"fam": "wound-ssi-ok",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – SSI 분류(superficial/organ-space)·내인성 균 없음",
+"move": false
+},
+{
+"fam": "wound-ssi-prep",
+"evidence": "「Principle of Operative Surgery」 p.25(빨강) 「제모 – 수술 당일 아침」(① ×), p.108 「청결한 환자 … 반드시 폐쇄성 배액관」(④ 개방성 ×). 정답 「빠른 경구식」·3분 손세척·가운은 강의록·STT에 없음",
+"move": true
+},
+{
+"fam": "wound-ssi-abxtime",
+"evidence": "「Wound Healing-1」 p.19 ★ 「수술 전, 예방적」·주1 「마취 유도 시」, 12/9 정연준 강의록 p.47 「피부 절개 전 60분 이내」 → 전날·절개 후·수술 중 ×, 정답 「절개 직전」",
+"move": true
+},
+{
+"fam": "wound-ssi-risk",
+"evidence": "「Wound Healing-1」 p.50 고연령, p.51 스테로이드, p.57 표 면역억제·흡연 – 고혈압은 목록에 없음(2018 정답 ④) · STT 11/26 창상치유(강상율) 29:38–31:39",
+"move": true
+},
+{
+"fam": "wound-ssi-sa",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – 창상감염 원인균(S. aureus) 언급 없음",
+"move": false
+},
+{
+"fam": "wound-ssi-abxno",
+"evidence": "「Wound Healing-1」 p.19 ★ 표 – Dirty 「복강내농양 배액」 = 수술 후 치료적(예방 ×, 정답), 위·담낭·폐·자궁 = 수술 전 예방적, 주1 prosthesis / 12/9 정연준 강의록 p.48 Dirty 「예방X」",
+"move": true
+},
+{
+"fam": "wound-ssi-abxno2",
+"evidence": "「Wound Healing-1」 p.19 ★ 표 – Clean(유방절제술) 「사용하지 않음」, Contaminated(화농충수염 충수절제) 「수술 후, 치료적」, Clean-contaminated(대장·담낭·자궁) 수술 전 예방적, 주1 인공물",
+"move": true
+},
+{
+"fam": "wound-ssi-risk2",
+"evidence": "「Wound Healing-1」 p.51 「스테로이드: 장기간 고용량 … 교원질 감소」 = 정답 ③, p.54 영양 / 「Principle of Operative Surgery」 p.25 제모 당일, p.26–27 포비돈 → CHG",
+"move": true
+},
+{
+"fam": "wound-ssi-seroma",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – 「Principle of Operative Surgery」 p.73 「dead space → seroma와 hematoma 방지」, p.108 배액관 원칙에 단어만 있고 혈종·장액종·감염 감별(열감·출렁임)은 없음(12/9 정연준 묶음 postop-woundser도 같은 판정)",
+"move": false
+},
+{
+"fam": "wound-ssi-abscess",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – abscess vs cellulitis 차이·배농·경피 배액 없음",
+"move": false
+},
+{
+"fam": "wound-ssi-strep",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – 연쇄상구균 exotoxin 등 원인균 특성 없음",
+"move": false
+},
+{
+"fam": "wound-ssi-endo",
+"evidence": "강상율 수업엔 없음. 12/9 양재도 「외과 수술후 관리」 강의록 p.8 「Endocrine – catecholamine·cortisol·glucagon 분비↑」 → ③ cortisol만. 정답 「insulin(증가 안 함)」·GH·aldosterone·renin은 없음",
+"move": true
+},
+{
+"fam": "wound-ssi-turn",
+"evidence": "찾아본 곳: 「Wound Healing-1」 81쪽·「Principle of Operative Surgery」 118쪽 전 쪽, STT 11/26 7교시(강상율)·STT 11/26 창상치유(강상율) 전부, 12/9 양재도 「외과 수술후 관리」·정연준 「수술 전 환자 관리」 – 수술 후 회복 「turning point」·이뇨기 없음",
+"move": false
+},
+{
+"fam": "wound-ssi-preop",
+"evidence": "강상율 수업엔 없음. 12/9 정연준 「수술 전 환자 관리」 강의록 p.16(TY) 「금연: 수술 2개월 전부터」 → 정답 ②(1주) ×, p.13 「울혈성 심부전 후 12개월」 · STT 12/9 정연준 5교시 13:25 「시험해낼 테니까」",
+"move": true
+}
+]

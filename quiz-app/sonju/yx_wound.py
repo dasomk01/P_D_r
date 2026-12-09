@@ -1,6 +1,6 @@
-# 야마 선지별 해설 · 창상 치유·PoOS·외과 감염(y_wound). 태그 c=올해 강상율 수업(STT 11/26 7교시) / w=학습지에만 / k=수업 외 지식
-# ※ 창상 치유(wound healing)는 사용자 업로드 STT(11/26 창상치유, 00:10–35:47)로 다시 판정 – STT에 나온 선지는 c(「STT 창상치유 mm:ss」), 안 나온 것만 w.
-#   외과 감염(SSI)은 여전히 녹음·강의록 없음 → w.
+# 야마 선지별 해설 · 창상 치유·PoOS·외과 감염(y_wound). 태그 c=올해 수업(강상율 강의록 PDF 2개·STT 2개, 또는 12/9 다른 교수님 강의록) / w=학습지에만 / k=수업 외 지식
+# ※ 12/9 강의록 PDF(「Wound Healing-1」 = WH 81쪽, 「Principle of Operative Surgery」 = PoOS 118쪽, PDF 실제 쪽)로 다시 판정 – 강의록에 있는 선지는 아래 RT 표로 c + 쪽 표시.
+#   외과 감염(SSI) 원인균·외과적/내과적 감염 비교·SSI 분류·turning point는 강의록·STT 어디에도 없음 → w 그대로.
 # 묶음마다 (선지 속 열쇠말, 해설, 태그) 표를 두고 y_wound.Y 의 선지를 차례로 맞춰 X 를 만든다(같은 문제의 해마다 다른 선지 순서도 자동 대응).
 import y_wound
 T = {
@@ -90,6 +90,99 @@ T = {
 'wound-ssi-turn':[('menstruation',"아님",'w'),('peristslsis',"아님",'w'),('체위',"아님",'w'),('체중',"아님",'w'),('diuresis',"정답",'w')],
 'wound-ssi-preop':[('heart failure',"맞음",'w'),('1주일',"정답(틀림) – 2개월",'w'),('oligouria',"맞음",'w'),('thromboembolism',"맞음",'w'),('TPN',"맞음",'w')],
 }
+# ── 12/9 강의록 PDF 대조 재태깅: {묶음: [(열쇠말, 쪽)]} → 태그 c, 해설 끝에 (쪽)
+_W='강의록 WH '; _O='강의록 PoOS '; _Y='12/9 양재도 「외과 수술후 관리」 강의록 '; _J='12/9 정연준 「수술 전 환자 관리」 강의록 '
+_T5=_W+'p.14–19(오염도 분류·★ p.19 표)'
+RT={
+'wound-infl':[('7일',_W+'p.30 「손상 직후~6th day」')],
+'wound-clean':[('감염된 담도',_W+'p.17'),('담도',_W+'p.16'),('외상',_W+'p.17 외상성'),('비뇨생식기',_W+'p.16'),('소량 누출',_W+'p.16·19 「통제됨」'),('총상',_W+'p.17 외상성'),('장 내용물 누출',_W+'p.17·19 대량 유출')],
+'wound-prolif':[('granulation',_W+'p.34')],
+'wound-skinprep':[('2일 전',_O+'p.25 「수술 전일 샤워」'),('제모',_O+'p.25 「수술 당일 아침」')],
+'wound-steril':[(k,_O+'p.10–11') for k in ('대부분의 세균을 억제','증식이 억제','antiseptic','정균에','방부에')],
+'wound-mono':[('stitch abscess',_O+'p.82')],
+'wound-nonabs':[('Nylon',_O+'p.87 Nonabsorbable'),('Prolene',_O+'p.87 Nonabsorbable'),('Vicryl',_O+'p.85 「Absorbable – Vicryl 60일 후 흡수」'),('Stainless',_O+'p.88 Nonabsorbable')],
+'wound-hts':[('수개월에서 수년',_W+'p.66'),('귓볼, 흉골',_W+'p.66'),('4주 이내',_W+'p.65'),('백인종',_W+'p.66–67'),('퇴행',_W+'p.64 ★★★'),('우성 유전',_W+'p.66'),('귓불',_W+'p.66'),('귓볼',_W+'p.66'),('검은 피부',_W+'p.66'),('몸통',_W+'p.66'),('저절로 없어지는',_W+'p.64 ★★★'),('피부가 검은',_W+'p.66')],
+'wound-htsen':[('쇄골상부',_W+'p.65 장력 부위'),('적을',_W+'p.63–64')],
+'wound-keloid':[('대부분 수년 후',_W+'p.65–66'),('퇴행하는 경향',_W+'p.64 ★★★'),('장력이 큰',_W+'p.65'),('관절 주변',_W+'p.66(빨강)'),('관절 등에',_W+'p.66(빨강)'),('인종적으로',_W+'p.66'),('유경성',_W+'p.66'),('시간이 지나면 퇴행',_W+'p.64 ★★★'),('열성',_W+'p.66'),('1개월 이내',_W+'p.65–66'),('검은 피부',_W+'p.66'),('상염색체 열성',_W+'p.66'),('여성',_W+'p.66 남녀 동일'),('자연적으로 퇴행',_W+'p.64 ★★★'),('귓불',_W+'p.66(빨강)')],
+'wound-lac':[('Contusion',_W+'p.11 폐쇄창 = 좌상'),('Gunshot',_W+'p.11·13'),('Lacerat',_W+'p.11–12')],
+'wound-lactx':[('3-5일 뒤 nylon',_O+'p.73 delayed primary closure·p.87 Nylon')],
+'wound-macro':[('T-lymphocyte',_W+'p.28 그래프'),('림프구',_W+'p.28 그래프'),('collagen',_W+'p.36'),('Collagen',_W+'p.36'),('IL-1',_W+'p.37'),('내피세포',_W+'p.35 angiogenesis'),('상피세포',_W+'p.44 상피화')],
+'wound-phinfl':[(k,_W+'p.27 ★★★') for k in ('성숙','수축','화학주성','상피세포이동')],
+'wound-phmat':[(k,_W+'p.27 ★★★') for k in ('반응기','염증기','수축기','증식기','증식','화학 주성','상피세포')],
+'wound-contract':[(k,_W+'p.27 ★★★·p.39') for k in ('inflammatory','proliferative','maturation','regenerative','reactive','epithelialization','recovery','염증기','상피화기','증식기','성숙기')],
+'wound-submuc':[(k,_W+'p.47–48(빨강)') for k in ('점막하층','점막층','내근육층','외근육층','장막층')],
+'wound-or':[('문을 자주',_O+'p.15 「문닫기!」')],
+'wound-scrub':[('팔꿈치',_O+'p.21 손·팔꿈치·상부 팔')],
+'wound-thyprep':[('전날 병실',_O+'p.25 제모 당일 아침'),('샤워',_O+'p.25 수술 전일 샤워')],
+'wound-factor':[('고단백',_W+'p.54'),('고혈압',_W+'p.57 표에 없음'),('40대',_W+'p.50 고연령')],
+'wound-nsaid':[('간염',_W+'p.57 표에 없음'),('고혈압',_W+'p.57 표에 없음'),('고단백',_W+'p.54'),('산소분화도',_W+'p.50'),('비스테로이드',_W+'p.52')],
+'wound-htn':[('고혈압',_W+'p.57 표에 없음'),('방사선',_W+'p.56–57'),('빈혈',_W+'p.50')],
+'wound-tensile':[('폭발적',_W+'p.38')],
+'wound-thycls':[(k,_T5) for k in ('청결-오염','오염 창상','불결','괴사')],
+'wound-ssiprev':[('chlorohexidine gluconate',_O+'p.25(빨강)'),('집에서 체모',_O+'p.25 제모 당일 아침'),('3세대',_W+'p.19 ★ 「single dose of cefazolin」(1세대)')],
+'wound-bovie':[('대극판',_O+'p.57')],
+'wound-forcep':[('dson',_O+'p.46'),('abcock',_O+'p.48'),('ocher',_O+'p.48')],
+'wound-babcock':[('Adson',_O+'p.46'),('Babcock',_O+'p.48 「grasping intestine」'),('Kocher',_O+'p.48')],
+'wound-primary':[('암이 의심',_O+'p.76 Clean → permanent primary closure'),('암 의심',_O+'p.76'),('압착',_W+'p.17 외상성'),('압좌',_W+'p.17 외상성'),('농양',_W+'p.19 ★ 농양 배액 = Dirty'),('관통',_W+'p.17 외상성')],
+'wound-neut':[('대식세포',_W+'p.28·31'),('내피세포',_W+'p.35'),('림프구',_W+'p.28')],
+'wound-perfcls':[(k,_T5) for k in ('청결-오염','청결 - 오염','오염 창상','괴사')],
+'wound-divcls':[(k,_T5) for k in ('청결 창상','청결-오염','오염 창상','괴사')],
+'wound-gascls':[(k,_T5) for k in ('청결 창상','청결-오염','오염 창상','불결','괴사')],
+'wound-cbd':[(k,_T5) for k in ('청결 창상','청결-오염','오염 창상','불결','괴사')],
+'wound-abxtime':[(k,_W+'p.19 ★ 「수술 전, 예방적」·'+_J+'p.47 「절개 전 60분 이내」') for k in ('30분 후','1시간 후','일 주일','하루 전','한 시간 후')]+[('직전',_W+'p.19 주1 「마취 유도 시」·'+_J+'p.47 「60분 이내」(직전도 범위 안)')],
+'wound-dirtysut':[('chromic',_O+'p.83 Absorbable'),('dexon',_O+'p.84 Absorbable'),('vicryl',_O+'p.85 Absorbable')],
+'wound-stitch':[(k,_O+'p.90 발사 시기') for k in ('두피','무릎','경부','서혜부','심장','안면부','엉덩 관절','위 전절제','이하선')],
+'wound-3wk':[(k,_W+'p.42(빨강) 「3주 동안은 주의」') for k in ('1','2','4','5')],
+'wound-debr':[('염증 조직만',_W+'p.62·72·74 괴사 조직 모두 제거'),('최소한',_W+'p.62·72·74')],
+'wound-prevent':[('면도',_O+'p.25 제모 당일 아침'),('개방성',_O+'p.108 「청결한 환자 … 반드시 폐쇄성」')],
+'wound-pcell':[(k,_W+'p.28 ★★★ 그래프') for k in ('림프구','lymphocyte','호중구','neutrophil','PMN','내피세포')],
+'wound-tgf':[('TGF',_W+'p.37·43·71'),('FGF',_W+'p.37'),('PDGF',_W+'p.37')],
+'wound-irrig':[('과산화수소',_W+'p.73'),('생리식염수',_W+'p.72'),('요오드',_W+'p.73'),('포타딘',_W+'p.73'),('포비돈',_W+'p.73')],
+'wound-perfclose':[(k,_O+'p.76 「Heavily contaminated abdominal wounds: fascial closure alone」') for k in ('세척한 후','광범위','복막만','피하지방층만','근막만')],
+'wound-rate':[('15%이하',_W+'p.17'),('5%이하',_W+'p.15'),('5-10%',_W+'p.15–18'),('10%이하',_W+'p.16'),('20%',_W+'p.15–18')],
+'wound-intent':[('primary repair',_O+'p.75'),('secondary suture',_O+'p.75'),('delayed',_O+'p.73·75')],
+'wound-principle':[('항생제는 명확',_W+'p.76'),('세척을 시행하는 것이 좋다',_W+'p.73'),('드레싱',_W+'p.74–75'),('변연절제술',_W+'p.72·74'),('만성창상은',_W+'p.58'),('국소마취',_W+'p.72'),('포비돈, 요오드 등의',_W+'p.73'),('파상풍',_W+'p.72'),('혈종',_W+'p.73'),('항생제는 명확한 창상 감염',_W+'p.76')],
+'wound-ssi-prev':[('체모',_O+'p.25(빨강) 제모 수술 당일 아침'),('면도',_O+'p.25'),('출입',_O+'p.14 통행 제한·p.15 문닫기'),('traffic',_O+'p.14'),('살균성세제',_O+'p.29 세척 용액·brush → 소독')],
+'wound-ssi-fever':[('항생제나',_Y+'p.9 약물·수혈 원인'),('창상',_Y+'p.10 「3–7일 – 상처감염」'),('무기',_Y+'p.9–10(빨강) 무기폐')],
+'wound-ssi-prep':[('면도',_O+'p.25'),('개방성',_O+'p.108')],
+'wound-ssi-abxtime':[(k,_W+'p.19 ★ 「수술 전, 예방적」·주1 「마취 유도 시」·'+_J+'p.47') for k in ('아침','저녁','직전','직후','수술 중')],
+'wound-ssi-risk':[('75세',_W+'p.50 고연령'),('65세',_W+'p.50 고연령'),('면역억제',_W+'p.57'),('고혈압',_W+'p.57 표에 없음'),('흡연',_W+'p.57')],
+'wound-ssi-abxno':[('피하농양',_W+'p.19 ★ Dirty(농양 배액) = 수술 후 치료적'),('대장암',_W+'p.19 ★'),('담낭염',_W+'p.19 ★'),('인공',_W+'p.19 주1')],
+'wound-ssi-abxno2':[(k,_W+'p.19 ★') for k in ('저위전방','유방절제','담낭절제','다리절단','자궁절제','aortic valve','suppurative','bowel','hysterectomy')],
+'wound-ssi-risk2':[('영양',_W+'p.54'),('면도는 수술 직전',_O+'p.25'),('스테로이드',_W+'p.51'),('포비돈',_O+'p.26–27'),('세척',_O+'p.29')],
+'wound-ssi-local':[('지연성',_O+'p.73'),('폐쇄성',_O+'p.108')],
+'wound-ssi-clean':[(k,_W+'p.19 ★') for k in ('충수','폐엽','대장','자궁','갑상선')],
+'wound-ssi-endo':[('cortisol',_Y+'p.8')],
+'wound-ssi-preop':[('heart failure',_J+'p.13 「울혈성 심부전 후 12개월」'),('1주일',_J+'p.16(TY) 「금연: 수술 2개월 전부터」')],
+}
+_FIX={('wound-ssi-prev','체모'):"정답(틀린 방법) – 제모는 수술 당일 아침(전날 면도 ×)",('wound-ssi-prev','면도'):"정답(틀린 방법) – 제모는 수술 당일 아침",
+ ('wound-prevent','면도'):"틀림 – 제모는 수술 당일",('wound-ssi-prep','면도'):"틀림 – 제모는 수술 당일",('wound-ssi-fever','창상'):"정답 – 창상감염은 3–7일",
+ ('wound-abxtime','1시간 전'):"강의록 「절개 전 60분 이내」 범위 끝 – 「직전」과 구별은 학습지 기준",('wound-abxtime','한 시간 전'):"강의록 「절개 전 60분 이내」 범위 끝 – 「직전」과 구별은 학습지 기준",
+ ('wound-abxtime','30분 전'):"강의록 「절개 전 60분 이내」 범위 안 – 「직전」만 정답으로 고르는 건 학습지 기준",('wound-ssiprev','3세대'):"틀림 – 1세대 cefazolin 단회",
+ ('wound-pcell','림프구'):"아님 – 증식기에 가장 많은 건 fibroblast",('wound-pcell','lymphocyte'):"아님 – 증식기에 가장 많은 건 fibroblast"}
+_nrt=0
+for _f,_lst in RT.items():
+  _m=dict(_lst)
+  for _i,(_kw,_e,_t) in enumerate(T[_f]):
+    if (_f,_kw) in _FIX: _e=_FIX[(_f,_kw)]
+    if _kw in _m: T[_f][_i]=(_kw,_e+' ('+_m[_kw]+')','c'); _nrt+=1
+    elif (_f,_kw) in _FIX: T[_f][_i]=(_kw,_e,_t)
+  for _kw in _m: assert any(_kw==x[0] for x in T[_f]),(_f,_kw)
+_SET={
+ ('wound-pcell','대식세포'):"아님 – 「가장 중요한」 세포(STT 창상치유 15:25·19:57)이지 「가장 많은」 세포는 아님 (강의록 WH p.28 ★★★ 그래프: 증식기엔 fibroblast가 최다)",
+ ('wound-pcell','macrophage'):"아님 – 「가장 중요한」 세포(STT 15:25)이지 가장 많은 세포는 아님 (강의록 WH p.28 ★★★ 그래프)",
+ ('wound-pcell','섬유아세포'):"정답 – 증식기(4–15일)에 가장 많은 세포 (강의록 WH p.28 ★★★ 그래프, p.36(빨강) 「collagen by fibroblasts」)",
+ ('wound-pcell','fibroblast'):"정답 – 증식기에 가장 많은 세포 (강의록 WH p.28 ★★★ 그래프, p.36(빨강))",
+ ('wound-phmat','성숙기'):"성숙기(Maturational) – p.27 ★★★ 그림은 Scarring·Contraction을 여기에 둠(2014·2016 정답). 단 p.34(빨강)는 scar tissue formation을 증식기에 둬 2019 객1은 채점 제외 (강의록 WH p.27·34·39)",
+ ('wound-phmat','재생기'):"증식기(= regenerative) – p.34(빨강) 「Organization (scar tissue formation)」이 증식기라 2019 객1(반흔이 일어나는 시기)은 이걸로도 읽힘 (강의록 WH p.27·34, STT 20:47)",
+ ('wound-3wk','3'):"정답 – 「3주 동안은 창상의 정상적인 회복을 위하여 주의」 (강의록 WH p.42(빨강); STT 22:40의 6주 80%는 p.38 장력 이야기)",
+ ('wound-tensile','3주 정도'):"정답 – 일상생활 장력 30% → 3주 동안 주의(과격한 운동·흡연·음주 금지) (강의록 WH p.42(빨강))",
+ ('wound-tensile','80%'):"틀림 – 6주 80%, 「절대 100%에 이르지 않음」 → 「완벽하게 회복」이 틀림 (강의록 WH p.38, STT 22:40)",
+}
+for _kw in ('1시간 전','30분 전','한 시간 전'): _SET[('wound-abxtime',_kw)]=_FIX[('wound-abxtime',_kw)]+' (강의록 WH p.19 주1 「마취 유도 시」·12/9 정연준 강의록 p.47 「절개 전 60분 이내」)'
+for (_f,_kw),_e in _SET.items():
+  _i=[x[0] for x in T[_f]].index(_kw); T[_f][_i]=(_kw,_e,'c')
+
 def _mk():
   X={}
   for sec,f,y,n,stem,ch,ans,basis,notes,prof in y_wound.Y:
@@ -102,3 +195,6 @@ def _mk():
     X[(f,y,n)]=out
   return X
 X=_mk()
+_WH58='강의록 WH p.58'
+X[('face-chronic',2013,'객8')]=[('맞음 – 만성창상 정의 ('+_WH58+')','c'),('정답(틀린 설명) – 기준은 3개월 ('+_WH58+'·p.7, STT 02:03)','c'),
+  ('맞음 – 연부조직 피부 궤양 동반 ('+_WH58+' 문장 그대로)','c'),('맞음 – 만성창상 원인 ('+_WH58+')','c'),('맞음 – 욕창: 괴사조직 제거·습윤·재발률 높음 (강의록 WH p.62)','c')]
