@@ -16,10 +16,12 @@ for f in ['yimg_acls.py', 'yimg_abd.py']:
     m = load(f); IMGK.update(m.IMG)
 
 CIR = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮'
-TAGS = [r'🎓\s*올해 수업', r'📚\s*학습지에만\(올해 수업엔 없음\)', r'🧠\s*수업 외 지식\([^)]*\)', r'🎓올해']
+TAGS = [r'🎓\s*올해 수업', r'🎓올해']
+REP = [(r'📚\s*학습지에만\(올해 수업엔 없음\)', ' [올해 수업엔 없음]'), (r'🧠\s*수업 외 지식\([^)]*\)', ' [수업 외 지식]'), ('🔎', '[올해 기준] ')]
 EMO = re.compile('[\U0001F000-\U0001FFFF☀-➿⭐️‍]')
 def clean(t):
     for p in TAGS: t = re.sub(p, '', t)
+    for a, b in REP: t = re.sub(a, b, t)
     return EMO.sub('', t).strip()
 def e(t): return html.escape(clean(t)).replace('\n', '<br>')
 
@@ -61,15 +63,37 @@ Q = [0]
 def qno():
     Q[0] += 1; return Q[0]
 
+CH = {
+ 'y-acls-vf10c-2016': ('①②③⑤⑧⑫⑬', '①②③⑤⑧⑬', ['⑫ vasopressin 빠짐 – AHA 2015부터 심정지 알고리즘에서 삭제(epinephrine보다 이득 없음), 정태오 STT 약 40:39 「지금은 거의 안 씁니다」. 강의록 p.86–87 슬라이드엔 옛 알고리즘이라 아직 남아 있음', '⑧ amiodarone 200 mg은 복원 용량 – 올해 기준 300 mg, 다음 150 mg', '제세동 = 비동기 200 J(이상성). 동기화(⑪)·100 J(④)는 여전히 오답']),
+ 'y-acls-vf10d-2016': ('⑤⑧⑫', '⑤⑧', ['⑫ vasopressin 빠짐(위와 같은 이유) → 10분 동안 쓴 약은 epinephrine + amiodarone만']),
+ 'y-acls-asys-2019': (None, None, ['답 그대로 – 무수축은 shock 없음, CPR + epinephrine 1 mg 3–5분마다(강의록 p.86–87)', '맥박 확인 반복은 압박 중단만 늘려 여전히 오답']),
+ 'y-acls-vfcommon-2019': (None, None, ['답 그대로 ①③⑤⑦', '⑤ amiodarone 용량은 복원상 숫자 – 올해 기준 300 mg(다음 150 mg)']),
+ 'y-acls-vf10b-2018': (None, None, ['답 그대로 ⑤⑧(epinephrine + amiodarone)', 'vasopressin은 올해 기준 안 씀(STT 약 40:39)']),
+ 'y-acls-vf45-2014': (None, None, ['답 그대로 ②⑦', '압박 속도: 당시 「분당 100회」 → 지금은 100–120회(STT 약 03:57·04:54). 100회도 범위 안이라 정답', '④ vasopressin: 당시 「epinephrine 대체 가능」 → 지금은 거의 안 씀']),
+ 'y-acls-pea-2014': (None, None, ['답 그대로 ②③', '전문기도 후 환기: 지금은 6초마다 1회(분당 10회) → ① 「10–12회」는 여전히 오답', '④ vasopressin·⑤ atropine은 지금 심정지 알고리즘에서 빠짐']),
+ 'y-acls-tdpcase-2013-객25': (None, None, ['답 그대로 ④⑤ – 다만 이경석 교수님 문제(2013)이고 올해 수업엔 TCA 심독성(윤재철 12/3 중독 STT 40:33)만 있음 → 앱에선 정답보기 카드', 'TdP 치료 Mg은 정태오 강의록 p.117과 같음']),
+ 'y-airway-etproc-2025': (None, None, ['답 그대로 ④(a,b,c,e) – 올해 강의록 p.49–51 그대로', '함정 d: 튜브 끝은 carina 「위」(커프 근위부가 성대 2–3 cm 아래, 성인 21–23 cm)']),
+ 'y-airway-etadv-2025': (None, None, ['답 그대로 ⑤(a,b,c,d) – 강의록 p.32–33 별표', '삽관 후엔 30:2 안 지키고 압박 중단 없이 분당 8–10회(강의록 p.33)']),
+ 'y-mon-hypo-2025': (None, None, ['답 그대로 ⑤ – 강의록 p.57 ★ 「잘 외워」, STT 4교시 약 32:33 「외우세요. 다 외우세요. 4가지 다」']),
+ 'y-abd2-nom-2021': (None, None, ['답 그대로 ②④ – 유희철 STT 약 25:11 「가장 중요한 게 빨간 걸로… 혈역학적 안정, 그다음에 복강 내 동반장기 손상」(강의록 p.40·56)']),
+}
+def yrbox(k):
+    if k not in CH: return ''
+    o, n, L = CH[k]
+    s = '<div class="yr"><b>올해 수업 기준 vs 원형</b> '
+    s += ('<span class="chg">원래 답(학습지) %s → 올해 답 %s</span>' % (o, n)) if o else '<span class="same">답 안 바뀜</span>'
+    return s + '<ul>' + ''.join('<li>%s</li>' % html.escape(x) for x in L) + '</ul></div>'
+
 def card(tag, stem, ch, ans, basis, exps, k=None, full=True, note=''):
     n = qno()
     s = '<div class="q"><div class="qh"><span class="no">%d</span> <span class="tag">%s</span></div>' % (n, html.escape(tag))
     s += '<div class="st">%s</div>' % e(stem)
-    if k: s += img_tag(k)
+    if k and not k.endswith('vf10d-2016'): s += img_tag(k)
     if ch: s += chgrid(ch)
     s += '<div class="ans"><div class="al">정답 %s</div>' % anss(ans)
     if basis: s += '<div class="bs">%s</div>' % basis
     if note: s += '<div class="bs">%s</div>' % note
+    if k: s += yrbox(k)
     if exps: s += expl(ch, exps, ans, full)
     s += '</div></div>'
     return s
@@ -86,9 +110,9 @@ for k, y in J:
     o = items[k]
     note = ''
     if k == 'y-acls-vf10c-2016' or k == 'y-acls-vf10d-2016':
-        note = '⑫ vasopressin: 2016 학습지 정답엔 있었지만 AHA 2015부터 심정지 알고리즘에서 빠짐 · 정태오 STT 약 40:39 「지금은 거의 안 씁니다」 → 올해 기준 오답'
+        note = ''
     if o['fl'].get('rd'): note = (note + ' · ' if note else '') + '정답보기 카드(채점 제외)'
-    imgk = k if not k.endswith('vf10d-2016') else None
+    imgk = k
     bs = basis_short(o['basis'])
     if k in VB: bs = VB[k]
     out.append(card('기출 ' + y, o['stem'], o['choices'], o['ans'], bs, o['exps'], imgk, True, note))
@@ -173,9 +197,11 @@ h3{font-size:9.8pt;margin:8px 0 3px;color:#1b4b8a;break-after:avoid}
 .vp li{margin:0}
 .trap{color:#a35200}
 .src{color:#777;font-size:7.3pt}
+.yr{background:#fff6e0;border:1px solid #e0b860;border-radius:3px;padding:2px 5px;margin:2px 0}
+.yr ul{margin:0;padding-left:15px}.chg{color:#b00020;font-weight:bold}.same{color:#2a7a2a;font-weight:bold}
 '''
 doc = '<!doctype html><html><head><meta charset="utf-8"><style>%s</style></head><body>' % CSS
-doc += '<h1>손주술 M형(모두 고르기) 모음</h1><div class="sub">정태오 기출 M·R형 → 정태오 변형 52문제 → 다른 교수님 M형 기출·변형 포인트 · 문제 바로 밑에 정답·해설 · 2026-12-09 앱 v86 기준</div>'
+doc += '<h1>손주술 M형(모두 고르기) 모음</h1><div class="sub">정태오 기출 M·R형 → 정태오 변형 52문제 → 다른 교수님 M형 기출·변형 포인트 · 해설은 전부 올해 수업(강의록·STT) 기준 · 기출은 「올해 vs 원형」 상자에 바뀐 점·원래 답 · 2026-12-09 앱 v86 기준</div>'
 doc += '\n'.join(out) + '</body></html>'
 open('print/M형_모두고르기.html', 'w').write(doc)
 print('questions', Q[0])
