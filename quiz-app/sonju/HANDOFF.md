@@ -132,3 +132,14 @@
 - pnote_tyb2: 10선 10번 올해 C-spine lateral 뺌
 - 충돌 보고만(정답 안 고침): s13-31 SVC vs IVC–RA, s18-34 림프구수 「올해 안 냄」, s10-46 3주/6주, s17-16 40세/50세 등
 - 문서 탭 없음: 윤재철 12/8, 정연준·노시균(빈 탭), 두아람 12/8 통증
+
+## v81–v84 (12/9) 티야방 후속·VF R38
+- area_zz_user2: s18-34 탈야(김소은 STT 「이게 나오진 않을 거예요」) / burn-major-2011·fluid-isot-2014 읽기 카드 + PN
+- stemfix_*.py STEMX(문제 글 덮어쓰기) 새 훅: vf10c/vf10d-2016 문제에 「초기 VF, 10분째 VF 지속」 명시, 그림 2018-34로, PN 「ECG = 모니터링」
+- build tiya(): 여러 답 TQ 지원(ans 리스트, 선지 6–15)
+- 미결: vf10c/vf10d 답의 ⑫ vasopressin(올해 기준이면 빼야 할 수도) – 현재 유지
+
+## v85 (12/9) 정태오 R형 변형 52장 + 메모 9차
+- tq_rx_acls.py rx-a-01~26(q02_acls), tq_rx_shock.py rx-s-01~26(q06_shock 15·q19_env 11), area_rx.py로 전부 티야. 짝수/홀수 섞어 「[N가지 고르기]…(N가지)」(pc=1) / 「[모두 고르기]」(pc=0)
+- 심정지 vasopressin·atropine은 오답, 쇼크 rx-s-08은 vasopressin 정답(2차 승압제 p.21)
+- 메모 9차: memo_ans9 / ansfix_memo9 triage-2010 → ③(김소은 STT 39:35 Treatment 최소한) / rvz_user dcslaw-2020·pems-2013 범위외, fbao-2019 → asph(윤재철 입안 확인) / pnote_memo9
