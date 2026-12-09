@@ -75,7 +75,7 @@ CLS = {
  'acls-pea': L + 'p.86–87 → ②③ 일치(삽관 후 환기는 현재 6초마다 1회).',
  'acls-vfnext': L + 'p.86–87 → ② 일치.',
  'acls-pems': KB + 'p.18(나이와 관계없이 call first) → 학습지 ④를 ①로 수정.',
- 'acls-tdpcase': N + '이경석 교수님 문항(정태오 강의록 p.117 Mg는 일치).',
+ 'acls-tdpcase': '🔎 올해 윤재철 중독 강의록 p.12 「심실성 빈맥성 부정맥은 overdrive pacing에 반응할 수 있음 / Magnesium sulfate – QTc prolongation, Torsades」, p.13(삼환계·항정신병약) 「Torsades de pointes: magnesium sulfate(혈중 마그네슘 농도와 상관없이), 불응성인 경우 overdrive pacing」 → ②④ 그대로. 정태오 STT 약 56:33 「토르사드 때는 똑같이 치료하되(무맥 VT처럼 제세동) 마그네슘을 더해서」 – 맥박 없이 지속되는 TdP면 ⑤ 제세동도 맞지만, 이 지문은 저절로 멈추는 TdP가 「반복」되는 상황이라 재발 방지(②④). 업로드 PDF의 「정태오 기준 ②⑤」는 이 차이.',
  'acls-brady40': L + 'p.126(서맥 1차 atropine) → ① 일치(정연준 교수님 문항).',
  'acls-tdpcause': N + '이경석 교수님 문항.',
  'acls-vtecg': N + '이경석 교수님 문항.',

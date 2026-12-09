@@ -133,7 +133,7 @@ X = {
 ('acls-vfnext',2013,'객5'):[X_('vasopressin은 40 U(지금은 거의 안 씀)'),O('VF 지속 → 두 번째 shock'),X_('맥 확인 안 함'),X_('SVT용'),X_('두 번째 shock 후 CPR 중에')],
 ('acls-vfnext',2012,'객24'):[X_('40 U'),O('두 번째 shock'),X_('맥 확인 안 함'),X_('SVT용'),X_('shock 후')],
 ('acls-pems',2013,'객15'):[O('2025: 나이와 관계없이 전화 먼저(김소은 p.18)'),X_('신고가 먼저','c'),X_('신고가 먼저','c'),('학습지 정답(옛 기준: CPR 먼저)','w'),X_('너무 늦음','c')],
-('acls-tdpcase',2013,'객24'):[X_('서맥용','w'),O('MgSO4','w'),X_('narrow QRS용','w'),O('overdrive pacing','w'),X_('VF·pVT용','w')],
+('acls-tdpcase',2013,'객24'):[X_('서맥용','w'),O('MgSO4 – 윤재철 중독 강의록 p.13 「Torsades: magnesium sulfate(혈중 농도와 상관없이)」, 정태오 STT 약 44:55','c'),X_('narrow QRS용','w'),O('overdrive pacing – 윤재철 중독 강의록 p.12–13 「Mg 불응성이면 overdrive pacing」','c'),X_('지문은 저절로 멈추는 TdP 「반복」 → 재발 방지가 답. 단 정태오 STT 약 56:33 「토사드 때는 똑같이 치료하되(무맥 VT처럼 제세동) 마그네슘을 더해서」 → 맥박 없이 지속되면 제세동','c')],
 ('acls-tdpcase',2013,'객25'):[X_('직접 원인 아님','w'),X_('QT 연장 안 함','w'),X_('QT 연장 안 함','w'),O('항진균제 – QT 연장','w'),O('삼환계 항우울제 – QT 연장','w')],
 ('acls-tdpcause',2012,'객7'):[X_('저칼륨','w'),O('저마그네슘','w'),X_('저칼슘','w'),X_('isoproterenol은 치료','w'),X_('acquired long QT','w')],
 ('acls-vtecg',2012,'객8'):[('복원 안 됨','w'),('복원 안 됨','w'),O('V1–V6 negative concordance','w'),('복원 안 됨','w'),('복원 안 됨','w')],
