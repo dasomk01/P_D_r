@@ -75,6 +75,9 @@ CH = {
  'y-airway-etproc-2025': (None, None, ['답 그대로 ④(a,b,c,e) – 올해 강의록 p.49–51 그대로', '함정 d: 튜브 끝은 carina 「위」(커프 근위부가 성대 2–3 cm 아래, 성인 21–23 cm)']),
  'y-airway-etadv-2025': (None, None, ['답 그대로 ⑤(a,b,c,d) – 강의록 p.32–33 별표', '삽관 후엔 30:2 안 지키고 압박 중단 없이 분당 8–10회(강의록 p.33)']),
  'y-mon-hypo-2025': (None, None, ['답 그대로 ⑤ – 강의록 p.57 ★ 「잘 외워」, STT 4교시 약 32:33 「외우세요. 다 외우세요. 4가지 다」']),
+ 'y-chest-dia-2025': (None, None, ['답 그대로 ③(a,b,c) – 강의록 p.34 「7. Diaphragm」, STT 4교시 약 14:00–15:15', '왼쪽 > 오른쪽(간이 완충), 왼쪽은 장 탈장·감돈 → urgent, 오른쪽은 urgent or elective', '함정 d: 단독 손상보다 다발성 복합손상(특히 복부)이 흔함 – 2023 객35 선지 그대로 2025에 다시 냄']),
+ 'y-chest-rib-2025': (None, None, ['답 그대로 ⑤(a,b,c,d 전부) – 강의록 p.12–13, STT 3교시 약 26:04–31:11', '9번 아래 늑골 → 비장·간·신장(CT), uncomplicated → 보존적 치료, bone scan이 가장 정확(routine 아님, 약 31:11), 단순 늑골 골절 통증 평균 50일 넘게']),
+ 'y-abd2-prim-2025': (None, None, ['답 그대로 ①(a,c) – 유희철 강의록 p.8 ABCDE·p.26 초음파 검사자 숙련도·p.27 「CT should not be performed in unstable patients」, STT 약 14:53', '함정 b: 불안정하면 CT 아님(FAST) / d: 심부전·신부전 과거력 = 고위험군 → 외래추시 안 됨', '2023 같은 문제도 정답 ①']),
  'y-abd2-nom-2021': (None, None, ['답 그대로 ②④ – 유희철 STT 약 25:11 「가장 중요한 게 빨간 걸로… 혈역학적 안정, 그다음에 복강 내 동반장기 손상」(강의록 p.40·56)']),
 }
 def yrbox(k):
@@ -150,7 +153,9 @@ for f in ['tq_rx_acls.py', 'tq_rx_shock.py']:
 # ---------- 3. 다른 교수님 ----------
 out.append('<h2 class="pb">3. 다른 교수님 <small>(M형 기출 + 변형 포인트)</small></h2>')
 O = [('y-airway-etproc-2025', '두아람 2025 객41'), ('y-airway-etadv-2025', '두아람 2025 객42'),
-     ('y-mon-hypo-2025', '두아람 2025 객48'), ('y-abd2-nom-2021', '유희철 2021 객17 (2가지)')]
+     ('y-mon-hypo-2025', '두아람 2025 객48'), ('y-chest-dia-2025', '김태윤 2025 객6 (조합형)'),
+     ('y-chest-rib-2025', '김태윤 2025 객94 (조합형)'), ('y-abd2-prim-2025', '유희철 2025 객93 (조합형)'),
+     ('y-abd2-nom-2021', '유희철 2021 객17 (2가지)')]
 out.append('<h3>M형 기출 (올해 담당 교수님 출제)</h3>')
 for k, y in O:
     o = items[k]
