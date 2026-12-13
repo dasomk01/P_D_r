@@ -13,7 +13,7 @@
 - 과목 「내분비-대사학」, 수업 12/14–12/29, 시험 12/30. 교수: 김민선·박지현·이경애·진흥용·이종명·윤현조·김진규·신유섭·김경민·황승배·임석태(`get_week_schedule` 로 확인).
 - `read_lesson_bundle(date, period)` 를 먼저 호출(강의록·STT·학습지). complete=false 거나 STT/강의록이 빠지면 `read_material_text(fileId, startChar)` 로 **nextStart 가 없을 때까지 끝까지** 읽는다. 일부만 읽고 다 읽었다고 하지 않는다.
 - 표·그림·수치(호르몬 수치, 검사 기준값, 약 용량, 계산)는 `read_material_pages(fileId, startPage, pageCount≤3)` 로 페이지 이미지 확인.
-- 학습지: `get_subject_workbooks` 로 「내분비-대사학」 학습지 id·목차 확인(12/12 기준 아직 없음). 텍스트는 `read_material_text("workbook:<id>:<시작>:<끝>")`(목차 확정 범위만), 페이지 이미지는 `read_material_pages` 같은 fileId 로. 이미지 결과의 로컬 jpg 경로로 그림을 자른다.
+- 학습지: 「2026 내분비대사학 학습지_최종」 id `95753b77-cb6c-4c73-b14f-cf00df21515c`(741쪽, 목차 확정) – 목차는 `get_subject_workbooks`. 텍스트는 `read_material_text("workbook:<id>:<시작>:<끝>")`(목차 확정 범위만), 페이지 이미지는 `read_material_pages` 같은 fileId 로. 이미지 결과의 로컬 jpg 경로로 그림을 자른다.
 - **PDF 본문의 옛 교수명보다 확정 목차의 교수 배정을 따른다.** 범위 밖 기출을 섞지 않는다.
 
 ## 근거 우선순위

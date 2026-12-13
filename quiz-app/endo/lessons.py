@@ -9,7 +9,7 @@
 #   PREFAM= {}
 # 환경변수 ONLY=코드1,코드2 이면 그 L_ 파일만 빌드(작업 중 점검용).
 import glob,os,importlib
-W='학습지 「2026 내분비-대사학 학습지」 '   # 학습지 파일명 확인되면 맞출 것
+W='학습지 「2026 내분비대사학 학습지_최종」 '
 D=os.path.dirname(os.path.abspath(__file__))
 MODS=[];YMODS=[];YSEC={};YSRC={};PRE={};PREFAM={}
 _only=[x for x in os.environ.get('ONLY','').split(',') if x]
