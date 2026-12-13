@@ -236,6 +236,15 @@ for i in items:
   if i['area']=='형성평가': i['fh']=True
 print('메모 답',sum(any(n.startswith('💬 메모 답') for n in i['notes']) for i in items),'/',len(MA),'키없음',[k for k in MA if P+k not in keys])
 print('형성평가',sum(bool(i.get('fh')) for i in items),'형성평가 변형',sum(bool(i.get('fv')) for i in items))
+# 시험 범위(티야방 진도표 12/13 사용자 확인): 1차 12/21 = 12/11–12/18 수업, 2차 12/29 = 12/22–12/28 수업. 섹션명 앞 「MM/DD」로 판정.
+EXAMS=[(1,'1211','1218'),(2,'1222','1228')]
+noex=set()
+for i in items:
+  m=re.match(r'(\d\d)/(\d\d)',i.get('sec',''))
+  d=m.group(1)+m.group(2) if m else ''
+  i['ex']=next((n for n,a,b in EXAMS if a<=d<=b),0)
+  if not i['ex']: noex.add(i.get('sec',''))
+print('시험 범위',collections.Counter(i['ex'] for i in items),'범위없는 섹션',sorted(noex))
 if os.environ.get('DUMP'): json.dump(items,open(os.environ['DUMP'],'w'),ensure_ascii=False)
 if not items:   # 빈 앱: 안내 카드 하나
   items=[dict(k=P+'hello',area='안내',prof='',sec='시작',meta='',year='',type='주',rep=1,stem='내분비-대사학 문풀 앱이 준비됐어요. 수업(12/14–12/29) 자료가 Somed에 올라오는 대로 티야·탈야(수업)·형성평가를 채우고, 학습지가 올라오면 야마(기출)를 채워 갈게요. 시험 12/30.',choices=[],ans=[],imgs=[],vis=[],notes=[],basis='',exps=[],ai='')]

@@ -113,6 +113,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
   <div class="stats" id="stats"></div>
   <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 __BUILD__</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
   <div class="grid">
+    <select id="fEx" aria-label="시험 범위"><option value="">시험 전체</option><option value="1">1차 시험 (12/21)</option><option value="2">2차 시험 (12/29)</option></select>
     <select id="fProf" aria-label="교수"></select>
     <select id="fSec" aria-label="섹션"></select>
     <select id="fArea" aria-label="영역"></select>
@@ -168,14 +169,14 @@ function opts(sel,first,vals){sel.innerHTML='<option value="">'+first+'</option>
 var profs=[],secs=[],areas=[];
 Q.forEach(function(q){if(q.prof&&profs.indexOf(q.prof)<0)profs.push(q.prof);var s=q.sec;if(s&&!secs.some(function(x){return x[0]===s}))secs.push([s,s+(q.prof?' · '+q.prof:'')]);if(areas.indexOf(q.area)<0)areas.push(q.area)});
 opts($('fProf'),'전체 교수',profs.map(function(p){return[p,p]}));
-function secOpts(){var p=$('fProf').value;opts($('fSec'),'전체 섹션',secs.filter(function(s){return !p||Q.some(function(q){return q.sec===s[0]&&q.prof===p})}))}
+function secOpts(){var p=$('fProf').value,x=$('fEx').value;opts($('fSec'),'전체 섹션',secs.filter(function(s){return Q.some(function(q){return q.sec===s[0]&&(!p||q.prof===p)&&(!x||String(q.ex)===x)})}))}
 secOpts();
 opts($('fArea'),'전체 영역',areas.map(function(a){return[a,a]}));
 if(areas.length<2)$('fArea').hidden=true;
 if(!Q.some(function(q){return q.rep>1}))$('fRep').hidden=true;
-var F={prof:'',sec:'',area:'',type:'',rep:'',st:'',q:'',chip:'',shuf:false,seed:1,oosx:false,rec:false,y3:false};try{F.oosx=localStorage.getItem('endo-oosx')==='1';F.rec=localStorage.getItem('endo-rec')==='1'}catch(e){}
+var F={ex:'',prof:'',sec:'',area:'',type:'',rep:'',st:'',q:'',chip:'',shuf:false,seed:1,oosx:false,rec:false,y3:false};try{F.oosx=localStorage.getItem('endo-oosx')==='1';F.rec=localStorage.getItem('endo-rec')==='1'}catch(e){}
 Object.keys(F).forEach(function(k){if(U.f&&U.f[k]!=null)F[k]=U.f[k]});
-function syncCtl(){$('fProf').value=F.prof;secOpts();$('fSec').value=F.sec;$('fArea').value=F.area;$('fType').value=F.type;$('fRep').value=F.rep;$('fSt').value=F.st;$('fQ').value=F.q;
+function syncCtl(){$('fEx').value=F.ex;$('fProf').value=F.prof;secOpts();$('fSec').value=F.sec;$('fArea').value=F.area;$('fType').value=F.type;$('fRep').value=F.rep;$('fSt').value=F.st;$('fQ').value=F.q;
   [].forEach.call(document.querySelectorAll('#chips .chip[data-v]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-v')===F.chip))});$('shuf').setAttribute('aria-pressed',String(!!F.shuf));$('oosx').setAttribute('aria-pressed',String(!!F.oosx));$('rec').setAttribute('aria-pressed',String(!!F.rec));$('y3').setAttribute('aria-pressed',String(!!F.y3))}
 function solved(a){return !!(a&&(a.c!=null||a.self))}
 // 오답노트 = 틀린 적 있음 또는 🟡헷갈림 (빼기 누르면 제외)
@@ -189,7 +190,7 @@ var FAM={};Q.forEach(function(q){if(q.fam)(FAM[q.fam]=FAM[q.fam]||[]).push(q)});
 function isY3(q){if(q.area!=='야마')return false;var m=((q.year||'')+' '+(q.repyears||'')).match(/20\d\d/g)||[];for(var i=0;i<m.length;i++)if(+m[i]>=2023)return true;return false}
 function famRep(f){var a=FAM[f];if(F.y3)for(var i=0;i<a.length;i++)if(isY3(a[i]))return a[i];return a[0]}
 function pass(q){var k=q.k,f=S.f[k]||{},a=S.a[k];
-  if(F.prof&&q.prof!==F.prof)return false;if(F.sec&&q.sec!==F.sec)return false;if(F.area&&q.area!==F.area)return false;if(F.type&&q.type!==F.type)return false;
+  if(F.ex&&String(q.ex)!==F.ex)return false;if(F.prof&&q.prof!==F.prof)return false;if(F.sec&&q.sec!==F.sec)return false;if(F.area&&q.area!==F.area)return false;if(F.type&&q.type!==F.type)return false;
   if(F.rep){var r=q.rep||1;if(F.rep==='3'&&r<3)return false;if(F.rep==='2'&&r!==2)return false;if(F.rep==='23'&&r<2)return false;if(F.rep==='1'&&r!==1)return false}
   var fl=q.fl||{};if(F.oosx&&(fl.oos||f.oos))return false;if(F.y3&&!isY3(q))return false;
   switch(F.st){case'inscope':if(fl.oos||f.oos)return false;break;case'tyb':if(!fl.tyb)return false;break;case'nowarn':if(fl.warn)return false;break;case'chk':if(!fl.chk)return false;break;case'inc':if(!fl.inc)return false;break;case'ydiff':if(!fl.ydiff)return false;break;
@@ -290,7 +291,7 @@ document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA|SELECT/.test(
 /* ---------- 필터 이벤트 ---------- */
 $('fProf').onchange=function(){F.prof=this.value;F.sec='';secOpts();refilter()};
 $('fSec').onchange=function(){F.sec=this.value;refilter()};$('fArea').onchange=function(){F.area=this.value;refilter()};
-$('fType').onchange=function(){F.type=this.value;refilter()};$('fRep').onchange=function(){F.rep=this.value;refilter()};$('fSt').onchange=function(){F.st=this.value;refilter()};
+$('fEx').onchange=function(){F.ex=this.value;secOpts();if(F.sec&&!Q.some(function(q){return q.sec===F.sec&&(!F.ex||String(q.ex)===F.ex)}))F.sec='';syncCtl();refilter()};$('fType').onchange=function(){F.type=this.value;refilter()};$('fRep').onchange=function(){F.rep=this.value;refilter()};$('fSt').onchange=function(){F.st=this.value;refilter()};
 var qt=null;$('fQ').oninput=function(){clearTimeout(qt);var v=this.value;qt=setTimeout(function(){F.q=v.trim();refilter()},250)};
 [].forEach.call(document.querySelectorAll('#chips .chip[data-v]'),function(b){b.onclick=function(){F.chip=b.getAttribute('data-v');syncCtl();refilter()}});
 var RV=false;try{RV=localStorage.getItem('endo-rv')==='1'}catch(e){}
@@ -317,7 +318,7 @@ function exportText(base){var out=(base||Q).filter(function(q){var f=S.f[q.k]||{
   return out.map(function(q,i){var a=S.a[q.k]||{},f=S.f[q.k]||{},tags=[];if(wasWrong(q.k))tags.push('틀림 '+a.w+'회'+(a.ok?' (마지막엔 맞힘)':''));if(f.conf)tags.push('헷갈림');
     return '=== '+(i+1)+'. '+q.sec+' ['+q.area+'] ('+q.prof+') ===\n'+(q.year?'기출: '+q.year+'\n':'')+(tags.length?'표시: '+tags.join(' / ')+'\n':'')+'문제: '+q.stem+(q.imgs&&q.imgs.length?' [사진 있음]':'')+'\n'+q.choices.map(function(c,j){return (j+1)+'. '+c}).join('\n')+
       '\n정답: '+(q.ans.join(',')||'-')+(memoOf(q.k)?'\n내 메모: '+memoOf(q.k):'')+(q.basis?'\n해설: '+q.basis:'')+(q.exps&&q.exps.length?'\n선지해설:\n'+q.exps.map(function(e,j){return (j+1)+'. '+e}).join('\n'):'')}).join('\n\n')}
-function scopeName(){var p=[];if(F.prof)p.push(F.prof);if(F.sec)p.push(F.sec);if(F.area)p.push(F.area);if(F.type)p.push(F.type==='주'?'주관식':'객관식');if(F.rep)p.push('킹야 필터');if(F.y3)p.push('최근 3개년 기출');if(F.st)p.push($('fSt').options[$('fSt').selectedIndex].text);if(F.chip){var c=document.querySelector('#chips .chip[data-v="'+F.chip+'"]');if(c)p.push(c.textContent.trim())}if(F.q)p.push('검색: '+F.q);return p.length?p.join(' · '):'전체(필터 없음)'}
+function scopeName(){var p=[];if(F.ex)p.push(F.ex+'차 시험');if(F.prof)p.push(F.prof);if(F.sec)p.push(F.sec);if(F.area)p.push(F.area);if(F.type)p.push(F.type==='주'?'주관식':'객관식');if(F.rep)p.push('킹야 필터');if(F.y3)p.push('최근 3개년 기출');if(F.st)p.push($('fSt').options[$('fSt').selectedIndex].text);if(F.chip){var c=document.querySelector('#chips .chip[data-v="'+F.chip+'"]');if(c)p.push(c.textContent.trim())}if(F.q)p.push('검색: '+F.q);return p.length?p.join(' · '):'전체(필터 없음)'}
 $('bExpF').onclick=function(){var t=exportText(Q.filter(pass)),nm=scopeName();copyBox('내보내기 · '+nm,t?('[범위: '+nm+']\n\n'+t):'',t?(t.split('\n=== ').length+'문항 · 지금 걸어 둔 필터 안의 오답노트·헷갈림·메모만 모았어요.'):'이 범위에는 아직 틀리거나 헷갈림·메모를 남긴 문제가 없어요.')};
 $('bExp').onclick=function(){var t=exportText();copyBox('오답·헷갈림·메모 내보내기(전체)',t||'아직 틀리거나 헷갈림·메모를 남긴 문제가 없어요.',(t?t.split('\n=== ').length:0)+'문항 · 복사해서 AI 대화창이나 메모장에 붙여넣으세요.')};
 $('bBak').onclick=function(){copyBox('기록 백업',JSON.stringify({app:APP,at:new Date().toISOString(),s:S}),'이 글을 복사해 두면 나중에 “백업 불러오기”로 되살릴 수 있어요.')};
