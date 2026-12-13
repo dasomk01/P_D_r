@@ -35,6 +35,7 @@ EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS')
 TYB=opt('tyb','TYB',{})
 IMG=gl('yimg_*.py','IMG'); INOTE=gl('yimg_*.py','NOTE')
 YX=gl('yx_*.py','X')
+RG=gl('yrep_*.py','RG')   # {카드키:같은 문제 이름} – 킹야 계산용
 AF=gl('ansfix*.py','F')
 # 💬 메모 답: memo_ans_<MMDD>_<HHMM>.py 의 A={카드키(en- 뺀 것):'답'} – 파일 이름(시각)순으로 읽어 같은 카드에 답이 또 달리면 이어 붙임(최신이 아래)
 MA={}
@@ -111,7 +112,10 @@ def yama():
     d=rvdec(c['f'],P+c['k'])
     if d and (d['act']=='move' or (d['act']=='read' and d.get('to_code'))): c['sec']=d['to_code']
   for c in cards:
-    allys=[y for d in fam[c['f']] for y in d['ys']]
+    # 킹야 = 같은 문제가 여러 해: yrep_*.py RG={카드키:묶음 안 같은 문제 이름}. 묶음(fam)은 주제 단위(🔁 비슷한 문제 합쳐 보기)로 두고,
+    # RG 가 있는 묶음은 같은 이름 카드끼리만 반복 연도를 셈(RG 에 없는 카드는 혼자). RG 가 없는 묶음은 묶음 전체.
+    _g=lambda d:RG.get(d['k'],d['k']) if any(x['k'] in RG for x in fam[c['f']]) else '*'
+    allys=[y for d in fam[c['f']] if _g(d)==_g(c) for y in d['ys']]
     rep=len({y.split()[0] for y in allys})
     k=c['k']; p=c.get('par'); pk=p['k'] if p else None
     if pk: PARENT[k]=pk

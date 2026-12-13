@@ -1,0 +1,22 @@
+[
+ {"fam":"gen-site","act":"keep","evidence":"소개 강의록 p.3·5·16, 분비 p.12 · STT 12/11 1교시(박지현) 약 13:08 도파민 「시험 문제를 내도 항상 많이 틀렸어요」"},
+ {"fam":"gen-dysf","act":"keep","evidence":"소개 강의록 p.8 표(TABLE 388-1) · STT 12/11 1교시(박지현) 약 30:00–33:28"},
+ {"fam":"gen-signal","act":"keep","evidence":"역사 강의록 p.10–11 · STT 12/11 2교시(진흥용) 약 13:35–15:24 「중요한 내용이에요 … 꼭 알고 계셔야 돼요」"},
+ {"fam":"gen-class","act":"keep","evidence":"역사 강의록 p.14·17·19–21, 기전 p.4·11 · STT 12/11 2교시 약 18:09–25:34, 3교시 약 04:29·17:44"},
+ {"keys":["y-gen-class-2014","y-gen-class-2011-객4"],"act":"read","evidence":"정답 선지(GC 투약 적절성 임상증상 판정 / 펩타이드 경구 불가)는 올해 1–4교시 강의록·STT에 없음, 나머지 선지만 역사 p.17·19–21"},
+ {"fam":"gen-prop","act":"keep","evidence":"기전 강의록 p.11, 역사 p.20–21, 분비 p.3·15 · STT 12/11 4교시(이경애) 약 02:51–04:39·41:16"},
+ {"fam":"gen-cross","act":"keep","evidence":"기전 강의록 p.5 · STT 12/11 3교시(박지현) 약 06:58–08:53"},
+ {"keys":["y-gen-cross-2019","y-gen-cross-2015","y-gen-cross-2013"],"act":"read","evidence":"기전 강의록 p.5는 교차반응 예(hCG–TSH·IGF2–인슐린·PTH/PTHrP)만, 옛 강의의 minimal/moderate/high 서열(정답 근거)·estrogen–resveratrol·GC–MC는 올해 강의에 없음"},
+ {"fam":"gen-misc","act":"keep","evidence":"기전 강의록 p.14·16·20·21 · STT 12/11 3교시 약 25:17·33:40·41:43–44:28"},
+ {"fam":"gen-inh","act":"read","evidence":"기전 강의록 p.3·21 · STT 12/11 3교시 약 43:34–46:20로 ①–④ 확인, 정답 ⑤의 ultradian/infradian 용어는 올해 강의에 없음"},
+ {"fam":"gen-free","act":"keep","evidence":"분비 강의록 p.3 · STT 12/11 4교시(이경애) 약 02:51–04:39"},
+ {"fam":"gen-conc","act":"oos","evidence":"호르몬별 혈중 농도 비교(cortisol > progesterone > prolactin > insulin > GH)는 박태선 2022 강의록 표 – 올해 12/11 1–4교시 강의록·STT 어디에도 없음."},
+ {"fam":"gen-diurnal","act":"keep","evidence":"분비 강의록 p.5·11, 기전 p.21 · STT 12/11 4교시 약 09:09–10:55·29:37–32:31"},
+ {"fam":"gen-circ","act":"keep","evidence":"분비 강의록 p.5(GnRH·LH pulsatile), 기전 p.21 · STT 12/11 4교시 약 09:56–10:55"},
+ {"fam":"gen-test","act":"keep","evidence":"분비 강의록 p.10–12·15 · STT 12/11 4교시 약 27:11–30:33·41:16–42:04"},
+ {"fam":"gen-dyn","act":"keep","evidence":"분비 강의록 p.4·14–15, 소개 p.17 · STT 12/11 4교시 약 38:22–43:00 「중요한 개념」"},
+ {"fam":"gen-fbsig","act":"keep","evidence":"분비 강의록 p.4(nonhormonal physiological signals)·p.12–14 · STT 12/11 4교시 약 06:14–09:09"},
+ {"fam":"gen-axis","act":"keep","evidence":"분비 강의록 p.13 그림·p.12 · STT 12/11 4교시 약 32:31–38:22 「중요한 슬라이드니까 잘 보고 이해」"},
+ {"fam":"gen-fbnorm","act":"read","evidence":"분비 강의록 p.3(결합단백·청소율), 소개 p.9(이소성·의인성·종양 = 과다 원인) · STT 12/11 4교시 약 02:51·16:40 – 「여성에서 남성호르몬」·「조절자 수용체 이상」 선지는 올해 강의에 없음"},
+ {"fam":"gen-tumor","act":"read","evidence":"소개 강의록 p.9(종양 – feedback 결함으로 과잉), 분비 p.13(일차성 기능항진 = 조절호르몬↓) · STT 12/11 4교시 약 14:42 – set point 상승·잘 분화된 종양은 올해 강의에 없음"}
+]

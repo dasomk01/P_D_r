@@ -1,0 +1,21 @@
+# 총론 야마: 묶음(gen-…)은 주제 단위라 「🔁 비슷한 문제 합쳐 보기」로 모아 보고, 킹야(같은 문제 반복)는 아래 같은 문제끼리만 셈(12/13 메인 점검).
+RG={
+'y-gen-signal-2022':'somat-para','y-gen-signal-2011':'somat-para',
+'y-gen-class-2018':'peptide-ok','y-gen-class-2017':'peptide-ok',
+'y-gen-class-2018-객2':'thyroxin','y-gen-class-2017-객2':'thyroxin',
+'y-gen-class-2013':'intracell-r','y-gen-class-2011':'intracell-r',
+'y-gen-class-2014':'steroid','y-gen-class-2012':'steroid',
+'y-gen-prop-2023':'prop-ok','y-gen-prop-2022':'prop-ok',
+'y-gen-prop-2015':'prop-no','y-gen-prop-2013':'prop-no',
+'y-gen-cross-2019':'least','y-gen-cross-2015':'least','y-gen-cross-2013':'least',
+'y-gen-diurnal-2023':'cortisol-am','y-gen-diurnal-2012':'cortisol-am',
+'y-gen-diurnal-2014':'sleep','y-gen-diurnal-2011':'sleep',
+'y-gen-circ-2021':'circ','y-gen-circ-2020':'circ','y-gen-circ-2015':'circ',
+'y-gen-dyn-2015':'dyn-no','y-gen-dyn-2013':'dyn-no','y-gen-dyn-2011':'dyn-no',
+'y-gen-fbsig-2022':'clin','y-gen-fbsig-2021':'clin','y-gen-fbsig-2019':'clin',
+'y-gen-fbsig-2016':'sense','y-gen-fbsig-2014':'sense','y-gen-fbsig-2012':'sense',
+'y-gen-fbnorm-2023':'normal','y-gen-fbnorm-2016':'normal','y-gen-fbnorm-2015':'normal','y-gen-fbnorm-2014':'normal',
+'y-gen-fbnorm-2013':'unaffected','y-gen-fbnorm-2011':'unaffected',
+'y-gen-axis-2022':'resist',
+'y-gen-tumor-2017':'target-no','y-gen-tumor-2016':'target-no','y-gen-tumor-2015':'target-no','y-gen-tumor-2013':'target-no','y-gen-tumor-2012':'target-no',
+}
