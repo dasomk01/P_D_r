@@ -1,0 +1,30 @@
+# 🔎 올해 수업 기준 점검(뇌하수체 전엽질환 야마) – 12/14 3교시 이경애 강의록 「07. 뇌하수체 기능 저하증」(24쪽)·STT(약 49분, 끝까지),
+# 4교시 박지현 강의록 「08. 뇌하수체 선종」(54쪽, 2교시 칸에 올라옴)·STT(약 51분, p.40까지 설명 – p.41–54는 수업 전), 2교시 박지현 STT 약 32:45–43:16(선종 개요 당겨서 설명) 끝까지 읽고 점검.
+CLS = {
+ 'ant-panhypo': '🔎 3교시 강의록 p.3(결핍 순서 GH → FSH/LH → TSH → ACTH, 빨간 줄)·p.8(「Radiation-induced dysfunction may develop years after treatment」)·p.9(apoplexy = 급성 출혈, 두통·시야·의식, 응급 GC)·p.12–13(표적 호르몬 낮은데 TSH·ACTH가 inappropriately normal = 결핍) · STT 12/14 3교시(이경애) 약 32:34. → 학습지 정답 ② 그대로.',
+ 'ant-ai': '🔎 3교시 강의록 p.19(이차성 부신기능저하: mineralocorticoid 상대적 보존 – 색소침착·고칼륨 대개 없음; low cortisol with low/inappropriately normal ACTH; ACTH stimulation test)·p.10(Sheehan)·p.4·8(두개인두종) · STT 약 41:39–42:36. 원발성은 알도스테론도 반응 없음 → 2020 객12 ②·2019 객10 ⑤(교수 확정)·2012 객45 ③ 그대로. 2012 객45 ③ GC 중단은 올해 강의록 원인 목록에 없음(📖 읽기).',
+ 'ant-hypoeval': '🔎 3교시 강의록 p.13(GH 축 선별 IGF-1)·p.17(random GH not reliable)·p.12·21(central hypogonadism: low testosterone with low/inappropriately normal LH). → ⑤ 그대로.',
+ 'ant-gen': '🔎 4교시 강의록 p.3(선종은 자율 분비 – 피드백 소실, 1/3 비기능성)·p.4(MEN1)·p.6(stalk section → PRL↑, 주로 suprasellar)·p.17(약물: ACTH 분비 선종에도 SSA)·p.52–53(비기능성 미세선종 추적, TSH 선종) · STT 12/14 2교시(박지현) 약 35:20 「피드백 소견이 나타나지 않는 게 굉장히 중요한 거죠」. 2025 객45 ④·2017 객10 ③·2014 객2 ④⑤·2011 객49 ③⑤ 그대로, 2013 객33은 두 해석(채점 제외).',
+ 'ant-mass': '🔎 4교시 강의록 p.6 Local mass effects(빨간 글씨): 두통은 크기와 상관 약함, suprasellar → 시신경교차(bitemporal hemianopia·적색 인지 소실·scotoma·blindness), lateral → 해면정맥동(CN III·IV·VI, V1·V2), stalk section → early hyperprolactinemia · STT 12/14 4교시 약 06:18–09:09 · 2교시 약 39:12(null cell → mass effect). → 모두 그대로.',
+ 'ant-stalk': '🔎 4교시 강의록 p.6 stalk section(portal vessel 압박 → dopamine 전달 장애 → early hyperprolactinemia). → ① / prolactin 그대로.',
+ 'ant-prlcause': '🔎 4교시 강의록 p.22 Table 392-5(임신 – 빨간 형광펜, 갑상선기능저하·만성 신부전·metoclopramide·H2 차단제·말단비대증) · p.25(MRI in all) · STT 12/14 4교시 약 23:40 「평생 잊지 말라고… pregnancy를 배제」·38:28 「제일 중요한 건… 프로락틴이 왜 올라갔는지 감별」. → 모두 그대로(2014 객3 ③은 학습지 해설 기준, 올해 p.25 「MRI in all」과 순서 차이 – 아래 카드 메모).',
+ 'ant-prl': '🔎 4교시 강의록 p.24(hook effect – 희석, 빨간 글씨 「한계 → 해결」)·p.17(프로락틴선종 = DA TOC)·p.26(cabergoline 장시간형, bromocriptine 단시간형·임신 희망 시 선호)·p.27(DA 저항·침습성 거대선종 → 수술) · STT 약 27:26–30:15 「검사실적인 방법의 한계점」·33:58–34:57. → 모두 그대로.',
+ 'ant-acro': '🔎 4교시 강의록 p.30–34(somatotrope, 임상 – p.32 CV가 가장 중요한 영향·acanthosis, p.33 수면무호흡·DM·대장 용종, p.34 선별 IGF-1(빨간 상자)·확진 OGTT GH <0.4 µg/L 억제 실패·약 25% PRL↑)·p.35–37(TSA = TOC)·p.40(pegvisomant – GH는 오히려 상승) · STT 12/14 4교시 약 41:11(CV mortality)·43:03·43:59 「제일 중요한 검사는… IGF-1」. → 모두 그대로.',
+ 'ant-cush': '🔎 4교시 강의록 p.42–50(쿠싱병) – 12/14 수업 전(STT 약 51:01 「다음 시간에 쿠싱부터」). p.44 진단 순서(UFC·1 mg DST·midnight → 기저 ACTH → 고용량 DST), p.45 IPSS(금기: hypertension·뇌혈관 질환·MRI에 잘 보이는 선종), p.46 TSA = TOC, p.48 pasireotide·osilodrostat, p.49 ketoconazole·mifepristone·metyrapone(쪽 이미지 확인). → 2023 객7 ③·2020 객15 ①·2019 객12 ⑤·2018 객12 ②·2013 객36 ③·2011 객48 ② 그대로, 2022 객20은 복원 불확실(채점 제외).',
+ 'ant-eval': '🔎 4교시 강의록 p.13 Initial hormonal evaluation(basal PRL, IGF-1, 24-h UFC/1 mg DST, α-subunit·FSH·LH, TFT) · 3교시 p.17(GH 박동성). → ② 그대로.',
+ 'ant-tsh': '🔎 4교시 강의록 p.53 TSH-secreting adenoma(FT4↑ + inappropriately normal/high TSH + α-subunit↑ + MRI 종괴, 12/14 수업 전)·p.13 initial evaluation α-subunit. → ② 그대로.',
+ 'ant-med': '🔎 4교시 강의록 p.17 Medical therapy(쪽 이미지 확인): prolactinoma – DA(TOC), acromegaly – SSA·GH receptor antagonist, TSH – SSA(DA도), ACTH-secreting – SSA·adrenal-directed, nonfunctioning – generally not responsive · p.40 pegvisomant(GH 상승) · p.48 pasireotide · STT 약 16:03. → 2023 객4 ②·2015 객21 ③ 그대로, 2011 객45는 ③ 추가(②③⑤).',
+ 'ant-type': '🔎 4교시 강의록 p.3 세포 유형 표(빈도순 lactotrope 첫째)·p.51(nonfunctioning – most common type) · STT 12/14 2교시(박지현) 약 37:00–39:12. → 2020 객13 ①·2017 객12 ①(「과분비를 초래하는」 중 lactotrope) 그대로.',
+ 'ant-men': '🔎 4교시 강의록 p.4 Table 392-4(MEN1 – 선종 약 40%, MEN4, Carney complex, familial AIP; 빨간 글씨 「Hx 잘해서 감별!!」) · STT 12/14 2교시(박지현) 약 41:18. → 2019 객11 ①·2014 객1 ④ 그대로. 2011 객51(MEN2A 구성)은 올해 수업에 없음(🚫 범위 외).',
+}
+EXP = {
+ 'y-ant-gen-2014': {'cls': '🔎 4교시 강의록 p.3(자율 분비 – 피드백 소실)·p.6(stalk → PRL↑)·p.17·48(ACTH 분비 선종에 SSA – pasireotide, UFC 정상화 약 25%). 학습지 정답 ④⑤ 그대로. 단 학습지 해설이 ②(피드백 정상)를 O로 적은 것은 올해 p.3·2025 객45 ④와 어긋남 → 원문이 「옳지 않은 것 2가지」라면 ②도 틀린 문장(확인 필요). ⑤ 「잘 반응」은 올해 기준으로도 과장.'},
+ 'y-ant-gen-2013': {'cls': '🔎 ② lactotrope 「가장 흔한 형태」: 학습지 = 해리슨 표 빈도순(올해 p.3 표 같은 순서) vs 올해 p.51 「nonfunctioning – most common type」(2020 객13 정답도 비기능성). ⑤ corticotrope + SSA: 올해 p.17·48(쪽 이미지 확인)에서 옳은 문장. → 정답 조합이 갈려 채점 제외(ansfix).'},
+ 'y-ant-med-2011': {'cls': '🔎 올해 강의록 p.17(쪽 이미지 확인) ACTH-secreting tumors – somatostatin analogues·p.48 pasireotide → SSA가 효과 있는 종양은 GH·TSH·ACTH 분비 선종 → ②③⑤로 정답 수정(ansfix).'},
+ 'y-ant-cush-2022': {'cls': '🔎 문제에 검사 수치가 빠진 복원(학습지 p.113 쪽 이미지 확인 – 「2, 4, 5번 선택지 외에는 임의로 복원」). 다른 복원 수치(UFC 292·1 mg DST 10·고용량 DST 2.6)라면 ACTH 의존성·뇌하수체성 → 강의록 p.44–45 흐름상 다음은 MRI(①) 또는 IPSS(④); 고혈압은 p.45 IPSS 금기. 학습지 정답 「④?」 → 채점 제외.'},
+ 'y-ant-acro-2012': {'cls': '🔎 4교시 강의록 p.25 「size ∝ PRL(>250 → macro)」·p.34(OGTT에서 GH 억제 실패, 약 20% 역설적 상승)·p.40(pegvisomant). 학습지 정답 ①④ 그대로 – ①은 「PRL 정상화돼도 종양이 안 줄 수 있음」이라는 해설 근거, 올해 p.25 문장(대개 비례)만 보면 맞는 말로 읽힐 수 있음(확인 필요).'},
+ 'y-ant-acro-2018': {'cls': '🔎 4교시 강의록 p.34(IGF-1 선별·OGTT 확진, 말단비대증 약 25% PRL↑)·p.24(hook effect는 매우 높은 PRL) · STT 약 38:28 「프로락틴이 왜 올라갔는지를 감별」. 학습지 p.121 교수 이의제기 답변(1.2 cm는 hook effect를 일으킬 만큼 PRL을 내기 어려움) → ① 그대로.'},
+ 'y-ant-cush-2018': {'cls': '🔎 4교시 강의록 p.48 pasireotide(수술 불가·실패 시, SST5>SST2, 40% 종양 감소·25% UFC 정상화)·p.49 mifepristone·metyrapone도 쿠싱 약(쪽 이미지 확인, 12/14 수업 전). 학습지 정답 ② 그대로 – 「수술 실패 뒤 종양 표적」으로 pasireotide가 가장 적절(학습지 해설), ③④도 강의록 약이라 「가장」의 판단(확인 필요).'},
+ 'y-ant-ai-2019': {'cls': '🔎 3교시 강의록 p.19(이차성은 mineralocorticoid 상대적 보존). 코르티솔·알도스테론 모두 반응 없음 = 원발성 → ⑤ 그대로(학습지 p.119 교수 이의제기 답변 「부신기능부전(1차성)」).'},
+ 'y-ant-prlcause-2014': {'cls': '🔎 4교시 강의록 p.22(임신·약·갑상선 배제)·p.25 「MRI in all patients」(프로락틴선종 평가). 학습지 정답 ③ 그대로 – 덜 높은 PRL(78)에서 약제(H2 차단제) 원인이 의심되면 즉시 MRI가 아니라 원인 확인이 먼저(학습지 해설: PRL >200이면 모든 환자 MRI).'},
+}

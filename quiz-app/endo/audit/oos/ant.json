@@ -1,0 +1,87 @@
+[
+ {
+  "fam": "ant-panhypo",
+  "act": "keep",
+  "evidence": "강의록 「07. 뇌하수체 기능 저하증」 p.3(결핍 순서 GH → FSH/LH → TSH → ACTH, 빨간 줄)·p.8(방사선 유발 결핍은 수년 뒤 – 장기 추적)·p.12–13(inappropriately normal) · STT 12/14 3교시(이경애) 약 02:44 「알고 있어야」·32:34"
+ },
+ {
+  "fam": "ant-ai",
+  "act": "keep",
+  "evidence": "강의록 「07」 p.19(이차성 부신기능저하: mineralocorticoid 상대적 보존 → 색소침착·고칼륨 대개 없음, ACTH stimulation test)·p.10(Sheehan)·p.4·8(두개인두종) · STT 12/14 3교시 약 41:39–42:36 「가장 중요한 호르몬은 ACTH」"
+ },
+ {
+  "k": "y-ant-ai-2012",
+  "act": "read",
+  "evidence": "선지 ③ glucocorticoid withdrawal(HPA 축 억제)은 올해 3교시 강의록·STT에 원인으로 나오지 않음(p.7 원인 목록: 종양·수술·외상·방사선·침윤성·자가면역) – ①②④⑤(색소침착·알도스테론·ACTH/코르티솔)는 p.19에 있음 → 📖 읽기 카드"
+ },
+ {
+  "fam": "ant-hypoeval",
+  "act": "keep",
+  "evidence": "강의록 「07」 p.13(GH 축 선별 IGF-1)·p.12·21(low testosterone with low/inappropriately normal LH)·p.17(random GH not reliable)"
+ },
+ {
+  "fam": "ant-gen",
+  "act": "keep",
+  "evidence": "강의록 「08. 뇌하수체 선종」 p.3(자율 분비·1/3 비기능성)·p.4(MEN1)·p.6(stalk section)·p.17(약물) · STT 12/14 2교시(박지현) 약 35:20 「피드백 소견이 나타나지 않는 게 굉장히 중요」"
+ },
+ {
+  "fam": "ant-mass",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.6 Local mass effects(빨간 글씨) · STT 12/14 4교시(박지현) 약 06:18–09:09 · 2교시 약 39:12"
+ },
+ {
+  "fam": "ant-stalk",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.6 stalk section → early hyperprolactinemia · STT 12/14 4교시 약 32:11"
+ },
+ {
+  "fam": "ant-prlcause",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.22 Table 392-5(임신 빨간 형광펜)·p.25(MRI in all) · STT 12/14 4교시 약 20:23–23:40 「평생 잊지 말라고」·38:28"
+ },
+ {
+  "fam": "ant-prl",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.24(hook effect)·p.25–27(DA, bromocriptine 임신) · STT 12/14 4교시 약 27:26–34:57"
+ },
+ {
+  "fam": "ant-acro",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.30–40(말단비대증: p.34 IGF-1 선별·OGTT 확진, p.35 TSA) · STT 12/14 4교시 약 41:11–50:17 「제일 중요한 검사는… IGF-1」"
+ },
+ {
+  "fam": "ant-cush",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.42–50 쿠싱병(p.44 진단, p.45 IPSS, p.46 TSA, p.48 pasireotide) – 12/14 수업은 p.40에서 끝남(STT 4교시 약 51:01 「다음 시간에 쿠싱부터」), 강의록 범위라 유지"
+ },
+ {
+  "fam": "ant-eval",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.13 Initial hormonal evaluation(basal PRL, IGF-1, UFC/DST, α-subunit·FSH·LH, TFT)"
+ },
+ {
+  "fam": "ant-tsh",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.53 TSH-secreting adenoma(α-subunit, 12/14 수업 전) · p.17"
+ },
+ {
+  "fam": "ant-med",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.17 Medical therapy(분홍)·p.26–27·40·48 · STT 12/14 4교시 약 16:03"
+ },
+ {
+  "fam": "ant-type",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.3 세포 유형 표·p.51(비기능성 most common type) · STT 12/14 2교시(박지현) 약 37:00–39:12"
+ },
+ {
+  "fam": "ant-men",
+  "act": "keep",
+  "evidence": "강의록 「08」 p.4 Table 392-4(MEN1·MEN4·Carney·familial) · STT 12/14 2교시(박지현) 약 41:18 「명확하게 감별해서… 중요하겠죠」"
+ },
+ {
+  "k": "y-ant-men-2011",
+  "act": "oos",
+  "evidence": "MEN2A 구성(수질암·갈색세포종·부갑상선)은 올해 「08」 강의록 p.4 표(MEN1·MEN4·Carney·familial)와 12/14 2·4교시 STT 어디에도 없음 – 뇌하수체 선종과 무관한 증후군"
+ }
+]
