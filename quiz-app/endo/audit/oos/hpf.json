@@ -1,0 +1,17 @@
+[
+ {"fam":"hpf-cause","act":"keep","evidence":"06 강의록 p.9(원인 분류 – Vascular: pituitary apoplexy·postpartum necrosis, Drug-induced: CTLA-4·PD-1/PD-L1 관련 hypophysitis, TABLE 391-1) – 12/14 2교시엔 안 읽은 쪽(STT 00:20 「뒤쪽 내용은 다음 시간에 … 겹쳐」)"},
+ {"fam":"hpf-empty","act":"keep","evidence":"06 강의록 p.11(empty sella = 영상학적 소견, 대부분 기능 정상, 일부 hypopituitarism 서서히)·p.14(60/F MRI) – 12/14 2교시엔 안 읽은 쪽"},
+ {"fam":"hpf-cell","act":"keep","evidence":"06 강의록 p.4 표(tissue-specific TF: Somatotrope Prop-1·Pit-1, target liver·bone)·p.5(PitNET PIT1·TPIT·SF1 lineage) · STT 12/14 2교시 약 06:34·16:37–18:15"},
+ {"fam":"hpf-apo","act":"keep","evidence":"06 강의록 p.10(Pituitary apoplexy 정의·관련 인자·증상·치료, Sheehan)·p.13 MRI – 12/14 2교시엔 안 읽은 쪽(STT 00:20)"},
+ {"fam":"hpf-reg","act":"keep","evidence":"06 강의록 p.3(sella turcica, 전엽 6가지)·p.4 표(thyrotrope inhibitors T3·T4·dopamine·somatostatin·glucocorticoids, lactotrope inhibitor dopamine)·p.7(feedback)·p.8 그림(superior·inferior hypophyseal artery) · STT 12/14 2교시 약 12:02–14:40 「몇 번이나 강조」"},
+ {"fam":"hpf-test","act":"keep","evidence":"06 강의록 p.4(lactotrope stimulator TRH)·p.16 TABLE 391-2(ITT – GH·ACTH, TRH test – PRL)·p.17(ITT = ACTH–cortisol·GH, Combined anterior pituitary test) · STT 12/14 2교시 약 10:12–12:02(TRH → prolactin)"},
+ {"keys":["y-hpf-test-2014","y-hpf-test-2013"],"act":"read","evidence":"선지가 정답 하나만 복원됨(나머지 학습지 빈칸) – 정답 「복합뇌하수체자극검사」는 06 강의록 p.17 표 Combined anterior pituitary test(GHRH·CRH·GnRH·TRH)"},
+ {"fam":"hpf-anat","act":"keep","evidence":"06 강의록 p.3(cavernous sinus·cranial nerves·optic chiasm, 빨간 필기 「특히중요」)·p.6 그림(cavernous sinus 안 oculomotor·trochlear·trigeminal nerve) · STT 12/14 2교시 약 04:03·18:15–19:15 「계속 나오는 거죠. 중요하다는 얘기」"},
+ {"fam":"hpf-ghd","act":"keep","evidence":"06 강의록 p.20 TABLE 391-4(Decreased fibrinolytic activity 등) – 12/14 2교시엔 안 읽은 쪽"},
+ {"fam":"hpf-fb","act":"keep","evidence":"06 강의록 p.4 표(somatotrope inhibitor IGF-1, corticotrope glucocorticoids, thyrotrope T3·T4, gonadotrope sex steroids)·p.7(표적 호르몬 → 시상하부·뇌하수체 negative feedback)·p.8(시상하부 식욕 조절) · STT 12/14 2교시 약 20:13·22:10. 렙틴–시상하부 되먹임 자체는 06 강의록에 없음"},
+ {"fam":"hpf-sheehan","act":"keep","evidence":"06 강의록 p.10(Sheehan: 산후 출혈·저혈압 → 허혈성 괴사 → hypopituitarism)·p.19(ACTH·TSH 결핍 동반 시 glucocorticoid 우선, 스트레스 시 용량 조절) – 12/14 2교시엔 안 읽은 쪽"},
+ {"k":"y-hpf-sheehan-2016","act":"read","evidence":"보충 중 환자의 경과관찰 판단(중추성 결핍에서 TSH·cortisol 수치로 보충 적절성을 보지 않음)은 06 강의록에 없음 – p.19 보충 원칙·스트레스 용량 조절만 있음"},
+ {"fam":"hpf-order","act":"keep","evidence":"06 강의록 p.9(GH → FSH/LH → TSH → ACTH 순서)·p.15(TSH·ACTH 결핍은 늦게) – 12/14 2교시엔 안 읽은 쪽"},
+ {"fam":"hpf-rep","act":"keep","evidence":"06 강의록 p.19(ACTH와 TSH 결핍 동반 시 adrenal insufficiency 먼저 평가, glucocorticoid 우선) – 성호르몬·GH 순서는 강의록에 없음, 12/14 2교시엔 안 읽은 쪽"},
+ {"fam":"hpf-diurnal","act":"keep","evidence":"06 강의록·STT 12/14 2교시엔 없음 – 올해 12/11 4교시 이경애 「호르몬의 분비조절」 p.5(cortisol 이른 아침 최고, GH 서파수면)·p.11(PRL 수면) 내용(y_gen 점검 기록 인용, 이번에 다시 확인하진 않음)"}
+]

@@ -1,0 +1,14 @@
+[
+ {"fam":"post-copeptin","act":"keep","evidence":"강의록 p.12(별 3개 알고리즘: Na >147 → central or nephrogenic, baseline copeptin >21.4 → nephrogenic) · STT 12/14 5교시(진흥용) 약 20:20 「코펩틴을 쟀더니 … 많이 나와요 … 네프로제닉」"},
+ {"fam":"post-siadh-dx","act":"keep","evidence":"강의록 p.24 예제·p.25·28(저나트륨, 혈장 삼투압 감소, 소변 삼투압 > 혈장, 부종 없음)·p.29 · STT 약 36:53 「롱캔서 환자들이 갑자기 소듐이 떨어지는」"},
+ {"fam":"post-excl","act":"keep","evidence":"강의록 p.7·9(혈장 AVP >1 신성 / <1 중추성)·p.15(DDAVP >50% 중추성, <50% 신성) · STT 약 23:04"},
+ {"fam":"post-siadtx","act":"keep","evidence":"강의록 p.31(mild asymptomatic → 수분제한 30 mL/kg/day, severe symptomatic → 3% 0.05 mL/kg/min·vaptan) · STT 약 41:18 「심할 때는 3%를 줘야 된다」"},
+ {"fam":"post-ditest","act":"keep","evidence":"강의록 p.9 「4. 감별진단」(solute diuresis – uncontrolled DM, 수분제한 검사)·p.12·p.15 · STT 약 11:46 「이 감별 진단이 굉장히 중요하다」"},
+ {"fam":"post-mri","act":"keep","evidence":"강의록 p.9 4)·5)(혈장 AVP <1 → 중추성/원발성, 뇌 MRI T1 bright spot 소실 여부)·p.11 · STT 약 13:41 「MRI … 중요한 툴」"},
+ {"fam":"post-wdt","act":"keep","evidence":"강의록 p.16·17 같은 그래프(빨간 필기 「전 시험, 어디 해당?」) · STT 약 29:37 「전에는 여러분들 시험에 이렇게 됐었어요」"},
+ {"fam":"post-diuretic","act":"keep","evidence":"강의록 p.26(Type II hypovolemic – 이뇨제 남용)·p.29·p.30(저혈량성 치료) · STT 약 41:18 – 정답은 해석이 갈려 채점 제외(ansfix_post.py)"},
+ {"fam":"post-avpstim","act":"keep","evidence":"강의록 p.6(Angiotensin II·교감신경·고삼투압·저혈량·저혈압 → AVP)·p.27(nausea·nicotine), p.26·29(코르티솔 결핍 → 저나트륨). 급성 저혈당은 올해 강의록에 없음"},
+ {"fam":"post-siadtype","act":"read","evidence":"강의록 p.25 「AVP 분비가 삼투압자극과 억제에 정상적으로 반응하나 역치나 설정점이 정상보다 낮은 것이 가장 흔함」만 있고, 문제 그래프(a–d 네 유형)는 올해 강의록·STT에 없음(학습지 해설도 「강의시 언급이 없으셨고」)"},
+ {"fam":"post-cditx","act":"keep","evidence":"강의록 p.15·16(DDAVP >50% 완전 중추성)·p.18(뇌하수체성 요붕증 → desmopressin) · STT 약 32:19 「직접 DDAVP를 주는 걸로 센트럴 타입」"},
+ {"fam":"post-siadtest","act":"keep","evidence":"강의록 p.28 진단(소변 삼투압이 혈장보다 높을 때) · STT 약 40:18 「ADH 측정 … 정확성이 떨어지기 때문에」"}
+]
