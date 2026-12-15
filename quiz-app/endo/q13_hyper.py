@@ -300,7 +300,7 @@ Q = [
 ('티야','s13-48','갑상선중독 위기의 치료로 교수님이 든 것으로 옳은 것은?',
  ['PTU를 먼저 주고 요오드·스테로이드·베타차단제·수액·항생제까지 할 수 있는 건 다 한다', '베타차단제만 주고 항갑상선제는 위기에서 금기라 쓰지 않는다', 'levothyroxine을 고용량으로 정맥 주사한다', '요오드를 PTU보다 먼저 주고 항갑상선제는 주지 않는다', '방사성 요오드 치료를 응급으로 바로 시행한다'],1,
  '강의록 16번 p.20 「large doses of propylthiouracil … one hour after the first dose of propylthiouracil, stable iodide (Wolff-Chaikoff)」, p.21 「propranolol … glucocorticoids (dexamethasone) … antibiotics, cooling, oxygen, IV fluids」. STT 37:23 「메티마졸보다는 PTU를 선호했대요. 왜냐하면은 … T3를 억제하려고 … 할 수 있는 건 다 해야 돼요. 요오드도 주고 그리고 글루코코티코이드도 주고 … 감염됐나? 항생제 치료도 하고 수액도 주고」, 38:22 「T4·T3 억제니까 PTU를 일단 쓰는 거고 … 베타블로커 주고 스테로이드」. [티야방] 「고용량 PTU → 반드시 1시간 후 Lugol 용액 → Propranolol → Dexamethasone 순」. (11번 강의록 p.13 PTU·p.17 Wolff-Chaikoff.)',
- ['정답 – STT 37:23–38:22.','항갑상선제(PTU)가 기본.','호르몬을 더 주면 악화.','PTU 먼저(티야방 – 1시간 뒤 요오드).','응급 RAI 언급 없음.'],
+ ['정답 – STT 37:23–38:22.','항갑상선제(PTU)가 기본.','호르몬을 더 주면 악화.','PTU 먼저, 첫 PTU 1시간 뒤 요오드(강의록 p.20).','응급 RAI 언급 없음.'],
  L16+' p.20·21 · '+S+' 약 37:23–38:22'),
 # ═════ 16번 강의록 「갑상선 기능항진증 진단 및 치료」(23쪽, 12/15 업로드) – 새 티야(별표 쪽·STT 강조)·탈야(강조 없는 쪽). 쪽별 표: audit/tal_hyper.md ═════
 # ── 16번 p.2 진단 ──
