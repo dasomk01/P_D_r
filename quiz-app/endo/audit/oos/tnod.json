@@ -1,0 +1,12 @@
+[
+ {"fam":"tnod-algo","act":"keep","evidence":"강의록 p.34 알고리즘(빨간 별 「오늘 수업 핵심」) · STT 12/15 4교시(윤현조) 약 39:28–40:25 「이 알고리즘이 … 오늘 수업의 핵심 … 제일 먼저 해야 되는 검사는 … TSH」"},
+ {"fam":"tnod-fnafol","act":"keep","evidence":"강의록 p.34 빨간 필기 「FNA follicular – 수술」 · STT 12/15 약 41:23–42:11 「폴리큘라 카시노마하고 폴리큘라 아데노마는 FNA로 잘 발견이 안 돼요」"},
+ {"fam":"tnod-aus","act":"keep","evidence":"강의록 p.34 필기 「AUS – 재검 FNA → shared decision making」 · STT 12/15 약 44:07 「AUS로 나오면 다시 한번 … FNA를 … 시행」"},
+ {"fam":"tnod-tirads","act":"keep","evidence":"강의록 p.19 TIRADS 표·빨간 필기 · STT 12/15 약 27:36 「카테고리 4부터 … FNA」"},
+ {"fam":"tnod-sln","act":"keep","evidence":"강의록 p.6–7(빨간 별) · STT 12/15 약 10:00 「고음 불가」 · 10:56 「아주 아주 중요」"},
+ {"fam":"tnod-rln","act":"keep","evidence":"강의록 p.7 빨간 「TY … recurrent laryngeal nerve」 · STT 12/15 약 09:08 「트라키와 이소파거스 사이」"},
+ {"fam":"tnod-fu","act":"keep","evidence":"강의록 p.12 Thyroglobulin 빨간 밑줄 · STT 12/15 약 19:43 「Calcitonin 또는 CEA로 … 꼭 알고 계셔야」"},
+ {"fam":"tnod-storm","act":"keep","evidence":"강의록 p.27 prevent thyroid storm · STT 12/15 약 33:14 「가장 … 주의를 해야 될 것은 … 사이로이드 스톰」"},
+ {"fam":"tnod-level","act":"keep","evidence":"강의록 p.10 빨간 필기 「VI central LN 전이가 가장 잘됨」 · STT 12/15 약 14:23"},
+ {"fam":"tnod-tgdc","act":"oos","evidence":"올해 강의록 79쪽(p.2 Embryology·p.3 Anatomy 포함)·STT 12/15 4교시 전체에 thyroglossal duct cyst 없음 – 학습지 답 근거는 옛 강의록 95p"}
+]
