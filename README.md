@@ -12,6 +12,15 @@
 
 **배포**: https://p-d-r.vercel.app (Vercel, `main` 브랜치 자동배포 + Supabase 연결 완료)
 
+## 임종평 기출 가져오기 (숭야마)
+
+강의 → 🧩 문제풀이 → **📥 임종평 기출 가져오기** 버튼을 누르면, 동기가 공개 배포한 숭야마 사이트(`suoong-yama.vercel.app/imjongpyeong`)의 임종평 기출(2021~2026, 3200문제)을 그 강의의 `야마그대로` 문제로 가져옵니다 (`POST /api/courses/[id]/import/imjongpyeong`, `src/lib/imports/imjongpyeong.ts`).
+
+- 데이터는 **저장소에 커밋하지 않고** 누를 때마다 원본 사이트에서 받아옵니다(사이트의 정적 청크에 번들된 JSON을 찾아 파싱). 다시 누르면 기존 문항은 같은 행을 갱신(풀이 기록 유지)하고 새로 정답이 생긴 문항은 추가됩니다.
+- 정답이 아직 없는 문항(복원 중인 2026 1차, '정답 없음' 처리 문항)은 건너뜁니다. 복원 미완성 문항은 ⚠ 배지가 붙습니다.
+- 복수정답은 `content_json.answerIndices`(하나라도 고르면 정답), 출처(연도·교시·번호·과목)는 `content_json.external`에 저장 — DB 마이그레이션 없음.
+- 카테고리 풀이 화면에서 연도·교시 / 과목 필터와 🔀 섞기를 쓸 수 있습니다.
+
 ## 기술 스택
 
 - **Next.js** (App Router, TypeScript, Tailwind CSS) — GitHub + Vercel

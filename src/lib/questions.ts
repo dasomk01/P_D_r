@@ -14,6 +14,24 @@ export interface QuestionContent {
   sourceNote: string | null;
   /** true if this item (a 야마 item, typically) doesn't actually match the selected lecture session(s)' scope. */
   outOfScope: boolean;
+  /**
+   * 복수정답 문항(협회가 여러 보기를 정답 처리)일 때만 존재 — 이 중 하나를
+   * 고르면 정답. 없으면 answerIndex 하나만 정답.
+   */
+  answerIndices?: number[];
+  /** 외부 기출(예: 숭야마 임종평)에서 가져온 문항의 출처 정보. AI 생성 문항에는 없다. */
+  external?: {
+    externalId: string;
+    year: number;
+    round: string;
+    num: number;
+    unit: string;
+  };
+}
+
+/** All accepted answers for a question (handles 복수정답). */
+export function acceptedAnswers(content: QuestionContent): number[] {
+  return content.answerIndices && content.answerIndices.length > 0 ? content.answerIndices : [content.answerIndex];
 }
 
 export type QuestionReviewStatus = "pending" | "approved" | "rejected";

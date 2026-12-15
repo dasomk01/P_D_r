@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createServiceClient, isSupabaseConfigured } from "@/lib/supabase/server";
 import { isQuestionCategory } from "@/lib/questions";
+import { fetchAllRows } from "@/lib/supabase/paginate";
 
 function supabaseNotConfiguredResponse() {
   return NextResponse.json(
@@ -26,16 +27,36 @@ export async function GET(request: NextRequest, ctx: RouteContext<"/api/courses/
   }
 
   const supabase = createServiceClient();
-  let query = supabase
-    .from("questions")
-    .select("id, category, content_json, review_status, review_notes, created_at")
-    .eq("course_id", courseId)
-    .neq("review_status", "rejected")
-    .order("created_at", { ascending: true });
-  if (categoryParam) query = query.eq("category", categoryParam);
 
-  const { data, error } = await query;
-  if (error) return NextResponse.json({ error: error.message }, { status: 500 });
+  // ?count=1 — 카테고리 카드의 문제 수만 필요할 때. 가져온 기출은 수천 문제라
+  // 본문까지 다 내려보내면 무겁다.
+  if (request.nextUrl.searchParams.get("count") === "1") {
+    let countQuery = supabase
+      .from("questions")
+      .select("id", { count: "exact", head: true })
+      .eq("course_id", courseId)
+      .neq("review_status", "rejected");
+    if (categoryParam) countQuery = countQuery.eq("category", categoryParam);
+    const { count, error } = await countQuery;
+    if (error) return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json({ count: count ?? 0 });
+  }
 
-  return NextResponse.json({ questions: data ?? [] });
+  try {
+    const data = await fetchAllRows((from, to) => {
+      let query = supabase
+        .from("questions")
+        .select("id, category, content_json, review_status, review_notes, created_at")
+        .eq("course_id", courseId)
+        .neq("review_status", "rejected")
+        .order("created_at", { ascending: true })
+        .order("id", { ascending: true })
+        .range(from, to);
+      if (categoryParam) query = query.eq("category", categoryParam);
+      return query;
+    });
+    return NextResponse.json({ questions: data });
+  } catch (err) {
+    return NextResponse.json({ error: err instanceof Error ? err.message : "문제를 불러오지 못했습니다." }, { status: 500 });
+  }
 }

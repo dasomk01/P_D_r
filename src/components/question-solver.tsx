@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import type { QuestionCategory, QuestionContent, QuestionReviewStatus } from "@/lib/questions";
+import { acceptedAnswers, type QuestionCategory, type QuestionContent, type QuestionReviewStatus } from "@/lib/questions";
 
 export interface SolvableQuestion {
   id: string;
@@ -35,6 +35,7 @@ export function QuestionSolver({ questions }: { questions: SolvableQuestion[] })
 
   const q = questions[index];
   const content = q.content_json;
+  const answers = acceptedAnswers(content);
 
   async function handleSubmit() {
     if (selected === null) return;
@@ -67,6 +68,11 @@ export function QuestionSolver({ questions }: { questions: SolvableQuestion[] })
     <div className="flex flex-col gap-4">
       <p className="text-sm text-zinc-400 dark:text-zinc-600">
         {index + 1} / {questions.length}
+        {content.external && (
+          <span className="ml-2">
+            · {content.external.year} {content.external.round} {content.external.num}번 · {content.external.unit}
+          </span>
+        )}
       </p>
 
       {(q.review_status === "pending" || content.outOfScope) && (
@@ -89,7 +95,7 @@ export function QuestionSolver({ questions }: { questions: SolvableQuestion[] })
 
         <div className="mt-4 flex flex-col gap-2">
           {content.choices.map((choice, i) => {
-            const isAnswer = i === content.answerIndex;
+            const isAnswer = answers.includes(i);
             const isPicked = i === selected;
             let stateClass = "border-zinc-200 dark:border-zinc-700";
             if (result) {
@@ -118,6 +124,11 @@ export function QuestionSolver({ questions }: { questions: SolvableQuestion[] })
           <div className="mt-4 rounded-xl bg-zinc-50 p-4 text-sm dark:bg-zinc-800">
             <p className={`font-semibold ${result.correct ? "text-green-600 dark:text-green-400" : "text-red-600 dark:text-red-400"}`}>
               {result.correct ? "정답입니다!" : "오답입니다."}
+              {answers.length > 1 && (
+                <span className="ml-2 text-xs font-normal text-zinc-500 dark:text-zinc-400">
+                  복수정답: {answers.map((a) => a + 1).join(", ")}번
+                </span>
+              )}
             </p>
             <p className="mt-2 whitespace-pre-wrap text-zinc-600 dark:text-zinc-300">{content.explanation}</p>
             {content.sourceNote && (
