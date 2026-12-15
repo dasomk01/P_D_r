@@ -14,7 +14,7 @@ SG={
        '⭐ 방사선 뒤 10년 안 50% 기능저하 → 「반드시 정기적인 추적 검사 … 철저하게 교육」(약 15:07)',
        '⭐ cabergoline·bromocriptine – 임신 시 바로 중단 「사전 교육을 반드시 반드시」(약 33:58), stalk section 꼭 고려(약 32:11)',
        '⭐ 말단비대증 CV mortality가 가장 중요(약 41:11) · pegvisomant는 GH가 오히려 상승(약 50:17)'],
-  tyb=[],
+  tyb=['티야방 4교시(박도연): MEN1 예후 = pancreatic NET, stalk section, 시야 결손 위치(pre/chiasmal/post), RT 10년 내 50% 결핍, 종양별 약물, 「PRL↑면 임신 배제를 평생 잊지 말 것」, hook effect 희석, cabergoline/bromocriptine, acromegaly CV·IGF-1·OGTT·TSA 우선, SSA·pegvisomant'],
   fh='4교시 형성평가 없음 – 다음 부갑상선 시간에 「단위 시간별 평가」 5문제(성적 미반영 퀴즈)(약 49:27)',
   skip=['p.41–54(방사선·쿠싱병·비기능성·TSH 선종·aggressive)는 12/14 수업 전 – 「다음 시간에 쿠싱부터」(약 51:01)',
         '각론 「정말 쉬워요 … 혼자 읽어도 되는」(약 19:24) · 검사실·조직 평가 「스스로 읽어도」(약 09:09)',

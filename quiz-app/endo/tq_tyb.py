@@ -1,4 +1,5 @@
-# 티야방(동기들이 같이 쓰는 「수업 중 강조」 정리 문서) 12/11 항목 중 기존 티야·탈야가 직접 묻지 않던 포인트로 만든 티야.
+# 티야방(동기들이 같이 쓰는 「수업 중 강조」 정리 문서) 12/11·12/14 항목 중 기존 티야·탈야가 직접 묻지 않던 포인트로 만든 티야.
+# (12/15 1·3교시 항목은 기존 티야·야마가 모두 직접 묻고 있어 새로 만든 것 없음.)
 # build_endo.py 가 TQ 를 모아 해당 수업 모듈 뒤에 붙인다(근거가 「티야방」으로 시작 → 자동 티야). 정답은 1번 자리(빌드가 섞음).
 # 내용은 강의록·STT 로 다시 확인 – 티야방 정리본이 강의록과 다르면 강의록·STT 기준, 차이는 해설에 적음.
 L1 = '강의록 「01. 내분비대사학 소개_박지현」'
@@ -7,7 +8,47 @@ L3 = '강의록 「03. 호르몬의 구조와 작용기전_박지현 2」'
 S3 = 'STT 12/11 3교시(박지현)'
 L4 = '강의록 「04. 호르몬의 분비조절, 과다증과 결핍증 진단」'
 S4 = 'STT 12/11 4교시(이경애)'
+L8 = '강의록 「08. 뇌하수체 선종」'
+S12 = 'STT 12/14 2교시(박지현)'
+S14 = 'STT 12/14 4교시(박지현)'
+L10 = '강의록 「10. 뇌하수체 질환의 외과적 치료_이종명」'
+S16 = 'STT 12/14 6교시(이종명)'
 TQ = {
+'q07_ade': [
+('티야', 'tb-07-01', '강의록 p.3(2교시에 당겨서 수업)에서 성인의 뇌하수체 호르몬 과다분비 및 결핍 증후군의 가장 흔한 원인으로 제시한 것은?',
+ ['뇌하수체 선종(pituitary adenoma)', '두개인두종(craniopharyngioma)', '림프구성 뇌하수체염(hypophysitis)', '분만 후 뇌하수체 괴사(Sheehan 증후군)', '라트케 낭종(Rathke’s cleft cyst)'], 1,
+ '강의록 p.3 「Pituitary adenomas & hypersecretion syndromes」 첫 줄: 성인에서 뇌하수체 호르몬의 과다분비 및 결핍 증후군들의 가장 흔한 원인 – 두개 내 종양의 약 15%, 부검 뇌하수체의 약 1/4에서 1 cm 미만 미세선종, incidentaloma 약 10%. '
+ 'STT 2교시 약 33:32 「뇌하수체 호르몬의 과다라든지 결핍 증후군의 가장 흔한 원인 즉 여러분들이 외래에서 … 가장 많이 … 흔히 만나게 되는 환자다」. 티야방 2교시 「성인에서 Pituitary hormone의 Hypersecretion 및 Deficiency syndrome을 유발하는 가장 흔한 원인」과 일치.',
+ ['정답 – 과다분비뿐 아니라 결핍(종괴 효과로 정상 샘 압박)의 가장 흔한 원인도 선종.', '두개인두종은 안장 위 종괴로 기능저하를 흔히 일으키지만 가장 흔한 원인은 아님(p.18).', '뇌하수체염은 드문 원인(면역항암제 관련 등).', 'Sheehan 증후군은 분만 후 출혈로 인한 결핍 원인 중 하나일 뿐, 과다분비와 무관.', '라트케 낭종은 대개 무증상(p.18).'],
+ '티야방 12/14 2교시 · ' + L8 + ' p.3 · ' + S12 + ' 약 33:32'),
+('티야', 'tb-07-02', 'MEN1 환자에게서 뇌하수체 선종이 발견되었다. 교수님이 「환자의 죽고 사는 문제」, 즉 예후에 가장 중요하다며 병력 청취로 놓치지 말라고 한 동반 종양은?',
+ ['췌장 신경내분비종양(pancreatic NET)', '뇌하수체 선종', '부신 선종(adrenal adenoma)', '피부 병변(skin lesions)', '부갑상선기능항진증(부갑상선 병변)'], 1,
+ '강의록 p.4 Table 392-4: MEN1(MEN1 유전자, single gene) – hyperparathyroidism, pancreatic neuroendocrine tumors, foregut carcinoids, adrenal adenomas, skin lesions, pituitary adenomas(40%); 빨간 글씨 「Hx 잘해서 감별!!」. '
+ 'STT 2교시 약 41:18 「히스토리를 꼼꼼하게 하지 않거나 … 이것만 치료를 하게 되면 실제로 MEN1의 가장 프로그노시스에 관련이 되는 환자의 죽어 사는 문제에 관련이 되는 pancreatic neuroendocrine tumor를 … 미스를 해서 환자를 아주 나쁜 예후로」, 4교시 약 00:16 「… 환자의 예후에 있어서는 … 중요한 핵심을 환자로부터 놓쳐서는 안 된다」. '
+ '티야방 2교시 정리는 ① hyperparathyroidism ② pancreatic NET 다음에 「→ 환자의 수명 결정」으로 묶었지만, STT·4교시 티야방 p.4는 pancreatic NET을 예후 인자로 말함.',
+ ['정답 – 예후(생존)를 좌우하는 것은 pancreatic NET.', '뇌하수체 선종은 MEN1의 약 40%에 생기지만 교수님이 예후 인자로 든 것은 아님.', '부신 선종은 MEN1 구성 요소일 뿐 예후 인자로 언급되지 않음.', '피부 병변은 진단 단서일 뿐 예후와 무관.', '부갑상선기능항진증은 MEN1의 흔한 구성 요소지만 수업에서 예후 인자로 든 것은 pancreatic NET.'],
+ '티야방 12/14 4교시 p.4 · 2교시 MEN1 · ' + L8 + ' p.4 · ' + S12 + ' 약 41:18 · ' + S14 + ' 약 00:16–01:09'),
+('티야', 'tb-07-03', '뇌하수체 거대선종이 있는 여성이 재발성 소화성 궤양으로 계속 PPI를 복용해 왔고 췌장에 종괴가 있다. 교수님이 수업 끝 질문으로 물은, 먼저 생각해야 할 질환은?',
+ ['Zollinger-Ellison 증후군 – gastrin 분비 신경내분비종양', '인슐린종 – 인슐린 과다로 인한 저혈당', 'VIP종 – 수양성 설사·저칼륨혈증', '글루카곤종 – 이동성 괴사 홍반·고혈당', 'Helicobacter pylori 단순 궤양의 재발'], 1,
+ '강의록 p.5 MEN1 증례(뇌하수체 종괴·췌장 종양, 필기 「Hx. recurrent ulcer → PPI」)와 메모: Zollinger–Ellison syndrome – 원인 gastrinoma, gastrin↑ → 위산 분비↑↑ → 반복적인 소화성 궤양, 일반 치료에도 잘 낫지 않는 궤양, 주로 십이지장·췌장, MEN1과 연관(「반복적으로 재발하는 소화성 궤양 + 설사 → Gastrinoma」). '
+ 'STT 2교시 약 42:23–43:16 「이 환자의 히스토리를 해보니까 recurrence … 계속 PPI를 … 판크레아스 … 뉴로엔도크라인 튜머 중에서 … 리커런트 궤양이 나오는 대표적인 질환 … 다음 시간 시작할 때」, 4교시 약 00:16 답(받아쓰기상 「Blinter, Android Syndrome」 = Zollinger-Ellison) – 「Gastrin이 아니어도 다른 neuroendocrine tumor라고 하더라도」 예후에 중요.',
+ ['정답 – gastrin 과다 → 위산 과다 → 재발성 궤양(MEN1의 pancreatic NET).', '인슐린종도 췌장 NET지만 증상은 저혈당.', 'VIP종은 설사가 주 증상, 재발성 궤양의 전형 원인이 아님(수업 외 지식).', '글루카곤종은 피부 홍반·고혈당(수업 외 지식).', 'MEN1 맥락(뇌하수체 선종·췌장 종괴)에서 재발성 궤양은 단순 궤양으로 넘기지 말 것.'],
+ '티야방 12/14 2교시 MEN1 · ' + L8 + ' p.5 · ' + S12 + ' 약 42:23–43:16 · ' + S14 + ' 약 00:16'),
+('티야', 'tb-07-04', '안장 부위 종괴 환자의 시야검사에서 오른쪽 눈에만 시야 결손이 있고 왼쪽 눈은 정상이다. 강의록 p.12 기준 가장 의심되는 병변 위치는?',
+ ['시신경교차 앞(prechiasmal) 시신경', '시신경교차(optic chiasm) 중앙', '시신경교차 뒤(postchiasmal) 시삭', '해면정맥동(cavernous sinus)', '뇌하수체 줄기(pituitary stalk)'], 1,
+ '강의록 p.12 Ophthalmologic evaluation: optic chiasm 압박의 전형 – bitemporal hemianopia(superior bitemporal defect도 가능) / prechiasmal optic nerve lesion – monocular visual field defect / postchiasmal lesion – homonymous hemianopia / red color perception 감소는 시신경계 압박의 초기 소견. '
+ 'STT 4교시 약 05:22–06:18 「안과에서 … 결과서를 내보내주는 거죠. 이렇게 시야가 문제가 있다는 부분이 표시가 돼서 나오고 우리가 이 내용을 이렇게 해부학 쪽으로 들어갈 수가 있죠 … bitemporal hemianopsia 같은 경우는 … 키아즘일 가능성이 높겠구나 예측을 할 수가 있는 것이죠」. 티야방 p.12 「시야검사 결과를 보고 역으로 병변의 해부학적 위치를 예측할 수 있어야」.',
+ ['정답 – 한쪽 눈만의 결손 = 교차 전 시신경.', 'Chiasm 압박은 양이측 반맹(bitemporal hemianopia).', 'Chiasm 뒤 병변은 동측 반맹(homonymous hemianopia).', '해면정맥동 침범은 시야보다 CN III·IV·VI·V1·V2 장애(복시·안검하수).', '줄기 압박은 stalk section(PRL↑)으로 나타나며 시야 결손의 위치 진단과 무관.'],
+ '티야방 12/14 4교시 p.12 · ' + L8 + ' p.12 · ' + S14 + ' 약 05:22–06:18'),
+],
+'q09_surg': [
+('티야', 'tb-09-01', '22세 여성이 무월경·유즙분비로 왔다. 이종명 교수님 강의록 p.43 「Laboratory Evaluation」에서 프로락틴 분비 선종(prolactinoma)을 시사하는 혈청 프로락틴 기준으로 제시된 것은?',
+ ['S-PRL >200 ng/mL(침습성은 >1,000 ng/mL)', 'S-PRL >20 ng/mL면 바로 prolactinoma로 확진', 'S-PRL >50 ng/mL면 침습성 거대선종', 'S-PRL 30–60 ng/mL면 반드시 수술', '혈청 PRL 수치는 진단에 쓰지 않는다'], 1,
+ '강의록 p.43 Prolactin-Producing Pituitary Adenomas: most common, about 30% / amenorrhea–galactorrhea syndrome, GnRH neuron 영향 – hypogonadism, estrogen deficiency·osteoporosis / Laboratory: S-PRL >200 ng/mL, invasive >1,000 ng/mL, stalk section effect·pseudoprolactinomas(감별). 박지현 교수님 08 강의록 p.22도 「200 μg/L 넘으면 대부분 prolactinoma(예외 있음)」(4교시 STT 약 27:26). '
+ 'STT 6교시 약 37:17 「애매모호한 … 프로락틴 레벨이 한 30에서 60 정도 … 유일한 증상은 … 조금 낮다」 – 티야방 「50–60 정도이고 증상도 애매모호하면 그냥 관찰」(받아쓰기가 흐려 「관찰」 문장은 그대로 확인 안 됨). 200이라는 숫자는 STT가 아니라 강의록 p.43 기준.',
+ ['정답 – p.43: >200 ng/mL, 침습성 >1,000 ng/mL.', '정상 상한을 조금 넘는 정도로는 확진 못 함 – 임신·약물·stalk section 등 다른 원인부터(p.43 pseudoprolactinoma).', '>1,000 ng/mL가 침습성 기준.', '경미한 상승(30–60)은 애매한 경우로 약물·관찰 쪽 – 수술 필수 아님.', '혈청 PRL이 진단의 핵심 검사.'],
+ '티야방 12/14 6교시 p.43 · ' + L10 + ' p.43 · ' + S16 + ' 약 36:32–38:08'),
+],
 'q01_intro': [
 ('티야', 'tb-01-01', '강의록 p.3 그림(Hypothalamic–Pituitary Hormonal Axes)에서 뇌하수체 호르몬 – 표적 기관 – 표적 호르몬(작용)의 짝으로 옳은 것은?',
  ['GH – 간 – IGF-1(선형·기관 성장)', 'ACTH – 갑상선 – T4/T3(열 생성·대사)', 'TSH – 부신 – cortisol(세포 항상성)', 'PRL – 고환 – testosterone(정자 형성)', 'LH/FSH – 간 – IGF-1(선형 성장)'], 1,
