@@ -1,15 +1,15 @@
 # 🔎 올해 수업 기준 점검(갑상선종양 Ⅰ 야마) – 12/15 4교시 윤현조 강의록(79쪽 중 오늘 p.1–34, 쪽 이미지 p.1–36 확인)·STT(00:27–45:51, nextStart 없음까지) 끝까지 읽고 점검.
 CLS = {
- 'tnod-algo': '🔎 강의록 p.34 알고리즘(빨간 별 「오늘 수업 핵심」): 갑상선 결절 → TSH 감소 → 갑상선 스캔(열결절 → RAI 혹은 수술 / 냉결절 → FNA) / 정상 TSH → 초음파(고형·혼합 → FNA / 낭성 → 흡인 후 추적관찰). STT 39:28 「이 알고리즘이 … 오늘 수업의 핵심」, 40:25 「여기까지가 완전 중요 … 제일 먼저 해야 되는 검사는 혈액검사로 TSH … TSH가 정상이다 할 때는 갑상선 초음파」, 44:59 정리 반복. → 학습지 정답 모두 그대로.',
- 'tnod-fnafol': '🔎 STT 41:23–42:11 「폴리큘라 카시노마하고 폴리큘라 아데노마는 FNA로 잘 발견이 안 돼요 … 캡슐 바깥쪽으로 … 수술을 해서 … 확인」 + 강의록 p.34 빨간 필기 「FNA follicular – 수술」. 여포암 슬라이드(p.43–44)는 12/16 수업. → ② 여포암 그대로.',
- 'tnod-aus': '🔎 강의록 p.34 슬라이드는 「비정형세포 혹은 악성 의심 → 수술」이지만, 교수님은 AUS(불확정)를 「다시 한번 FNA … 그다음 결과는 Shared Decision Making」(STT 44:07·45:51)으로 설명했고 p.34 빨간 필기도 「AUS – 재검 FNA → shared decision making」. → 공개 답 ④ FNA 재시행과 올해 수업이 일치. 학습지 해설이 걱정한 ⑤ 수술은 슬라이드 글자만 본 해석.',
- 'tnod-tirads': '🔎 강의록 p.19 TIRADS 표(4 intermediate 15–50%, 5 high >60%) + 빨간 필기 「FNA ↓」(4–5 괄호) · STT 27:36 「카테고리 4부터 인터미디에이트 때부터는 FNA」. 미세석회화 하나 + 낭성 → 세 소견 모두는 아님 → intermediate. → ④ 그대로.',
- 'tnod-sln': '🔎 강의록 p.6(Superior laryngeal n. – external/internal branch, 빨간 별)·p.7 그림 · STT 10:00 「스페리어 … 익스터널 브랜치 … 목소리 피로 … 고음 불가」, 10:56 「각각 어떤 증상이 생기는지는 아주 아주 중요」. 상후두신경 외지는 상갑상선동맥과 함께 상극으로 내려감(p.7 그림). 합병증 표(p.54)는 12/16. → 학습지 정답(상갑상선동맥·superior pole) 그대로.',
- 'tnod-rln': '🔎 강의록 p.7 빨간 「TY injury vocal cord injury recurrent laryngeal nerve」 · p.17 CT 「TEG → RLN」(초록 메모) · STT 09:08 「리커런트 … 트라키와 이소파거스 사이」, 10:00 「쉰 목소리」. → ⑤ tracheoesophageal groove 그대로(2019 객24는 선지 ⑤ 복원 오류로 채점 제외).',
- 'tnod-fu': '🔎 강의록 p.12 「Thyroglobulin: 분화 갑상선암 수술 후 재발 유무 추적」(빨간 밑줄) + 필기 「분화 → 재발법 다르다」 · STT 18:53–19:43 「메듈러리 … 칼시토닌 … Calcitonin 또는 CEA로 판단 … 사이로글로불린으로 … 체크를 하시면 틀려요 … 꼭 알고 계셔야」. → 수질암 ③ 칼시토닌, 여포암 ② Tg 그대로.',
- 'tnod-storm': '🔎 강의록 p.27 「Preoperative preparation: prevent thyroid storm」 · STT 33:14 「갑상선 기능 항진증을 수술할 때 가장 … 주의를 해야 될 것은 합병증 중에 사이로이드 스톰」, 34:58 「갑상선을 띠려고 손을 대는 순간 … 생길 수 있다」. 증상·치료 슬라이드(p.52–53)는 12/16. → thyroid storm 그대로.',
- 'tnod-level': '🔎 강의록 p.10 빨간 필기 「VI central LN 전이가 가장 잘됨」 · STT 14:23 「레벨 6가 센트럴 … 가장 (전이를) 잘할 수 있는 구역」. → Level VI 그대로.',
- 'tnod-tgdc': '🔎 올해 강의록 79쪽·STT 어디에도 thyroglossal duct cyst 없음(p.2 발생학은 3–4주 endoderm·1st/2nd pharyngeal pouch·11주 follicle까지, p.3 STT 03:54 pyramidal lobe = 내려오다 남은 잔여물만). 학습지 답은 옛 강의록 95p. → 🚫 범위 외(audit/oos/tnod.json), 답 thyroglossal duct cyst는 학습지 그대로.',
+ 'tnod-algo': '🔎 결절의 첫 검사는 TSH이고, TSH 감소 → 스캔(열결절 RAI 혹은 수술 / 냉결절 FNA), TSH 정상 → 초음파(고형·혼합 FNA / 낭성 흡인 후 추적관찰)로 올해 강의와 같다 → 학습지 정답 모두 그대로. 강의록 p.34 알고리즘(빨간 별 「오늘 수업 핵심」). STT 약 39:28 「오늘 수업의 핵심입니다」, 40:25·44:59에 정리 반복.',
+ 'tnod-fnafol': '🔎 여포암은 여포선종과 FNA로 구분되지 않아 수술로 확인해야 한다 → ② 여포암 그대로. 강의록 p.34 빨간 필기 「FNA follicular – 수술」. STT 약 41:23 「FNA로 잘 발견이 안 돼요」 – 피막 바깥 침범을 수술로 확인(42:11). 여포암 슬라이드(p.43–44)는 12/16 수업.',
+ 'tnod-aus': '🔎 AUS는 FNA 재검, 또 AUS면 shared decision making → 공개 답 ④ FNA 재시행이 올해 수업과 일치. 강의록 p.34 슬라이드 글자는 「비정형세포 혹은 악성 의심 → 수술」이지만, p.34 빨간 필기는 「AUS – 재검 FNA → shared decision making」이고 교수님도 같은 내용으로 설명(STT 약 44:07·45:51). 학습지 해설이 걱정한 ⑤ 수술은 슬라이드 글자만 본 해석.',
+ 'tnod-tirads': '🔎 FNA는 TIRADS 4(intermediate)부터 – 미세석회화 하나 + 낭성은 고의심 세 소견을 다 갖추지 않아 intermediate → ④ 그대로. 강의록 p.19 TIRADS 표(4 intermediate 15–50%, 5 high >60%) + 빨간 필기 「FNA ↓」(4–5 괄호). STT 약 27:36 「카테고리 4부터 인터미디에이트 때부터는 FNA」.',
+ 'tnod-sln': '🔎 고음 불가·목소리 피로는 상후두신경 외지 손상이고, 이 신경은 상갑상선동맥과 함께 상극으로 내려간다(p.7 그림) → 학습지 정답(상갑상선동맥·superior pole) 그대로. 강의록 p.6(Superior laryngeal n. – external/internal branch, 빨간 별)·p.7 그림. STT 약 10:00 외지 손상 증상, 10:56 「각각 어떤 증상이 생기는지는 아주 아주 중요」. 합병증 표(p.54)는 12/16.',
+ 'tnod-rln': '🔎 쉰 목소리는 기관식도고랑을 지나는 되돌이후두신경 손상 → ⑤ tracheoesophageal groove 그대로(2019 객24는 선지 ⑤ 복원 오류로 채점 제외). 강의록 p.7 빨간 「TY injury vocal cord injury recurrent laryngeal nerve」 · p.17 CT 「TEG → RLN」(초록 메모). STT 약 09:08(기관과 식도 사이)·10:00(쉰 목소리).',
+ 'tnod-fu': '🔎 수술 후 재발 추적은 분화암(유두·여포) Tg, 수질암 칼시토닌 또는 CEA → 수질암 ③ 칼시토닌, 여포암 ② Tg 그대로. 강의록 p.12 「Thyroglobulin: 분화 갑상선암 수술 후 재발 유무 추적」(빨간 밑줄) + 필기 「분화 → 재발법 다르다」. STT 약 18:53–19:43: 수질암을 Tg로 체크하면 틀리며, 재발 확인 방법이 다르다는 것은 꼭 알아야 한다고 강조.',
+ 'tnod-storm': '🔎 기능항진증 수술에서 가장 주의할 합병증은 thyroid storm이고, 수술 전 euthyroid로 만들어 예방한다 → thyroid storm 그대로. 강의록 p.27 「Preoperative preparation: prevent thyroid storm」. STT 약 33:14 가장 주의할 합병증으로 설명, 34:58 갑상선에 손대는 순간 생길 수 있다고 함. 증상·치료 슬라이드(p.52–53)는 12/16.',
+ 'tnod-level': '🔎 갑상선암 전이가 가장 잘 되는 구획은 중앙 Level VI → Level VI 그대로. 강의록 p.10 빨간 필기 「VI central LN 전이가 가장 잘됨」. (STT 약 14:23)',
+ 'tnod-tgdc': '🔎 thyroglossal duct cyst는 올해 강의록 79쪽·STT 어디에도 없어 🚫 범위 외(audit/oos/tnod.json), 답 thyroglossal duct cyst는 학습지 그대로. 올해 p.2 발생학은 3–4주 endoderm·1st/2nd pharyngeal pouch·11주 follicle까지, STT 약 03:54는 pyramidal lobe(내려오다 남은 잔여물)만. 학습지 답은 옛 강의록 95p.',
 }
 EXP = {
  'y-tnod-rln-2019': {'cls': '🔎 학습지 p.703 쪽 이미지 확인: 선지 ⑤가 「스테로이드 투여」로 인쇄(앞 문제 객23 선지가 섞인 복원 오류), 정답 표기는 ⑤·해설은 RLN(tracheoesophageal groove). 올해 강의록 p.7·STT 09:08–10:00 기준 의도한 답은 tracheoesophageal groove → 원문 선지로는 채점 불가라 채점 제외.'},

@@ -17,84 +17,71 @@ TQ = {
 'q07_ade': [
 ('티야', 'tb-07-01', '강의록 p.3(2교시에 당겨서 수업)에서 성인의 뇌하수체 호르몬 과다분비 및 결핍 증후군의 가장 흔한 원인으로 제시한 것은?',
  ['뇌하수체 선종(pituitary adenoma)', '두개인두종(craniopharyngioma)', '림프구성 뇌하수체염(hypophysitis)', '분만 후 뇌하수체 괴사(Sheehan 증후군)', '라트케 낭종(Rathke’s cleft cyst)'], 1,
- '강의록 p.3 「Pituitary adenomas & hypersecretion syndromes」 첫 줄: 성인에서 뇌하수체 호르몬의 과다분비 및 결핍 증후군들의 가장 흔한 원인 – 두개 내 종양의 약 15%, 부검 뇌하수체의 약 1/4에서 1 cm 미만 미세선종, incidentaloma 약 10%. '
- 'STT 2교시 약 33:32 「뇌하수체 호르몬의 과다라든지 결핍 증후군의 가장 흔한 원인 즉 여러분들이 외래에서 … 가장 많이 … 흔히 만나게 되는 환자다」. 티야방 2교시 「성인에서 Pituitary hormone의 Hypersecretion 및 Deficiency syndrome을 유발하는 가장 흔한 원인」과 일치.',
+ '성인에서 뇌하수체 호르몬 과다분비 및 결핍 증후군의 가장 흔한 원인은 뇌하수체 선종이다. 강의록 p.3 「Pituitary adenomas & hypersecretion syndromes」 첫 줄: 성인에서 과다분비·결핍 증후군의 가장 흔한 원인 – 두개 내 종양의 약 15%, 부검 뇌하수체의 약 1/4에서 1 cm 미만 미세선종, incidentaloma 약 10%. STT 2교시 약 33:32: 과다·결핍 증후군의 가장 흔한 원인이고 외래에서 가장 흔히 만나게 되는 환자. 티야방 2교시 「성인에서 Pituitary hormone의 Hypersecretion 및 Deficiency syndrome을 유발하는 가장 흔한 원인」과 일치.',
  ['정답 – 과다분비뿐 아니라 결핍(종괴 효과로 정상 샘 압박)의 가장 흔한 원인도 선종.', '두개인두종은 안장 위 종괴로 기능저하를 흔히 일으키지만 가장 흔한 원인은 아님(p.18).', '뇌하수체염은 드문 원인(면역항암제 관련 등).', 'Sheehan 증후군은 분만 후 출혈로 인한 결핍 원인 중 하나일 뿐, 과다분비와 무관.', '라트케 낭종은 대개 무증상(p.18).'],
  '티야방 12/14 2교시 · ' + L8 + ' p.3 · ' + S12 + ' 약 33:32'),
 ('티야', 'tb-07-02', 'MEN1 환자에게서 뇌하수체 선종이 발견되었다. 교수님이 「환자의 죽고 사는 문제」, 즉 예후에 가장 중요하다며 병력 청취로 놓치지 말라고 한 동반 종양은?',
  ['췌장 신경내분비종양(pancreatic NET)', '뇌하수체 선종', '부신 선종(adrenal adenoma)', '피부 병변(skin lesions)', '부갑상선기능항진증(부갑상선 병변)'], 1,
- '강의록 p.4 Table 392-4: MEN1(MEN1 유전자, single gene) – hyperparathyroidism, pancreatic neuroendocrine tumors, foregut carcinoids, adrenal adenomas, skin lesions, pituitary adenomas(40%); 빨간 글씨 「Hx 잘해서 감별!!」. '
- 'STT 2교시 약 41:18 「히스토리를 꼼꼼하게 하지 않거나 … 이것만 치료를 하게 되면 실제로 MEN1의 가장 프로그노시스에 관련이 되는 환자의 죽어 사는 문제에 관련이 되는 pancreatic neuroendocrine tumor를 … 미스를 해서 환자를 아주 나쁜 예후로」, 4교시 약 00:16 「… 환자의 예후에 있어서는 … 중요한 핵심을 환자로부터 놓쳐서는 안 된다」. '
- '티야방 2교시 정리는 ① hyperparathyroidism ② pancreatic NET 다음에 「→ 환자의 수명 결정」으로 묶었지만, STT·4교시 티야방 p.4는 pancreatic NET을 예후 인자로 말함.',
+ 'MEN1에서 예후(생존)를 좌우하는 동반 종양은 췌장 신경내분비종양(pancreatic NET)이므로 병력 청취로 놓치지 말아야 한다. 강의록 p.4 Table 392-4: MEN1(MEN1 유전자, single gene) – hyperparathyroidism, pancreatic neuroendocrine tumors, foregut carcinoids, adrenal adenomas, skin lesions, pituitary adenomas(40%); 빨간 글씨 「Hx 잘해서 감별!!」. STT 2교시 약 41:18: 병력을 꼼꼼히 하지 않고 뇌하수체 선종만 치료하면 「환자의 죽어 사는 문제」에 걸린 pancreatic NET을 놓쳐 예후가 나빠진다(4교시 약 00:16에서 다시 강조). 티야방 2교시 정리는 ① hyperparathyroidism ② pancreatic NET 다음에 「→ 환자의 수명 결정」으로 묶었지만, STT·4교시 티야방 p.4는 pancreatic NET을 예후 인자로 말함.',
  ['정답 – 예후(생존)를 좌우하는 것은 pancreatic NET.', '뇌하수체 선종은 MEN1의 약 40%에 생기지만 교수님이 예후 인자로 든 것은 아님.', '부신 선종은 MEN1 구성 요소일 뿐 예후 인자로 언급되지 않음.', '피부 병변은 진단 단서일 뿐 예후와 무관.', '부갑상선기능항진증은 MEN1의 흔한 구성 요소지만 수업에서 예후 인자로 든 것은 pancreatic NET.'],
  '티야방 12/14 4교시 p.4 · 2교시 MEN1 · ' + L8 + ' p.4 · ' + S12 + ' 약 41:18 · ' + S14 + ' 약 00:16–01:09'),
 ('티야', 'tb-07-03', '뇌하수체 거대선종이 있는 여성이 재발성 소화성 궤양으로 계속 PPI를 복용해 왔고 췌장에 종괴가 있다. 교수님이 수업 끝 질문으로 물은, 먼저 생각해야 할 질환은?',
  ['Zollinger-Ellison 증후군 – gastrin 분비 신경내분비종양', '인슐린종 – 인슐린 과다로 인한 저혈당', 'VIP종 – 수양성 설사·저칼륨혈증', '글루카곤종 – 이동성 괴사 홍반·고혈당', 'Helicobacter pylori 단순 궤양의 재발'], 1,
- '강의록 p.5 MEN1 증례(뇌하수체 종괴·췌장 종양, 필기 「Hx. recurrent ulcer → PPI」)와 메모: Zollinger–Ellison syndrome – 원인 gastrinoma, gastrin↑ → 위산 분비↑↑ → 반복적인 소화성 궤양, 일반 치료에도 잘 낫지 않는 궤양, 주로 십이지장·췌장, MEN1과 연관(「반복적으로 재발하는 소화성 궤양 + 설사 → Gastrinoma」). '
- 'STT 2교시 약 42:23–43:16 「이 환자의 히스토리를 해보니까 recurrence … 계속 PPI를 … 판크레아스 … 뉴로엔도크라인 튜머 중에서 … 리커런트 궤양이 나오는 대표적인 질환 … 다음 시간 시작할 때」, 4교시 약 00:16 답(받아쓰기상 「Blinter, Android Syndrome」 = Zollinger-Ellison) – 「Gastrin이 아니어도 다른 neuroendocrine tumor라고 하더라도」 예후에 중요.',
+ '뇌하수체 선종 + 췌장 종괴 + PPI로도 반복되는 소화성 궤양이면 gastrin 분비 NET에 의한 Zollinger-Ellison 증후군(MEN1)을 먼저 생각한다. 강의록 p.5 MEN1 증례(뇌하수체 종괴·췌장 종양, 필기 「Hx. recurrent ulcer → PPI」)와 메모: Zollinger–Ellison syndrome – 원인 gastrinoma, gastrin↑ → 위산 분비↑↑ → 반복적인 소화성 궤양, 일반 치료에도 잘 낫지 않는 궤양, 주로 십이지장·췌장, MEN1과 연관(「반복적으로 재발하는 소화성 궤양 + 설사 → Gastrinoma」). STT 2교시 약 42:23–43:16: 재발성 궤양으로 PPI를 계속 먹은 병력과 췌장 NET을 짚고 다음 시간 질문으로 남김. 4교시 약 00:16에 답(받아쓰기상 「Blinter, Android Syndrome」 = Zollinger-Ellison) – gastrin이 아닌 다른 NET이라도 예후에 중요.',
  ['정답 – gastrin 과다 → 위산 과다 → 재발성 궤양(MEN1의 pancreatic NET).', '인슐린종도 췌장 NET지만 증상은 저혈당.', 'VIP종은 설사가 주 증상, 재발성 궤양의 전형 원인이 아님(수업 외 지식).', '글루카곤종은 피부 홍반·고혈당(수업 외 지식).', 'MEN1 맥락(뇌하수체 선종·췌장 종괴)에서 재발성 궤양은 단순 궤양으로 넘기지 말 것.'],
  '티야방 12/14 2교시 MEN1 · ' + L8 + ' p.5 · ' + S12 + ' 약 42:23–43:16 · ' + S14 + ' 약 00:16'),
 ('티야', 'tb-07-04', '안장 부위 종괴 환자의 시야검사에서 오른쪽 눈에만 시야 결손이 있고 왼쪽 눈은 정상이다. 강의록 p.12 기준 가장 의심되는 병변 위치는?',
  ['시신경교차 앞(prechiasmal) 시신경', '시신경교차(optic chiasm) 중앙', '시신경교차 뒤(postchiasmal) 시삭', '해면정맥동(cavernous sinus)', '뇌하수체 줄기(pituitary stalk)'], 1,
- '강의록 p.12 Ophthalmologic evaluation: optic chiasm 압박의 전형 – bitemporal hemianopia(superior bitemporal defect도 가능) / prechiasmal optic nerve lesion – monocular visual field defect / postchiasmal lesion – homonymous hemianopia / red color perception 감소는 시신경계 압박의 초기 소견. '
- 'STT 4교시 약 05:22–06:18 「안과에서 … 결과서를 내보내주는 거죠. 이렇게 시야가 문제가 있다는 부분이 표시가 돼서 나오고 우리가 이 내용을 이렇게 해부학 쪽으로 들어갈 수가 있죠 … bitemporal hemianopsia 같은 경우는 … 키아즘일 가능성이 높겠구나 예측을 할 수가 있는 것이죠」. 티야방 p.12 「시야검사 결과를 보고 역으로 병변의 해부학적 위치를 예측할 수 있어야」.',
+ '한쪽 눈에만 시야 결손이 있으면 시신경교차 앞(prechiasmal) 시신경 병변이다. 강의록 p.12 Ophthalmologic evaluation: optic chiasm 압박의 전형 – bitemporal hemianopia(superior bitemporal defect도 가능) / prechiasmal optic nerve lesion – monocular visual field defect / postchiasmal lesion – homonymous hemianopia / red color perception 감소는 시신경계 압박의 초기 소견. STT 4교시 약 05:22–06:18: 안과 시야검사 결과를 해부학으로 거꾸로 짚어, bitemporal hemianopsia면 「키아즘일 가능성이 높겠구나」 예측. 티야방 p.12 「시야검사 결과를 보고 역으로 병변의 해부학적 위치를 예측할 수 있어야」.',
  ['정답 – 한쪽 눈만의 결손 = 교차 전 시신경.', 'Chiasm 압박은 양이측 반맹(bitemporal hemianopia).', 'Chiasm 뒤 병변은 동측 반맹(homonymous hemianopia).', '해면정맥동 침범은 시야보다 CN III·IV·VI·V1·V2 장애(복시·안검하수).', '줄기 압박은 stalk section(PRL↑)으로 나타나며 시야 결손의 위치 진단과 무관.'],
  '티야방 12/14 4교시 p.12 · ' + L8 + ' p.12 · ' + S14 + ' 약 05:22–06:18'),
 ],
 'q09_surg': [
 ('티야', 'tb-09-01', '22세 여성이 무월경·유즙분비로 왔다. 이종명 교수님 강의록 p.43 「Laboratory Evaluation」에서 프로락틴 분비 선종(prolactinoma)을 시사하는 혈청 프로락틴 기준으로 제시된 것은?',
  ['S-PRL >200 ng/mL(침습성은 >1,000 ng/mL)', 'S-PRL >20 ng/mL면 바로 prolactinoma로 확진', 'S-PRL >50 ng/mL면 침습성 거대선종', 'S-PRL 30–60 ng/mL면 반드시 수술', '혈청 PRL 수치는 진단에 쓰지 않는다'], 1,
- '강의록 p.43 Prolactin-Producing Pituitary Adenomas: most common, about 30% / amenorrhea–galactorrhea syndrome, GnRH neuron 영향 – hypogonadism, estrogen deficiency·osteoporosis / Laboratory: S-PRL >200 ng/mL, invasive >1,000 ng/mL, stalk section effect·pseudoprolactinomas(감별). 박지현 교수님 08 강의록 p.22도 「200 μg/L 넘으면 대부분 prolactinoma(예외 있음)」(4교시 STT 약 27:26). '
- 'STT 6교시 약 37:17 「애매모호한 … 프로락틴 레벨이 한 30에서 60 정도 … 유일한 증상은 … 조금 낮다」 – 티야방 「50–60 정도이고 증상도 애매모호하면 그냥 관찰」(받아쓰기가 흐려 「관찰」 문장은 그대로 확인 안 됨). 200이라는 숫자는 STT가 아니라 강의록 p.43 기준.',
+ 'Prolactinoma를 시사하는 혈청 프로락틴 기준은 >200 ng/mL이고, 침습성은 >1,000 ng/mL이다. 강의록 p.43 Prolactin-Producing Pituitary Adenomas: most common, about 30% / amenorrhea–galactorrhea syndrome, GnRH neuron 영향 – hypogonadism, estrogen deficiency·osteoporosis / Laboratory: S-PRL >200 ng/mL, invasive >1,000 ng/mL, stalk section effect·pseudoprolactinomas(감별). 박지현 교수님 08 강의록 p.22도 「200 μg/L 넘으면 대부분 prolactinoma(예외 있음)」(4교시 STT 약 27:26). STT 6교시 약 37:17: 프로락틴이 30–60 정도로 애매한 경우를 언급 – 티야방 「50–60 정도이고 증상도 애매모호하면 그냥 관찰」(받아쓰기가 흐려 「관찰」 문장은 그대로 확인 안 됨). 200이라는 숫자는 STT가 아니라 강의록 p.43 기준.',
  ['정답 – p.43: >200 ng/mL, 침습성 >1,000 ng/mL.', '정상 상한을 조금 넘는 정도로는 확진 못 함 – 임신·약물·stalk section 등 다른 원인부터(p.43 pseudoprolactinoma).', '>1,000 ng/mL가 침습성 기준.', '경미한 상승(30–60)은 애매한 경우로 약물·관찰 쪽 – 수술 필수 아님.', '혈청 PRL이 진단의 핵심 검사.'],
  '티야방 12/14 6교시 p.43 · ' + L10 + ' p.43 · ' + S16 + ' 약 36:32–38:08'),
 ],
 'q01_intro': [
 ('티야', 'tb-01-01', '강의록 p.3 그림(Hypothalamic–Pituitary Hormonal Axes)에서 뇌하수체 호르몬 – 표적 기관 – 표적 호르몬(작용)의 짝으로 옳은 것은?',
  ['GH – 간 – IGF-1(선형·기관 성장)', 'ACTH – 갑상선 – T4/T3(열 생성·대사)', 'TSH – 부신 – cortisol(세포 항상성)', 'PRL – 고환 – testosterone(정자 형성)', 'LH/FSH – 간 – IGF-1(선형 성장)'], 1,
- '강의록 p.3 그림: 시상하부 TRH·CRH·GnRH·GHRH(+)와 SRIF·dopamine(−) → 뇌하수체 ACTH→부신 cortisol(세포 항상성), TSH→갑상선 T4/T3(열 생성·대사), LH/FSH→고환 testosterone·난소 estradiol/progesterone/inhibin, PRL→유방(수유), GH→간 IGF-1·연골세포(선형·기관 성장). 표적 호르몬은 시상하부·뇌하수체에 음성 되먹임(−). '
- '티야방 p.3: 「neuroendocrine regulation이 중요」, 「(−) 억제 경로도 알아야(자극만 떠올려 시험에서 자주 틀림)」 + 작성자 메모 「그림의 기관 & 분비 호르몬은 기본적으로 알아야 문제를 풀 수 있는 듯」(이 메모는 교수님 직접 발언이 아니라 작성자 의견). STT 약 07:32–09:21 클래식 내분비샘·TSH 예, 약 13:08 그림의 플러스·마이너스.',
+ 'GH는 간에 작용해 IGF-1을 만들게 하여 선형·기관 성장을 일으킨다. 강의록 p.3 그림: 시상하부 TRH·CRH·GnRH·GHRH(+)와 SRIF·dopamine(−) → 뇌하수체 ACTH→부신 cortisol(세포 항상성), TSH→갑상선 T4/T3(열 생성·대사), LH/FSH→고환 testosterone·난소 estradiol/progesterone/inhibin, PRL→유방(수유), GH→간 IGF-1·연골세포(선형·기관 성장); 표적 호르몬은 시상하부·뇌하수체에 음성 되먹임(−). 티야방 p.3: 「neuroendocrine regulation이 중요」, (−) 억제 경로도 알아야 함(작성자 메모 「그림의 기관 & 분비 호르몬은 기본적으로 알아야」는 교수님 직접 발언이 아님). STT 약 07:32–09:21 클래식 내분비샘·TSH 예, 약 13:08 그림의 플러스·마이너스.',
  ['정답 – GH는 간에서 IGF-1을 만들게 해 선형·기관 성장.', 'ACTH의 표적은 부신(cortisol). T4/T3는 TSH→갑상선.', 'TSH의 표적은 갑상선(T4/T3). cortisol은 ACTH→부신.', 'PRL의 표적은 유방(수유). testosterone은 LH/FSH→고환.', 'LH/FSH의 표적은 성선. IGF-1은 GH→간.'],
  '티야방 12/11 1교시 p.3 · ' + L1 + ' p.3 그림 · ' + S1 + ' 약 07:32–13:08'),
 ('티야', 'tb-01-02', '강의록 p.9 「호르몬 과다의 원인」에 나온 primary hyperparathyroidism에서, 내분비학의 「primary(원발성)」가 뜻하는 것으로 옳은 것은?',
  ['병변이 그 호르몬을 만드는 내분비샘(부갑상선) 자체에 있어 PTH가 과다 분비된다', '뇌하수체의 자극 호르몬이 늘어 부갑상선이 이차적으로 자극된다', '시상하부 이상으로 상위 조절 호르몬이 늘어 부갑상선이 커진다', '처음 진단된 상태라는 뜻이며 병변의 위치와는 관계없다', '다른 장기의 질환에 대한 반응으로 PTH가 늘어난 상태다'], 1,
- 'STT 약 34:28 「primary hyper…라는 거 무슨 말인지 아세요? … primary, secondary, tertiary … primary는 뭐죠? 이건 여러분들 수업 끝나고 찾아보세요 … 내분비에서는」, 3교시 약 12:53 「아까 제가 프라이머리 세컨더리를 찾아보라고 그랬죠」 – GnRH 수용체 변이는 뇌하수체 수준이라 secondary. '
- '원발성 = 호르몬을 분비하는 샘 자체의 결함(티야방 p.9: 「문제가 생긴 기관 자체의 결함」), 그 위 뇌하수체 이상 = 이차성, 시상하부 = 삼차성. 티야방 정리본은 「말초 장기 또는 뇌하수체 자체」라고 썼는데, 뇌하수체가 자기 호르몬을 과다 분비하는 경우(예: ACTH 분비 선종 – Cushing disease, 강의록 p.9)는 그 축의 표적샘(부신) 기준으로는 이차성이라 부르므로 어느 호르몬·샘을 기준으로 하는지 함께 볼 것.',
+ '내분비학에서 primary(원발성)는 병변이 그 호르몬을 만드는 샘 자체에 있다는 뜻으로, primary hyperparathyroidism은 부갑상선 자체 병변으로 PTH가 과다 분비되는 것이다. 강의록 p.9 「호르몬 과다의 원인」 primary hyperparathyroidism. STT 약 34:28: primary·secondary·tertiary의 뜻을 수업 끝나고 찾아보라고 함(3교시 약 12:53에서 다시 언급 – GnRH 수용체 변이는 뇌하수체 수준이라 secondary). 원발성 = 샘 자체의 결함(티야방 p.9 「문제가 생긴 기관 자체의 결함」), 그 위 뇌하수체 이상 = 이차성, 시상하부 = 삼차성. 티야방 정리본은 「말초 장기 또는 뇌하수체 자체」라고 썼지만, 뇌하수체가 자기 호르몬을 과다 분비하는 경우(예: ACTH 분비 선종 – Cushing disease, 강의록 p.9)는 표적샘(부신) 기준으로 이차성이라 부르므로 어느 호르몬·샘을 기준으로 하는지 함께 볼 것.',
  ['정답 – 샘 자체 병변(p.9 primary hyperparathyroidism).', '뇌하수체 자극 호르몬 증가로 표적샘이 자극되는 건 이차성 개념.', '시상하부 수준 이상은 삼차성(tertiary).', 'primary는 「처음」이 아니라 병변 위치(샘 자체)를 뜻함.', '다른 질환에 대한 반응성 증가는 원발성이 아님(수업 범위 밖 일반 지식 – 이차성 부갑상선기능항진증).'],
  '티야방 12/11 1교시 p.9 · ' + L1 + ' p.9 · ' + S1 + ' 약 34:28 · ' + S3 + ' 약 12:53'),
 ('티야', 'tb-01-03', '강의록 p.16 Adrenal axis 예처럼 ACTH와 cortisol을 함께 측정했더니 cortisol이 낮고 ACTH도 낮았다. 가장 적절한 해석은?',
  ['이차성(뇌하수체) 부신기능저하 – ACTH 부족으로 cortisol도 감소', '원발성 부신기능저하 – 부신 자체가 cortisol을 못 만든 상태', 'ACTH 비의존성 Cushing 증후군 – 부신의 자율 분비', '정상 – 둘 다 낮으면 되먹임 축이 균형을 이룬 것', 'Cortisol 저항성 – 수용체 변이로 cortisol 작용 저하'], 1,
- '강의록 p.16: 「Adrenal axis – ACTH and cortisol measurements help distinguish different causes of adrenal dysfunction」(구체적 화살표는 강의록에 없음). 티야방 p.12–17 정리본 「Primary: cortisol↓, ACTH↑↑ / Secondary: cortisol↓, ACTH↓」·「adrenal axis 강조 설명 – 뇌하수체 ACTH 자극으로 부신 cortisol, 피드백 경로 반영해 해석」. '
- '같은 내용을 3교시 수업 문답에서 직접 물음(STT 약 27:06–29:02: secondary는 「둘이 다 떨어지고」, primary는 cortisol↓·ACTH 「무지막지하게」↑ → 색소침착). 1교시 STT 약 43:08 cortisol·ACTH 축 검사 언급.',
+ 'Cortisol과 ACTH가 모두 낮으면 ACTH 부족에 의한 이차성(뇌하수체) 부신기능저하다. 강의록 p.16: 「Adrenal axis – ACTH and cortisol measurements help distinguish different causes of adrenal dysfunction」(구체적 화살표는 강의록에 없음). 티야방 p.12–17 정리본 「Primary: cortisol↓, ACTH↑↑ / Secondary: cortisol↓, ACTH↓」. 3교시 STT 약 27:06–29:02 문답: secondary는 「둘이 다 떨어지고」, primary는 cortisol↓에 ACTH가 크게 올라 색소침착. 1교시 STT 약 43:08 cortisol·ACTH 축 검사 언급.',
  ['정답 – 상위(ACTH) 부족 → 표적(cortisol)도 감소.', '원발성은 cortisol↓인데 ACTH↑(되먹임 억제가 풀림).', 'Cushing은 cortisol↑.', '표적 호르몬이 낮으면 정상 축에서는 ACTH가 올라가야 함 – 같이 낮은 건 정상이 아님.', '저항성이면 cortisol·ACTH가 오히려 높게 나옴.'],
  '티야방 12/11 1교시 p.12–17 · ' + L1 + ' p.16 · ' + S1 + ' 약 43:08 · ' + S3 + ' 약 27:06–29:02'),
 ],
 'q03_mech': [
 ('티야', 'tb-03-01', '강의록 Table 389-1에서 Gsα(adenylate cyclase)에 연결되어 cAMP 생성을 자극하고 PKA를 활성화하는 수용체의 리간드로 묶인 것은?',
  ['LH, FSH, TSH, β-adrenergic', 'Somatostatin, α-adrenergic', 'TRH, GnRH', 'Insulin, IGF-I', 'GH, PRL'], 1,
- '강의록 p.6 Table 389-1: LH·FSH·TSH·β-adrenergic → Gsα·adenylate cyclase → cAMP·PKA / somatostatin·α-adrenergic → Giα(cAMP 억제) / TRH·GnRH → Gq·G11(PLC·DAG·IP3·PKC) / insulin·IGF-I → receptor tyrosine kinase / GH·PRL → cytokine receptor–linked kinase(JAK·STAT). 티야방 9p 「Gs: cAMP 활성 (LH.FSH.TSH)」와 일치.',
+ 'Gsα(adenylate cyclase) → cAMP↑ → PKA 경로를 쓰는 수용체의 리간드는 LH·FSH·TSH·β-adrenergic이다. 강의록 p.6 Table 389-1: LH·FSH·TSH·β-adrenergic → Gsα·adenylate cyclase → cAMP·PKA / somatostatin·α-adrenergic → Giα(cAMP 억제) / TRH·GnRH → Gq·G11(PLC·DAG·IP3·PKC) / insulin·IGF-I → receptor tyrosine kinase / GH·PRL → cytokine receptor–linked kinase(JAK·STAT). 티야방 9p 「Gs: cAMP 활성 (LH.FSH.TSH)」와 일치.',
  ['정답 – Gs → cAMP↑ → PKA.', 'Giα – cAMP 생성 억제.', 'Gq/G11 – PLC 경로.', 'RTK(tyrosine kinase).', 'Cytokine receptor–linked kinase(JAK/STAT).'],
  '티야방 12/11 3교시 p.9 · ' + L3 + ' p.6·9 · ' + S3 + ' 약 10:58–12:00'),
 ('티야', 'tb-03-02', 'TRH·GnRH 수용체가 연결된 G 단백질과 신호 경로로 강의록 Table 389-1과 맞는 것은?',
  ['Gq/G11 – phospholipase C → DAG·IP3, protein kinase C', 'Gsα – adenylate cyclase → cAMP↑, protein kinase A', 'Giα – cAMP 생성 억제, K⁺·Ca²⁺ 채널 활성', 'Tyrosine kinase – IRS → PI3K·AKT, MAP kinase', 'JAK – STAT, MAP kinase, IRS-1'], 1,
- '강의록 p.6 Table 389-1: TRH·GnRH → Gq·G11 → phospholipase C, diacylglycerol, IP3, protein kinase C, voltage-dependent Ca²⁺ channels(p.7: Gq → PLC → IP3/DAG → Ca²⁺·PKC). '
- '⚠ 티야방 9p 정리본은 「Gq: Ca 채널 활성 (TRH. GnRH)」으로 적었는데, 강의록 기준 핵심은 PLC → IP3·DAG → PKC(Ca²⁺ 상승은 그 결과)이고, 표에서 effector가 「Ca²⁺ channels」인 줄은 glucagon·PTH·PTHrP·ACTH·MSH·GHRH·CRH라 헷갈리지 않게.',
+ 'TRH·GnRH 수용체는 Gq/G11에 연결되어 phospholipase C → DAG·IP3 → protein kinase C 경로를 쓴다. 강의록 p.6 Table 389-1: TRH·GnRH → Gq·G11 → phospholipase C, diacylglycerol, IP3, protein kinase C, voltage-dependent Ca²⁺ channels(p.7: Gq → PLC → IP3/DAG → Ca²⁺·PKC). ⚠ 티야방 9p 정리본은 「Gq: Ca 채널 활성 (TRH. GnRH)」으로 적었지만, 강의록 기준 핵심은 PLC → IP3·DAG → PKC(Ca²⁺ 상승은 그 결과)이고, 표에서 effector가 「Ca²⁺ channels」인 줄은 glucagon·PTH·PTHrP·ACTH·MSH·GHRH·CRH라 헷갈리지 말 것.',
  ['정답 – Gq/G11 → PLC → DAG·IP3 → PKC.', 'Gs – LH·FSH·TSH·β-adrenergic.', 'Gi – somatostatin·α-adrenergic.', 'RTK – insulin·IGF-I.', 'Cytokine receptor–linked kinase – GH·PRL.'],
  '티야방 12/11 3교시 p.9 · ' + L3 + ' p.6–7 · ' + S3 + ' 약 10:58–12:00'),
 ('티야', 'tb-03-03', '부신 선종이 cortisol을 자율적으로 과다 분비하는 Cushing 증후군 환자의 ACTH·cortisol 소견과 그 이유로 옳은 것은?',
  ['Cortisol↑·ACTH↓ – 음성 되먹임으로 ACTH 억제', 'Cortisol↑·ACTH↑ – 선종이 ACTH도 함께 분비', 'Cortisol↓·ACTH↑ – 부신이 cortisol을 못 만듦', 'Cortisol↑·ACTH 정상 – 선종은 되먹임과 무관', 'Cortisol↓·ACTH↓ – 뇌하수체 기능 저하'], 1,
- '강의록 p.20: 음성 피드백 – 표적 호르몬이 시상하부-뇌하수체 축의 상위 호르몬 분비 억제, 예: 코르티솔 → CRH/ACTH 억제. 그래서 부신 자체의 자율 분비(ACTH 비의존성)는 cortisol↑·ACTH↓, ACTH 분비 뇌하수체 선종(Cushing disease, 1교시 강의록 p.9)·이소성 ACTH(ACTH 의존성)는 ACTH↑·cortisol↑. '
- '티야방 20p 「교수님: cortisol과 ACTH 농도로 쿠싱증후군 원인을 감별할 수 있다」 – STT 약 41:12–41:43에 Cushing 소견(striae·proximal muscle)과 suppression·negative feedback 설명은 있으나 받아쓰기가 흐려 감별 문장 그대로는 확인 안 됨. '
- '정리본의 「(원래 밤에 감소해야 하나) 밤에 최고치」는 강의록 p.21 「야간 감소 소실 → midnight cortisol 증가」가 정확한 표현(밤에 「최고」가 되는 것은 아님).',
+ '부신 선종의 자율적 cortisol 과다는 음성 되먹임으로 CRH·ACTH를 억제해 cortisol↑·ACTH↓가 된다. 강의록 p.20: 음성 피드백 – 표적 호르몬이 상위 호르몬 분비 억제, 예: 코르티솔 → CRH/ACTH 억제. 그래서 부신 자체의 자율 분비(ACTH 비의존성)는 cortisol↑·ACTH↓, ACTH 분비 뇌하수체 선종(Cushing disease, 1교시 강의록 p.9)·이소성 ACTH(ACTH 의존성)는 ACTH↑·cortisol↑. 티야방 20p 「교수님: cortisol과 ACTH 농도로 쿠싱증후군 원인을 감별할 수 있다」 – STT 약 41:12–41:43에 Cushing 소견(striae·proximal muscle)과 suppression·negative feedback 설명은 있으나 받아쓰기가 흐려 감별 문장 그대로는 확인 안 됨. 정리본의 「(원래 밤에 감소해야 하나) 밤에 최고치」는 강의록 p.21 「야간 감소 소실 → midnight cortisol 증가」가 정확한 표현(밤에 「최고」가 되는 것은 아님).',
  ['정답 – 자율 분비 cortisol이 CRH·ACTH를 억제.', '부신 선종은 ACTH를 만들지 않음 – ACTH↑·cortisol↑은 ACTH 의존성(뇌하수체 선종·이소성).', '원발성 부신기능저하 소견.', '되먹임은 작동해 ACTH가 억제됨.', '이차성 부신기능저하 소견.'],
  '티야방 12/11 3교시 p.20 · ' + L3 + ' p.20–21 · ' + L1 + ' p.9 · ' + S3 + ' 약 40:39–41:43'),
 ],
 'q04_reg': [
 ('티야', 'tb-04-01', '기저 호르몬 검사에 더해 동적 내분비검사(dynamic endocrine testing)를 하는 이유로 강의록 p.14에 제시된 원리는?',
  ['기저 수치가 정상 범위와 겹칠 수 있어 자극·억제에 대한 축의 반응을 본다', '기저 호르몬은 측정할 수 없어 동적 검사만으로 진단한다', '동적 검사는 되먹임과 무관하게 합성 속도만 측정한다', '모든 내분비 환자에서 기저 검사보다 먼저 시행해야 한다', '호르몬 결합단백의 농도를 평가하기 위한 검사다'], 1,
- '강의록 p.14 Principles of Dynamic Endocrine Testing: basal hormone levels may overlap with the normal range / endocrine axes are regulated by feedback / dynamic testing evaluates the functional response of an endocrine axis. 두 종류 – suppression tests(hormone excess 의심), stimulation tests(hormone deficiency·impaired reserve 의심). p.16: 기저 측정·해석 뒤 필요할 때(when indicated). '
- '티야방 14–15p: 「Q. 왜 동적 검사를 할까? 기초 호르몬 수치는 정상 범위와 겹칠 수 있기 때문에 … 기능적 반응·예비력을 직접 확인」, 과다는 「억제가 안 되네?」, 결핍은 「자극을 줘도 잘 안 나오네?」로 접근.',
- ['정답.', '기저 측정이 먼저이고 동적 검사는 보완.', '되먹임으로 조절되는 축의 반응을 보는 검사.', '「when indicated」 – 필요할 때만.', '결합단백은 총·유리 호르몬 해석 문제(p.3·10)이지 동적 검사의 목적이 아님.'],
+ '기저 호르몬 수치는 정상 범위와 겹칠 수 있어, 동적 검사로 자극·억제에 대한 축의 기능적 반응을 본다. 강의록 p.14 Principles of Dynamic Endocrine Testing: basal hormone levels may overlap with the normal range / endocrine axes are regulated by feedback / dynamic testing evaluates the functional response of an endocrine axis; 두 종류 – suppression tests(hormone excess 의심), stimulation tests(hormone deficiency·impaired reserve 의심). p.16: 기저 측정·해석 뒤 필요할 때(when indicated). 티야방 14–15p: 기초 수치가 정상 범위와 겹칠 수 있어 기능적 반응·예비력을 직접 확인 – 과다는 「억제가 안 되네?」, 결핍은 「자극을 줘도 잘 안 나오네?」로 접근.',
+ ['정답 – 기저 수치가 정상과 겹쳐 축의 반응(자극·억제)을 봄.', '기저 측정이 먼저이고 동적 검사는 보완.', '되먹임으로 조절되는 축의 반응을 보는 검사.', '「when indicated」 – 필요할 때만.', '결합단백은 총·유리 호르몬 해석 문제(p.3·10)이지 동적 검사의 목적이 아님.'],
  '티야방 12/11 4교시 p.14–15 · ' + L4 + ' p.14·16 · ' + S4 + ' 약 39:19–40:18'),
 ],
 }
