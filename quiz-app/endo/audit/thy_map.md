@@ -8,7 +8,7 @@
 |---|---|---|---|
 | thy_gen | 12/15 1교시 「갑상선질환 총론 및 기능평가」(q11_thyf) | 30 | y_thy (지금) |
 | thy_hyp | 12/15 3교시 「갑상선기능항진증 원인 및 증상」(q13_hyper) | 28 | y_thy (지금) |
-| thy_tx | 항진증 진단·치료 – 12/16 2교시 범위지만 3교시 STT 15:55–40:58 에서 수업 → q13_hyper | 35 | y_thy (지금, 12번 강의록 미업로드·STT 근거) |
+| thy_tx | 항진증 진단·치료 – 12/16 2교시 범위지만 3교시 STT 15:55–40:58 에서 수업 → q13_hyper | 35 | y_thy (지금, 16번 강의록 「갑상선 기능항진증 진단 및 치료」 23쪽 쪽 인용 + STT 시각) |
 | thy_itis | 갑상선염·저하증(12/16 이후) | 33 | y_thy_later (나중) |
 | thy_other | 결절·종양 추적(종양·수술 수업) | 3 | y_thy_later (나중) |
 | 합계 | | 129 | 지금 93 · 나중 36 |
@@ -91,68 +91,68 @@
 | 2025 | 객20 | 254 | thy_gen → q11_thyf | thy-sum | ② | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
 | 2025 | 객21 | 255 | thy_hyp → q13_hyper | thy-graves | ③ | keep · 3교시 강의록 p.5–6·p.12 · STT 12/15 3교시 약 06:18–07:15 |
 | 2025 | 객22 | 255 | thy_hyp → q13_hyper | thy-eye | ① | keep · 3교시 강의록 p.11–13 · STT 12/15 3교시 약 08:13·12:08 「암병증이 어떻게 생기는지는 … 알 필요는 있어요」 |
-| 2025 | 객23 | 256 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 12번 강의록 미업로드(STT 근거만) |
-| 2025 | 객24 | 256 | thy_tx → q13_hyper | thy-agran | ③ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2025 | 객23 | 256 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 16번 p.17(★3 「PTU : 임신 1기, MMI : 임신 2,3기」·RAI 절대금기)·p.13 표 |
+| 2025 | 객24 | 256 | thy_tx → q13_hyper | thy-agran | ③ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2025 | 객25 | 256 | thy_itis (later) | thy-subac | ③ | 아급성 갑상선염 – 12/16 「갑상선염」 수업 예정(1교시 STT 02:20 「아급성 갑상선은 반드시」, 39:57 「아급성 갑상선염을 … 내일」) |
 | 2025 | 객26 | 257 | thy_itis (later) | thy-lt4 | ② | 기능저하증·LT4 – 「갑상선염과 그 외 질환」(저하증) 수업 예정 |
 | 2023 | 객27 | 258 | thy_gen → q11_thyf | thy-sum | ③ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
 | 2023 | 객28 | 258 | thy_other (later) | thy-nodule | ③ | 갑상선 결절 – 종양 수업(12/15 4교시 윤현조·12/16) 쪽, 메모: 진흥용 출제지만 결절 접근 |
 | 2023 | 객29 | 258 | thy_itis (later) | thy-silent | ② | 무통성(산후) 갑상선염 – 12/16 갑상선염 수업 예정 |
-| 2023 | 객30 | 259 | thy_tx → q13_hyper | thy-gravestx | ④ | keep · STT 12/15 3교시 약 22:34·28:05·33:42 · 12번 강의록 미업로드(STT 근거만) |
+| 2023 | 객30 | 259 | thy_tx → q13_hyper | thy-gravestx | ④ | keep · STT 12/15 3교시 약 22:34·28:05·33:42 · 16번 p.2·p.3(진단·감별)·p.6(메티마졸 선호)·p.10(베타차단제)·p.16(치료법 선택) |
 | 2023 | 객31 | 260 | thy_hyp → q13_hyper | thy-tpp | ① | keep · 3교시 강의록 p.15 · STT 12/15 3교시 약 13:06–14:57 |
 | 2023 | 객32 | 261 | thy_hyp → q13_hyper | thy-gest | ④ | keep · 3교시 강의록 p.5(Gestational thyrotoxicosis) · 1교시 강의록 p.6 · STT 12/15 3교시 약 19:42 |
-| 2023 | 객33 | 261 | thy_tx → q13_hyper | thy-agran | ③ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2023 | 객33 | 261 | thy_tx → q13_hyper | thy-agran | ③ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2023 | 객34 | 262 | thy_itis (later) | thy-preglt4 | ⑤ | 임신 중 LT4 – 저하증 수업 예정 |
 | 2022 | 객21 | 262 | thy_gen → q11_thyf | thy-sum | ⑤ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
-| 2022 | 객22 | 262 | thy_tx → q13_hyper | thy-mmidose | ① | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 12번 강의록 미업로드(STT 근거만) |
-| 2022 | 객23 | 263 | thy_tx → q13_hyper | thy-agran | ④ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2022 | 객22 | 262 | thy_tx → q13_hyper | thy-mmidose | ① | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 16번 p.7(titration)·p.22(★3 Lag in TSH reset)·p.17(최소 유효 용량) |
+| 2022 | 객23 | 263 | thy_tx → q13_hyper | thy-agran | ④ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2022 | 객24 | 263 | thy_itis (later) | thy-subac | ⑤ | 아급성 갑상선염 – 12/16 「갑상선염」 수업 예정(1교시 STT 02:20 「아급성 갑상선은 반드시」, 39:57 「아급성 갑상선염을 … 내일」) |
 | 2022 | 객25 | 264 | thy_hyp → q13_hyper | thy-tpp | ③ | keep · 3교시 강의록 p.15 · STT 12/15 3교시 약 13:06–14:57 |
 | 2022 | 객26 | 264 | thy_itis (later) | thy-preglt4 | ⑤ | 임신 중 LT4 – 저하증 수업 예정 |
 | 2022 | 객27 | 265 | thy_hyp → q13_hyper | thy-gest | ② | keep · 3교시 강의록 p.5(Gestational thyrotoxicosis) · 1교시 강의록 p.6 · STT 12/15 3교시 약 19:42 |
 | 2021 | 객17 | 265 | thy_gen → q11_thyf | thy-sum | ④ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
-| 2021 | 객18 | 266 | thy_tx → q13_hyper | thy-mmidose | ⑤ | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2021 | 객18 | 266 | thy_tx → q13_hyper | thy-mmidose | ⑤ | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 16번 p.7(titration)·p.22(★3 Lag in TSH reset)·p.17(최소 유효 용량) |
 | 2021 | 객19 | 266 | thy_itis (later) | thy-subac | ③ | 아급성 갑상선염 – 12/16 「갑상선염」 수업 예정(1교시 STT 02:20 「아급성 갑상선은 반드시」, 39:57 「아급성 갑상선염을 … 내일」) |
-| 2021 | 객20 | 267 | thy_tx → q13_hyper | thy-agran | ④ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2021 | 객20 | 267 | thy_tx → q13_hyper | thy-agran | ④ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2021 | 객21 | 267 | thy_hyp → q13_hyper | thy-tpp | ② | keep · 3교시 강의록 p.15 · STT 12/15 3교시 약 13:06–14:57 |
 | 2021 | 객22 | 268 | thy_itis (later) | thy-preglt4 | ⑤ | 임신 중 LT4 – 저하증 수업 예정 |
 | 2021 | 객23 | 269 | thy_hyp → q13_hyper | thy-gest | ① | keep · 3교시 강의록 p.5(Gestational thyrotoxicosis) · 1교시 강의록 p.6 · STT 12/15 3교시 약 19:42 |
 | 2021 | 객24 | 269 | thy_other (later) | thy-nodule | ③ | 갑상선 결절 – 종양 수업(12/15 4교시 윤현조·12/16) 쪽, 메모: 진흥용 출제지만 결절 접근 |
 | 2020 | 객17 | 270 | thy_gen → q11_thyf | thy-sum | ② | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
-| 2020 | 객18 | 270 | thy_tx → q13_hyper | thy-mmidose | ① | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2020 | 객18 | 270 | thy_tx → q13_hyper | thy-mmidose | ① | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 16번 p.7(titration)·p.22(★3 Lag in TSH reset)·p.17(최소 유효 용량) |
 | 2020 | 객19 | 271 | thy_hyp → q13_hyper | thy-tpp | ⑤ | keep · 3교시 강의록 p.15 · STT 12/15 3교시 약 13:06–14:57 |
 | 2020 | 객20 | 271 | thy_itis (later) | thy-lt4adh | ④ | LT4 복용 – 저하증 수업 예정 |
-| 2020 | 객21 | 272 | thy_tx → q13_hyper | thy-agran | ④ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2020 | 객21 | 272 | thy_tx → q13_hyper | thy-agran | ④ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2020 | 객22 | 272 | thy_itis (later) | thy-preghypo | ② | 임신 중 저하증 – 저하증 수업 예정 |
-| 2020 | 객23 | 272 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2020 | 객23 | 272 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 16번 p.17(★3 「PTU : 임신 1기, MMI : 임신 2,3기」·RAI 절대금기)·p.13 표 |
 | 2020 | 객24 | 272 | thy_itis (later) | thy-subac | ⑤ | 아급성 갑상선염 – 12/16 「갑상선염」 수업 예정(1교시 STT 02:20 「아급성 갑상선은 반드시」, 39:57 「아급성 갑상선염을 … 내일」) |
 | 2019 | 객13 | 273 | thy_gen → q11_thyf | thy-sum | ⑤ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
-| 2019 | 객14 | 274 | thy_tx → q13_hyper | thy-mmidose | ① | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2019 | 객14 | 274 | thy_tx → q13_hyper | thy-mmidose | ① | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 16번 p.7(titration)·p.22(★3 Lag in TSH reset)·p.17(최소 유효 용량) |
 | 2019 | 객15 | 274 | thy_hyp → q13_hyper | thy-tpp | ② | keep · 3교시 강의록 p.15 · STT 12/15 3교시 약 13:06–14:57 |
 | 2019 | 객16 | 275 | thy_itis (later) | thy-lt4adh | ⑤ | LT4 복용 – 저하증 수업 예정 |
-| 2019 | 객17 | 275 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2019 | 객17 | 275 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2019 | 객18 | 275 | thy_itis (later) | thy-preghypo | ④ | 임신 중 저하증 – 저하증 수업 예정 |
-| 2019 | 객19 | 276 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2019 | 객19 | 276 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 16번 p.17(★3 「PTU : 임신 1기, MMI : 임신 2,3기」·RAI 절대금기)·p.13 표 |
 | 2019 | 객20 | 276 | thy_itis (later) | thy-subac | ④ | 아급성 갑상선염 – 12/16 「갑상선염」 수업 예정(1교시 STT 02:20 「아급성 갑상선은 반드시」, 39:57 「아급성 갑상선염을 … 내일」) |
 | 2018 | 객13 | 277 | thy_gen → q11_thyf | thy-sum | ⑤ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
-| 2018 | 객14 | 277 | thy_tx → q13_hyper | thy-mmidose | ① | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2018 | 객14 | 277 | thy_tx → q13_hyper | thy-mmidose | ① | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 16번 p.7(titration)·p.22(★3 Lag in TSH reset)·p.17(최소 유효 용량) |
 | 2018 | 객15 | 278 | thy_hyp → q13_hyper | thy-tpp | ⑤ | keep · 3교시 강의록 p.15 · STT 12/15 3교시 약 13:06–14:57 |
 | 2018 | 객16 | 278 | thy_itis (later) | thy-lt4adh | ④ | LT4 복용 – 저하증 수업 예정 |
-| 2018 | 객17 | 280 | thy_tx → q13_hyper | thy-agran | ① | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2018 | 객17 | 280 | thy_tx → q13_hyper | thy-agran | ① | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2018 | 객18 | 280 | thy_itis (later) | thy-preghypo | ② | 임신 중 저하증 – 저하증 수업 예정 |
-| 2018 | 객19 | 281 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2018 | 객19 | 281 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 16번 p.17(★3 「PTU : 임신 1기, MMI : 임신 2,3기」·RAI 절대금기)·p.13 표 |
 | 2018 | 객20 | 281 | thy_itis (later) | thy-subac | ⑤ | 아급성 갑상선염 – 12/16 「갑상선염」 수업 예정(1교시 STT 02:20 「아급성 갑상선은 반드시」, 39:57 「아급성 갑상선염을 … 내일」) |
 | 2017 | 객15 | 282 | thy_gen → q11_thyf | thy-sum | ③ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
 | 2017 | 객16 | 282 | thy_hyp → q13_hyper | thy-tpp | ② | keep · 3교시 강의록 p.15 · STT 12/15 3교시 약 13:06–14:57 |
-| 2017 | 객17 | 283 | thy_tx → q13_hyper | thy-mmidose | ② | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2017 | 객17 | 283 | thy_tx → q13_hyper | thy-mmidose | ② | keep · STT 12/15 3교시 약 38:22–40:58 「국시에 항상 나왔었어요 … 줄인다, 늘린다」 · 16번 p.7(titration)·p.22(★3 Lag in TSH reset)·p.17(최소 유효 용량) |
 | 2017 | 객18 | 283 | thy_itis (later) | thy-lt4adh | ④ | LT4 복용 – 저하증 수업 예정 |
-| 2017 | 객19 | 284 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2017 | 객19 | 284 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2017 | 객20 | 284 | thy_itis (later) | thy-preghypo | ② | 임신 중 저하증 – 저하증 수업 예정 |
-| 2017 | 객10 | 284 | thy_tx → q13_hyper | thy-pregfx | ⑤ | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 12번 강의록 미업로드(STT 근거만) |
+| 2017 | 객10 | 284 | thy_tx → q13_hyper | thy-pregfx | ⑤ | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 16번 p.3·p.13·p.17(PTU 1기·RAI 금기·산후 재발) – TBG·호르몬제 증량은 16번 강의록 쪽 근거 못 찾음 |
 | 2016 | 객32 | 285 | thy_gen → q11_thyf | thy-hyperhist | ④ | read · 1교시 강의록 p.17 NIS(TSH 자극) 만 – 여포 조직 변화·Tg는 수업 없음 |
 | 2016 | 객33 | 286 | thy_gen → q11_thyf | thy-tshsup | ⑤ | keep · 1교시 강의록 p.6 「Dopamine, glucocorticoids, and somatostatin suppress TSH」 · STT 12/15 1교시 약 08:57 |
 | 2016 | 객34 | 286 | thy_gen → q11_thyf | thy-t4t3 | ② | keep · 1교시 강의록 p.12 표 · STT 12/15 1교시 약 16:27 |
-| 2016 | 객35 | 286 | thy_tx → q13_hyper | thy-pregfx | ④ | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 12번 강의록 미업로드(STT 근거만) |
+| 2016 | 객35 | 286 | thy_tx → q13_hyper | thy-pregfx | ④ | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 16번 p.3·p.13·p.17(PTU 1기·RAI 금기·산후 재발) – TBG·호르몬제 증량은 16번 강의록 쪽 근거 못 찾음 |
 | 2016 | 객36 | 287 | thy_itis (later) | thy-factpainless | ③ | 무통성 갑상선염 특성 – 12/16 갑상선염(2015 객39 학습지 답 ⑤ vs 2016 객36 ③ 불일치, ans [] 채점 제외) |
 | 2016 | 객37 | 287 | thy_itis (later) | thy-hashi | ④ | 하시모토 갑상선염 – 12/16 갑상선염 |
 | 2016 | 객38 | 287 | thy_hyp → q13_hyper | thy-struma | ② | read · 3교시 강의록 p.5 표 분류(Primary hyperthyroidism)만 · STT 12/15 3교시 약 11:11 「드문 것들은 사실은 여러분 참고로만 봐요」 |
@@ -165,28 +165,28 @@
 | 2015 | 객37 | 292 | thy_gen → q11_thyf | thy-tshup | ⑤ | read · 1교시 강의록 p.17 NIS 만 – 혈류·T3/T4 비·turnover는 학습지 해설뿐 |
 | 2015 | 객38 | 292 | thy_gen → q11_thyf | thy-t3conv | ⑤ | keep · 1교시 강의록 p.13 · STT 12/15 1교시 약 18:01 「이 약제는 다 여러분들이 알고 있어야」 |
 | 2015 | 객39 | 293 | thy_itis (later) | thy-factpainless | 채점 제외 | 무통성 갑상선염 특성 – 12/16 갑상선염(2015 객39 학습지 답 ⑤ vs 2016 객36 ③ 불일치, ans [] 채점 제외) |
-| 2015 | 객40 | 293 | thy_tx → q13_hyper | thy-preg | ③ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2015 | 객40 | 293 | thy_tx → q13_hyper | thy-preg | ③ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 16번 p.17(★3 「PTU : 임신 1기, MMI : 임신 2,3기」·RAI 절대금기)·p.13 표 |
 | 2015 | 객41 | 294 | thy_hyp → q13_hyper | thy-tmng | ③ | read · 3교시 강의록 p.5 표 이름만 · STT 12/15 3교시 약 03:30·11:11 「참고로만」 |
 | 2015 | 객42 | 294 | thy_gen → q11_thyf | thy-excess | 채점 제외 | keep · 1교시 STT 12/15 약 25:34·29:25(TSH·되먹이기 정상 전제) – 학습지 답 「?」 채점 제외 |
 | 2014 | 객4 | 294 | thy_gen → q11_thyf | thy-sum | ③ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
-| 2014 | 객6 | 295 | thy_tx → q13_hyper | thy-storm | ③ | keep · STT 12/15 3교시 약 35:30–38:22 · 12번 강의록 미업로드(STT 근거만) |
-| 2014 | 객7 | 295 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2014 | 객6 | 295 | thy_tx → q13_hyper | thy-storm | ③ | keep · STT 12/15 3교시 약 35:30–38:22 · 16번 p.18(★3)·p.19 점수표·p.20(PTU·stable iodide)·p.21(propranolol·glucocorticoid·사망률 30–100%) |
+| 2014 | 객7 | 295 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2014 | 객8 | 295 | thy_hyp → q13_hyper | thy-tpp | ③ | keep · 3교시 강의록 p.15 · STT 12/15 3교시 약 13:06–14:57 |
-| 2014 | 객10 | 296 | thy_tx → q13_hyper | thy-pregfx | ② | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 12번 강의록 미업로드(STT 근거만) |
+| 2014 | 객10 | 296 | thy_tx → q13_hyper | thy-pregfx | ② | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 16번 p.3·p.13·p.17(PTU 1기·RAI 금기·산후 재발) – TBG·호르몬제 증량은 16번 강의록 쪽 근거 못 찾음 |
 | 2014 | 객11 | 296 | thy_gen → q11_thyf | thy-nti | ① | keep · 1교시 강의록 p.23 「비갑상선질환」 · STT 12/15 1교시 약 31:17 |
 | 2014 | 객14 | 297 | thy_itis (later) | thy-subac | ⑤ | 아급성 갑상선염 – 12/16 「갑상선염」 수업 예정(1교시 STT 02:20 「아급성 갑상선은 반드시」, 39:57 「아급성 갑상선염을 … 내일」) |
-| 2014 | 객15 | 297 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 12번 강의록 미업로드(STT 근거만) |
+| 2014 | 객15 | 297 | thy_tx → q13_hyper | thy-preg | ④ | keep · STT 12/15 3교시 약 31:51·34:33 「임신 1기 … PT를 쓴다」 · 16번 p.17(★3 「PTU : 임신 1기, MMI : 임신 2,3기」·RAI 절대금기)·p.13 표 |
 | 2014 | 객17 | 298 | thy_itis (later) | thy-subacfx | ⑤ | 아급성 갑상선염 특성 – 12/16 갑상선염 |
 | 2014 | 객18 | 298 | thy_hyp → q13_hyper | thy-nonhyper | ① | keep · 3교시 강의록 p.5 표 · STT 12/15 3교시 약 06:18 「세 가지 분류해서 … 반드시 숙지」 |
 | 2014 | 객19 | 299 | thy_itis (later) | thy-silentscan | ④ | 무통성 갑상선염 스캔 – 12/16 갑상선염 |
 | 2013 | 객10 | 299 | thy_gen → q11_thyf | thy-reg | ⑤ | keep · 1교시 강의록 p.10 · STT 12/15 1교시 약 14:33 「이 큰 네 가지 큰 틀」 |
 | 2013 | 객11 | 299 | thy_gen → q11_thyf | thy-sum | ③ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
 | 2013 | 객12 | 300 | thy_hyp → q13_hyper | thy-nonhyper | ⑤ | keep · 3교시 강의록 p.5 표 · STT 12/15 3교시 약 06:18 「세 가지 분류해서 … 반드시 숙지」 |
-| 2013 | 객13 | 300 | thy_tx → q13_hyper | thy-storm | ⑤ | keep · STT 12/15 3교시 약 35:30–38:22 · 12번 강의록 미업로드(STT 근거만) |
-| 2013 | 객14 | 300 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2013 | 객13 | 300 | thy_tx → q13_hyper | thy-storm | ⑤ | keep · STT 12/15 3교시 약 35:30–38:22 · 16번 p.18(★3)·p.19 점수표·p.20(PTU·stable iodide)·p.21(propranolol·glucocorticoid·사망률 30–100%) |
+| 2013 | 객14 | 300 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2013 | 객15 | 301 | thy_hyp → q13_hyper | thy-raiu | ① | keep · 1교시 강의록 p.27–28 · STT 12/15 3교시 약 15:55–18:43 |
 | 2013 | 객16 | 301 | thy_itis (later) | thy-silentscan | ④ | 무통성 갑상선염 스캔 – 12/16 갑상선염 |
-| 2013 | 객17 | 302 | thy_tx → q13_hyper | thy-pregfx | ⑤ | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 12번 강의록 미업로드(STT 근거만) |
+| 2013 | 객17 | 302 | thy_tx → q13_hyper | thy-pregfx | ⑤ | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 16번 p.3·p.13·p.17(PTU 1기·RAI 금기·산후 재발) – TBG·호르몬제 증량은 16번 강의록 쪽 근거 못 찾음 |
 | 2013 | 객18 | 302 | thy_itis (later) | thy-subacfx | ⑤ | 아급성 갑상선염 특성 – 12/16 갑상선염 |
 | 2013 | 주41 | 302 | thy_hyp → q13_hyper | thy-tppk | 주관식 | keep · 3교시 강의록 p.15 · STT 12/15 3교시 약 13:06 |
 | 2012 | 객5 | 303 | thy_gen → q11_thyf | thy-reg | ⑤ | keep · 1교시 강의록 p.10 · STT 12/15 1교시 약 14:33 「이 큰 네 가지 큰 틀」 |
@@ -195,8 +195,8 @@
 | 2012 | 객8 | 304 | thy_gen → q11_thyf | thy-sum | ③ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
 | 2012 | 객9 | 305 | thy_hyp → q13_hyper | thy-nonhyper | ⑤ | keep · 3교시 강의록 p.5 표 · STT 12/15 3교시 약 06:18 「세 가지 분류해서 … 반드시 숙지」 |
 | 2012 | 객10 | 305 | thy_hyp → q13_hyper | thy-raiu | ① | keep · 1교시 강의록 p.27–28 · STT 12/15 3교시 약 15:55–18:43 |
-| 2012 | 객11 | 306 | thy_tx → q13_hyper | thy-storm | ② | keep · STT 12/15 3교시 약 35:30–38:22 · 12번 강의록 미업로드(STT 근거만) |
-| 2012 | 객12 | 306 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
+| 2012 | 객11 | 306 | thy_tx → q13_hyper | thy-storm | ② | keep · STT 12/15 3교시 약 35:30–38:22 · 16번 p.18(★3)·p.19 점수표·p.20(PTU·stable iodide)·p.21(propranolol·glucocorticoid·사망률 30–100%) |
+| 2012 | 객12 | 306 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
 | 2012 | 객13 | 306 | thy_itis (later) | thy-course | ③ | 갑상선염 경과 그래프 – 12/16 갑상선염 |
 | 2012 | 객14 | 307 | thy_itis (later) | thy-silentscan | ④ | 무통성 갑상선염 스캔 – 12/16 갑상선염 |
 | 2012 | 객13 | 307 | thy_itis (later) | thy-painless | ② | 무통성 갑상선염 – 12/16 갑상선염 |
@@ -207,10 +207,10 @@
 | 2011 | 객11 | 310 | thy_gen → q11_thyf | thy-sum | ③ | keep · 1교시 강의록 p.23 요약도(★★★★★) · STT 12/15 1교시 약 27:28 「이 그림만 그린다면 갑상선 공부 안 해도 돼요」·28:28 「그림 빈칸 내고 채우는 문제도 많이 내고」 |
 | 2011 | 객12 | 310 | thy_hyp → q13_hyper | thy-nonhyper | ⑤ | keep · 3교시 강의록 p.5 표 · STT 12/15 3교시 약 06:18 「세 가지 분류해서 … 반드시 숙지」 |
 | 2011 | 객13 | 310 | thy_hyp → q13_hyper | thy-raiu | ① | keep · 1교시 강의록 p.27–28 · STT 12/15 3교시 약 15:55–18:43 |
-| 2011 | 객14 | 311 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 12번 강의록 미업로드(STT 근거만) |
-| 2011 | 객15 | 311 | thy_tx → q13_hyper | thy-atdfx | 채점 제외 | keep · STT 12/15 3교시 약 24:33·25:27–26:18·38:22 · 12번 강의록 미업로드(STT 근거만) |
-| 2011 | 객16 | 312 | thy_tx → q13_hyper | thy-storm | ④ | keep · STT 12/15 3교시 약 35:30–38:22 · 12번 강의록 미업로드(STT 근거만) |
-| 2011 | 객17 | 312 | thy_tx → q13_hyper | thy-pregfx | ⑤ | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 12번 강의록 미업로드(STT 근거만) |
+| 2011 | 객14 | 311 | thy_tx → q13_hyper | thy-agran | ⑤ | keep · STT 12/15 3교시 약 25:27 「시험 볼 때 문제는 약의 부작용」·26:18–27:10 · 16번 p.8(★3 「stopped and not restarted」)·p.9(★3 「an urgent complete blood count」) |
+| 2011 | 객15 | 311 | thy_tx → q13_hyper | thy-atdfx | ④(학습지 ①, 16번 강의록으로 수정) | keep · STT 12/15 3교시 약 24:33·25:27–26:18·38:22 · 16번 p.14·p.7(18–24개월 관해율 최대)·p.22(★3 TSH lag)·p.8·p.13 → ansfix_thy 로 []→④ |
+| 2011 | 객16 | 312 | thy_tx → q13_hyper | thy-storm | ④ | keep · STT 12/15 3교시 약 35:30–38:22 · 16번 p.18(★3)·p.19 점수표·p.20(PTU·stable iodide)·p.21(propranolol·glucocorticoid·사망률 30–100%) |
+| 2011 | 객17 | 312 | thy_tx → q13_hyper | thy-pregfx | ⑤ | keep · 1교시 강의록 p.4·p.9 · STT 12/15 3교시 약 19:42·23:34·31:51·34:33 · 16번 p.3·p.13·p.17(PTU 1기·RAI 금기·산후 재발) – TBG·호르몬제 증량은 16번 강의록 쪽 근거 못 찾음 |
 | 2011 | 객18 | 313 | thy_itis (later) | thy-course | ③ | 갑상선염 경과 그래프 – 12/16 갑상선염 |
 | 2011 | 객19 | 313 | thy_itis (later) | thy-silentscan | ④ | 무통성 갑상선염 스캔 – 12/16 갑상선염 |
 | 2011 | 객20 | 314 | thy_itis (later) | thy-subacfx | ⑤ | 아급성 갑상선염 특성 – 12/16 갑상선염 |
