@@ -17,3 +17,9 @@ export async function fetchAllRows<T>(
     if (!data || data.length < pageSize) return rows;
   }
 }
+
+/**
+ * `.or(ANSWERED_FILTER)` — 정답이 아직 없는 가져온 기출(content_json.unanswered)을
+ * 풀이 목록·개수에서 뺀다. 일반 문항엔 그 키가 없어서(null) 그대로 포함된다.
+ */
+export const ANSWERED_FILTER = "content_json->>unanswered.is.null,content_json->>unanswered.neq.true";

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createServiceClient, isSupabaseConfigured } from "@/lib/supabase/server";
-import { fetchAllRows } from "@/lib/supabase/paginate";
+import { ANSWERED_FILTER, fetchAllRows } from "@/lib/supabase/paginate";
 
 function supabaseNotConfiguredResponse() {
   return NextResponse.json(
@@ -35,6 +35,7 @@ export async function GET(_request: NextRequest, ctx: RouteContext<"/api/courses
         .select("id, category, content_json, review_status, review_notes, created_at")
         .eq("course_id", courseId)
         .neq("review_status", "rejected")
+        .or(ANSWERED_FILTER)
         .order("created_at", { ascending: true })
         .order("id", { ascending: true })
         .range(from, to),

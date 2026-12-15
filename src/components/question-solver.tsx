@@ -75,11 +75,16 @@ export function QuestionSolver({ questions }: { questions: SolvableQuestion[] })
         )}
       </p>
 
-      {(q.review_status === "pending" || content.outOfScope) && (
+      {(q.review_status === "pending" || content.outOfScope || content.aiFilled?.answer) && (
         <div className="flex flex-wrap gap-2 text-xs">
           {q.review_status === "pending" && (
             <span className="rounded-full bg-amber-100 px-2 py-1 font-medium text-amber-700 dark:bg-amber-950 dark:text-amber-300">
               ⚠ 확인 필요{q.review_notes ? `: ${q.review_notes}` : ""}
+            </span>
+          )}
+          {content.aiFilled?.answer && (
+            <span className="rounded-full bg-violet-100 px-2 py-1 font-medium text-violet-700 dark:bg-violet-950 dark:text-violet-300">
+              🤖 AI 추정 정답{content.aiFilled.uncertain ? " (확신 낮음)" : ""}
             </span>
           )}
           {content.outOfScope && (
@@ -131,6 +136,11 @@ export function QuestionSolver({ questions }: { questions: SolvableQuestion[] })
               )}
             </p>
             <p className="mt-2 whitespace-pre-wrap text-zinc-600 dark:text-zinc-300">{content.explanation}</p>
+            {content.aiFilled?.explanation && (
+              <p className="mt-2 text-xs text-violet-600 dark:text-violet-400">
+                🤖 AI가 작성한 해설{content.aiFilled.answer ? " (정답도 AI 추정)" : " (정답은 공식)"}
+              </p>
+            )}
             {content.sourceNote && (
               <p className="mt-2 text-xs text-zinc-400 dark:text-zinc-600">출처: {content.sourceNote}</p>
             )}

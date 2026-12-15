@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import type { LectureSession } from "@/lib/lecture-sessions";
@@ -177,6 +177,50 @@ export default function CourseQuestionsPage() {
   const [importing, setImporting] = useState(false);
   const [importResult, setImportResult] = useState<string | null>(null);
 
+  // AI로 빈칸 채우기 (가져온 기출 중 정답·해설이 없는 문항)
+  const [aiStatus, setAiStatus] = useState<{ remainingAnswer: number; remainingExplanation: number; failed: number } | null>(null);
+  const [aiRunning, setAiRunning] = useState(false);
+  const [aiDone, setAiDone] = useState(0);
+  const aiStopRef = useRef(false);
+
+  const loadAiStatus = useCallback(() => {
+    fetch(`/api/courses/${courseId}/import/imjongpyeong/ai-fill`)
+      .then((res) => res.json())
+      .then((body) => {
+        if (typeof body.remainingAnswer === "number") setAiStatus(body);
+      })
+      .catch(() => {});
+  }, [courseId]);
+
+  useEffect(() => {
+    loadAiStatus();
+  }, [loadAiStatus]);
+
+  async function handleAiFill() {
+    setAiRunning(true);
+    setAiDone(0);
+    setError(null);
+    aiStopRef.current = false;
+    try {
+      let stalledRounds = 0;
+      while (!aiStopRef.current) {
+        const res = await fetch(`/api/courses/${courseId}/import/imjongpyeong/ai-fill`, { method: "POST" });
+        const body = await res.json();
+        if (!res.ok) throw new Error(body.error ?? "AI로 채우지 못했습니다.");
+        setAiStatus({ remainingAnswer: body.remainingAnswer, remainingExplanation: body.remainingExplanation, failed: body.failed });
+        setAiDone((n) => n + body.processed);
+        if (body.remainingAnswer + body.remainingExplanation <= 0) break;
+        stalledRounds = body.processed === 0 ? stalledRounds + 1 : 0;
+        if (stalledRounds >= 3) throw new Error(`AI 응답이 계속 실패하고 있어요: ${(body.errors ?? []).join(" / ") || "알 수 없는 오류"}`);
+      }
+      loadCounts();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "AI로 채우지 못했습니다.");
+    } finally {
+      setAiRunning(false);
+    }
+  }
+
   async function handleImport() {
     setImporting(true);
     setImportResult(null);
@@ -187,9 +231,10 @@ export default function CourseQuestionsPage() {
       if (!res.ok) throw new Error(body.error ?? "기출을 가져오지 못했습니다.");
       setImportResult(
         `원본 ${body.total}문제 중 ${body.added}개 추가, ${body.updated}개 갱신` +
-          (body.skippedNoAnswer ? ` · 정답이 아직 없는 ${body.skippedNoAnswer}문제는 건너뜀` : ""),
+          (body.skippedNoAnswer ? ` · 협회 '정답 없음' ${body.skippedNoAnswer}문제 제외` : ""),
       );
       loadCounts();
+      loadAiStatus();
     } catch (err) {
       setError(err instanceof Error ? err.message : "기출을 가져오지 못했습니다.");
     } finally {
@@ -272,6 +317,42 @@ export default function CourseQuestionsPage() {
           {importing ? "가져오는 중... (30초쯤 걸려요)" : "숭야마에서 가져오기"}
         </button>
         {importResult && <p className="mt-3 text-sm text-green-700 dark:text-green-400">✅ {importResult}</p>}
+
+        {aiStatus && (aiStatus.remainingAnswer > 0 || aiStatus.remainingExplanation > 0 || aiRunning) && (
+          <div className="mt-4 border-t border-zinc-100 pt-4 dark:border-zinc-800">
+            <h3 className="text-sm font-semibold text-zinc-900 dark:text-zinc-50">🤖 AI로 빈칸 채우기</h3>
+            <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+              정답이 없는 문제 <strong>{aiStatus.remainingAnswer}</strong>개(정답+해설), 해설만 없는 문제{" "}
+              <strong>{aiStatus.remainingExplanation}</strong>개가 남았어요. 정답이 없는 문제는 AI가 정답을 고를 때까지 풀이 목록에 안 나와요.
+              AI 정답은 <strong>추정</strong>이라 풀이 화면에 표시되고, 나중에 공식 정답이 생기면 다시 가져오기로 덮어써요.
+            </p>
+            {aiRunning ? (
+              <div className="mt-3 flex items-center gap-3 text-sm">
+                <span className="text-amber-600 dark:text-amber-400">
+                  ⏳ 채우는 중… 이번에 {aiDone}문제 완료. <strong>화면을 열어둔 채로</strong> 기다려주세요.
+                </span>
+                <button
+                  type="button"
+                  onClick={() => (aiStopRef.current = true)}
+                  className="rounded-full border border-zinc-300 px-3 py-1 text-xs dark:border-zinc-700"
+                >
+                  멈추기
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                onClick={handleAiFill}
+                className="mt-3 rounded-full bg-zinc-900 px-4 py-2 text-sm font-medium text-white transition hover:bg-zinc-700 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300"
+              >
+                AI로 채우기 시작
+              </button>
+            )}
+            {aiStatus.failed > 0 && (
+              <p className="mt-2 text-xs text-zinc-400">AI가 여러 번 실패해서 건너뛴 문제: {aiStatus.failed}개</p>
+            )}
+          </div>
+        )}
       </section>
 
       <section>

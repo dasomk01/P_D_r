@@ -19,6 +19,17 @@ export interface QuestionContent {
    * 고르면 정답. 없으면 answerIndex 하나만 정답.
    */
   answerIndices?: number[];
+  /**
+   * 가져온 기출 중 아직 정답이 없는 문항(복원 중) — answerIndex가 -1이고
+   * 풀이 목록에서 빠진다. AI가 정답을 채우거나 원본에 정답이 생기면 사라진다.
+   */
+  unanswered?: boolean;
+  /** AI가 채워야 할 것: 정답+해설("answer") 또는 해설만("explanation"). 없으면 할 일 없음. */
+  pendingAi?: "answer" | "explanation";
+  /** AI가 채운 부분 — 풀이 화면에서 배지로 구분하고, 공식 정답이 생기면 덮어쓴다. */
+  aiFilled?: { answer?: boolean; explanation?: boolean; uncertain?: boolean };
+  /** AI 채우기가 이 문항에서 실패한 횟수 — 한도를 넘으면 더 시도하지 않는다. */
+  aiFillFailures?: number;
   /** 외부 기출(예: 숭야마 임종평)에서 가져온 문항의 출처 정보. AI 생성 문항에는 없다. */
   external?: {
     externalId: string;

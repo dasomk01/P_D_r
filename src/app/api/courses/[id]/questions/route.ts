@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createServiceClient, isSupabaseConfigured } from "@/lib/supabase/server";
 import { isQuestionCategory } from "@/lib/questions";
-import { fetchAllRows } from "@/lib/supabase/paginate";
+import { ANSWERED_FILTER, fetchAllRows } from "@/lib/supabase/paginate";
 
 function supabaseNotConfiguredResponse() {
   return NextResponse.json(
@@ -35,7 +35,8 @@ export async function GET(request: NextRequest, ctx: RouteContext<"/api/courses/
       .from("questions")
       .select("id", { count: "exact", head: true })
       .eq("course_id", courseId)
-      .neq("review_status", "rejected");
+      .neq("review_status", "rejected")
+      .or(ANSWERED_FILTER);
     if (categoryParam) countQuery = countQuery.eq("category", categoryParam);
     const { count, error } = await countQuery;
     if (error) return NextResponse.json({ error: error.message }, { status: 500 });
@@ -49,6 +50,7 @@ export async function GET(request: NextRequest, ctx: RouteContext<"/api/courses/
         .select("id, category, content_json, review_status, review_notes, created_at")
         .eq("course_id", courseId)
         .neq("review_status", "rejected")
+        .or(ANSWERED_FILTER)
         .order("created_at", { ascending: true })
         .order("id", { ascending: true })
         .range(from, to);

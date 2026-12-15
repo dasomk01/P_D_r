@@ -142,23 +142,79 @@ export async function fetchImjongpyeongQuestions(): Promise<ImjongpyeongSourceQu
   throw new Error("숭야마 사이트에서 임종평 문제 데이터를 찾지 못했습니다. 사이트 구조가 바뀌었을 수 있어요.");
 }
 
-export function toQuestionContent(q: ImjongpyeongSourceQuestion): QuestionContent {
-  const explanationNote =
-    q.explanationSource === "AI" ? " · 해설: AI 작성" : q.explanation ? "" : " · 해설 없음";
+/** 협회가 '정답 없음'으로 처리한 문항 — 채점할 수 없으니 가져오지 않는다. */
+export function isNoAnswerByBoard(q: ImjongpyeongSourceQuestion): boolean {
+  return q.answer.length === 0 && q.answerRaw.replace(/\s/g, "").includes("정답없음");
+}
+
+function hasValidAnswer(q: ImjongpyeongSourceQuestion): boolean {
+  return q.answer.length > 0 && q.answer.every((a) => Number.isInteger(a) && a >= 0 && a < q.choices.length);
+}
+
+/**
+ * 원본 문항 + (있으면) 이전에 저장해 둔 content_json → 새 content_json.
+ *
+ * - 원본에 정답이 있으면 그게 공식 정답 — 예전에 AI가 골라 둔 정답은 덮어쓴다.
+ * - 원본에 정답이 없으면 예전에 AI가 채운 정답을 유지하고, 그것도 없으면
+ *   unanswered로 두고 AI 작업(pendingAi="answer")을 건다.
+ * - 해설은 원본 해설 > 예전 AI 해설 순. 둘 다 없으면 AI가 쓰게 한다. 단,
+ *   공식 정답이 AI 정답과 달라졌다면 예전 AI 해설은 틀린 근거이므로 버린다.
+ */
+export function toQuestionContent(q: ImjongpyeongSourceQuestion, prev?: QuestionContent | null): QuestionContent {
+  const external = {
+    externalId: q.id,
+    year: q.year,
+    round: q.round,
+    num: q.num,
+    unit: q.unit2026 || q.topic || "분류 전",
+  };
+  const sourceNote = `${q.year} 임종평 ${q.round} ${q.num}번 · 숭야마`;
+  const sourceExplanation = q.explanation?.trim() ?? "";
+  const prevAiAnswerKept = prev?.aiFilled?.answer && !prev.unanswered;
+
+  let answerIndex: number;
+  let answerIndices: number[] | undefined;
+  let aiAnswer = false;
+  let uncertain = false;
+  let unanswered = false;
+  if (hasValidAnswer(q)) {
+    answerIndex = q.answer[0];
+    answerIndices = q.answer.length > 1 ? q.answer : undefined;
+  } else if (prevAiAnswerKept && prev.answerIndex >= 0 && prev.answerIndex < q.choices.length) {
+    answerIndex = prev.answerIndex;
+    aiAnswer = true;
+    uncertain = Boolean(prev.aiFilled?.uncertain);
+  } else {
+    answerIndex = -1;
+    unanswered = true;
+  }
+
+  let explanation = "";
+  let aiExplanation = false;
+  if (sourceExplanation) {
+    explanation = sourceExplanation;
+  } else if (prev?.aiFilled?.explanation && prev.explanation) {
+    const officialChanged = !aiAnswer && !unanswered && prev.aiFilled.answer && prev.answerIndex !== answerIndex;
+    if (!officialChanged) {
+      explanation = prev.explanation;
+      aiExplanation = true;
+    }
+  }
+
+  const pendingAi: QuestionContent["pendingAi"] = unanswered ? "answer" : explanation ? undefined : "explanation";
+  const aiFilled = aiAnswer || aiExplanation ? { answer: aiAnswer || undefined, explanation: aiExplanation || undefined, uncertain: uncertain || undefined } : undefined;
+
   return {
     stem: q.stem,
     choices: q.choices,
-    answerIndex: q.answer[0],
-    answerIndices: q.answer.length > 1 ? q.answer : undefined,
-    explanation: q.explanation || "원본에 해설이 없어요.",
-    sourceNote: `${q.year} 임종평 ${q.round} ${q.num}번 · 숭야마${explanationNote}`,
+    answerIndex,
+    answerIndices,
+    explanation: explanation || "아직 해설이 없어요.",
+    sourceNote: q.explanationSource === "AI" && sourceExplanation ? `${sourceNote} · 해설: 숭야마 AI 작성` : sourceNote,
     outOfScope: false,
-    external: {
-      externalId: q.id,
-      year: q.year,
-      round: q.round,
-      num: q.num,
-      unit: q.unit2026 || q.topic || "분류 전",
-    },
+    unanswered: unanswered || undefined,
+    pendingAi,
+    aiFilled,
+    external,
   };
 }

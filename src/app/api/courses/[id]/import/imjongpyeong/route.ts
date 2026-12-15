@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createServiceClient, isSupabaseConfigured } from "@/lib/supabase/server";
 import { fetchAllRows } from "@/lib/supabase/paginate";
-import { fetchImjongpyeongQuestions, toQuestionContent } from "@/lib/imports/imjongpyeong";
+import { fetchImjongpyeongQuestions, isNoAnswerByBoard, toQuestionContent } from "@/lib/imports/imjongpyeong";
+import type { QuestionContent } from "@/lib/questions";
 
 export const maxDuration = 60;
 
@@ -18,8 +19,10 @@ function supabaseNotConfiguredResponse() {
  * 같은 행을 갱신하므로(풀이 기록 유지) 원본에 새로 채워진 정답·해설이
  * 반영되고, 새로 정답이 생긴 문항은 추가된다.
  *
- * 정답이 아직 없는 문항(복원 중인 최신 연도, '정답 없음' 처리 문항)은
- * 채점이 안 되므로 건너뛴다.
+ * 정답이 아직 없는 문항(복원 중인 최신 연도)도 가져오되 unanswered로
+ * 두어 풀이 목록에서는 빠지고, "AI로 빈칸 채우기"(ai-fill)가 정답·해설을
+ * 채운다. 원본에 공식 정답이 생기면 다시 가져올 때 AI 정답을 덮어쓴다.
+ * 협회가 '정답 없음'으로 처리한 문항만 건너뛴다.
  */
 export async function POST(_request: NextRequest, ctx: RouteContext<"/api/courses/[id]/import/imjongpyeong">) {
   if (!isSupabaseConfigured()) return supabaseNotConfiguredResponse();
@@ -44,20 +47,15 @@ export async function POST(_request: NextRequest, ctx: RouteContext<"/api/course
     );
   }
 
-  const usable = source.filter(
-    (q) =>
-      q.answer.length > 0 &&
-      q.answer.every((a) => Number.isInteger(a) && a >= 0 && a < q.choices.length) &&
-      q.choices.length > 0,
-  );
+  const usable = source.filter((q) => q.choices.length > 0 && !isNoAnswerByBoard(q));
   const skippedNoAnswer = source.length - usable.length;
 
-  let existing: { id: string; review_status: string; ext: string | null }[];
+  let existing: { id: string; review_status: string; content_json: QuestionContent; ext: string | null }[];
   try {
     existing = await fetchAllRows((from, to) =>
       supabase
         .from("questions")
-        .select("id, review_status, ext:content_json->external->>externalId")
+        .select("id, review_status, content_json, ext:content_json->external->>externalId")
         .eq("course_id", courseId)
         .like("content_json->external->>externalId", "imjongpyeong:%")
         .order("id", { ascending: true })
@@ -71,11 +69,11 @@ export async function POST(_request: NextRequest, ctx: RouteContext<"/api/course
   const toInsert: Record<string, unknown>[] = [];
   const toUpdate: Record<string, unknown>[] = [];
   for (const q of usable) {
-    const content = toQuestionContent(q);
+    const prev = existingByExtId.get(q.id);
+    const content = toQuestionContent(q, prev?.content_json);
     // 복원 미완성 문항은 풀 수는 있게 두되 배지로 표시한다.
     const reviewStatus = q.incomplete ? "pending" : "approved";
-    const reviewNotes = q.incomplete ? "복원 미완성 문항" : null;
-    const prev = existingByExtId.get(q.id);
+    const reviewNotes = q.incomplete ? "복원 미완성 문항이라 지문·보기가 원본과 다를 수 있어요" : null;
     if (prev) {
       toUpdate.push({
         id: prev.id,
@@ -112,10 +110,13 @@ export async function POST(_request: NextRequest, ctx: RouteContext<"/api/course
     }
   }
 
+  const all = [...toInsert, ...toUpdate].map((r) => r.content_json as QuestionContent);
   return NextResponse.json({
     total: source.length,
     added: toInsert.length,
     updated: toUpdate.length,
     skippedNoAnswer,
+    pendingAnswer: all.filter((c) => c.pendingAi === "answer").length,
+    pendingExplanation: all.filter((c) => c.pendingAi === "explanation").length,
   });
 }

@@ -15,12 +15,14 @@ const ROLE_ENV_VAR: Record<AIRoleName, string> = {
   summary: "SUMMARY_PROVIDER",
   question: "QUESTION_PROVIDER",
   tutor: "TUTOR_PROVIDER",
+  explain: "EXPLAIN_PROVIDER",
 };
 
 const ROLE_DEFAULT_VENDOR: Record<AIRoleName, AIVendor> = {
   summary: "claude",
   question: "gemini",
   tutor: "openai",
+  explain: "claude",
 };
 
 /**

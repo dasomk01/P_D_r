@@ -16,4 +16,4 @@ export interface AIProvider {
 
 export type AIVendor = "claude" | "gemini" | "openai";
 
-export type AIRoleName = "summary" | "question" | "tutor";
+export type AIRoleName = "summary" | "question" | "tutor" | "explain";
