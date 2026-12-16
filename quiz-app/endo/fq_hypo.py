@@ -3,9 +3,9 @@
 FQ={'q06_hypo':[
 ('형성평가','fh-hypo-1','범뇌하수체기능저하증 환자에서 우선적으로 보충해야 하는 호르몬은?',
  ['성장호르몬','갑상선호르몬','성호르몬','글루코코르티코이드','바소프레신'],4,
- '원문 정답 ④ – 범뇌하수체기능저하증에서는 글루코코르티코이드(ACTH 결핍)를 가장 먼저 보충한다. 강의록 p.18 key principle(GH 전 ACTH 결핍 교정), p.20 「Treat adrenal insufficiency before initiating thyroid hormone replacement」, p.23 요약. 수업 끝에 교수님이 직접 풀어 줌(STT 약 49:11 「4번입니다」): 결핍 순서 GH → FSH/LH → TSH → ACTH(p.3)의 반대로 보충.',
+ '원문 정답 ④ – 범뇌하수체기능저하증에서는 글루코코르티코이드(ACTH 결핍)를 가장 먼저 보충한다. 강의록 p.18 key principle(GH 전 ACTH 결핍 교정), p.20 「Treat adrenal insufficiency before initiating thyroid hormone replacement」, p.23 요약. 수업 끝에 교수님이 직접 풀어 줌(STT 약 49:11 「4번입니다」): 결핍 순서 GH → FSH/LH → TSH → ACTH(p.3)의 반대로 보충. 📌 12/16 통합 형성평가 1차 Q7에 같은 문제가 그대로 나옴.',
  ['가장 먼저 떨어지지만 보충은 맨 나중 – ACTH 결핍 교정 뒤(p.18).','부신기능저하 교정 전에 주면 부신위기 위험(p.20).','생명 유지 우선순위 아님.','정답 – ACTH 결핍(코르티솔) 먼저(p.20·23).','AVP 결핍은 desmopressin – 생명 유지 우선순위는 코르티솔(p.22).'],
- '강의록 p.24 형성평가 원문 · STT 12/14 3교시(이경애) 약 49:11'),
+ '강의록 p.24 형성평가 원문 · STT 12/14 3교시(이경애) 약 49:11'+' · 12/16 통합 형성평가 1차 Q7에도 같은 문제(문제·선지 동일)'),
 ('형성평가','fv-hypo-1','범뇌하수체기능저하증 환자에서 ACTH 결핍과 TSH 결핍이 함께 있을 때 갑상선호르몬을 먼저 시작하면 생길 수 있는 문제는?',
  ['부신위기(adrenal crisis)','갑상선중독 발작','고칼륨혈증','중추성 요붕증 악화','고프로락틴혈증'],1,
  'ACTH 결핍을 교정하기 전에 갑상선호르몬을 먼저 시작하면 코르티솔 대사가 늘어 부신위기가 올 수 있다. 강의록 p.20(필기 「갑상선H → ACTH 대사↑, 부신위기」), p.22 「Exclude or treat adrenal insufficiency before thyroid hormone replacement」. 교수님(STT 약 41:39·45:17): ACTH 결핍이 있는데 다른 호르몬을 먼저 보충하면 크라이시스(부신위기)가 온다.',
