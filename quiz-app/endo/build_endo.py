@@ -142,6 +142,11 @@ def tiya(m):
   for t in M.Q+TQ.get(m,[])+FQ.get(m,[]):
     area,k,stem,ch,ans,basis,exps,src=t[:8]; qn=list(t[8]) if len(t)>8 else []
     ch=FIX.get(k,ch)
+    if area=='형성평가' and not ch:   # 🤍 주관식 형성평가 원문(선지 [] · 정답 0 – 해설 첫머리에 정답, 자가 채점)
+      if exps or ans: errs.append((k,'주관식',len(exps),ans))
+      items.append(dict(k=P+k,area=area,prof=M.SEC[1],sec=sec,fv=k.startswith('fv-'),meta='근거: '+src,tyb=False,year='',type='주',rep=1,
+        stem=stem if stem.startswith(('🤍','💜')) else '🤍형성평가 '+stem,choices=[],ans=[],imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=[],ai=''))
+      continue
     r=random.Random(int(hashlib.md5(k.encode()).hexdigest(),16)); idx=list(range(len(ch)))
     if area=='형성평가' and not stem.startswith(('🤍','💜')): stem='🤍형성평가 '+stem
     if '원문' not in src: r.shuffle(idx)   # 형성평가 원문은 선지 순서 그대로
