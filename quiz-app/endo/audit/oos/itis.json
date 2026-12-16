@@ -1,0 +1,14 @@
+[
+ {"fam":"thy-subac","act":"keep","evidence":"강의록 17번 p.12–13(별)·p.18 「항갑상선제 사용은 ???」(별 3개)·p.19 빨간 prednisone · STT 12/16 3교시 약 19:18–21:01 「쓸 필요가 없죠」"},
+ {"fam":"thy-lt4","act":"keep","evidence":"강의록 p.51 빨간 「1.6 μg/kg」 · STT 약 51:39 「올릴래 줄일래 유지할래 … 타이트레이션도 시험에 나와야」"},
+ {"fam":"thy-silent","act":"keep","evidence":"강의록 p.20–23(별 3개 「스테로이드나 항갑상선제-NO!!!!」) · STT 약 22:57·25:01 베타차단제"},
+ {"fam":"thy-preglt4","act":"keep","evidence":"강의록 p.37(별 3개) 「requirements are increased by 25–50 ug/d」 · STT 약 39:08–40:07"},
+ {"fam":"thy-lt4adh","act":"keep","evidence":"강의록 p.51 LT4 1.6 μg/kg·공복 · STT 약 30:29(TSH 4–6주)·51:39(용량 조절) – 「순응도 확인」 자체는 학습지 풀이 근거"},
+ {"fam":"thy-preghypo","act":"keep","evidence":"강의록 p.37–38(별 3개)·p.54 알고리즘(TPO 양성 → T4) · STT 약 40:07 「TSH가 정상보다 더 낮아야」"},
+ {"fam":"thy-factpainless","act":"read","evidence":"무통성 갑상선염은 강의록 p.20–22(별)·STT 22:01–25:01에 있으나 인위성 중독증·혈중 Tg 감별은 올해 강의록·STT에 없음 – 학습지 근거로 읽기"},
+ {"fam":"thy-hashi","act":"keep","evidence":"강의록 p.24(별 4개)·p.26 「미만성, 매우 단단함」 · STT 약 26:54–27:56"},
+ {"fam":"thy-subacfx","act":"keep","evidence":"강의록 p.11–12·18–19 · STT 약 09:31 「반드시 알아야」·20:17"},
+ {"fam":"thy-silentscan","act":"keep","evidence":"강의록 p.20–22·증례 2 p.32 · STT 약 23:57 감별 포인트(ESR·TPO)"},
+ {"fam":"thy-course","act":"keep","evidence":"강의록 p.16 경과 그래프(별 5개) · STT 약 15:28 「이 그림이 중요」·17:18 「꼭 확인」"},
+ {"fam":"thy-painless","act":"keep","evidence":"강의록 p.20–22·p.32 · STT 약 22:01–22:57 분만 3–6개월"}
+]

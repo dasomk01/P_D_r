@@ -1,0 +1,11 @@
+[
+ {"fam":"ca-physio","act":"keep","evidence":"강의록 18번 p.2–6(p.3 분홍 moment-to-moment, p.4 분홍 tumor marker) · STT 12/16 4교시(박지현) 약 34:11–49:03"},
+ {"fam":"ca-alb","act":"keep","evidence":"강의록 18번 p.2 (albumin) deficit ×0.8 · p.12 1st step·교정 칼슘 공식 · STT 12/16 4교시 약 35:55–37:55"},
+ {"fam":"ca-pth","act":"keep","evidence":"강의록 18번 p.12 진단적 접근 ③PTH(분홍·빨간 상자) · STT 12/16 5교시 약 15:55 「제일 중요한 얘기 … 절대로 잊어버리면 안 돼요」"},
+ {"fam":"ca-pthrp","act":"keep","evidence":"강의록 18번 p.10 PTHrP·suppressed PTH(빨간 줄 「tumor」) · STT 12/16 5교시 약 06:13–07:57"},
+ {"fam":"ca-lowpth","act":"keep","evidence":"강의록 18번 p.13 ★★ PTH–칼슘 그림 · STT 12/16 5교시 약 18:53–20:49 「제일 중요한 것으로 이것을 이해」"},
+ {"fam":"ca-highpth","act":"keep","evidence":"강의록 18번 p.9 일차성 HPT(선종·증식, MEN 1·2a) · p.11 신부전 연관 · p.13 그림 · STT 12/16 5교시 약 01:45–02:37·19:52"},
+ {"fam":"ca-cause","act":"keep","evidence":"강의록 18번 p.9–11 원인 다섯 갈래 · STT 12/16 5교시 약 00:48 「열에 아홉」·09:19 부동"},
+ {"fam":"ca-hydr","act":"keep","evidence":"강의록 18번 p.17(분홍 수분공급 단점)·p.20 Table 422-4 · STT 12/16 5교시 약 22:39 「무조건 시작하는 1번 치료」"},
+ {"fam":"ca-drug","act":"keep","evidence":"강의록 18번 p.17–20 · STT 12/16 5교시 약 23:38–27:12"}
+]

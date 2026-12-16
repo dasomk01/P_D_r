@@ -1,0 +1,12 @@
+[
+ {"fam":"hpth-surg","act":"keep","evidence":"강의록 19번 p.12 TABLE 422-2(빨간 「수술 적응증」) · STT 12/16 5교시(박지현) 약 40:15–41:56 「중요하니까 … 당연히 알고 있는 것이 필요」"},
+ {"fam":"hpth-loc","act":"keep","evidence":"강의록 19번 p.13 localization · STT 12/16 5교시 약 41:56 「지금은 반드시 대부분 localization을 해서 들어가요」"},
+ {"fam":"hpth-sx","act":"keep","evidence":"강의록 19번 p.9(신장·뼈 소견)·p.13(수술 후 Trousseau·Chvostek) · STT 12/16 5교시 약 36:23·44:12"},
+ {"fam":"hpth-monitor","act":"keep","evidence":"강의록 19번 p.14 TABLE 422-3(비수술 추적)"},
+ {"fam":"hpth-med","act":"keep","evidence":"강의록 19번 p.14 Medical management(bisphosphonate·cinacalcet) · STT 12/16 5교시 약 44:12"},
+ {"fam":"hpth-men","act":"keep","evidence":"강의록 19번 p.5–6 MEN 표·MEN2A 증례 · STT 12/16 5교시 약 32:38–34:34"},
+ {"fam":"hpth-cause","act":"keep","evidence":"강의록 19번 p.4 single abnormal gland 80% · STT 12/16 5교시 약 29:55"},
+ {"fam":"hpth-dx","act":"keep","evidence":"강의록 19번 p.9·12 진단 · STT 12/16 5교시 약 39:16"},
+ {"fam":"hpth-bone","act":"keep","evidence":"강의록 19번 p.10–11 subperiosteal resorption·osteitis fibrosa cystica · STT 12/16 5교시 약 37:21–38:21"},
+ {"fam":"hpth-postop","act":"keep","evidence":"강의록 19번 p.13 수술 후 저칼슘혈증 · STT 12/16 5교시 약 43:45–44:12"}
+]
