@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createServiceClient, isSupabaseConfigured } from "@/lib/supabase/server";
-import type { QuestionContent } from "@/lib/questions";
+import { acceptedAnswers, type QuestionContent } from "@/lib/questions";
 
 function supabaseNotConfiguredResponse() {
   return NextResponse.json(
@@ -30,7 +30,7 @@ export async function POST(request: NextRequest) {
   if (!question) return NextResponse.json({ error: "문제를 찾을 수 없습니다." }, { status: 404 });
 
   const content = question.content_json as QuestionContent;
-  const correct = selected.length === 1 && selected[0] === content.answerIndex;
+  const correct = selected.length === 1 && acceptedAnswers(content).includes(selected[0]);
 
   const { error: insertError } = await supabase
     .from("attempts")
