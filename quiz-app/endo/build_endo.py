@@ -137,6 +137,11 @@ def yama():
 
 Y=yama()
 items=[];errs=[]
+def heart(stem,src):   # 🤍 수업에서 개별로 보여준 문제 · 💜 통합 형성평가(한 번에 본 것) · 둘 다면 🤍💜
+  if stem.startswith(('🤍','💜')): return stem
+  if '통합 형성평가' in src and ('에도 같은 문제' in src or '다시 나옴' in src): return '🤍💜형성평가 '+stem
+  if '통합 형성평가' in src: return '💜통합 형성평가 '+stem
+  return '🤍형성평가 '+stem
 def tiya(m):
   M=importlib.import_module(m); sec,prof=M.SEC
   for t in M.Q+TQ.get(m,[])+FQ.get(m,[]):
@@ -145,10 +150,10 @@ def tiya(m):
     if area=='형성평가' and not ch:   # 🤍 주관식 형성평가 원문(선지 [] · 정답 0 – 해설 첫머리에 정답, 자가 채점)
       if exps or ans: errs.append((k,'주관식',len(exps),ans))
       items.append(dict(k=P+k,area=area,prof=M.SEC[1],sec=sec,fv=k.startswith('fv-'),meta='근거: '+src,tyb=False,year='',type='주',rep=1,
-        stem=stem if stem.startswith(('🤍','💜')) else '🤍형성평가 '+stem,choices=[],ans=[],imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=[],ai=''))
+        stem=heart(stem,src),choices=[],ans=[],imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=[],ai=''))
       continue
     r=random.Random(int(hashlib.md5(k.encode()).hexdigest(),16)); idx=list(range(len(ch)))
-    if area=='형성평가' and not stem.startswith(('🤍','💜')): stem='🤍형성평가 '+stem
+    if area=='형성평가': stem=heart(stem,src)
     if '원문' not in src: r.shuffle(idx)   # 형성평가 원문은 선지 순서 그대로
     ch=[ch[i] for i in idx]; exps=[exps[i] for i in idx]
     ans=idx.index(ans-1)+1 if isinstance(ans,int) and 1<=ans<=len(idx) else 0
