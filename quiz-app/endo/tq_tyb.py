@@ -1,5 +1,5 @@
 # 티야방(동기들이 같이 쓰는 「수업 중 강조」 정리 문서) 12/11·12/14 항목 중 기존 티야·탈야가 직접 묻지 않던 포인트로 만든 티야.
-# (12/15 1·3교시 항목은 기존 티야·야마가 모두 직접 묻고 있어 새로 만든 것 없음.)
+# (12/15 1·3교시·12/14 5교시·12/15 2교시·12/16 각 교시 항목은 기존 티야·탈야·야마가 직접 묻고 있어 연결만 – 새로 만든 건 12/15 4교시 level III(tb-14-01)뿐.)
 # build_endo.py 가 TQ 를 모아 해당 수업 모듈 뒤에 붙인다(근거가 「티야방」으로 시작 → 자동 티야). 정답은 1번 자리(빌드가 섞음).
 # 내용은 강의록·STT 로 다시 확인 – 티야방 정리본이 강의록과 다르면 강의록·STT 기준, 차이는 해설에 적음.
 L1 = '강의록 「01. 내분비대사학 소개_박지현」'
@@ -83,5 +83,13 @@ TQ = {
  '기저 호르몬 수치는 정상 범위와 겹칠 수 있어, 동적 검사로 자극·억제에 대한 축의 기능적 반응을 본다. 강의록 p.14 Principles of Dynamic Endocrine Testing: basal hormone levels may overlap with the normal range / endocrine axes are regulated by feedback / dynamic testing evaluates the functional response of an endocrine axis; 두 종류 – suppression tests(hormone excess 의심), stimulation tests(hormone deficiency·impaired reserve 의심). p.16: 기저 측정·해석 뒤 필요할 때(when indicated). 티야방 14–15p: 기초 수치가 정상 범위와 겹칠 수 있어 기능적 반응·예비력을 직접 확인 – 과다는 「억제가 안 되네?」, 결핍은 「자극을 줘도 잘 안 나오네?」로 접근.',
  ['정답 – 기저 수치가 정상과 겹쳐 축의 반응(자극·억제)을 봄.', '기저 측정이 먼저이고 동적 검사는 보완.', '되먹임으로 조절되는 축의 반응을 보는 검사.', '「when indicated」 – 필요할 때만.', '결합단백은 총·유리 호르몬 해석 문제(p.3·10)이지 동적 검사의 목적이 아님.'],
  '티야방 12/11 4교시 p.14–15 · ' + L4 + ' p.14·16 · ' + S4 + ' 약 39:19–40:18'),
+],
+# 12/15 4교시 윤현조 – 티야방 17(수업 화면) = 강의록 p.10 림프절 level: level 6(central)은 s14-10이 묻고, lateral 중 level 3은 카드가 없어 추가
+'q14_tnod': [
+('티야', 'tb-14-01', '갑상선암의 측경부(lateral neck) 림프절 전이에서 가장 흔한 level과, 교수님이 든 그 이유는?',
+ ['Level III – 상극(upper pole) 종양이 측경부로 잘 전이', 'Level I – 갑상선 바로 위 턱밑에 붙어 있음', 'Level V – 후삼각(posterior triangle)이 가장 넓음', 'Level VII – 흉골 뒤로 바로 흘러내림', 'Level II – 측경부에서 가장 아래쪽에 있음'], 1,
+ '측경부 림프절 중 갑상선암이 가장 잘 전이하는 곳은 level III이다(중앙경부 전체로는 level VI가 최다). 강의록 p.10 경부 림프절 level 그림: level I 턱밑, II–IV는 흉쇄유돌근 앞뒤 경계 사이를 설골·윤상연골로 나눔, V 후삼각, VI 갑상선 주변(central), VII 흉골 뒤쪽. 교수님(STT 12/15 4교시 약 15:16): 중앙은 level 6가 가장 많고, 측경부 중에서는 level 3가 전이를 가장 잘한다 – 종양이 upper pole 쪽에 있을 때 측경부로 잘 가기 때문; 측경부 전이가 있으면 요즘은 그 구역만 떼는 selective dissection이라 구역을 아는 게 굉장히 중요하다. 티야방 17(수업 화면) 「lateral에서는 level 3 전이가 흔하다, upper pole에 있을 때 전이를 더 잘 하기 때문」.',
+ ['정답 – 측경부 최다는 level III(상극 종양, STT 15:16).', 'Level I 전이는 혀·구강·인두 원발을 찾음(STT 14:23).', 'Level V는 후삼각 – 측경부 최다가 아님.', 'Level VII은 흉골 뒤쪽 – 측경부가 아님.', 'Level II는 설골 위쪽 구획(가장 아래쪽은 IV).'],
+ '티야방 12/15 4교시 17(수업 화면) · 강의록 「14, 15, 20. 갑상선종양, 갑상선 및 부갑상선질환의 외과적치료_윤현조」 p.10 · STT 12/15 4교시(윤현조) 약 12:43–16:10'),
 ],
 }
