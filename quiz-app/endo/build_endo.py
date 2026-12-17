@@ -149,7 +149,9 @@ def tiya(m):
     ch=FIX.get(k,ch)
     if area=='형성평가' and not ch:   # 🤍 주관식 형성평가 원문(선지 [] · 정답 0 – 해설 첫머리에 정답, 자가 채점)
       if exps or ans: errs.append((k,'주관식',len(exps),ans))
-      items.append(dict(k=P+k,area=area,prof=M.SEC[1],sec=sec,fv=k.startswith('fv-'),meta='근거: '+src,tyb=False,year='',type='주',rep=1,
+      tb=TYB.get(k)   # 📌 티야방 연결(수업 예제가 형성평가로 옮겨 온 경우)
+      if tb and tb[1]: basis='📌 티야방('+tb[0]+'): '+tb[1]+'\n\n'+basis
+      items.append(dict(k=P+k,area=area,prof=M.SEC[1],sec=sec,fv=k.startswith('fv-'),meta=('📌티야방 · ' if tb else '')+'근거: '+src,tyb=bool(tb),year='',type='주',rep=1,
         stem=heart(stem,src),choices=[],ans=[],imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=[],ai=''))
       continue
     r=random.Random(int(hashlib.md5(k.encode()).hexdigest(),16)); idx=list(range(len(ch)))

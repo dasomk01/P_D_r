@@ -21,7 +21,7 @@
 | 15 | 뇌하수체 기능저하증의 증상 | s05-44, s05-45, s05-37 |
 | 16 | Tests of Pituitary Sufficiency(TABLE 391-2) | s05-46, s05-47 |
 | 17 | 축 기능 평가 검사(biochemical·dynamic·ITT) | s05-34(티야), s05-48, s05-49, s05-50 |
-| 18 | Clinical cases: pituitary hormone interpretation | s05-33–s05-36(티야) |
+| 18 | Clinical cases: pituitary hormone interpretation | s05-35·s05-36(티야) · 증례 1·2 = 형성평가 fh-hpf-q1·q2 + fv-hpf-q1·q2 (fq_hpf.py; s05-33·34는 12/17 drop_fq_hpf.json으로 옮김) |
 | 19 | 성인 뇌하수체 기능저하증 호르몬 치료(TABLE 391-3) | s05-51, s05-52, s05-53 |
 | 20 | 성장호르몬 결핍 임상소견·치료(TABLE 391-4·Figure 391-1) | s05-54, s05-55 |
 | 21 | Long-term effects of GH replacement | s05-55, s05-56 |
