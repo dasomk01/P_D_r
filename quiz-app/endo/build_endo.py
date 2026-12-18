@@ -262,7 +262,9 @@ for i in items:
   if kk in EX2:   # ex2_*.py: 1차 수업에서 나왔지만 교수님이 「2차 시험/다음 주」라고 한 것 → 2차 시험 범위로
     i['ex']=2;i['meta']='📅 2차 시험 범위 – '+EX2[kk]+(' · '+i['meta'] if i.get('meta') else '')
   if kk in TOP:   # top_*.py: 교수님이 수업 끝에 자기 시험 범위를 짚은 것 → ⭐ 최우선 티야
-    i['top']=True;i['area']='티야';i['meta']='⭐ 최우선 티야 – '+TOP[kk]+(' · '+i['meta'] if i.get('meta') else '')
+    i['top']=True
+    if i['area']=='탈야': i['area']='티야'
+    i['meta']='⭐ 최우선 티야 – '+TOP[kk]+(' · '+i['meta'] if i.get('meta') else '')
 print('시험 범위',collections.Counter(i['ex'] for i in items),'범위없는 섹션',sorted(noex))
 if os.environ.get('DUMP'): json.dump(items,open(os.environ['DUMP'],'w'),ensure_ascii=False)
 if not items:   # 빈 앱: 안내 카드 하나
