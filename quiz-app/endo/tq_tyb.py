@@ -92,4 +92,16 @@ TQ = {
  ['정답 – 측경부 최다는 level III(상극 종양, STT 15:16).', 'Level I 전이는 혀·구강·인두 원발을 찾음(STT 14:23).', 'Level V는 후삼각 – 측경부 최다가 아님.', 'Level VII은 흉골 뒤쪽 – 측경부가 아님.', 'Level II는 설골 위쪽 구획(가장 아래쪽은 IV).'],
  '티야방 12/15 4교시 17(수업 화면) · 강의록 「14, 15, 20. 갑상선종양, 갑상선 및 부갑상선질환의 외과적치료_윤현조」 p.10 · STT 12/15 4교시(윤현조) 약 12:43–16:10'),
 ],
+'q23_osteo': [
+('티야', 'tb-23-01', '골다공증성 골절 위험인자(강의록 p.4 Table 423-1) 가운데, 교수님이 골다공증 총정리에서 「먼저 교정해 줘야 한다」고 한 교정 가능한(potentially modifiable) 인자는?',
+ ['현재 흡연', '성인기 골절 병력', '직계가족의 골절력', '고령', '여성'], 1,
+ '현재 흡연은 교정 가능한(potentially modifiable) 위험인자다. 강의록 p.4 Table 423-1 Risk Factors for Osteoporosis Fracture: Nonmodifiable – personal history of fracture as an adult, history of fracture in first-degree relative, female gender, advanced age, white race, dementia / Potentially modifiable – current cigarette smoking, estrogen deficiency(45세 미만 조기 폐경·양측 난소절제, 1년 넘는 폐경 전 무월경), 낮은 칼슘·비타민 D 섭취, alcoholism, 교정해도 남는 시력 저하, recurrent falls, inadequate physical activity, poor health/frailty. 교수님(12/18 3교시 STT 약 17:40 총정리): modifiable한 것부터 교정하고, 두 약 계열(흡수억제제·골형성 촉진제)과 순서, GIO를 정리. 티야방 「골다공증 마무리 티야 – 반드시 modifiable 인자는 미리 교정(p.4 내용)」.',
+ ['정답 – p.4 표의 potentially modifiable(흡연·에스트로겐 결핍·칼슘·비타민 D 부족·음주·시력·낙상·활동 부족·쇠약).', '성인기 골절 병력은 nonmodifiable(바꿀 수 없는 과거력).', '직계가족 골절력은 nonmodifiable.', '고령은 nonmodifiable.', '여성은 nonmodifiable.'],
+ '티야방 12/18 3교시 「골다공증 마무리 티야」 p.4 · 강의록 「24. 골다공증」 p.4 Table 423-1 · STT 12/18 3교시(박지현) 약 17:40'),
+('티야', 'tb-23-02', '교수님이 골다공증 총정리에서 두 계열(흡수억제제 · 골형성 촉진제)로 나눈 치료제 가운데 골형성 촉진제(anabolic agent)에 해당하는 것은?',
+ ['Teriparatide', 'Denosumab', 'Alendronate', 'Raloxifene', 'Calcitonin'], 1,
+ 'Teriparatide(PTH 1-34)는 골형성 촉진제(anabolic agent)다. 강의록 p.24 「(6) Parathyroid hormone – anabolic agent」: 간헐 피하주사로 조골세포를 직접 자극해 형성 > 흡수, 최대 2년. p.24 abaloparatide(PTHrP 유사체)와 p.26 romosozumab(sclerostin 항체, 골형성↑·골흡수↓)도 골형성 쪽이며, p.28 초고위험군은 anabolic(teriparatide·romosozumab) 먼저 → 흡수억제제 순서. 에스트로겐·raloxifene·비스포스포네이트·칼시토닌·denosumab은 흡수억제제(antiresorptive). 교수님(12/18 3교시 STT 약 17:40 총정리): 두 약 계열과 순서. 티야방 「골다공증 약물: antiresorptive & anabolic」 · 「high risk 환자 약물 순서 anabolic → antiresorptive」.',
+ ['정답 – PTH 제제, 간헐 투여로 형성 > 흡수(p.24).', 'Denosumab은 RANKL 항체 – 흡수억제제(p.23).', 'Alendronate는 비스포스포네이트 – 흡수억제제(p.20).', 'Raloxifene은 SERM – 흡수억제제(p.19).', 'Calcitonin은 파골세포 억제 – 흡수억제제, 거의 안 씀(p.23).'],
+ '티야방 12/18 3교시 「골다공증 마무리 티야」 · 강의록 「24. 골다공증」 p.24·26·28 · STT 12/18 3교시(박지현) 약 17:40'),
+],
 }
