@@ -111,7 +111,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 <div class="wrap">
   <h1 id="ttl">내분비-대사학 문풀</h1>
   <div class="stats" id="stats"></div>
-  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/18 21:24</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
+  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/18 21:46</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
   <div class="grid">
     <select id="fEx" aria-label="시험 범위"><option value="">시험 전체</option><option value="1">1차 시험 (12/21)</option><option value="2">2차 시험 (12/29)</option></select>
     <select id="fProf" aria-label="교수"></select>
@@ -156,7 +156,7 @@ var LK=APP+'-state-v1',UK=APP+'-ui-v1';
 function lsGet(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
 function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 // S.a[k]={c:마지막 선택,ok,w:틀린 횟수,n:푼 횟수,t}  S.f[k]={conf,err,oos,out,t}  S.m[k]={x:메모,t}
-var S=lsGet(LK)||{a:{},f:{},m:{}};['a','f','m'].forEach(function(x){S[x]=S[x]||{}});
+var S=lsGet(LK)||{a:{},f:{},m:{}};['a','f','m'].forEach(function(x){S[x]=S[x]||{}});if(!S.x)S.x={on:0,t:0,r:{}};S.x.r=S.x.r||{};
 var U=lsGet(UK)||{};
 var $=function(id){return document.getElementById(id)};
 function now(){return Date.now()}
@@ -211,7 +211,24 @@ function idx(){for(var i=0;i<L.length;i++)if(L[i].k===cur)return i;return -1}
 /* ---------- 상단 숫자 ---------- */
 function stats(){var n=0,ok=0,wrong=0,memo=0;Q.forEach(function(q){var a=S.a[q.k];if(solved(a)){n++;if(a.ok)ok++}if(inWrong(q.k))wrong++;if(memoOf(q.k))memo++});
   var img=Q.filter(function(q){return q.imgs&&q.imgs.length}).length;
-  $('stats').innerHTML='<span>전체<b>'+Q.length+'</b></span>'+(img?'<span>원본 그림<b>'+img+'</b>문항</span>':'')+'<span>푼 것<b>'+n+'</b></span><span>최근 정답<b>'+(n?Math.round(ok/n*100):0)+'%</b></span><span>오답노트<b>'+wrong+'</b></span><span>메모<b>'+memo+'</b></span>'}
+  $('stats').innerHTML='<span>전체<b>'+Q.length+'</b></span>'+(img?'<span>원본 그림<b>'+img+'</b>문항</span>':'')+'<span>푼 것<b>'+n+'</b></span><span>최근 정답<b>'+(n?Math.round(ok/n*100):0)+'%</b></span><span>오답노트<b>'+wrong+'</b></span><span>메모<b>'+memo+'</b></span>'+xLine()}
+/* ---------- 실력 측정: 시작 버튼을 누른 뒤에 푼 것만 따로 정답률 계산 ---------- */
+function xrec(k,ok){if(!S.x.on)return;var r=S.x.r[k];if(!r)r=S.x.r[k]={f:ok?1:0,n:0,c:0};r.n++;if(ok)r.c++;S.x.t=now()}
+function xSum(keys){var n=0,f=0,t=0,c=0;keys.forEach(function(k){var r=S.x.r[k];if(!r)return;n++;f+=r.f;t+=r.n;c+=r.c});return {n:n,f:f,t:t,c:c}}
+function pc(a,b){return b?Math.round(a/b*100)+'%':'-'}
+function xLine(){var s=xSum(Object.keys(S.x.r));return '<span style="cursor:pointer;text-decoration:underline dotted" id="xBtn">'+(S.x.on?'🔴 측정 중':'📊 실력 측정')+'<b>'+(s.n?pc(s.f,s.n):(S.x.on?'0문제':'시작'))+'</b></span>'}
+function xArea(q){if(q.area==='형성평가')return '형성평가';return q.area}
+function xSheet(){var by=function(f){var g={},o=[];Q.forEach(function(q){if(!S.x.r[q.k])return;var v=f(q);if(!g[v]){g[v]=[];o.push(v)}g[v].push(q.k)});return o.map(function(v){var s=xSum(g[v]);return '<tr><td>'+esc(v)+'</td><td>'+s.n+'</td><td><b>'+pc(s.f,s.n)+'</b></td><td>'+pc(s.c,s.t)+'</td></tr>'}).join('')};
+  var s=xSum(Object.keys(S.x.r)),st=S.x.start?new Date(S.x.start).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'';
+  var tb=function(t,b){return b?'<h3 style="margin:14px 0 4px;font-size:15px">'+t+'</h3><table style="width:100%;font-size:13px;border-collapse:collapse"><tr style="text-align:left;opacity:.7"><th>구분</th><th>문항</th><th>첫 시도</th><th>다시 푼 것 포함</th></tr>'+b+'</table>':''};
+  var h='<h2>📊 실력 측정</h2><div class="msg" style="color:inherit">'+(S.x.on?'🔴 측정 중 ('+st+' 시작). 지금부터 푸는 문제가 따로 기록돼요.':(st?'측정 멈춤 ('+st+' 시작). 결과는 남아 있어요.':'평소 풀이는 여기 안 들어가요. 시작을 누른 뒤 푼 것만 정답률을 따로 계산해요.'))+'</div>';
+  if(s.n)h+='<div style="font-size:15px;margin:8px 0">푼 문항 <b>'+s.n+'</b> · 첫 시도 정답률 <b>'+pc(s.f,s.n)+'</b> · 다시 푼 것 포함 '+pc(s.c,s.t)+'</div>'+tb('영역별',by(xArea))+tb('섹션별',by(function(q){return q.sec+(q.prof?' · '+q.prof:'')}));
+  h+='<div class="tools">'+(S.x.on?'<button class="btn" id="xStop">측정 멈추기</button>':'<button class="btn pri" id="xGo">'+(s.n?'이어서 측정':'측정 시작')+'</button>')+(s.n||S.x.on?'<button class="btn" id="xNew">기록 지우고 새로 시작</button>':'')+'<button class="btn" id="cls">닫기</button></div>';
+  sheet(h);$('cls').onclick=closeSheet;
+  if($('xGo'))$('xGo').onclick=function(){S.x.on=1;if(!S.x.start)S.x.start=now();S.x.t=now();changed();stats();xSheet()};
+  if($('xStop'))$('xStop').onclick=function(){S.x.on=0;S.x.t=now();changed();stats();xSheet()};
+  if($('xNew'))$('xNew').onclick=function(){if(!confirm('측정 기록을 지우고 지금부터 새로 잴까요? (평소 풀이 기록은 그대로)'))return;S.x={on:1,start:now(),t:now(),r:{}};changed();stats();xSheet()}}
+$('stats').addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#xBtn'))xSheet()});
 
 /* ---------- 문제 카드 ---------- */
 function sgBox(q,i){var g=SG[q.sec];if(!g||q.area!=='티야')return '';var p=i>0?L[i-1]:null,first=!(p&&p.area==='티야'&&p.sec===q.sec);
@@ -280,9 +297,9 @@ function render(){stats();var i=idx(),v=$('view');
 // 다회독: 예전에 고른 답은 화면에 보이지 않음. 이번에 열어서 푼 것(SES)만 표시하고, 기록(S.a: 틀린 횟수 등)은 계속 쌓인다
 var redo={},PK={},SES={};
 function answer(q,n){var k=q.k,a=S.a[k]||{w:0,n:0};var ok=Array.isArray(n)?(n.length===q.ans.length&&n.every(function(x){return q.ans.indexOf(x)>=0})):q.ans.indexOf(n)>=0;
-  a.c=n;a.ok=ok;a.self=0;a.n=(a.n||0)+1;if(!ok)a.w=(a.w||0)+1;a.t=now();a.pend=0;S.a[k]=a;SES[k]={c:n,ok:ok};
+  xrec(k,ok);a.c=n;a.ok=ok;a.self=0;a.n=(a.n||0)+1;if(!ok)a.w=(a.w||0)+1;a.t=now();a.pend=0;S.a[k]=a;SES[k]={c:n,ok:ok};
   if(!ok&&S.f[k]&&S.f[k].out){S.f[k].out=false;S.f[k].t=now()}changed();render()}
-function self(q,ok){var k=q.k,a=S.a[k]||{w:0,n:0};a.c=null;a.self=1;a.ok=ok;a.n=(a.n||0)+1;if(!ok)a.w=(a.w||0)+1;a.t=now();a.pend=0;S.a[k]=a;SES[k]={self:1,ok:ok};changed();render()}
+function self(q,ok){var k=q.k,a=S.a[k]||{w:0,n:0};xrec(k,ok);a.c=null;a.self=1;a.ok=ok;a.n=(a.n||0)+1;if(!ok)a.w=(a.w||0)+1;a.t=now();a.pend=0;S.a[k]=a;SES[k]={self:1,ok:ok};changed();render()}
 function flag(k,name,val){var f=S.f[k]||{};f[name]=val!=null?val:!f[name];f.t=now();S.f[k]=f;changed();render()}
 function go(d){var i=idx()+d;if(i<0||i>=L.length)return;cur=L[i].k;saveUI();render();window.scrollTo({top:$('pos').getBoundingClientRect().top+window.scrollY-10})}
 $('prev').onclick=go.bind(null,-1);$('next').onclick=go.bind(null,1);
@@ -328,22 +345,22 @@ $('bRes').onclick=function(){sheet('<h2>백업 불러오기</h2><div class="msg"
 
 /* ---------- 저장·계정 동기화 ---------- */
 // 계정에서 읽어 온 값은 고칠 수 없는(얼린) 객체라 그대로 넣으면 이후 빼기·헷갈림·풀이 기록이 조용히 무시됨 → 복사해서 넣는다
-function merge(o){['a','f','m'].forEach(function(x){var src=(o&&o[x])||{};Object.keys(src).forEach(function(k){var v=src[k];if(!v)return;var c=S[x][k];if(!c||(v.t||0)>(c.t||0))S[x][k]=JSON.parse(JSON.stringify(v))})})}
+function merge(o){if(o&&o.x&&(o.x.t||0)>(S.x.t||0)){S.x=JSON.parse(JSON.stringify(o.x));S.x.r=S.x.r||{}}['a','f','m'].forEach(function(x){var src=(o&&o[x])||{};Object.keys(src).forEach(function(k){var v=src[k];if(!v)return;var c=S[x][k];if(!c||(v.t||0)>(c.t||0))S[x][k]=JSON.parse(JSON.stringify(v))})})}
 var DB=null,UID=null,pt=null,dirty=false,busy=false,again=false,fails=0;
 // 진단 기록: 최근 40개 동작을 st/<UID>~log 에 남겨 Claude가 읽을 수 있게(오답노트 빼기 문제 추적)
 var DBG=[];function dlog(m){DBG.push(new Date().toISOString().slice(11,19)+' '+m);if(DBG.length>40)DBG.shift()}
-function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/18 21:24',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
+function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/18 21:46',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
 function changed(){lsSet(LK,S);dirty=true;clearTimeout(pt);pt=setTimeout(push,2500)}
 // 메모는 문서 하나에 256KB까지라 4개 문서로 나눠 저장(memo/UID, memo/UID~1~3). 기록(st)은 한 문서.
 var MB=4;function mdoc(i){return 'memo/'+UID+(i?'~'+i:'')}
 function mbucket(k){var h=0;for(var i=0;i<k.length;i++)h=(h*31+k.charCodeAt(i))>>>0;return h%MB}
 function readAll(){var ps=[DB.doc('st/'+UID).get()];for(var i=0;i<MB;i++)ps.push(DB.doc(mdoc(i)).get());
-  return Promise.all(ps).then(function(r){var s=r[0]&&r[0].exists?r[0].data():null,any=false;if(s)merge({a:s.a,f:s.f});
+  return Promise.all(ps).then(function(r){var s=r[0]&&r[0].exists?r[0].data():null,any=false;if(s)merge({a:s.a,f:s.f,x:s.x});
     for(var i=1;i<r.length;i++){var m=r[i]&&r[i].exists?r[i].data():null;if(m){any=true;merge({m:m.m})}}lsSet(LK,S);return {s:s,m:any}})}
 function writeAll(){var ts=new Date().toISOString(),parts=[];for(var i=0;i<MB;i++)parts.push({});
   Object.keys(S.m).forEach(function(k){parts[mbucket(k)][k]=S.m[k]});
   // 같은 문서에 동시에 여러 번 쓰면 거절되므로 하나씩 차례로 쓴다
-  var p=DB.doc('st/'+UID).set({a:S.a,f:S.f,updatedAt:ts});
+  var p=DB.doc('st/'+UID).set({a:S.a,f:S.f,x:S.x,updatedAt:ts});
   parts.forEach(function(m,i){p=p.then(function(){return DB.doc(mdoc(i)).set({m:m,updatedAt:ts})})});return p}
 function push(){if(!DB||!UID||!dirty){dlog('push skip db='+!!DB+' uid='+!!UID+' dirty='+dirty);return}if(busy){again=true;dlog('push busy->again');return}busy=true;dirty=false;again=false;dlog('push start');
   // 다른 기기·다른 탭이 먼저 저장한 기록(더 최신 t)을 덮어쓰지 않도록 서버 것을 먼저 합친 뒤 저장
