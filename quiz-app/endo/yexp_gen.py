@@ -27,4 +27,5 @@ EXP = {
  'y-gen-cross-2025': {'cls': '🔎 기전 강의록 p.5 「hCG – TSH receptor: 임신 중 매우 높은 hCG 농도는 TSH receptor를 약하게 자극하여 thyroid hormone 분비를 증가」·STT 3교시 약 06:58 → ③ 그대로(범위 안).'},
  'y-gen-fbnorm-2012': {'cls': '🔎 결합단백(③) – 분비 p.3 「Changes in binding proteins can alter total hormone levels without necessarily changing free hormone levels」로 맞음. 청소율(⑤)은 학습지 해설(보상기전) 기준; 올해 STT 4교시 약 02:51은 「제거가 덜 되면 농도가 높게 측정될 수도」라 해 측정 농도 쪽 설명 → 학습지 정답 ③⑤(복수) 그대로.'},
  'y-gen-tumor-2018': {'cls': '🔎 정답 ③ 「자극호르몬 농도 감소」 – 분비 강의록 p.13(Primary target gland hyperfunction = 조절호르몬 Low)로 올해 기준에서도 맞음. ①④⑤(자율성 없음·부분 작동·set point 하강)는 옛 강의 기준 → 학습지 정답 그대로.'},
+ 'y-gen-hpa-2011': {'cls': '🔎 HPA축 음성 되먹임 – 올해 분비조절 강의록 p.4: Negative feedback이 주된 조절 기전, 표적샘 호르몬(cortisol)이 시상하부·뇌하수체 호르몬 분비를 억제(HPA·HPT·HPG). p.2 학습목표: negative feedback·circadian rhythm·pulsatile secretion. p.10·11: 리듬·수면·스트레스가 호르몬 측정에 영향. 교수님(STT 약 06:14): CRH 이름은 외우지 않아도 된다. → 모범답안의 스트레스·cortisol 되먹임·수면-각성 주기는 올해 강의와 맞음. 뇌하수체·부신 질환 나열은 12/14 기능저하증·선종 수업 내용.'},
 }

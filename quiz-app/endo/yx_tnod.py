@@ -41,6 +41,7 @@ X={
 ('tnod-algo',2016,'객23'):[_TSH1,_US2,('경부 CT – 수술 전 범위 평가','c'),_SCAN2,_FNA2],
 ('tnod-algo',2014,'객30'):[_TSH1,_US2,('경부 CT – 수술 전 범위 평가','c'),_SCAN2,_FNA2],
 ('tnod-fnafol',2025,'객4'):_FNAFOL,
+('tnod-fnafol',2018,'객42'):_FNAFOL,
 ('tnod-fnafol',2016,'객25'):_FNAFOL,
 ('tnod-fnafol',2015,'객3'):_FNAFOL,
 ('tnod-fnafol',2014,'객32'):_FNAFOL,

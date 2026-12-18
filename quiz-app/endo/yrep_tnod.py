@@ -4,7 +4,7 @@ RG={
 'y-tnod-algo-2025':'tsh-low-scan','y-tnod-algo-2021':'tsh-low-scan','y-tnod-algo-2019':'tsh-low-scan',
 'y-tnod-algo-2022':'tsh-normal-us','y-tnod-algo-2020':'tsh-normal-us','y-tnod-algo-2012':'tsh-normal-us',
 'y-tnod-algo-2023':'first-tsh','y-tnod-algo-2022-객28':'first-tsh','y-tnod-algo-2016':'first-tsh','y-tnod-algo-2014':'first-tsh',
-'y-tnod-fnafol-2025':'fna-follicular','y-tnod-fnafol-2015':'fna-follicular','y-tnod-fnafol-2012':'fna-follicular',
+'y-tnod-fnafol-2025':'fna-follicular','y-tnod-fnafol-2018':'fna-follicular','y-tnod-fnafol-2015':'fna-follicular','y-tnod-fnafol-2012':'fna-follicular',
 'y-tnod-sln-2023':'singer-sta','y-tnod-sln-2021':'singer-sta',
 'y-tnod-sln-2022':'pitch-site','y-tnod-sln-2018':'pitch-site','y-tnod-sln-2016':'pitch-site','y-tnod-sln-2012':'pitch-site',
 'y-tnod-rln-2019':'hoarse-teg','y-tnod-rln-2017':'hoarse-teg','y-tnod-rln-2015':'hoarse-teg','y-tnod-rln-2011':'hoarse-teg','y-tnod-rln-2014':'hoarse-teg',
