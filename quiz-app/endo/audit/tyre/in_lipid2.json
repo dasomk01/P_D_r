@@ -1,0 +1,245 @@
+[
+{
+"k": "s26-01",
+"stem": "지질 선별검사(lipid screening)에 대한 강의록 p.28 설명으로 옳은 것은?",
+"ans": [
+"모든 성인은 선별검사를 하고, TG가 높을 때는 공복 검사가 정확하다"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – 선별검사·공복(p.28)",
+"tyb": null
+},
+{
+"k": "s26-02",
+"stem": "총콜레스테롤 250, TG 150, HDL-C 50 mg/dL(공복)일 때 Friedewald 식으로 계산한 LDL-C는?",
+"ans": [
+"170 mg/dL"
+],
+"reason": "[계산] p.29 Friedewald + [STT] 2교시 약 03:33 「예전에 문제들에서 계산값으로 LDL을 추정할 수 있게 나오는 문제들도 있었기 때문에」",
+"tyb": null
+},
+{
+"k": "s26-03",
+"stem": "Friedewald 식(LDL-C 계산)에 대한 설명으로 옳은 것은?",
+"ans": [
+"TG >400 mg/dL이면 사용할 수 없다"
+],
+"reason": "[STT] 2교시 약 03:33 – 계산식 개념 이해(예전 문제 출제)",
+"tyb": null
+},
+{
+"k": "s26-04",
+"stem": "이상지질혈증 평가(evaluation) 단계로 강의록 p.30에 맞지 않는 것은?",
+"ans": [
+"지질 이상이 있으면 이차성 원인 평가 없이 바로 약물을 시작한다"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – secondary cause·ASCVD 위험 평가(p.30)",
+"tyb": null
+},
+{
+"k": "s26-05",
+"stem": "혈중 지질 수치 분류(이상지질혈증 진료지침)에서 「매우 높음」에 해당하는 값은?",
+"ans": [
+"LDL-C ≥190 mg/dL · TG ≥500 mg/dL"
+],
+"reason": "[STT] 2교시 약 07:11 교수님: TG 500은 기억하면 문제 풀이할 때 도움이 된다",
+"tyb": null
+},
+{
+"k": "s26-06",
+"stem": "혈중 지질 분류에서 HDL-C 「낮음」과 「높음」의 기준은?",
+"ans": [
+"낮음 ≤40 mg/dL · 높음 ≥60 mg/dL"
+],
+"reason": "[STT] 2교시 약 07:11 – 분류표 수치(500 기억)와 함께 HDL 40·60",
+"tyb": null
+},
+{
+"k": "s26-07",
+"stem": "당뇨병 환자의 LDL-C가 129 mg/dL일 때 강의록 p.31 분류표 해석으로 옳은 것은?",
+"ans": [
+"분류표는 평가 기준일 뿐, 치료 기준은 ASCVD 위험이다"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – LDL 목표는 값이 아니라 위험도(p.31 필기 「치료의 기준점은 값 자체가 아니라 risk」)",
+"tyb": null
+},
+{
+"k": "s26-10",
+"stem": "이상지질혈증 치료의 두 가지 주요 목표는?",
+"ans": [
+"ASCVD 예방과 심한 고TG혈증의 췌장염 예방"
+],
+"reason": "[STT] 2교시 약 10:54 「계속 반복되고 있지만」·38:58 summary – LDL은 ASCVD, TG는 췌장염 예방",
+"tyb": null
+},
+{
+"k": "s26-11",
+"stem": "LDL-C 저하와 심혈관 위험에 대한 강의록 p.34 설명으로 옳은 것은?",
+"ans": [
+"LDL-C를 많이 낮출수록 심혈관 사건이 더 많이 줄고, TG–HDL 축의 근거는 덜 일관된다"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – LDL → ASCVD 예방(p.34)",
+"tyb": null
+},
+{
+"k": "s26-12",
+"stem": "LDL-C 저하 약물과 기전의 연결로 옳은 것은?",
+"ans": [
+"Ezetimibe – 장에서 콜레스테롤 흡수 억제"
+],
+"reason": "[STT] 2교시 약 12:53–13:51 – 대표 약제 기전 도식 + 「가장 중요한 약이 Statin」",
+"tyb": null
+},
+{
+"k": "s26-13",
+"stem": "Statin이 LDL-C를 낮추는 기전은?",
+"ans": [
+"합성 억제 → 간 LDL 수용체 증가 → LDL 제거↑"
+],
+"reason": "[STT] 2교시 약 13:51 교수님: 가장 중요한 약이 statin",
+"tyb": null
+},
+{
+"k": "s26-14",
+"stem": "Statin 복용 중 근육 증상의 관리로 강의록에 맞는 것은?",
+"ans": [
+"근육 증상이 생기면 CK를 재고, 증상 없이 정기적으로 CK를 재지는 않는다"
+],
+"reason": "[STT] 2교시 약 15:45 교수님: 특히 drug interaction이 중요해요",
+"tyb": null
+},
+{
+"k": "s26-15",
+"stem": "Statin과 당뇨병 위험에 대한 설명으로 옳은 것은?",
+"ans": [
+"당뇨병 위험이 약간 늘지만 심혈관 이득이 더 커서 당뇨병 환자에게도 널리 쓴다"
+],
+"reason": "[STT] 2교시 약 17:43 교수님: statin은 당뇨병 환자에도 폭넓게 쓴다 – 오해하지 않도록 하세요",
+"tyb": null
+},
+{
+"k": "s26-18",
+"stem": "Bempedoic acid(ATP citrate lyase 억제제)에 대한 설명으로 옳은 것은?",
+"ans": [
+"골격근에서 활성형으로 바뀌지 않아 statin 근육 부작용 환자의 대안이 된다"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – additional 약제(p.38·45)",
+"tyb": null
+},
+{
+"k": "s26-19",
+"stem": "Fenofibrate(fibrate)의 기전과 사용으로 옳은 것은?",
+"ans": [
+"PPAR-α 작용제로 LPL 활성↑·VLDL 합성↓, TG ≥500의 췌장염 예방 1차 약이다"
+],
+"reason": "[STT] 2교시 약 21:34 교수님: TG를 낮추는 약은 좀 알고 있어야 됩니다",
+"tyb": null
+},
+{
+"k": "s26-20",
+"stem": "오메가-3 지방산의 TG 저하 기전과 특징으로 옳은 것은?",
+"ans": [
+"TG 이화를 늘리며, 치료 효과에는 고용량이 필요하고 내약성이 좋다"
+],
+"reason": "[STT] 2교시 약 21:34 – TG 낮추는 약 두 클래스(fibrate·오메가-3) 「좀 알고 있어야」",
+"tyb": null
+},
+{
+"k": "s26-23",
+"stem": "당뇨병 환자의 TG 250 mg/dL, LDL-C 130 mg/dL일 때 강의록 흐름에 따른 약물 선택은?",
+"ans": [
+"ASCVD 위험 감소를 위해 statin을 쓴다"
+],
+"reason": "강의록 p.40 빨간 상자 「환자가 DM인데 TG 130이다 이러면 약을 statin을 씀」 · [총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」",
+"tyb": null
+},
+{
+"k": "s26-24",
+"stem": "심한 고중성지방혈증(TG >500 mg/dL)에 대한 강의록 p.40 설명으로 옳은 것은?",
+"ans": [
+"급성 췌장염 위험이 커지며(특히 >1,000), TG 저하가 주된 치료 우선순위다"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – TG → 췌장염 예방(p.40, p.31 빨간 원 ≥500 「수치 기억. 췌장염 위험」)",
+"tyb": null
+},
+{
+"k": "s26-25",
+"stem": "고중성지방혈증의 생활습관 관리로 강의록에 맞는 것은?",
+"ans": [
+"금주(줄이거나 끊기)와 단순당·첨가당 제한이 효과적이다"
+],
+"reason": "[STT] 2교시 약 25:08 교수님: 중성지방 치료는 생활습관 개선이 거의 8할",
+"tyb": null
+},
+{
+"k": "s26-26",
+"stem": "고중성지방혈증 약물 치료로 강의록 p.41에 맞는 것은?",
+"ans": [
+"TG ≥500 지속 시 fibrate·오메가-3, ASCVD엔 statin"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – TG 약 fibrate·오메가-3(p.39 빨간 필기 「TG 500 이상 1차적 약」)",
+"tyb": null
+},
+{
+"k": "s26-27",
+"stem": "고콜레스테롤혈증 치료 원칙에서 「가장 변하지 않는 원칙」으로 강조한 것은?",
+"ans": [
+"이미 ASCVD가 있는 환자는 기저 LDL-C와 관계없이 집중적으로 LDL-C를 낮춘다"
+],
+"reason": "[STT] 2교시 약 27:39 교수님: 가장 변하지 않는 원칙 중 하나 – 기존 ASCVD 환자는 집중 LDL 저하, 29:35 「Statin이 무조건 들어간다」",
+"tyb": null
+},
+{
+"k": "s26-28",
+"stem": "고콜레스테롤혈증의 생활습관 관리에서 규칙적인 유산소 운동에 대한 설명으로 옳은 것은?",
+"ans": [
+"LDL-C는 거의 낮추지 못하지만 심혈관 이득이 있어 반드시 권한다"
+],
+"reason": "[STT] 2교시 약 28:38 교수님: 반드시 운동은 하라고 해야 – LDL은 안 떨어져도 장점을 잘 설명",
+"tyb": null
+},
+{
+"k": "s26-29",
+"stem": "일차 예방에서 statin 치료 결정에 대한 강의록 p.44 설명으로 옳은 것은?",
+"ans": [
+">40세는 10년 위험을 계산하고, 애매하면 ApoB·CAC 등을 본다"
+],
+"reason": "강의록 p.44 빨간 필기 「원칙을 알고있으면됨」(STT 32:24) · [총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」",
+"tyb": null
+},
+{
+"k": "s26-30",
+"stem": "Ezetimibe 사용에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"Statin에 더해 쓰며, 저용량 statin과 조기 병용이 흔하다"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – additional: ezetimibe(p.45)",
+"tyb": null
+},
+{
+"k": "s26-31",
+"stem": "PCSK9 표적 치료에 대한 강의록 p.45 설명으로 옳은 것은?",
+"ans": [
+"단클론항체는 LDL-C를 약 60% 낮추며 추가 약으로 쓴다"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – additional: PCSK9 억제제(p.45)",
+"tyb": null
+},
+{
+"k": "s26-33",
+"stem": "한국 지침 알고리즘에서 관상동맥질환이 있는 초고위험군의 LDL-C 목표는?",
+"ans": [
+"<55 mg/dL 그리고 기저 대비 50% 이상 감소"
+],
+"reason": "강의록 p.47 빨간 필기 「intensive하게 치료하는 것들을 이해하면 됨」(STT 37:15) · [총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」",
+"tyb": null
+},
+{
+"k": "s26-34",
+"stem": "한국 지침 알고리즘에서 statin으로 LDL-C 목표에 도달하지 못했을 때 다음 순서로 옳은 것은?",
+"ans": [
+"Ezetimibe 병용 → 그래도 안 되면 PCSK9 억제제"
+],
+"reason": "[총정리] STT 12/18 2교시 약 38:07 교수님: 「스크린이 권장되고 … 올라가 있을 때 secondary cause를 찾고 ASCVD 리스크 평가 … LDL은 ASCVD prevention, TG는 pancreatitis prevention. statin은 first-line, additionally 이런 약재들 … TG 높을 때 fenofibrate·오메가-3 … LDL 목표는 overall ASCVD 리스크에 따른다」 – statin → ezetimibe → PCSK9i(p.47, STT 38:07)",
+"tyb": null
+}
+]

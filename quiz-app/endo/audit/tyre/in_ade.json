@@ -1,0 +1,530 @@
+[
+{
+"k": "s07-01",
+"stem": "기능성 뇌하수체 선종의 호르몬 분비에 대한 설명으로 옳은 것은?",
+"ans": [
+"자율적으로 분비하며 되먹임(feedback) 억제가 줄거나 소실된다"
+],
+"reason": "[STT] 12/14 2교시(박지현) 약 35:20 교수님: 피드백 소견이 나타나지 않는다는 게 굉장히 중요하다 + [필기] p.3 autonomous·feedback 빨간 글씨 「굉장히 중요」",
+"tyb": null
+},
+{
+"k": "s07-02",
+"stem": "뇌하수체 선종(프로락틴 280 ng/mL, 1.9 cm)이 있는 여성에서 고칼슘혈증·PTH 상승과 재발성 소화성 궤양이 함께 있다. 가장 먼저 생각할 질환은?",
+"ans": [
+"MEN1(다발성 내분비 종양 1형)"
+],
+"reason": "[STT] 12/14 2교시(박지현) 약 41:18 교수님: 병력(history)을 꼼꼼히 들어 명확하게 감별하는 것이 중요하다 · 4교시 약 00:16: 중요한 질환을 놓쳐서는 안 된다 + [필기] p.4 「Hx 잘해서 감별!!」",
+"tyb": [
+"12/14 4교시 p.4",
+"MEN1 – 철저한 history taking으로 놓치지 말 것(예후는 pancreatic NET)"
+]
+},
+{
+"k": "s07-03",
+"stem": "뇌하수체 줄기(stalk)가 눌리는 「stalk section phenomenon」에서 가장 먼저 나타나는 호르몬 변화는?",
+"ans": [
+"프로락틴 상승"
+],
+"reason": "[필기] p.6 Local mass effects 빨간 글씨 「강조」(stalk section) · [STT] 12/14 약 02:01–03:54",
+"tyb": [
+"12/14 4교시 p.6·7",
+"Stalk section phenomenon: dopamine 전달 장애 → PRL 증가, 다른 pituitary hormone은 감소"
+]
+},
+{
+"k": "s07-04",
+"stem": "뇌하수체 선종이 옆으로 자라 해면정맥동(cavernous sinus)을 침범할 때 나타날 수 있는 증상이 아닌 것은?",
+"ans": [
+"양이측 반맹(bitemporal hemianopia)"
+],
+"reason": "[필기] p.6 빨간 글씨 「강조」(lateral → cavernous sinus)",
+"tyb": [
+"12/14 4교시 p.6·7",
+"Cavernous sinus 침범: CN III·IV·VI·V1·V2 장애"
+]
+},
+{
+"k": "s07-05",
+"stem": "뇌하수체 거대선종 환자가 양이측 반맹(bitemporal hemianopia)을 보일 때 가장 의심되는 침범 부위는?",
+"ans": [
+"시신경교차(optic chiasm)"
+],
+"reason": "[필기] p.6 빨간 글씨 「강조」(suprasellar → optic chiasm) · [STT] 12/14 약 04:29",
+"tyb": [
+"12/14 4교시 p.6·7",
+"Optic chiasm 압박: bitemporal hemianopia"
+]
+},
+{
+"k": "s07-06",
+"stem": "뇌하수체 선종의 국소 종괴 효과(local mass effect) 중 두통에 대한 설명으로 옳은 것은?",
+"ans": [
+"두통 강도는 종양 크기·침범 정도와 상관이 약하다"
+],
+"reason": "[필기] p.6 빨간 글씨 「강조」(headache poor correlation)",
+"tyb": null
+},
+{
+"k": "s07-07",
+"stem": "건강검진 MRI에서 우연히 0.8 cm 뇌하수체 선종이 발견된 환자의 초기 호르몬 평가로 적절하지 않은 것은?",
+"ans": [
+"무작위 성장호르몬(GH) 1회 측정"
+],
+"reason": "[필기] p.13 Acromegaly·Cushing 빨간 표시 「교과서 사진 그지경이 되도록 X」 · [STT] 12/14 약 06:18–09:09 교수님: 「그 지경이 되도록」 내버려 두면 절대 안 된다 – 조기 진단",
+"tyb": null
+},
+{
+"k": "s07-08",
+"stem": "뇌하수체 선종에 방사선 치료를 받은 환자의 추적에 대한 설명으로 옳은 것은?",
+"ans": [
+"10년 안에 약 50%에서 기능저하가 생겨 평생 정기 추적이 필요하다"
+],
+"reason": "[필기] p.16 초록 형광펜 + 분홍 「정기적인 추적검사」 · [STT] 12/14 약 15:07 교수님: 반드시 철저하게 교육하라",
+"tyb": [
+"12/14 4교시 p.16",
+"RT 후 10년 이내 약 50%에서 뇌하수체 호르몬 결핍 → 지속적 f/u 필요"
+]
+},
+{
+"k": "s07-09",
+"stem": "뇌하수체 선종 종류와 1차 약물치료의 연결로 옳은 것은?",
+"ans": [
+"프로락틴선종 – 도파민 작용제(치료의 선택)"
+],
+"reason": "[필기] p.17 분홍(prolactinoma DA = TOC)",
+"tyb": [
+"12/14 4교시 p.17",
+"종양별 약물 – PRL: DA / GH: SSA·GH receptor antagonist / TSH: SSA / ACTH: SSA·adrenal directed"
+]
+},
+{
+"k": "s07-10",
+"stem": "뇌하수체 종양 치료의 원칙으로 교수님이 강조한 것은?",
+"ans": [
+"되돌릴 수 없는 치료 전에 정확한 진단과 최적의 치료 방법을 고른다"
+],
+"reason": "[필기] p.15 분홍 형광펜 「정확한 진단과 optimal therapeutic modalities의 선택이 중요」·분홍 체크 · [STT] 12/14 약 10:07",
+"tyb": null
+},
+{
+"k": "s07-11",
+"stem": "20세 이전에 흔하고 안장 위 낭성 종괴로 크게 자라며 환자의 약 90%에서 뇌하수체 기능저하를 일으키는 안장 종괴는?",
+"ans": [
+"두개인두종(craniopharyngioma)"
+],
+"reason": "[필기] p.18 빨간 글씨 「처음이 감별☆」(Sella masses)",
+"tyb": null
+},
+{
+"k": "s07-12",
+"stem": "26세 여성이 무월경과 프로락틴 상승으로 왔다. 교수님이 「평생 잊지 말라」며 가장 먼저 배제하라고 한 원인은?",
+"ans": [
+"임신"
+],
+"reason": "[STT] 12/14 약 23:40 교수님: 평생 잊지 말라 – pregnancy를 배제하는 것이 가장 어려울 때가 있다 + [필기] p.22 Pregnancy 빨간 형광펜",
+"tyb": [
+"12/14 4교시 p.22",
+"「PRL이 상승했다고 바로 종양을 의심하지 말 것. 특히 임신을 배제하는 것을 평생 잊지 말 것」"
+]
+},
+{
+"k": "s07-13",
+"stem": "3.5 cm 뇌하수체 선종이 있는데 프로락틴이 45 ng/mL로 기대보다 낮다. 다음 조치로 가장 적절한 것은?",
+"ans": [
+"혈청을 희석해 프로락틴을 다시 잰다"
+],
+"reason": "[STT] 12/14 약 27:26–30:15 dilution 「굉장히 중요해요」·「놓치지 말아야 될 거는 검사실적인 방법의 한계점」 + [필기] p.24 「한계 → 해결」",
+"tyb": [
+"12/14 4교시 p.23–24",
+"항원이 지나치게 많으면 two-site immunoassay sandwich 형성 장애 → false negative, 큰 종양에 비해 PRL이 낮으면 희석 후 재측정"
+]
+},
+{
+"k": "s07-14",
+"stem": "증상이 없는데 프로락틴이 높게 나온 환자에서 검사상 위양성(false positive)의 원인으로 강의록에 제시된 것은?",
+"ans": [
+"거대프로락틴혈증(macroprolactinemia)"
+],
+"reason": "[STT] 12/14 약 30:15 「가장 여기서 여러분들이 놓치지 말아야 될 거는 검사실적인 방법의 한계점」 + [필기] p.24 빨간 글씨",
+"tyb": null
+},
+{
+"k": "s07-15",
+"stem": "비기능성 선종이 줄기를 눌러 생긴 고프로락틴혈증에 도파민 작용제를 쓸 때의 주의점으로 옳은 것은?",
+"ans": [
+"프로락틴은 정상화되어도 종양은 줄지 않을 수 있어 원인 감별이 중요하다"
+],
+"reason": "[필기] p.25 분홍(non-lactotrope stalk 병변도 DA로 PRL 교정) · [STT] 12/14 약 38:28 교수님: 제일 중요한 건 프로락틴이 왜 올라갔는지를 감별하는 것",
+"tyb": [
+"12/14 4교시 p.6·7",
+"Prolactinoma가 아니어도 PRL이 상승할 수 있음(stalk section)"
+]
+},
+{
+"k": "s07-16",
+"stem": "Cabergoline으로 프로락틴선종을 치료하는 가임기 여성에게 치료 시작 전에 반드시 교육할 내용은?",
+"ans": [
+"임신될 수 있으니 임신이 확인되면 바로 약을 끊는다"
+],
+"reason": "[필기] p.26 빨간 ★ 「사전교육: 임신될 수 있으니 되면 바로 끊으세요」 · [STT] 12/14 약 33:58 「사전 교육을 반드시 반드시」",
+"tyb": [
+"12/14 4교시 p.25·26",
+"「약물치료 후 fertility가 회복되어 임신할 수 있으므로 사전에 환자 교육이 필요」"
+]
+},
+{
+"k": "s07-17",
+"stem": "도파민 작용제를 시작할 때 위장관 부작용·기립성 저혈압을 줄이기 위한 원칙은?",
+"ans": [
+"저용량으로 시작해 서서히 늘린다"
+],
+"reason": "[필기] p.27 빨간 글씨 「저용량 시작이 중요」 · [STT] 12/14 약 34:57",
+"tyb": null
+},
+{
+"k": "s07-18",
+"stem": "프로락틴선종 환자가 임신했을 때 임신 중 종양이 커질 위험으로 강의록에 제시된 수치는?",
+"ans": [
+"미세선종 약 5%, 거대선종 약 15–30%"
+],
+"reason": "[필기] p.27 분홍(임신 중 micro 5%·macro 15–30% 증대) · [STT] 12/14 약 37:46",
+"tyb": [
+"12/14 4교시 p.27",
+"임신 시 중단 – macroadenoma의 15–30% 크기 증가 가능"
+]
+},
+{
+"k": "s07-19",
+"stem": "35세 여성(무월경·유즙분비)의 검사에서 프로락틴 42 ng/mL로 약간 높고 IGF-1이 연령 참고치보다 높으며 MRI에서 1.2 cm 선종이 있다. 다음 조치로 가장 적절한 것은?",
+"ans": [
+"경구 포도당 부하 중 성장호르몬 측정"
+],
+"reason": "[STT] 12/14 약 38:28 교수님: 제일 중요한 건 프로락틴이 왜 올라갔는지를 감별하는 것",
+"tyb": [
+"12/14 4교시 p.34",
+"선별 IGF-1 → 확진 75 g OGTT GH 억제검사"
+]
+},
+{
+"k": "s07-20",
+"stem": "말단비대증에서 GH 과다가 미치는 가장 중요한 임상적 영향(수명 단축의 주원인)은?",
+"ans": [
+"심혈관계 이상(심근병증·좌심실비대·고혈압)"
+],
+"reason": "[필기] p.32 빨간 글씨 「GH 과다시 가장 중요한 clinical impact: CV → 수명 단축」 · [STT] 12/14 약 41:11",
+"tyb": [
+"12/14 4교시 p.32–33",
+"「GH excess의 가장 중요한 clinical impact는 cardiovascular system – 사망률·생존기간과 관련」"
+]
+},
+{
+"k": "s07-21",
+"stem": "말단비대증이 의심되는 환자에서 가장 중요한 선별검사는?",
+"ans": [
+"연령·성별에 맞춘 혈청 IGF-1"
+],
+"reason": "[필기] p.34 빨간 상자 「여기 중요」 · [STT] 12/14 약 43:59 교수님: 제일 중요한 검사는 나이·성별을 맞춘(age·gender matched) 혈청 IGF-1",
+"tyb": [
+"12/14 4교시 p.34",
+"선별검사: age- and gender-matched serum IGF-1 – 「IGF-1 검사를 더 중요하게 기억」"
+]
+},
+{
+"k": "s07-22",
+"stem": "IGF-1이 높은 말단비대증 의심 환자의 확진 검사와 판정으로 옳은 것은?",
+"ans": [
+"75 g 경구 포도당 부하 1–2시간 안에 GH가 0.4 µg/L 미만으로 억제되지 않음"
+],
+"reason": "[STT] 12/14 약 43:03 「일단은 그래도 이 텍스트를 알고 있는 것이 좋을 것」 + [필기] p.34 「최근 업데이트」",
+"tyb": [
+"12/14 4교시 p.34",
+"확진(교과서 기준): 75 g OGTT → GH가 0.4 μg/L 미만으로 억제되지 않음 – 「억제검사의 원리는 알아두라」"
+]
+},
+{
+"k": "s07-23",
+"stem": "GH 분비 거대선종 수술 뒤의 관해율과 다음 조치로 옳은 것은?",
+"ans": [
+"거대선종은 관해율 50% 미만이라 잔존 시 보조 치료가 필요하다"
+],
+"reason": "[필기] p.37 빨간 화살표 「RT 해야」(macro <50%)",
+"tyb": null
+},
+{
+"k": "s07-24",
+"stem": "말단비대증 환자에서 흔한 동반 질환 빈도로 강의록에 제시된 것은?",
+"ans": [
+"수면무호흡(상기도 폐쇄) 60% 이상"
+],
+"reason": "[필기] p.33 빨간 ★ 「진행된 finding!」",
+"tyb": [
+"12/14 4교시 p.32–33",
+"Acromegaly – carpal tunnel syndrome, sleep apnea, DM, colon polyp"
+]
+},
+{
+"k": "s07-25",
+"stem": "고용량 cabergoline을 장기간 쓸 때 관찰해야 할 부작용으로 수업에서 강조한 것은?",
+"ans": [
+"심장 판막 역류(심초음파 감시)"
+],
+"reason": "[필기] p.27 분홍(cabergoline valve regurgitation) · [STT] 12/14 약 35:58",
+"tyb": [
+"12/14 4교시 p.27",
+"Cabergoline 장기간 고용량 사용 시 valve regurgitation 위험"
+]
+},
+{
+"k": "s07-26",
+"stem": "프로락틴 미세선종(<1 cm)에서 치료를 고려하는 주된 이유로 강의록에 표시된 것은?",
+"ans": [
+"임신(fertility) 희망·성선저하 증상 조절"
+],
+"reason": "[필기] p.25 분홍 동그라미(microadenoma – fertility)",
+"tyb": [
+"12/14 4교시 p.25·26",
+"Microadenoma: 증상 및 fertility 회복이 중요 / macroadenoma: 주변 구조물 보호를 위한 크기 감소"
+]
+},
+{
+"k": "s07-79",
+"stem": "뇌하수체 우연종(incidentaloma)에 대한 수업 설명으로 옳은 것은?",
+"ans": [
+"약 1/4에서 미세선종이 있을 만큼 흔해 치료할 환자를 가려야 한다"
+],
+"reason": "[STT] 12/14 2교시(박지현) 약 34:25 「실제로 치료가 필요한 환자들에서는 선별하는 것도 굉장히 중요하죠」",
+"tyb": [
+"12/14 2교시 pituitary adenoma",
+"부검 뇌하수체의 약 1/4에서 microadenoma – 관찰만 해도 되는 환자에게 불필요한 치료를 하지 않도록 선별"
+]
+},
+{
+"k": "s07-27",
+"stem": "뇌하수체 선종의 역학에 대한 설명으로 옳은 것은?",
+"ans": [
+"두개 내 종양의 약 15%, 부검 약 1/4에 미세선종"
+],
+"reason": "강조 없음 – 강의록 p.3 (2교시 STT 약 33:32)",
+"tyb": [
+"12/14 2교시 pituitary adenoma",
+"Autopsy가 실시된 전체 뇌하수체의 약 1/4(25%)에서 microadenoma"
+]
+},
+{
+"k": "s07-29",
+"stem": "뇌하수체 선종과 관련된 유전 증후군(Table 392-4)으로 올해 강의록에 제시되지 않은 것은?",
+"ans": [
+"MEN2A"
+],
+"reason": "강조 없음 – 강의록 p.4",
+"tyb": [
+"12/14 2교시 pituitary adenoma etiology",
+"대부분 sporadic, 일부 유전 – MEN1·MEN4·Carney complex·FIPA"
+]
+},
+{
+"k": "s07-38",
+"stem": "뇌하수체 선종의 방사선 치료 위치로 옳은 것은?",
+"ans": [
+"보조(adjunct) 치료이며 효과가 늦게 나타난다"
+],
+"reason": "강조 없음 – 강의록 p.16 (STT 약 13:03)",
+"tyb": [
+"12/14 4교시 p.16",
+"RT: 치료 효과가 늦게 나타나므로 그동안 medical therapy 필요"
+]
+},
+{
+"k": "s07-39",
+"stem": "ACTH 분비 선종(쿠싱병)의 약물치료로 강의록 p.17에 제시된 것은?",
+"ans": [
+"소마토스타틴 유사체와 부신 표적 치료"
+],
+"reason": "강조 없음 – 강의록 p.17",
+"tyb": [
+"12/14 4교시 p.17",
+"종양별 약물 – ACTH: somatostatin analogue, adrenal directed therapy"
+]
+},
+{
+"k": "s07-40",
+"stem": "TSH 분비 선종의 약물치료로 강의록에 제시된 것은?",
+"ans": [
+"소마토스타틴 유사체(DA도 가능)"
+],
+"reason": "강조 없음 – 강의록 p.17·53",
+"tyb": [
+"12/14 4교시 p.17",
+"종양별 약물 – TSH: somatostatin analogue"
+]
+},
+{
+"k": "s07-45",
+"stem": "고프로락틴혈증의 원인(Table 392-5)으로 옳지 않은 것은?",
+"ans": [
+"갑상선기능항진증"
+],
+"reason": "강조 없음 – 강의록 p.22 표",
+"tyb": [
+"12/14 4교시 p.22",
+"Hyperprolactinemia 원인 – 생리적(임신·수유·수면·스트레스)·stalk section·prolactinoma·전신질환(hypothyroidism·CKD·간경변)·약물(metoclopramide)"
+]
+},
+{
+"k": "s07-47",
+"stem": "고프로락틴혈증의 성별 증상에 대한 설명으로 옳은 것은?",
+"ans": [
+"여성 무월경·유즙분비(약 80%), 남성 성욕 감소·시야 장애"
+],
+"reason": "강조 없음 – 강의록 p.23",
+"tyb": [
+"12/14 4교시 p.23–24",
+"여성 amenorrhea·galactorrhea·infertility / 남성 libido↓·impotence·visual disturbance – 남성은 galactorrhea가 전형적이지 않아 성호르몬 감소·mass effect로 발견"
+]
+},
+{
+"k": "s07-50",
+"stem": "프로락틴선종에 대한 설명으로 옳은 것은?",
+"ans": [
+"크기는 대개 PRL에 비례하고 >250 µg/L면 거대선종 시사"
+],
+"reason": "강조 없음 – 강의록 p.25",
+"tyb": [
+"12/14 4교시 p.25·26",
+"다른 뇌하수체 선종과 달리 prolactinoma는 PRL level과 종양 크기가 대체로 비례"
+]
+},
+{
+"k": "s07-51",
+"stem": "Cabergoline과 bromocriptine에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"Cabergoline은 장시간형(주 2회), bromocriptine은 단시간형"
+],
+"reason": "강조 없음 – 강의록 p.26 (STT 약 34:57 bromocriptine 「읽어는 보세요」)",
+"tyb": [
+"12/14 4교시 p.25·26",
+"TOC dopamine agonist – cabergoline long acting(현재 주로), bromocriptine short acting(Harrison: 임신 원하면 선호)"
+]
+},
+{
+"k": "s07-52",
+"stem": "프로락틴선종에서 수술을 고려하는 경우로 옳은 것은?",
+"ans": [
+"DA 저항·불내성, 시야가 안 좋아지는 침습성 거대선종"
+],
+"reason": "강조 없음 – 강의록 p.27 (필기 「잘 안 함」)",
+"tyb": [
+"12/14 4교시 p.27",
+"약물로 호전되지 않는 invasive면 수술"
+]
+},
+{
+"k": "s07-56",
+"stem": "말단비대증의 신체 소견으로 강의록에 제시되지 않은 것은?",
+"ans": [
+"피부가 얇아지고 쉽게 멍이 듦"
+],
+"reason": "강조 없음 – 강의록 p.32",
+"tyb": [
+"12/14 4교시 p.32–33",
+"Acromegaly 소견 – 손발 크기 증가, 하악 돌출, 치아 사이 간격 증가, ring tightness, 신발 크기 증가"
+]
+},
+{
+"k": "s07-58",
+"stem": "말단비대증 환자의 대사·종양 동반 질환으로 옳은 것은?",
+"ans": [
+"당뇨병 약 25%, 대장 용종 증가"
+],
+"reason": "강조 없음 – 강의록 p.33",
+"tyb": [
+"12/14 4교시 p.32–33",
+"Acromegaly – sleep apnea, DM, colon polyp"
+]
+},
+{
+"k": "s07-59",
+"stem": "말단비대증 치료의 목표로 강의록에 제시되지 않은 것은?",
+"ans": [
+"GH를 0으로 완전히 없앤다"
+],
+"reason": "강조 없음 – 강의록 p.35",
+"tyb": [
+"12/14 4교시 p.35",
+"Acromegaly 치료 목적: GH control, IGF-1 과다분비 억제"
+]
+},
+{
+"k": "s07-63",
+"stem": "소마토스타틴 유사체의 부작용으로 강의록에 제시된 것은?",
+"ans": [
+"담석·내당능 장애"
+],
+"reason": "강조 없음 – 강의록 p.39",
+"tyb": [
+"12/14 4교시 p.38·39",
+"Octreotide·lanreotide·pasireotide 부작용 – GI symptom, gallstone, glucose intolerance(pasireotide는 고혈당·DM 위험)"
+]
+},
+{
+"k": "s07-64",
+"stem": "Pegvisomant에 대한 설명으로 옳은 것은?",
+"ans": [
+"GH 수용체 길항제 – IGF-1은 낮추나 GH는 높게 남음"
+],
+"reason": "강조 없음 – 강의록 p.40",
+"tyb": [
+"12/14 4교시 p.40",
+"Pegvisomant: GH receptor 차단 → IGF-1↓, GH 분비 자체는 억제 안 해 GH는 높을 수 있음 – tumor size monitoring, SSA와 병합 가능"
+]
+},
+{
+"k": "tb-07-01",
+"stem": "강의록 p.3(2교시에 당겨서 수업)에서 성인의 뇌하수체 호르몬 과다분비 및 결핍 증후군의 가장 흔한 원인으로 제시한 것은?",
+"ans": [
+"뇌하수체 선종(pituitary adenoma)"
+],
+"reason": "(티야방 질문 카드 tq_tyb – 티야방 근거)",
+"tyb": [
+"12/14 2교시 pituitary adenoma",
+"성인에서 pituitary hormone hypersecretion 및 deficiency syndrome을 유발하는 가장 흔한 원인"
+]
+},
+{
+"k": "tb-07-02",
+"stem": "MEN1 환자에게서 뇌하수체 선종이 발견되었다. 교수님이 「환자의 죽고 사는 문제」, 즉 예후에 가장 중요하다며 병력 청취로 놓치지 말라고 한 동반 종양은?",
+"ans": [
+"췌장 신경내분비종양(pancreatic NET)"
+],
+"reason": "(티야방 질문 카드 tq_tyb – 티야방 근거)",
+"tyb": [
+"12/14 4교시 p.4",
+"MEN1 환자의 예후에는 pancreatic NET가 중요하므로 철저한 history taking으로 놓치지 말 것(2교시 「환자의 수명 결정」)"
+]
+},
+{
+"k": "tb-07-03",
+"stem": "뇌하수체 거대선종이 있는 여성이 재발성 소화성 궤양으로 계속 PPI를 복용해 왔고 췌장에 종괴가 있다. 교수님이 수업 끝 질문으로 물은, 먼저 생각해야 할 질환은?",
+"ans": [
+"Zollinger-Ellison 증후군 – gastrin 분비 신경내분비종양"
+],
+"reason": "(티야방 질문 카드 tq_tyb – 티야방 근거)",
+"tyb": [
+"12/14 2교시 pituitary adenoma etiology",
+"수업 마지막 질문 「재발성 궤양으로 PPI 복용 중인 환자에서 생각해야 할 질환」 – Zollinger-Ellison(gastrin 분비 pancreatic NET)"
+]
+},
+{
+"k": "tb-07-04",
+"stem": "안장 부위 종괴 환자의 시야검사에서 오른쪽 눈에만 시야 결손이 있고 왼쪽 눈은 정상이다. 강의록 p.12 기준 가장 의심되는 병변 위치는?",
+"ans": [
+"시신경교차 앞(prechiasmal) 시신경"
+],
+"reason": "(티야방 질문 카드 tq_tyb – 티야방 근거)",
+"tyb": [
+"12/14 4교시 p.12",
+"Prechiasmal: monocular / Chiasmal: bitemporal / Postchiasmal: homonymous – 시야검사 결과로 병변 위치를 역으로 예측할 수 있어야"
+]
+}
+]

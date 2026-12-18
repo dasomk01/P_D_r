@@ -1,0 +1,278 @@
+[
+{
+"k": "s03-03",
+"stem": "아미노산 유도체이면서 세포 내(핵) 수용체에 작용하는 예외로 강의록에 제시된 호르몬은?",
+"ans": [
+"갑상선 호르몬(thyroid hormones)"
+],
+"reason": "강조 없음 – 강의록 p.4·11",
+"tyb": [
+"12/11 3교시 p.4",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – steroid·vit derivative는 지용성이라 세포 내부(주로 핵) 수용체, thyroid H는 amino acid지만 지용성이라 예외적으로 세포 내부 수용체"
+]
+},
+{
+"k": "s03-07",
+"stem": "Table 389-1에서 Giα에 연결되어 cAMP 생성을 억제하는 수용체의 리간드는?",
+"ans": [
+"Somatostatin, α-adrenergic"
+],
+"reason": "강조 없음 – 강의록 p.6",
+"tyb": [
+"12/11 3교시 p.9",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – GPCR – Gs cAMP 활성(LH·FSH·TSH) / Gi cAMP 억제(somatostatin) / Gq(TRH·GnRH)"
+]
+},
+{
+"k": "s03-08",
+"stem": "GPCR 신호전달에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"Gq 경로는 PLC 활성화 → IP3/DAG → Ca²⁺ 신호와 PKC 활성화로 이어진다"
+],
+"reason": "강조 없음 – 강의록 p.7",
+"tyb": [
+"12/11 3교시 p.9",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – GPCR Gs·Gi·Gq 구분(정리본 「Gq: Ca 채널 활성」 – 강의록은 PLC → IP3·DAG → PKC)"
+]
+},
+{
+"k": "s03-09",
+"stem": "GnRH 수용체의 불활성화(inactivating) 변이로 생기는 질환과 그 분류로 옳은 것은?",
+"ans": [
+"저생식샘자극호르몬 생식샘저하증(hypogonadotropic hypogonadism) – 뇌하수체 수준 이상이므로 이차성(secondary)"
+],
+"reason": "[STT] 12/11 3교시 약 12:53 교수님: 아까 primary·secondary를 찾아보라고 했는데, GnRH (수용체 이상)는 secondary라고 부를 수 있다",
+"tyb": null
+},
+{
+"k": "s03-12",
+"stem": "수용체 티로신 키나아제(RTK)에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"리간드 결합 후 수용체 자가인산화, insulin·IGF1 수용체가 대표적, PI3K–Akt·Ras–MAPK 경로"
+],
+"reason": "강조 없음 – 강의록 p.9",
+"tyb": [
+"12/11 3교시 p.9",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – 교수님: RTK의 가장 대표적이고 중요한 예는 insulin, IGF1은 주로 세포성장"
+]
+},
+{
+"k": "s03-13",
+"stem": "핵수용체(nuclear receptors)에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"Glucocorticoid receptor는 주로 세포질에 있다가 ligand 결합 후 핵으로 이동하고, thyroid hormone receptor는 주로 핵에 있다"
+],
+"reason": "강조 없음 – 강의록 p.10",
+"tyb": [
+"12/11 3교시 p.12",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – 핵 수용체 type 1(세포질 → 핵, 스테로이드, homodimer) / type 2(핵 안 상주, thyroid·vitD·retinoid, heterodimer)"
+]
+},
+{
+"k": "s03-15",
+"stem": "호르몬의 수용체 위치에 따른 분류로 강의록과 맞는 것은?",
+"ans": [
+"Steroid, thyroid hormone, vitamin D, retinoid는 핵수용체에 결합한다"
+],
+"reason": "강조 없음 – 강의록 p.11",
+"tyb": [
+"12/11 3교시 p.4",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – 수용체 위치 분류 – 세포막(amino acid·neuropeptide·large protein) / 세포 내부(steroid·vitamin derivative·thyroid H)"
+]
+},
+{
+"k": "s03-17",
+"stem": "강의록 「핵 수용체의 작용 기전 및 타입」 표의 Type 2 수용체 설명으로 옳은 것은?",
+"ans": [
+"TR·VDR·RAR, 이종 이합체 – ligand 없으면 co-repressor로 억제, 결합 시 co-activator 모집"
+],
+"reason": "강조 없음 – 강의록 p.12",
+"tyb": [
+"12/11 3교시 p.12",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – type 2 핵 수용체 – thyroid·vitD·retinoid, heterodimer"
+]
+},
+{
+"k": "s03-18",
+"stem": "46,XY 핵형인데 여성 표현형을 보이는 환자에서 의심할 핵수용체 이상으로 강의록에 제시된 것은?",
+"ans": [
+"Androgen receptor 변이 – 완전형 안드로겐 무감응 증후군(AIS)"
+],
+"reason": "강조 없음 – 강의록 p.13",
+"tyb": [
+"12/11 3교시 p.12",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – 수용체 변이 질환 – AR 변이 = AIS(안드로겐 불감성)"
+]
+},
+{
+"k": "s03-19",
+"stem": "Free T4·T3가 높은데 TSH가 억제되지 않고 갑상선중독 증상이 뚜렷하지 않은 환자에서 의심할 질환과 기전은?",
+"ans": [
+"갑상선 호르몬 저항성(RTH) – TRβ 변이가 dominant-negative로 작용해 되먹임 조절이 손상됨"
+],
+"reason": "[STT] 12/11 3교시 약 22:09 RTH를 TSH 분비 선종과 감별 – 「그것은 상당히 중요한 질환이에요」",
+"tyb": [
+"12/11 3교시 p.12",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – 수용체 변이 질환 – TR 변이 = RTH(갑상선 호르몬 저항성)"
+]
+},
+{
+"k": "s03-20",
+"stem": "Raloxifene 같은 SERM이 조직별로 다른 작용을 나타내는 기전으로 강의록에 제시된 것은?",
+"ans": [
+"Estrogen receptor의 구조적 변화를 유도하고 coactivator와의 상호작용을 변화시킨다"
+],
+"reason": "강조 없음 – 강의록 p.13",
+"tyb": [
+"12/11 3교시 p.12",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – SERMs – 조직별 estrogen R에 결합해 co-activator 또는 suppressor 작용"
+]
+},
+{
+"k": "s03-21",
+"stem": "Cortisol이 낮고 ACTH가 매우 높으며 구강 점막·손바닥에 색소침착이 있는 환자에 대한 설명으로 옳은 것은?",
+"ans": [
+"원발성 부신기능저하증 – POMC에서 ACTH와 함께 α-MSH가 만들어져 색소침착이 생긴다"
+],
+"reason": "[예제] 12/11 3교시 약 25:17–29:02 수업 중 학생 문답(primary vs secondary adrenal insufficiency, hyperpigmentation) – 교수님: 이분이 primary, 이분이 secondary – 금방 분석될 것",
+"tyb": [
+"12/11 3교시 p.14",
+"교수님 질문 – primary(부신) 부신기능저하: cortisol↓·ACTH↑ / secondary(뇌하수체): cortisol↓·ACTH↓"
+]
+},
+{
+"k": "s03-22",
+"stem": "호르몬 합성과 처리에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"스테로이드 호르몬은 cholesterol에서 효소 반응으로 합성되며, ACTH·LH가 StAR 등으로 조절한다"
+],
+"reason": "강조 없음 – 강의록 p.14",
+"tyb": [
+"12/11 3교시 p.14",
+"「여러 교수님이 설명하신 내용이니 미리 숙지」 – peptide: 전사·단백 합성 후 vesicle 저장, pro-H(POMC→ACTH·proinsulin·pro-PTH) / steroid: 콜레스테롤 전구체"
+]
+},
+{
+"k": "s03-23",
+"stem": "호르몬 분비 속도에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"펩타이드(peptide)는 과립에 저장됐다가 자극 시 급격히 방출, 스테로이드는 분비 속도가 합성 속도와 밀접"
+],
+"reason": "강조 없음 – 강의록 p.15",
+"tyb": [
+"12/11 3교시 p.14·15",
+"peptide는 vesicle 저장 후 자극 시 급격히 방출, steroid는 자극 시 그때마다 합성 & 방출"
+]
+},
+{
+"k": "s03-24",
+"stem": "강의록에서 결합단백질과 그 결합 호르몬, 역할이 맞게 제시된 것은?",
+"ans": [
+"TBG–T4·T3, CBG–cortisol, SHBG–성호르몬; 저장소·분해 방지·free 호르몬 농도 조절"
+],
+"reason": "강조 없음 – 강의록 p.15",
+"tyb": [
+"12/11 3교시 p.15",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – 운반·결합단백 TBG·CBG·SHBG – 결합하면 free H 농도 감소"
+]
+},
+{
+"k": "s03-25",
+"stem": "호르몬 반감기에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"T4는 반감기가 약 7일이라 1일 1회 투여가 가능하고, 새로운 steady state까지 1개월 이상 걸린다"
+],
+"reason": "강조 없음 – 강의록 p.15",
+"tyb": [
+"12/11 3교시 p.15",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – 반감기 – 짧음: somatostatin(국소 조절)·단백질 H 대부분 <20분 / 긺: T4 7일(1일 1회 복용)"
+]
+},
+{
+"k": "s03-32",
+"stem": "양성 피드백(positive feedback)의 예로 강의록에 제시된 것은?",
+"ans": [
+"배란 전 에스트로겐의 상승이 LH surge를 유도한다"
+],
+"reason": "[STT] 12/11 3교시 약 42:42 LH surge – 교수님: negative feedback으로 보면 이상한, 특이적인 현상이니 이해하는 것이 필요하다",
+"tyb": [
+"12/11 3교시 p.20",
+"양성 피드백 – E2 상승 → LH surge"
+]
+},
+{
+"k": "s03-33",
+"stem": "음성 피드백(negative feedback)에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"표적 호르몬이 시상하부–뇌하수체 축의 상위 호르몬 분비를 억제해 호르몬 수준을 좁은 범위로 유지한다"
+],
+"reason": "강조 없음 – 강의록 p.20",
+"tyb": [
+"12/11 3교시 p.20",
+"작성자 「박지현 교수님은 티야가 따로 없고 전반적으로 이해해야 푸는 문제 – 선지가 여러 쪽에 퍼져 있어 모든 쪽 참고」 – 대부분 음성 피드백 – 예: cortisol의 CRH/ACTH 억제"
+]
+},
+{
+"k": "s03-34",
+"stem": "HPA axis 일주기 리듬을 이용한 검사에 대한 설명으로 강의록·교수님 설명과 맞는 것은?",
+"ans": [
+"정상 cortisol은 아침에 높고 야간에 낮지만, Cushing 증후군은 야간 감소가 소실돼 midnight cortisol이 높다"
+],
+"reason": "[STT] 12/11 3교시 약 44:28 「실제로 환자분들이 입원해서 하는 중요 검사 중에 하나가 Midnight cortisol이에요」",
+"tyb": null
+},
+{
+"k": "s03-35",
+"stem": "양측 부신 절제 등으로 glucocorticoid 대체가 필요한 환자의 투여 방법으로 강의록·교수님 설명과 맞는 것은?",
+"ans": [
+"생리적 일주기 리듬을 모방하도록 아침에 더 많은 용량을 투여한다"
+],
+"reason": "[STT] 12/11 3교시 약 45:21 교수님: glucocorticoid는 반드시 투여해야 하고, 양을 반드시 리듬에 맞춰 줘야 한다",
+"tyb": null
+},
+{
+"k": "s03-36",
+"stem": "GnRH 분비 양상과 임상 적용에 대한 강의록 설명으로 옳은 것은?",
+"ans": [
+"간헐적 GnRH는 LH·FSH 분비를 유지하고, 지속 자극은 gonadotrope desensitization – long-acting agonist로 중추성 성조숙증 치료"
+],
+"reason": "[STT] 12/11 3교시 약 45:21–46:20 「Pulsatile secretion 계속 지금 얘기 왔죠? 무슨 얘기 기억나요?」 – 1교시 GnRH agonist에 이어 두 번째 강조",
+"tyb": null
+},
+{
+"k": "tb-03-01",
+"stem": "강의록 Table 389-1에서 Gsα(adenylate cyclase)에 연결되어 cAMP 생성을 자극하고 PKA를 활성화하는 수용체의 리간드로 묶인 것은?",
+"ans": [
+"LH, FSH, TSH, β-adrenergic"
+],
+"reason": "(티야방 질문 카드 tq_tyb – 티야방 근거)",
+"tyb": [
+"12/11 3교시 p.9",
+"Gs: cAMP 활성(LH·FSH·TSH)"
+]
+},
+{
+"k": "tb-03-02",
+"stem": "TRH·GnRH 수용체가 연결된 G 단백질과 신호 경로로 강의록 Table 389-1과 맞는 것은?",
+"ans": [
+"Gq/G11 – phospholipase C → DAG·IP3, protein kinase C"
+],
+"reason": "(티야방 질문 카드 tq_tyb – 티야방 근거)",
+"tyb": [
+"12/11 3교시 p.9",
+"Gq(TRH·GnRH) – 정리본 「Ca 채널 활성」은 강의록 기준 PLC → IP3·DAG → PKC"
+]
+},
+{
+"k": "tb-03-03",
+"stem": "부신 선종이 cortisol을 자율적으로 과다 분비하는 Cushing 증후군 환자의 ACTH·cortisol 소견과 그 이유로 옳은 것은?",
+"ans": [
+"Cortisol↑·ACTH↓ – 음성 되먹임으로 ACTH 억제"
+],
+"reason": "(티야방 질문 카드 tq_tyb – 티야방 근거)",
+"tyb": [
+"12/11 3교시 p.20",
+"교수님 「cortisol과 ACTH 농도로 쿠싱증후군 원인을 감별할 수 있다」 – ACTH 의존성(ACTH↑cortisol↑) / 비의존성(ACTH↓cortisol↑)"
+]
+}
+]

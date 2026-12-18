@@ -1,0 +1,182 @@
+[
+ {
+  "k": "s25-01",
+  "v": "keep",
+  "why": "STT 01:47 「각각의 lipoprotein이 어떤 아포 lipoprotein을 갖고 있는지 … 지질 대사를 이해하는 데 중요」 + 47:03 summary 「apolipoprotein 기능」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-02",
+  "v": "keep",
+  "why": "47:03 summary 「주요한 lipoprotein」 + 02:49 구조 설명(hydrophobic core에 TG·CE). 직접 강조는 약하나 총정리 범위.",
+  "reason": ""
+ },
+ {
+  "k": "s25-03",
+  "v": "keep",
+  "why": "STT 03:47–04:40 「lipoprotein이 우리가 기본적으로 암기가 필요한 것들 … 잘 알고 있어야」 – 킬로미크론 크기 최대·밀도 최저 바로 앞.",
+  "reason": ""
+ },
+ {
+  "k": "s25-04",
+  "v": "keep",
+  "why": "STT 04:40 「지단백이 이름을 딱 들었을 때 얘가 어디서 기원하고 어떤 특징 … 잘 알고 있어야 되거든요」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-05",
+  "v": "keep",
+  "why": "STT 04:40 암기 지시 + 06:36 「HDL은 역수송의 최초 시작점 … 아포 A1」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-07",
+  "v": "keep",
+  "why": "STT 09:24 「LDL receptor에 binding하는 ligand … 이 아포B100이다라는 것을 잘 기억하고」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-08",
+  "v": "keep",
+  "why": "STT 07:32 「기능을 알고 있어야 되는 아포리포 프로틴」 + 09:24–10:23 「C2는 LPL에 대한 코팩터 … C3는 반대」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-09",
+  "v": "keep",
+  "why": "STT 08:25 아포A1 – LCAT 활성 「이런 역할도 한다라는 것을 일단은 눈여겨보고요」 + summary 아포지단백 기능.",
+  "reason": ""
+ },
+ {
+  "k": "s25-10",
+  "v": "keep",
+  "why": "STT 10:23 「아포E는 … 이것도 역시 LDL receptor에 binding하는 ligand」 + summary 기능 + p.7 빨간 줄.",
+  "reason": ""
+ },
+ {
+  "k": "s25-11",
+  "v": "keep",
+  "why": "STT 11:22 「지질대사 질환을 이해하는 데 굉장히 키가 되는 중요한 피겨니까 이 흐름을 잘 이해를 하면」 + summary exogenous.",
+  "reason": ""
+ },
+ {
+  "k": "s25-12",
+  "v": "keep",
+  "why": "STT 11:22 key figure + 14:13 「혈중의 콜레스테롤의 상당수가 60~70%가 이 LDL Particle」 + summary endogenous.",
+  "reason": ""
+ },
+ {
+  "k": "s25-13",
+  "v": "keep",
+  "why": "summary 47:03 「reverse cholesterol transport」 + 16:05–17:46 CETP 맞교환 설명.",
+  "reason": ""
+ },
+ {
+  "k": "s25-14",
+  "v": "keep",
+  "why": "summary 역수송 + 15:13 「엘캣 작용이 돼서 에스테르화되면서 안쪽으로」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-15",
+  "v": "keep",
+  "why": "STT 18:36 「LDL의 대사가 굉장히 중요하거든요」·19:30 「LDL receptor의 mutation 기능을 잃어버리는 이런 흐름이 굉장히 중요하다」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-16",
+  "v": "keep",
+  "why": "STT 19:30 「PCSK9 … 알아야 되거든요」·21:06 「흐름을 잘 정리를 해서 알고 있습니다」 + summary.",
+  "reason": ""
+ },
+ {
+  "k": "s25-17",
+  "v": "keep",
+  "why": "summary 「primary … secondary」 + 21:47–23:29 대다수 polygenic, 중성지방 매우 높으면 급성 췌장염 「큰 목표는 이 두 개에 대한 예방」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-19",
+  "v": "keep",
+  "why": "STT 28:18 「반드시 잘 숙지하고 알고 있어야 되는 질환 … 상염색체 우성 … 중성지방은 특별히 높지 않은 게 특징」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-20",
+  "v": "keep",
+  "why": "28:18 FH 숙지 + 29:13 「250명 중에 1명 … 매우 흔하다」·30:13 아킬레스건 황색종·각막환.",
+  "reason": ""
+ },
+ {
+  "k": "s25-21",
+  "v": "keep",
+  "why": "STT 31:08 「190보다 높으면 매우 높은 거죠 … 가족들 … 30~40대 … 심근경색 … 의심을 해봐야」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-23",
+  "v": "keep",
+  "why": "STT 34:05–35:58 「인지하는 시점 기준으로 굉장히 적극적인 치료 … 고강도 스타틴 … Cascade 스크리닝」 + FH 숙지.",
+  "reason": ""
+ },
+ {
+  "k": "s25-24",
+  "v": "keep",
+  "why": "summary 「FH는 잘 알고 있어야」 + 35:58–36:51 HoFH 「receptor 기능이 거의 없다 … LDL receptor independent한 Therapy」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-25",
+  "v": "keep",
+  "why": "STT 37:50–38:44 「X-ray는 예전에 국가고시 시험에 출제됐던 그 그림 … familial hypercholesterolemia의 특징적인 소견 … 아킬레스건 황색종」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-26",
+  "v": "tal",
+  "why": "STT 38:44–39:42 「요거가 중성지방이 높은 환자들에서 보이는 발진성 황색종 … TG가 높은 환자들의 특징적인 소견입니다」 – 소견 설명일 뿐 시험·중요·외워 발언 없음. 47:03 summary에도 황색종·신체 소견은 없음. 국시 언급(38:44)은 아킬레스건 X-ray에 걸린 말.",
+  "reason": ""
+ },
+ {
+  "k": "s25-27",
+  "v": "tal",
+  "why": "교수님은 결절성 황색종을 오히려 깎음: 38:44 「결절성 황색종은 … 임상적으로 아주 흔하지는 않고 … FH 환자에서도 (생길) 수 있는 소견이고요. 이것보다는 여기 아킬레스건 황색종이 더 특징적」. 기존 근거(p.21 빨간 상자 예전 국시 X-ray)는 아킬레스건 그림에 걸린 것이고 summary에 황색종 없음.",
+  "reason": ""
+ },
+ {
+  "k": "s25-28",
+  "v": "keep",
+  "why": "STT 40:40 「뚱뚱하고 … 인슐린 저항성이 증가된 환자에서 보이는 특징적인 리피드 프로파일의 패턴이 하이TG 로우HDL」 + summary secondary cause.",
+  "reason": ""
+ },
+ {
+  "k": "s25-29",
+  "v": "keep",
+  "why": "STT 41:35 「LDL이 높은 환자, 우리가 이니셜리 검사할 때는 갑상선 기능 검사도 같이」 + summary secondary.",
+  "reason": ""
+ },
+ {
+  "k": "s25-30",
+  "v": "keep",
+  "why": "STT 43:25 「술을 많이 먹는 환자는 하이TG 하이HDL이에요. 이게 조금 특징이에요」·44:23 힌트 + 빨간 필기 + summary secondary.",
+  "reason": ""
+ },
+ {
+  "k": "s25-31",
+  "v": "keep",
+  "why": "summary 「secondary cause에 대해서도 잘 워크업」 + 41:35 ESKD TG↑, nephrotic TG·LDL 모두↑ 직접 설명.",
+  "reason": ""
+ },
+ {
+  "k": "s25-32",
+  "v": "keep",
+  "why": "summary secondary + 43:25–44:23 HDL 올리는 것 「운동하면 좀 높일 수 있다」·금연, 「흐름이 굉장히 중요하다」.",
+  "reason": ""
+ },
+ {
+  "k": "s25-33",
+  "v": "keep",
+  "why": "summary secondary + 42:31 「흔한 질환 … 관심 있게 조금 살펴보면 좋고」(TG 올리는 원인 목록) + 44:23 「담배를 피우면 HDL이 떨어지거든요」 + 빨간 필기 「금연 중요」.",
+  "reason": ""
+ }
+]
