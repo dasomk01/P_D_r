@@ -7,5 +7,7 @@ IMG = {
  'y-thy-silentscan-2013':['img/thy-silentscan-2013.jpg'], # 301쪽 2013 객16 99mTc 스캔(crop 645 1140 815 1310) – 2012 객14(307쪽)·2011 객19(314쪽) 같은 사진, 이 카드로 합쳐짐
  'y-thy-course-2012':['img/thy-later-2012-13.jpg'],       # 2012 객13 경과 그래프(가·나) – 2011 객18(img/thy-later-2011-18.jpg) 같은 문제, 이 카드로 합쳐짐
  'y-thy-nodtsh-2021':['img/thy-later-2021-24.jpg'],      # 2021 객24 목 사진(269쪽) – y_thy_later IMG_LATER 에서 옮김
+ 'y-thy-subacscan-2017':['img/itis-scan-2017.jpg'],   # 733쪽 Tc 스캔(섭취 소실)
+ 'y-thy-subacscan-2011':['img/itis-scan-2011.jpg'],   # 740쪽 같은 스캔
 }
 NOTE = {}

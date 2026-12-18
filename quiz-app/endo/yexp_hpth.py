@@ -8,8 +8,10 @@ CLS = {
  'hpth-men': '🔎 칼시토닌↑(MTC) + 고칼슘혈증(HPT) → MEN 2A → RET. 올해는 이 조합이 증례로 그대로 나옴(19번 p.6: calcitonin 266, Ca 11.5, PTH 83.58, 양측 갈색세포종) → 학습지 정답 ② 그대로. 교수님(STT 약 32:38–34:34): 칼시토닌이 오르면 MTC, 칼슘·PTH가 오르면 primary HPT, 양측 부신 갈색세포종 – 전체적으로 RET 돌연변이에 의한 MEN 2A.',
  'hpth-cause': '🔎 가장 흔한 원인은 단일 선종(single abnormal gland 80%), 네 선 모두 15%(대개 유전), 암은 드묾(19번 p.4). 교수님(STT 약 29:55): 단일 선종이 대부분이라 위치만 찾으면 떼어 완치된다.',
  'hpth-dx': '🔎 진단: 고칼슘혈증 + PTH 상승 또는 부적절하게 정상, 인은 보통 낮지만 정상일 수 있음(19번 p.12). 절반 이상 무증상(p.9). 「신경근육 증상이 수술 후 회복」은 올해 강의록에 없는 옛 강의록 내용(학습지에만). 교수님(STT 약 39:16): 인은 신기능·음식 영향이 커서 결정적이지 않다.',
+ 'hpth-img': '🔎 칼슘↑·인↓·PTH↑ 환자에서 갑상선 뒤쪽 타원형 저에코 결절(초음파·CT)과 MIBI 지연 섭취 = 부갑상선 선종. 정상 부갑상선은 초음파·CT에 안 보이고, 수술 전 localization(neck US·4D CT·sestamibi SPECT)이 원칙(19번 p.13). 같은 사진이 거의 매년 「검사해야 할 장기」로 나옴.',
  'hpth-bone': '🔎 손 X선의 subperiosteal bone resorption(19번 p.10, iPTH 3844)과 osteitis fibrosa cystica(brown tumor, p.11)가 올해 그림으로 그대로 나옴. 교수님(STT 약 37:21–38:21): 이런 뼈 모양을 보면 반드시 칼슘·PTH 등 대사 검사를 해서 부갑상선을 찾아야 한다 – 「아주 중요」. salt-and-pepper skull은 올해 강의록에 없음.',
  'hpth-postop': '🔎 수술 후 칼슘은 24시간 내 떨어져 3–5일 low-normal, hungry bone·비타민 D 결핍이 위험인자, Mg 결핍 교정, 증상(Ca < 8) 있으면 정맥 칼슘·calcitriol(19번 p.13). 저칼슘혈증 = QT 연장(고칼슘혈증 = short QT, 18번 p.12). 교수님(STT 약 43:45–44:12): 회복될 때까지 칼슘·비타민 D로 맞춰 주고, 골병변이 심했던 환자는 hungry bone으로 칼슘이 심하게 떨어질 수 있어 「중요할 수가 있겠죠」.',
+ 'hpth-mibi': '🔎 12/16 수업 확인: 수술 전 localization 검사로 99mTc sestamibi SPECT(19번 p.13, STT 약 41:56 「반드시 localization을 해서 들어가요」) → 10분·3시간 영상에서 남는 섭취 = 부갑상선 선종 → 학습지 정답 그대로. 학습지 「내분비계 질환에서의 핵의학」(임석태) 단원에 실린 문항.',
 }
 EXP = {
  'y-hpth-sx-2015': {'cls': '🔎 정답 다툼 → 채점 제외. 학습지는 「척추 골밀도는 비교적 보존(19번 p.9)」을 근거로 ⑤ vertebral fracture. 그러나 올해 19번 p.12 수술 기준표에 「Vertebral fracture by x-ray or VFA」가 들어 있고 교수님(STT 약 41:04)도 척추 골밀도를 수술 판단에 씀 → 척추 골절을 HPT와 「관련 적다」고 단정하기 어려움. ①–④는 p.9에 그대로 있음.'},

@@ -8,4 +8,6 @@ RG = {
  'y-hpth-med-2016': 'cinacalcet', 'y-hpth-med-2015': 'cinacalcet', 'y-hpth-med-2019': 'med-wrong',
  'y-hpth-cause-2013': 'cause-wrong', 'y-hpth-cause-2011': 'cause-mc',
  'y-hpth-bone-2012': 'bone-xray', 'y-hpth-bone-2011': 'bone-xray',
+ 'y-hpth-img-2025': 'img-ptadenoma', 'y-hpth-img-2022': 'img-ptadenoma', 'y-hpth-img-2021': 'img-organ', 'y-hpth-bone-2014': 'bone-organ', 'y-hpth-bone-2013': 'bone-organ',
+ 'y-hpth-mibi-2025': 'mibi-drug', 'y-hpth-mibi-2018': 'mibi-drug', 'y-hpth-mibi-2019': 'mibi-drug',
 }

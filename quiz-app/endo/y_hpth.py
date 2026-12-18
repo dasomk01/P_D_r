@@ -89,4 +89,43 @@ Y = [
 (S, 'hpth-postop', 2014, '객37', 'Single parathyroidadenoma에 의한 부갑상선 기능 항진증에서 수술 후 hypocalcemia의 발생, 치료에 관한 내용 중 틀린 것은?',
  ['수술 후 24시간 이내에 나타난다.', '심전도에 QT interval이 단축된다.', 'Vit. D, Ca의 공급이 필요하다.', '수술 전 심한 골밀도 감소가 있을 경우 hypocalcemia가 더 흔하다.', 'Mg 결핍을 교정해 준다.'], [2],
  '정답 ② – 저칼슘혈증에선 QT가 연장(고칼슘혈증에서 단축). ① 성공적 수술 후 24시간 내 칼슘 감소, ③ 비타민 D·칼슘 공급, ④ hungry bone(수술 전 골병변이 심하면 더 흔함), ⑤ Mg 결핍 교정 – 모두 맞음.', ['학습지 「칼슘 결핍 및 기타」 210쪽 문제(담당 박지현, 작년 김지혜) – 내용이 올해 19번 강의록 p.13(수술 후 처치)이라 이 구역에 둠', '학습지 해설 문장은 「저칼슘혈증시 QT 단축, 고칼슘혈증시 연장」으로 거꾸로 적혀 있음(정답 ② 자체는 맞음) – 올해 18번 강의록 p.12: 고칼슘혈증 = short QT'], P),  # 학습지 210쪽
+# ── 부갑상선 스캔(sestamibi) 그림 문항 – 학습지 「내분비계 질환에서의 핵의학」 단원(임석태) 726–735쪽. 올해 19번 p.13 localization 범위 ──
+(S, 'hpth-mibi', 2025, '객15', '43세 여자가 우연히 발견된 고칼슘혈증으로 내원하였다. 2년 전에 신장 결석으로 치료받은 병력이 있다. 병소의 진단과 위치 확인을 위하여 방사성의약품을 정맥주사 후 10분과 3시간에 얻은 영상이다(그림). 사용된 방사성의약품은?',
+ ['F-18 FDG', 'I-123', 'I-131', 'Tc-99m sestamibi', 'Tc-99m pertechnetate'], [4], '정답 ④ – 10분 영상에 이어 3시간 지연 영상에서도 남는 섭취(retention) = 부갑상선 선종, 사용 약품은 Tc-99m sestamibi(MIBI)(학습지).', [], '임석태'),  # 학습지 726쪽
+(S, 'hpth-mibi', 2018, '객39', '43세 여자가 우연히 발견된 고칼슘혈증으로 내원하였다. 2년 전에 신장 결석으로 치료받은 병력이 있다. 병소의 진단과 위치 확인을 위하여 핵의학과에서 방사성의약품을 정맥주사 후 10분과 3시간에 얻은 영상이다(그림). 사용된 방사성의약품은?',
+ ['F-18 FDG', 'I-123', 'I-131', 'Tc-99m sestamibi', 'Tc-99m pertechnetate'], [4], '정답 ④ Tc-99m sestamibi – 강의 슬라이드 끝 퀴즈, 3시간 영상에서 retention → 부갑상선종(학습지).', [], '임석태'),  # 학습지 732쪽
+(S, 'hpth-mibi', 2019, '객41', '47세 여자가 개인의원에서 우연히 발견된 고칼슘혈증과 부갑상선호르몬 증가로 왔다. 2년 전에 신장 결석으로 치료받은 병력이 있다. 병소의 진단을 위하여 방사성의약품을 정맥주사 후 20분과 1시간, 2시간에 얻은 영상이다(그림). 사용된 방사성 의약품은?',
+ ['I-123','I-131','F-18 FDG','Tc-99m sestamibi','Tc-99m pertechnetate'], [4], '정답 ④ – 부갑상선종, 부갑상선 스캔, Tc-99m sestamibi(학습지: 「퀴즈에서 출제, 세 가지를 알아두라」).', [], '임석태'),  # 학습지 730쪽
+(S, 'hpth-mibi', 2020, '객49', '43세 여자가 우연히 발견된 고칼슘혈증으로 내원하여 방사성의약품을 정맥주사 후 10분과 3시간에 얻은 영상이다(그림). 검사명과 사용된 방사성의약품으로 옳은 것은?',
+ ['thyroid scan / Tc-99m pertechnetate','thyroid scan / Tc-99m sestamibi','salivary scan / I-123 citrate','parathyroid scan / Tc-99m sestamibi','parathyroid scan / Tc-99m pertechnetate'], [4], '정답 ④ – 진단 parathyroid adenoma, 검사 parathyroid scan, 약품 Tc-99m sestamibi(학습지).', [], '임석태'),  # 학습지 729쪽
+(S, 'hpth-mibi', 2017, '객14', '43세 여자가 우연히 발견된 고칼슘혈증으로 내원하였다. 2년 전에 신장 결석으로 치료받은 병력이 있다. 이 환자에서 병소의 진단을 위하여 Tc-99m sestamibi 정맥주사 후 10분과 3시간에 얻은 영상이다(그림). 진단은?',
+ ['Toxic nodular goiter','Papillary thyroid cancer','Follicular thyroid cancer','Medullary thyroid cancer','Parathyroid adenoma'], [5], '정답 ⑤ – 3시간 지연 영상의 retention = 일차성 부갑상선기능항진증의 원인인 부갑상선종(학습지).', [], '임석태'),  # 학습지 734쪽
+(S, 'hpth-mibi', 2016, '객16', '43세 여자가 우연히 발견된 고칼슘혈증으로 내원하였다. 2년 전에 신장 결석으로 치료받은 병력이 있다. 이 환자에서 병소의 진단을 위하여 아래와 같은 검사를 시행하였다(그림). 이 검사에 사용된 방사선의약품은?',
+ ['Tc-99m pertechnetate','I-131 Octreotide','F-18 FDG','I-123 MIBG','Tc-99m sestamibi'], [5], '정답 ⑤ – MIBI는 미토콘드리아에 sequestration, 정상 부위는 3시간에 wash-out되고 선종은 남음(학습지).', ['학습지 그림에 복원자 손글씨(「정상 wash out」)가 남아 있음'], '임석태'),  # 학습지 735쪽
+# ── 부갑상선 선종 영상(초음파·CT·MIBI) – 학습지 「내분비 영상의학」 단원(황승배·정경호) 654–689쪽. 올해 19번 p.13 localization(neck US·4D CT·sestamibi) 범위 ──
+(S, 'hpth-img', 2025, '객20', '76세 여자 환자가 평소에 피로감이 있다고 하였으며 다른 병원에서 골다공증이 심하다는 얘기를 들었다고 한다. 시행한 혈액 검사상 total calcium=13.1 mg/dL, phosphorus=2.1 mg/dL 이었고 parathyroid hormone level이 170.6 pg/mL로 증가되어 있었다. 다음은 경부 초음파 사진과 99mTc MIBI scan과 SPECT/CT 사진이다(그림). 가장 가능성이 높은 진단명은?',
+ ['갑상선 선종 (Thyroid adenoma)', '갑상선 유두세포암 (Papillary thyroid carcinoma)', '갑상선 낭종 (Thyroid cyst)', '부갑상선 선종 (Parathyroid adenoma)', '부갑상선 낭종 (Parathyroid cyst)'], [4],
+ '정답 ④ – 칼슘↑·인↓·PTH↑ = 일차성 HPT, MIBI 지연 섭취 + 갑상선 뒤 결절 = 부갑상선 선종(강의록 증례와 같음, 학습지).', [], '황승배'),  # 학습지 656쪽
+(S, 'hpth-img', 2022, '객38', '76세 여자가 평소에 피로가 심하며 다른병원에서 골다공증이 심하다고 이야기를 들었다. 혈액검사와 경부초음파 및 TC99m MIBI사진은 아래와 같다(그림). 진단은? [혈액검사] Total calcium : 13.1 mg/dl, Phosphorous : 2.1 mg/dl, Parathyroid hormone : 170.6 pg/ml',
+ ['갑상샘 선종', '갑상샘 유두암', '갑상샘 낭종', '부갑상샘 낭종', '부갑상샘 선종'], [5],
+ '정답 ⑤ – MIBI는 부갑상선 스캔, PTH↑·칼슘↑·인↓ → 부갑상샘 선종. 부갑상샘 낭종은 대개 비기능성(칼슘·PTH 정상)(학습지).', [], '황승배'),  # 학습지 661–662쪽
+(S, 'hpth-img', 2021, '객52', '다음 영상을 보고 검사해야 할 장기는? (경부 초음파·CT)(그림)',
+ ['kidney', 'parathyroid gland', 'pituitary gland', 'adrenal gland', 'thyroid gland'], [2],
+ '정답 ② – 갑상선 뒤쪽에 보이는 parathyroid adenoma 영상(초음파·CT). 정상 부갑상선은 CT·초음파에서 안 보임(학습지).', [], '정경호'),  # 학습지 663쪽
+(S, 'hpth-img', 2016, '객11', None, None, None, '', [], '정경호'),  # 학습지 675–676쪽 – 2021 객52와 같은 문제(같은 사진·같은 선지)
+(S, 'hpth-img', 2017, '객17', '아래 영상에 있는 병변의 진단명은? (경부 초음파·CT)(그림)',
+ ['Thyroid papillary carcinoma', 'Malignant lymph node', 'Thyroid goiter', 'Parathyroid adenoma', 'Carotid artery aneurysm'], [4],
+ '정답 ④ – 강의록 같은 그림: 갑상선 뒤 타원형 저에코 결절 = parathyroid adenoma(학습지).', [], '정경호'),  # 학습지 674쪽
+(S, 'hpth-img', 2011, '객27', 'CT와 초음파 소견이다(그림). 가장 가능성이 있는 진단명은?',
+ ['Malignant thyroid nodule', 'Benign thyroid nodule', 'Benign lymph node', 'Malignant lymph node', 'Parathyroid nodule'], [5],
+ '정답 ⑤ – 갑상선 뒤쪽의 결절 = parathyroid adenoma(「CT와 sono에서 정상일 경우는 안 보인다」)(학습지).', ['학습지 문제 칸엔 사진이 없어 같은 사진(2021 객52·2017 객17)을 실음'], '정경호'),  # 학습지 686쪽
+(S, 'hpth-bone', 2014, '객28', '다음 영상 소견을 보고, 검사해야하는 장기는? (두개골·손 X선)(그림)',
+ ['Adrenal gland', 'Pineal gland', 'Thyroid gland', 'Parathyroid gland', 'Pituitary gland'], [4],
+ '정답 ④ – salt and pepper skull과 phalangeal tuft resorption = 부갑상선기능항진증의 뼈 소견(학습지).', [], '정경호'),  # 학습지 678–679쪽
+(S, 'hpth-bone', 2013, '객16', '다음 사진과 같은 소견이 보일 때 검사해야 할 장기는? (두개골·손 X선)(그림)',
+ ['Pituitary gland', 'Thyroid gland', 'Parathyroid gland', 'Adrenal gland', 'Pineal gland'], [3],
+ '정답 ③ – subperiosteal bone resorption·phalangeal tuft resorption·salt and pepper skull = 부갑상선기능항진증(학습지).', [], '정경호'),  # 학습지 681쪽
+(S, 'hpth-men', 2023, '객20', '50세 여자 환자가 외부병원에서 유방암 진단을 받고 수술하기 위해 병원에 내원하여 시행한 혈액 검사상 total calcium=11.5 mg/dl, phosphorus=2.6 mg/dl이었고 parathyroid hormone level은 71.88 pg/ml이었다. 복부 CT 사진에서는 이상이 발견되지 않았다. 다음은 경부 초음파 사진, Tc-99m MIBI SPECT CT, 뇌자기공명영상 사진이다(그림). 가장 가능성이 높은 진단은?',
+ ['유두모양갑상선암종', '부갑상선낭종', '유방암 전이', '다발성내분비종양증 1형', '다발성내분비종양증 2형'], [4],
+ '정답 ④ – 부갑상선 선종(PTH↑·Ca↑·P↓, MIBI 섭취) + 뇌하수체 선종 = MEN 1(부갑상선 선종 90%, 19번 p.5)(학습지).', [], '황승배'),  # 학습지 658쪽
 ]

@@ -10,4 +10,5 @@ RG={
 'y-tnod-malsign-2016':'malsign-a','y-tnod-malsign-2014':'malsign-b','y-tnod-malsign-2013':'malsign-b',
 'y-tnod-rai-2023':'rai-decide','y-tnod-rai-2020':'rai-wbs','y-tnod-rai-2015':'rai-wbs',
 'y-tnod-ckd-2025':'ckd-subtotal','y-tnod-ckd-2021':'ckd-total-auto',
+'y-tnod-folinv-2025':'fol-inv-find','y-tnod-folinv-2014':'fol-inv-malig',
 }
