@@ -12,3 +12,6 @@ RG={
 'y-tnod-ckd-2025':'ckd-subtotal','y-tnod-ckd-2021':'ckd-total-auto',
 'y-tnod-folinv-2025':'fol-inv-find','y-tnod-folinv-2014':'fol-inv-malig',
 }
+
+# ── 학습지 영상·핵의학·병리 단원 갑상선 문제(sweep 3) ──
+RG.update({'y-tnod-ptchist-2023':'ptc-slide','y-tnod-ptchist-2016':'ptc-slide','y-tnod-ptchist-2013':'ptc-slide'})

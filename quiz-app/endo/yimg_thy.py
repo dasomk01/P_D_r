@@ -10,3 +10,17 @@ IMG = {
  'y-thy-raiu-2011':['img/thy-raiu-2011.jpg'],           # 311쪽 2011 객13 스캔
 }
 NOTE = {}
+
+# ── 학습지 영상·핵의학·병리 단원 갑상선 문제(sweep 3) ──
+IMG.update({
+ 'y-thy-nisfig-2023':['img/thy-nisfig-2023.jpg'],         # 726쪽 2023 객25 여포세포 그림(A·B·C) – 2021 객25 같은 문제
+ 'y-thy-synthfig-2022':['img/thy-synthfig-2022.jpg'],     # 728쪽 2022 객48 합성 과정 그림((a)–(e))
+ 'y-thy-eyeimg-2021':['img/thy-eyeimg-2021.jpg'],         # 662쪽 안와 CT(관상면)
+ 'y-thy-eyeimg-2020':['img/thy-eyeimg-2020.jpg'],         # 664쪽 안와 CT(관상면)
+ 'y-thy-eyeimg-2018':['img/thy-eyeimg-2018.jpg'],         # 672쪽 안와 CT(축상면)
+ 'y-thy-eyeimg-2016':['img/thy-eyeimg-2016.jpg'],         # 675쪽 안와 CT(축상면, 2018과 같은 사진)
+ 'y-thy-eyeimg-2014':['img/thy-eyeimg-2014.jpg'],         # 679쪽 안와 CT(관상면)
+ 'y-thy-eyeimg-2011':['img/thy-eyeimg-2011.jpg'],         # 685쪽 안와 CT(관상면, 작은 사진)
+ 'y-thy-gravesscan-2019':['img/thy-gravesscan-2019.jpg'], # 731쪽 2019 객42 갑상선 스캔(ANT·RAO·LAO)
+ 'y-thy-hotnod-2016':['img/thy-hotnod-2016.jpg'],         # 734쪽 2016 객15 갑상선 스캔(열결절)
+})

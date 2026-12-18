@@ -16,3 +16,11 @@ EXP = {
  'y-tnod-algo-2023': {'cls': '🔎 2년 전부터 커지는 2cm 덩이 – 그래도 첫 검사는 TSH(강의록 p.34, STT 39:28). 학습지 「알고리즘 문제는 매년 출제」. → ① 그대로.'},
  'y-tnod-fnafol-2012': {'cls': '🔎 선지 ④⑤ 복원 안 됨(학습지 원문) – 세 선지만. STT 41:23–42:11 기준 ② Follicular cancer 그대로.'},
 }
+
+# ── 학습지 영상·핵의학·병리 단원 갑상선 문제(sweep 3) ──
+CLS.update({
+ 'tnod-usimg': '🔎 악성 의심 초음파 소견(저에코·미세석회화·불규칙/spiculated 경계·taller than wide)이 있으면 FNA, 순수 낭종·spongiform·comet tail 낭성은 양성 → 학습지 정답 모두 그대로. 강의록 p.18 악성 시사 소견(저에코, 미세석회화, 중심 혈관신생, 불규칙 주변부, 불완전 halo, 전후>좌우, 커짐), p.19 TIRADS 표(5 high >60%, 4 intermediate, 3 low, 2 benign: spongiform·comet tail·pure cyst) + 별표 세 소견(microcalcification, taller-than-wide, spiculated margin)과 빨간 필기 「FNA ↓」(4–5). STT 약 24:04·27:36. 영상의학 수업은 아직 없어 사진 판독은 학습지 해설을 따름.',
+ 'tnod-usben': '🔎 고에코 결절은 양성 쪽이고, 나머지 넷은 악성 소견 → ④ 그대로. 강의록 p.18 악성 시사 소견 첫째가 저에코(hypoechogenicity), 불규칙 주변부·미세석회화·전후>좌우도 같은 목록.',
+ 'tnod-usmal': '🔎 올해 수업 기준 답은 p.18–19의 악성 소견(저에코, 미세석회화, 불규칙·spiculated 경계, taller than wide) 중 3가지. 강의록 p.19 별표 세 소견(microcalcification·taller-than-wide·spiculated margin), STT 약 24:04.',
+ 'tnod-hotnod': '🔎 TSH가 낮은 결절은 스캔을 하고, 열결절이면 RAI 혹은 수술 → ④ 방사선요오드 그대로. 강의록 p.34 알고리즘(TSH 감소 → 갑상선 스캔 → 열결절 RAI 혹은 수술 / 냉결절 FNA). STT 약 40:25·44:59.',
+})

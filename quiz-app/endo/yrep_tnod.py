@@ -11,3 +11,9 @@ RG={
 'y-tnod-fu-2020':'mtc-calcitonin','y-tnod-fu-2018':'mtc-calcitonin','y-tnod-fu-2013':'mtc-calcitonin',
 'y-tnod-fu-2017':'ftc-tg',
 }
+
+# ── 학습지 영상·핵의학·병리 단원 갑상선 문제(sweep 3) ──
+RG.update({
+ 'y-tnod-usimg-2025':'us-malig','y-tnod-usimg-2022':'us-malig','y-tnod-usimg-2018':'us-malig','y-tnod-usimg-2015':'us-malig','y-tnod-usimg-2013':'us-malig',
+ 'y-tnod-usimg-2021':'us-benign','y-tnod-usimg-2020':'us-benign','y-tnod-usimg-2019':'us-benign','y-tnod-usimg-2011':'us-benign',
+})

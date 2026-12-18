@@ -11,3 +11,9 @@ IMG = {
  'y-thy-subacscan-2011':['img/itis-scan-2011.jpg'],   # 740쪽 같은 스캔
 }
 NOTE = {}
+
+# ── 학습지 영상·핵의학·병리 단원 갑상선 문제(sweep 3) ──
+IMG.update({
+ 'y-thy-hashihist-2022':['img/thy-hashihist-2022.jpg'],  # 615쪽 2022 객42 조직(림프여포·소포)
+ 'y-thy-hashihist-2019':['img/thy-hashihist-2019.jpg'],  # 620쪽 2019 객33 같은 사진
+})
