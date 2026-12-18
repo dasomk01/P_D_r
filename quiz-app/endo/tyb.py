@@ -650,3 +650,28 @@ TYB.update({
 'fam:dmcls-t2': (J4 + 'p.12·18–19', '2형 – 인슐린 저항성·상대 결핍, 진단 시 β세포 50% 소실'),
 'fam:dmcls-lada': (J4 + 'p.14', '당뇨병 분류 [TY] – 1형 아형·기타 특정형'),
 })
+
+# ── 12/18 4교시 티야방 끝 「1차 시험 티야」(진흥용 교수님 지난 1차 시험 출제 요약) – 다른 수업 카드에 연결 ──
+# 「문제는 어렵게 내지 않았고 중요하다고 한 부분에서 냄 – 총론: Hormone action / 호르몬 분류 잘 알기 · 갑상샘: 진단법(환자 소견 보고 진단), TFT/Scan 소견 해석 · 당뇨병: 분류, DM1/2 경과」
+# 진흥용 교수님 요약이라 총론은 진흥용 12/11 2교시(hist: 정의·분류·운반·작용 양식)에만 연결 – 박지현 3교시 작용기전(mech)·이경애 4교시(reg)는 다른 교수 수업이라 연결 안 함.
+# s02-21(STT 15:24 neuroendocrine 「빼고」)·s02-30(STT 20:04 「호르몬의 구조 이런 거 알 거 없어요」)은 STT 우선으로 연결 안 함.
+# 이미 티야방 메모가 있는 키는 덮어쓰지 않고 메모 끝에 덧붙임.
+TY1 = '1차 시험 티야(12/18 4교시 탭 끝) – '
+_Y1 = {
+ # 총론 – 호르몬 분류
+ **{k: '총론 「호르몬 분류 잘 알기」' for k in ['s02-07','s02-25','s02-26','s02-27','s02-31','s02-32','s02-40','s02-45','s02-51','s02-55','s02-56','fh-hist-q2','fv-hist-q2','fam:gen-class','fam:gen-prop']},
+ # 총론 – hormone action(작용·전달 양식)
+ **{k: '총론 「Hormone action 잘 알기」(작용·전달 양식)' for k in ['s02-17','s02-18','s02-19','s02-20','s02-23','s02-24','s02-54','fh-hist-q1','fv-hist-q1','fv-hist-1','fv-hist-2','fam:gen-signal']},
+ # 갑상샘 – TFT·scan 해석
+ **{k: '갑상샘 「TFT/Scan 소견 해석할 줄 알기」' for k in ['s11-25','s11-26','s11-27','s11-28','s11-29','s11-30','s11-31','s11-32','s11-36','s11-39','s11-40','s11-44','s11-45','fh-thyf-q2','fh-thyf-q3',
+   's13-31','s13-32','s13-33','s13-50','s13-51','s13-52','s16-12','s16-13','s16-27','s16-55','s16-62','s16-63','s16-64',
+   'fam:thy-sum','fam:thy-raiu','fam:thy-subacscan','fam:thy-silentscan','fam:thy-tshoma','fam:thy-tshup','fam:thy-tshsup','fam:thy-excess','fam:thy-nti','fam:thy-nonhyper']},
+ # 갑상샘 – 환자 소견 보고 진단(증례)
+ **{k: '갑상샘 「진단법 – 환자 소견 보고 진단」' for k in ['fh-hyper-q1','fh-hyper-q2','fh-hyper-q3','fh-itis-q1','fh-itis-q2','fh-itis-q3','fh-itis-q5','fv-itis-q1','fv-itis-q2','fv-itis-q3','fam:thy-graves']},
+}
+for _k, _p in _Y1.items():
+    if _k in TYB:
+        _l, _n = TYB[_k]
+        TYB[_k] = (_l, _n + ' · 📌' + TY1 + _p)
+    else:
+        TYB[_k] = (J4 + '「1차 시험 티야」', TY1 + _p)
