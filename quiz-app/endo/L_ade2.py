@@ -3,8 +3,8 @@
 from lessons import W
 ORDER = '1216-4a'
 MOD = 'q17a_ade2'
-YMODS = []
+YMODS = ['y_ade2']   # 학습지 「부신피질질환」 316–361쪽의 쿠싱 진단 문항(올해 이 수업 p.43–45 범위)
 YSEC = {'ant_ade2': 'q17a_ade2'}
-YSRC = {'ant_ade2': W+'「뇌하수체 전엽질환」 107–139쪽'}
+YSRC = {'ant_ade2': W+'「뇌하수체 전엽질환」 107–139쪽·「부신피질질환」 316–361쪽'}
 PRE = {}
 PREFAM = {}

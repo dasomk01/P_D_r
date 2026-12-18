@@ -36,6 +36,9 @@ Y=[
 (S,'mets-hunger',2023,'객52',_HUNG,_HUNGCH,
  [1],'정답 ① – 그렐린은 위에서 공복 시 분비되어 배고픔, GLP-1·PYY·CCK는 장에서 식후 분비되어 포만 → 감량 후 공복감이면 그렐린↑, 나머지↓(학습지).',['학습지 원문은 표(Ghrelin·GLP-1·peptide YY·cholecystokinin 열) – 선지를 「/」로 이어 적음'],PTS),  # 학습지 471쪽
 (S,'mets-hunger',2018,'객5',None,None,None,'',[],PTS),  # 학습지 477쪽 – 2023 객52와 같은 문제
+(S,'mets-hunger',2020,'객8','36세 여자가 체중감소 후 공복감 때문에 왔다. 체중감소 전에는 키 160cm, 체중 85kg이었다. 내원 시 체중은 66kg으로 감소하였다. 이 환자의 체중 감소 후 호르몬 분비의 변화는? (Ghrelin / GLP-1 / peptide YY / cholecystokinin)',
+ ['↑ / ↓ / ↑ / ↓','↓ / ↑ / ↑ / ↑','↓ / ↓ / ↑ / ↑','↑ / ↓ / ↓ / ↓','↑ / ↑ / ↑ / ↑'],
+ [4],'정답 ④ – 그렐린은 공복 시 위에서 분비되어 배고픔, GLP-1·PYY·CCK는 식후 장에서 분비되어 포만 → 감량 후 그렐린↑, 나머지↓(학습지).',['학습지 원문은 표(Ghrelin·GLP-1·peptide YY·cholecystokinin 열) – 선지를 「/」로 이어 적음'],PTS),  # 학습지 「영양」 단원 494쪽 – 2023 객52와 같은 내용, 선지 순서만 다름
 (S,'mets-adipo',2023,'객53','비만환자에서 체중이 감소될때 증가하는 물질은?',
  ['Leptin','Adiponectin','Triglyceride','Free fatty acid','C-reactive protein'],
  [2],'정답 ② – 아디포넥틴은 비만에서 감소하지만 인슐린 감수성 증가·지방 산화 증가·혈관 보호(학습지, 21년 객7·2013 객39·2011과 같은 문제).',[],PTS),  # 학습지 471–472쪽
@@ -43,6 +46,9 @@ Y=[
  ['Leptin','Adiponectin','Free fatty acid','C-reactive protein','Triglyceride'],
  [2],'정답 ② – 아디포넥틴: 비만증에서 감소되지만 인슐린 저항성 개선. 레지스틴·RBP4는 비만에서 증가(학습지).',[],PTS),  # 학습지 484쪽
 (S,'mets-adipo',2011,'객54',None,None,None,'',[],PTS),  # 학습지 487쪽 – 2013 객39와 같은 문제
+(S,'mets-adipo',2021,'객7','비만환자에서 체중이 감소될 때 증가하는 물질은?',
+ ['Leptin','Triglyceride','Adiponectin','Free fatty acid','C-reactive protein'],
+ [3],'정답 ③ – 아디포넥틴은 비만에서 감소, 감량하면 증가. 렙틴·TG·FFA·CRP는 감량 시 감소(학습지).',[],PTS),  # 학습지 「영양」 단원 492–493쪽 – 2023 객53과 같은 문제, 선지 순서만 다름
 # ── 비만 약물 ──
 (S,'mets-drugcp',2025,'객29','비만 치료 약제 중 중추와 말초에 모두 작용하는 약제는?',
  ['Orlistat','Tirzepatide','Phentermine','Naltrexone-bupropion','Phentermine-topiramate'],
