@@ -28,7 +28,8 @@ def gll(pat,name):   # {모듈:[튜플]} 을 파일끼리 이어 붙임(같은 �
     except Exception as e: print('⚠ 읽기 실패(건너뜀)',os.path.basename(p),repr(e)[:120])
   return o
 TQ=gll('tq_*.py','TQ')   # 추가 티야(티야방 등) {수업 모듈:[튜플]}
-EX2=gl('ex2_*.py','EX2')   # {티야키: 2차 시험 범위로 옮긴 근거}
+EX2=gl('ex2_*.py','EX2')
+TOP=gl('top_*.py','TOP')   # {키: 최우선 티야 근거}   # {티야키: 2차 시험 범위로 옮긴 근거}
 OVR=gl('area_*.py','OVR')   # {티야키:('티야'|'탈야', 근거)}
 FQ=gll('fq_*.py','FQ')      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
 FIX=gl('fix_choices*.py','FIX')   # 길이로 정답이 티 나지 않게 다시 쓴 선지 {키:[선지5]}
@@ -260,6 +261,8 @@ for i in items:
   kk=i['k'][3:] if i['k'].startswith('en-') else i['k']
   if kk in EX2:   # ex2_*.py: 1차 수업에서 나왔지만 교수님이 「2차 시험/다음 주」라고 한 것 → 2차 시험 범위로
     i['ex']=2;i['meta']='📅 2차 시험 범위 – '+EX2[kk]+(' · '+i['meta'] if i.get('meta') else '')
+  if kk in TOP:   # top_*.py: 교수님이 수업 끝에 자기 시험 범위를 짚은 것 → ⭐ 최우선 티야
+    i['top']=True;i['area']='티야';i['meta']='⭐ 최우선 티야 – '+TOP[kk]+(' · '+i['meta'] if i.get('meta') else '')
 print('시험 범위',collections.Counter(i['ex'] for i in items),'범위없는 섹션',sorted(noex))
 if os.environ.get('DUMP'): json.dump(items,open(os.environ['DUMP'],'w'),ensure_ascii=False)
 if not items:   # 빈 앱: 안내 카드 하나
