@@ -191,4 +191,10 @@ Q = [
  '식이·운동·행동요법 모두 계속 추적·피드백하고 영양사·운동·행동 전문가가 함께하는 다학제적 접근이 중요하다. 강의록 p.21 「A multidisciplinary approach involving dietitians, exercise specialists, and behavioral health professionals may be beneficial」(빨간 형광펜, 필기 「임상적용 어려움 / 잘만 수행되면 넘 좋은데 현실적인 어려움」). 교수님(STT 약 48:30–49:25): 한 번 세팅해도 다시 안 하게 될 수 있어 연속적으로 치료해야 하고, 다학제적 approach가 굉장히 중요하다는 게 핵심 내용이다.',
  ['정답 – p.21 빨간 형광펜·STT 49:25.','잘 되면 매우 효과적(STT 48:30).','Regular follow-up and feedback are essential(p.21).','다학제 접근(p.21).','생활습관이 근간(p.19·25).'],
  L+' p.21 · '+S1+' 약 48:30–49:25'),
+('티야','s20-36','교수님이 비만·대사증후군 2시간 총정리에서 말한 비만(비만병)의 개념으로 옳은 것은?',
+ ['유전 소인과 환경·행동 요인이 함께 작용해 생기는 만성 질병','개인의 의지 부족만으로 생기는 생활습관 문제','단일 유전자 돌연변이가 대부분인 유전 질환','에너지 섭취와 무관한 내분비 질환','약물만으로 근본 치료가 끝나는 일시적 상태'],1,
+ '비만은 유전 소인과 환경·행동 요인이 함께 작용해 에너지 섭취와 소비의 불균형으로 생기는 만성·다인성 질병(disease)이다. 강의록 p.38 Summary: Obesity is a chronic, multifactorial disease resulting from an imbalance between energy intake and expenditure, influenced by genetic, environmental, and behavioral factors(「disease」 분홍 동그라미, 초록 형광펜) · p.8 흔한 비만은 polygenic 감수성. 교수님(STT 12/17 2교시 약 37:06–37:47 총정리): 요즘은 비만병이라고 많이 말하고, 개인의 생활습관·행동이 영향을 주는 건 맞지만 복합적인 유전 소인과 환경의 상호작용으로 생기는 질병이라 적극적인 중재가 필요하며, 적절한 감량으로 많은 질환을 예방하고 대사 개선을 기대할 수 있다.',
+ ['정답 – p.38 Summary 「chronic, multifactorial disease」, STT 37:06.','개인 행동도 영향을 주지만 질병 개념(STT 37:06).','흔한 비만은 polygenic(p.8) – 단일 유전자형은 드묾.','섭취·소비 불균형으로 생김(p.38).','생활습관 교정이 근간, 약은 보조(p.38).'],
+ L+' p.8·38 · STT 12/17 2교시(이경애) 약 37:06–37:47(총정리)'),
+
 ]

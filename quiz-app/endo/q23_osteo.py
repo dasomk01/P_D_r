@@ -359,4 +359,10 @@ Q = [
  'GIO 치료 약: 비스포스포네이트(alendronate, risedronate, zoledronic acid), teriparatide, denosumab. 칼시토닌은 제시되지 않았다(p.23 – 거의 안 씀). 강의록 p.30. 교수님(STT 약 16:44–17:40): 흡수억제제와 teriparatide 같은 강한 약이 필요하다.',
  ['정답(제시 안 됨) – p.23 거의 안 씀.','제시됨 – 비스포스포네이트(p.30).','제시됨 – 비스포스포네이트(p.30).','제시됨(p.30).','제시됨(p.30).'],
  L+' p.30 · '+S5+' 약 16:44–17:40 · '+D5),
+('티야','s23-66','교수님이 골다공증 총정리에서 나눈 치료제 두 계열(흡수억제제 · 골형성 촉진제)로 옳게 짝지은 것은?',
+ ['Denosumab – 흡수억제제, Romosozumab – 골형성 촉진제','Denosumab – 골형성 촉진제, Alendronate – 흡수억제제','Teriparatide – 흡수억제제, Raloxifene – 골형성 촉진제','Abaloparatide – 흡수억제제, Zoledronate – 흡수억제제','Romosozumab – 흡수억제제, Teriparatide – 흡수억제제'],1,
+ 'Denosumab은 단클론항체지만 RANKL을 막는 흡수억제제이고, romosozumab은 sclerostin 항체로 골형성 촉진제(anabolic)다. 강의록 p.23 denosumab(RANKL 항체 – 파골세포 억제) · p.24 「(6) Parathyroid hormone – anabolic agent」(teriparatide·abaloparatide) · p.26 romosozumab(Wnt 신호↑ → 골형성↑, 골흡수↓) · p.28 anabolic(teriparatide·romosozumab) 먼저 → 흡수억제제. 비스포스포네이트·SERM(raloxifene)·에스트로겐·칼시토닌·denosumab은 흡수억제제. 교수님(STT 12/18 3교시 약 17:40–18:24 총정리): 치료 약은 크게 흡수억제제와 골형성 촉진제 두 가지로 나뉘고 작용이 서로 다르다; 위험이 아주 큰 환자에서는 쓰는 순서가 있다.',
+ ['정답 – denosumab은 RANKL 항체 흡수억제제(p.23), romosozumab은 sclerostin 항체 골형성 촉진제(p.26).','Denosumab은 흡수억제제(p.23) – 같은 항체라도 romosozumab과 계열이 다름.','Teriparatide는 골형성 촉진제(p.24), raloxifene은 SERM 흡수억제제(p.19).','Abaloparatide는 PTHrP 유사체 골형성 촉진제(p.24).','Romosozumab·teriparatide 모두 골형성 촉진제(p.24·26).'],
+ L+' p.23·24·26·28 · '+S5+' 약 17:40–18:24(총정리) · '+D5),
+
 ]
