@@ -1,7 +1,7 @@
 # 야마(기출) – 학습지 「2026 내분비대사학 학습지_최종」 단원 「골다공증」 231–250쪽(박지현; 231쪽 = 단원 표지, 251쪽 = 다음 단원 표지, 252쪽 빈 쪽).
 # 원문·정답 그대로(231–250쪽 본문 전부 읽음, 쪽 이미지 248 확인). 쪽 머리말이 「부갑상선 기능항진증」으로 잘못 찍힌 쪽(232–238)도 내용은 골다공증.
 # 올해 12/17 4교시(24번 강의록 p.2–23, STT 4교시 01:58–46:45 + 3교시 46:07–50:15)에서 다룬 내용 → 구역 osteo(q23_osteo).
-# 오늘 안 한 p.24–30(teriparatide·abaloparatide·romosozumab·sequence·GIO)이 정답 근거인 문제 6개 → y_osteo_later.py(YMODS 에 넣지 않음, 12/18 수업 뒤 옮김).
+# 12/17에 안 한 p.24–30(teriparatide·abaloparatide·romosozumab·sequence·GIO)이 정답 근거인 문제 6개 → 12/18 3교시(STT 01:53–18:24)에 수업해서 y_osteo_later.py 에서 이 파일 끝(osteo-anab·osteo-gio·osteo-pth)으로 옮김.
 # 다른 곳으로: 2018 객17(부갑상선기능항진증 DXA) → y_hypoca hypoca-mon · 2012 객46(부갑상선기능항진증) → 이미 y_hpth hpth-surg 2012 에 있음(넣지 않음).
 S='osteo'
 PJ='박지현'
@@ -34,7 +34,7 @@ Y=[
  [1],'정답 ① – 에스트로겐은 조골세포의 paracrine 인자로 골흡수를 줄인다(OPG 생성 증가 등) – RANKL 생성 「촉진」은 틀림(학습지). 강의록 p.6·18·19·21·23.',[],PJ),  # 학습지 241쪽
 (S,'osteo-drug',2016,'객40','골다공증 치료제와 관련 내용들 중 관련성이 없는 연결을 하나 고르시오.',
  ['Bisphosphonate - Osteoclast apoptosis','Raloxifene - Nonvertebral fracture 예방','Denosumab - RANKL','Teriparatide (PTH[1-34]) - 최대 2년의 치료기간','Strontium - Bone resorption과 formation의 dissociation'],
- [2],'정답 ② – raloxifene은 척추 골절만 30–50% 감소, 비척추 골절 자료 없음(학습지). 강의록 p.19.',['④ teriparatide·⑤ strontium은 올해 오늘 수업 범위 밖(teriparatide는 p.24, 12/18 예정; strontium은 올해 강의록에 없음)'],PJ),  # 학습지 242쪽
+ [2],'정답 ② – raloxifene은 척추 골절만 30–50% 감소, 비척추 골절 자료 없음(학습지). 강의록 p.19.',['④ teriparatide·⑤ strontium은 12/17 수업 범위 밖(teriparatide는 p.24, 12/18 3교시 수업; strontium은 올해 강의록에 없음)'],PJ),  # 학습지 242쪽
 (S,'osteo-drug',2015,'객33','다음 골다공증 치료약제 중 옳지 않은 것은?',
  ['Bisphosphonate : 식도 irritation','Raloxifene : hot flushes','Denosumab : ONJ','Teriparatide : atypical femur fracture','Estrogen : thromboembolism'],
  [4],'정답 ④ – 비전형 대퇴골절은 bisphosphonate·denosumab의 부작용, teriparatide는 아님(학습지). 강의록 p.20·21·23.',[],PJ),  # 학습지 243쪽
@@ -95,7 +95,7 @@ Y=[
  [2,5],'정답 ②⑤ – bony spur → falsely increased BMD, 흡연은 osteoblast에 직접 독성. ① −1.5는 저골량, ③ AI는 골소실 위험 약물, ④ CTX는 흡수 표지자(학습지). 강의록 p.9·10·15.',['학습지: 「옳은 것을 고르시오」지만 정답 두 개(②⑤)'],PJ),  # 학습지 247–248쪽
 (S,'osteo-meas',2011,'객52','골다공증의 병인과 진단에 관련된 내용이다. 바른 것을 모두 고르시오.',
  ['골밀도 측정의 가장 표준화된 방법은 ultrasound 이다.','골관절염으로 인한 bony spur가 있는 경우 T-score값은 실제보다 낮게 측정된다.','Serum osteocalcin의 증가는 골흡수(bone absorptoion)의 표지자이다.','장기이식 후 사용하는 cyclosporine 이다 FK506같은 면역 억제제는 골소실과 관련된다.','3개월 이상의 glucocorticoid 치료를 계획하고 있다면 spine과 hip부위 모두에서 치료 전 골밀도를 측정한다.','갑상선 기능항진증이 있는 경우 bone specific alkaline phosphatase는 감소한다.'],
- [4,5],'정답 ④⑤ – 면역억제제(cyclosporine)는 골소실 위험 약물, 3개월 이상 당질코르티코이드 계획 시 척추·고관절 DXA(학습지). ① DXA가 표준, ② spur는 높게, ③ osteocalcin은 형성 표지자. 강의록 p.9·10·15, ⑤는 p.30 GIO(12/18 예정).',['⑤·⑥ 선지는 학습지 해설에 적힌 대로 복원(문제 쪽에서 잘림). ⑥은 학습지에도 「다시 확인」 메모'],PJ),  # 학습지 248–249쪽
+ [4,5],'정답 ④⑤ – 면역억제제(cyclosporine)는 골소실 위험 약물, 3개월 이상 당질코르티코이드 계획 시 척추·고관절 DXA(학습지). ① DXA가 표준, ② spur는 높게, ③ osteocalcin은 형성 표지자. 강의록 p.9·10·15, ⑤는 p.30 GIO(12/18 3교시 수업).',['⑤·⑥ 선지는 학습지 해설에 적힌 대로 복원(문제 쪽에서 잘림). ⑥은 학습지에도 「다시 확인」 메모'],PJ),  # 학습지 248–249쪽
 # ── 병태생리(osteo-path) ──
 (S,'osteo-path',2014,'객51','다음 중 골다공증의 병태생리에 대한 진술 중 옳지 않은 것을 고르시오.',
  ['글루코코르티코이드, anticonvulsant, aromatase inhibitor는 골다공증의 위험도를 증가시킨다.','쿠싱 증후군은 글루코코르티코이드에 의해서 그 위험도가 증가한다.','에스트로겐이 부족하게 되면 파골 세포가 증가하고 조골 세포가 감소한다.','프리드니손의 활용은 골다공증의 위험도를 증가시킨다.','글루코코르티코이드 활용시 1년 후부터 골다공증의 위험도가 증가한다.'],
@@ -103,5 +103,24 @@ Y=[
 # ── 비전형 대퇴골절 뒤 약 선택(osteo-aff) ──
 (S,'osteo-aff',2019,'객26','키 156cm 몸무게 50kg의 79세 여성이 최근 실시한 골밀도 검사에서 T-score가 spine -4.0 femur -4.2였고, Plain X-ray상 흉추 두 곳에 무증상 압박골절이 발견되어 왔다. 폐경은 50세경 되었고 내원 6개월 전까지 alendronate 제제를 5년간 복용하였으며, 이후 femur의 비전형 대퇴골절로 치료를 받은 기왕력이 있다. 이 환자의 골밀도에 대한 향후 치료로서 가장 적절하지 않은 것은?',
  ['Calcium and vitamin D','Romosuzumab','Denosumab','Abaloparatide','Teriparatide'],
- [3],'정답 ③ – 비전형 대퇴골절은 강력한 골흡수 억제제(bisphosphonate·denosumab)의 부작용 → denosumab은 부적절, 골형성 촉진제로 전환(학습지). 강의록 p.21·23.',['②④⑤(romosozumab·abaloparatide·teriparatide)는 p.24–26 – 12/18 수업 예정'],PJ),  # 학습지 238–239쪽
+ [3],'정답 ③ – 비전형 대퇴골절은 강력한 골흡수 억제제(bisphosphonate·denosumab)의 부작용 → denosumab은 부적절, 골형성 촉진제로 전환(학습지). 강의록 p.21·23.',['②④⑤(romosozumab·abaloparatide·teriparatide)는 p.24–26 – 12/18 3교시 수업'],PJ),  # 학습지 238–239쪽
+# ── 12/18 3교시 수업(24번 p.24–30) – y_osteo_later.py 에서 옮김 ──
+(S,'osteo-anab',2025,'객56','72세 여성이 골밀도 감소를 주소로 내원하였다. 한 달 전부터는 치과에서 임플란트 시술을 받고 있다. FRAX 평가를 통해 고관절 골절 10년 위험도가 8.9% 이다. 현재 가장 적절한 약물은?',
+ ['Romosozumab','PTH(1-34) (teriparatide)','Raloxifene','Denosumab','Bisphosphonate'],
+ [2],'정답 ② – 초고위험(대퇴 >4.5%) + 임플란트 시술 중 → ONJ 위험 약(denosumab·bisphosphonate·romosozumab) 배제, raloxifene은 70세 이상 금기 → teriparatide(학습지). 강의록 p.16·19·21·23 + p.24·26·28(12/18 3교시 수업).',[],PJ),  # 학습지 232–233쪽
+(S,'osteo-anab',2022,'객22','다음 중 틀린 것은?',
+ ['Raloxifene은 70대 이상에서는 권고하지 않는다.','Bisposphonate는 bone의 turnover를 감소시킨다.','Denosumab은 1년에 2번 피하주사 한다.','Teiparatine은 vetebral과 nonvertebral fracture를 감소시킨다.','Romosozumab은 골형성과 골흡수 모두 증가시킨다.'],
+ [5],'정답 ⑤ – romosozumab은 골형성 증가·골흡수 감소(학습지). 강의록 p.26(12/18 3교시 수업).',[],PJ),  # 학습지 235쪽
+(S,'osteo-anab',2021,'객22','골다공증 치료제와 관련 내용들 중 옳은 것은?',
+ ['Romosozumab은 osteocyte에서 생성되는 sclerostin 작용을 억제하여 골형성을 촉진한다.','Raloxifene은 estrogen 수용체에 작용하여 폐경기 hot flashes를 호전시킨다.','Teriparatide는 glucocorticoid-induced osteoporosis에서 효과가 입증되지 않았다.','Bisphosphonate는 atypical femur fracture가 발생한 경우 증량한다.','Estrogen은 deep vein thrombosis가 동반된 환자에서 선호된다.'],
+ [1],'정답 ① – romosozumab = sclerostin 억제 항체(학습지). 강의록 p.26·30(12/18 3교시 수업), p.19·21.',[],PJ),  # 학습지 236쪽
+(S,'osteo-gio',2020,'객21','Cushing’s syndrome 환자의 골대사에 대한 설명으로 옳지 않은 것은?',
+ ['조골세포의 기능이 억제된다.','조골세포의 세포사멸(apoptosis)이 증가한다.','소장에서 칼슘흡수가 감소된다.','신장에서 칼슘흡수가 감소한다.','Trabecular bone보다 cortical bone이 더 영향을 받는다.'],
+ [5],'정답 ⑤ – 당질코르티코이드는 해면골을 더 침범(학습지). 강의록 p.30 GIO 기전(12/18 3교시 수업).',[],PJ),  # 학습지 237쪽
+(S,'osteo-pth',2014,'객49','골다공증 치료약 중 PTJ(1-34)에 대한 설명이다. 옳은 것을 고르시오.',
+ ['최대 5년 동안 사용할 수 있다.','Bone remodeling을 억제한다.','Bone formation에는 영향이 없다.','Osteonecrosis of the jaw를 고려해야 하는 약물이다.','Cortical bone의 양적 증가를 가져온다.'],
+ [5],'정답 ⑤ – 학습지 해설: 2년 정도 사용은 피질골·해면골 모두 증가로 결론(논문 인용). 강의록 p.24(최대 2년, trabecular bone mass 증가 – 12/18 3교시 수업).',[],PJ),  # 학습지 243–244쪽
+(S,'osteo-pth',2013,'객38','골다공증 치료약 중 PTH(1-34)에 대한 설명이다. 옳은 것을 두 개 고르시오.',
+ ['장시간 skeleton에 retention된다.','최대 2년동안 사용할 수 있다.','Bone remodeling을 증가시킨다.','de novo bone formation에는 영향없다.','Osteonecrosis of the jaw (ONJ)를 고려해야하는 약물이다.','Cortical bone의 양적증가를 시킨다.'],
+ [2,3],'정답 ②③ – 최대 2년, bone remodeling 증가(formation > resorption)(학습지). 강의록 p.24(12/18 3교시 수업).',[],PJ),  # 학습지 245쪽
 ]

@@ -5,4 +5,5 @@ RG={
 'y-osteo-meas-2014':'dxa-marker-true','y-osteo-meas-2013':'dxa-marker-true','y-osteo-meas-2011':'dxa-marker-true','y-osteo-meas-2012':'dxa-marker-true',
 'y-osteo-marker-2017':'marker-pth','y-osteo-marker-2015':'marker-pth',
 'y-osteo-epi-2019':'hip-dvt-frax','y-osteo-epi-2011':'hip-dvt-frax',
+'y-osteo-pth-2014':'pth-1-34','y-osteo-pth-2013':'pth-1-34',
 }

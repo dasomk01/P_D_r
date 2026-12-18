@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1 | (19번 마지막 쪽) medical management·TABLE 422-3 | s22-01 | – (추적 표는 q18_hpth s18-24, 야마 hypoca-mon 2018 객17) |
 | 2 | 표지 + 손글씨 「가장중요 생리적」 | s22-02 | – (표지) |
-| 3 | 증례 검사(Ca 7.0·P 5.6) | – | s22-03 |
+| 3 | 증례 검사(Ca 7.0·P 5.6) | – | (s22-03 → 형성평가 fh-hypoca-q1·fv-hypoca-q1, drop_fq_hypoca.json) |
 | 4 | 학습목표·정의·① PTH absent | s22-05 | s22-04, s22-06 |
 | 5 | ② PTH ineffective(CKD·비타민 D·PHP) | s22-09, s22-10 | s22-07, s22-08 |
 | 6 | PHP TABLE 422-6 · ③ overwhelmed | – | s22-11, s22-12, s22-13 |
