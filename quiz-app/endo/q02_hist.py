@@ -440,4 +440,14 @@ Q = [
  'proinsulin = prohormone, preproinsulin = preprohormone. 강의록 p.18(별 1): Preprohormone – 더 큰 전구체(signal sequence + prohormone) / Prohormone – 호르몬보다 크고 활성이 낮은 전구체, 분비 전에 짧은 활성 호르몬으로 전환 / Prehormone – 분비된 비활성형이 표적 세포에서 활성형으로(T4 → T3). 교수님(STT 약 23:56–24:50): 프로인슐린은 인슐린으로 가기 전 단계이고, 떨어져 나가지 않고 전환되는 것이 프리 개념.',
  ['정답.','proinsulin은 prohormone, preproinsulin은 preprohormone.','둘 다 틀림.','T4는 prehormone, proinsulin은 prohormone.','insulin이 활성 호르몬, proinsulin이 prohormone.'],
  L+' p.18 · '+S+' 약 23:56–24:50'),
+# ── [총정리] 수업 끝 정리(STT 약 32:20–34:05) ──
+('티야','s02-57','진흥용 교수님이 수업 끝 정리에서 앞으로 2주 강의의 틀이라고 한 시상하부–뇌하수체–표적샘 축의 이름과 표적샘을 바르게 짝지은 것은?',
+ ['HPA 축 – 부신, HPT 축 – 갑상선, HPO 축 – 난소',
+  'HPA 축 – 부갑상선, HPT 축 – 고환, HPO 축 – 난소',
+  'HPA 축 – 부신, HPT 축 – 흉선, HPO 축 – 췌장',
+  'HPA 축 – 췌장, HPT 축 – 갑상선, HPO 축 – 골',
+  'HPA 축 – 지방조직, HPT 축 – 갑상선, HPO 축 – 신장'],1,
+ 'HPA = 시상하부–뇌하수체–부신, HPT = 시상하부–뇌하수체–갑상선, HPO = 시상하부–뇌하수체–난소 축이다. 강의록 p.2: 학습목표 3 「호르몬 분비를 조절하는 되먹이기 기전(시상하부-뇌하수체-표적기관 축의 기능평가 검사법의 원리)」. 교수님(STT 약 32:20–33:12): 앞으로 2주 강의는 피드백을 바탕으로 시상하부·뇌하수체에서 갑상선·부갑상선·부신·췌장 베타세포·난소로 내려가며 HPA·HPT·HPO 축 개념으로 진행되고, 직접 써 보고 말로 설명해 봐야 기억에 남는다.',
+ ['정답 – A = adrenal(부신), T = thyroid(갑상선), O = ovary(난소).','A는 부신(adrenal), T는 갑상선(thyroid)이다.','T는 갑상선(thyroid), O는 난소(ovary)다.','A는 부신(adrenal), O는 난소(ovary)다.','A는 부신(adrenal), O는 난소(ovary)다.'],
+ L+' p.2 · '+S+' 약 32:20–34:05'),
 ]
