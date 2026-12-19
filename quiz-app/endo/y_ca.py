@@ -74,7 +74,7 @@ Y=[
 # ── 원인 분류 ──
 (S,'ca-cause',2019,'객20','Bone resorption을 증가시켜 고칼슘혈증을 유발할 수 있는 원인 중 가장 거리가 먼 것은?',
  ['primary hyperparathyroidism','Thyrotoxicosis','Immobilization','Thiazide diuretics','Lung의 squamous cell carcinoma에 동반된 hypercalcemia'],
- [4],'정답 ④ – 나머지(primary HPT, malignancy, thyrotoxicosis, immobilization)는 골흡수 증가로 고칼슘혈증. 티아지드는 신장 칼슘 재흡수를 늘려 배설을 줄임(학습지 – 「강의록에 따로 구분되어 나오지 않으니 인터넷 검색」).',['⚠️ 확인 필요 – 올해 강의록 p.11은 티아지드를 갑상선기능항진증·부동·비타민 A 중독과 함께 「높은 골교체율 관련」에 넣음(Harrison 분류). 기전으로는 신장 재흡수 증가라 학습지 답 ④ 그대로 두지만, 강의록 분류만 보면 헷갈릴 수 있음'],PJ),  # 학습지 185–186쪽
+ [4],'정답 ④ – 나머지(primary HPT, malignancy, thyrotoxicosis, immobilization)는 골흡수 증가로 고칼슘혈증. 티아지드는 신장 칼슘 재흡수를 늘려 배설을 줄임(학습지 – 「강의록에 따로 구분되어 나오지 않으니 인터넷 검색」).',['강의록 p.11은 티아지드를 「높은 골교체율 관련」에 넣었지만, 교수님이 학생 질문에 답하면서(STT 12/17 4교시 00:03–01:01) 티아지드가 직접 골흡수를 늘리는 건 아니고 보통 용량으론 그런 효과를 기대하기 어렵다, 일반적이지 않은 상황을 이론적으로 넣은 것이라고 정리 → 학습지 답 ④ 그대로'],PJ),  # 학습지 185–186쪽
 (S,'ca-cause',2015,'객24','높은 골교체율 (high bone turnover)과 관련된 고칼슘혈증의 원인으로 가장 적합한 것은?',
  ['Vitamin D deficiency','Immobilization','Aluminum intoxication','Milk-alkali syndrome','Lithium therapy'],
  [2],'정답 ② – 높은 골교체율 관련: 갑상선기능항진증, 부동(spinal cord injury), 티아지드, 비타민 A 중독. 알루미늄·milk-alkali는 신부전 관련, 리튬은 PTH 관련, 비타민 D 결핍은 저칼슘혈증(학습지). 교수님: 원인으로 PTH 관련·악성종양 관련·높은 골교체율 관련을 알고 있으라(학습지).',[],PJ),  # 학습지 190–191쪽
