@@ -209,12 +209,13 @@ function saveUI(){lsSet(UK,{f:F,cur:cur})}
 function idx(){for(var i=0;i<L.length;i++)if(L[i].k===cur)return i;return -1}
 
 /* ---------- 상단 숫자 ---------- */
-function stats(){var n=0,ok=0,wrong=0,memo=0;Q.forEach(function(q){var a=S.a[q.k];if(solved(a)){n++;if(a.ok)ok++}if(inWrong(q.k))wrong++;if(memoOf(q.k))memo++});
+function isErr(k){return !!(S.f[k]&&S.f[k].err)}
+function stats(){var n=0,ok=0,wrong=0,memo=0,ex=0;Q.forEach(function(q){var a=S.a[q.k];if(solved(a)){if(isErr(q.k))ex++;else{n++;if(a.ok)ok++}}if(inWrong(q.k))wrong++;if(memoOf(q.k))memo++});
   var img=Q.filter(function(q){return q.imgs&&q.imgs.length}).length;
-  $('stats').innerHTML='<span>전체<b>'+Q.length+'</b></span>'+(img?'<span>원본 그림<b>'+img+'</b>문항</span>':'')+'<span>푼 것<b>'+n+'</b></span><span>최근 정답<b>'+(n?Math.round(ok/n*100):0)+'%</b></span><span>오답노트<b>'+wrong+'</b></span><span>메모<b>'+memo+'</b></span>'+xLine()}
+  $('stats').innerHTML='<span>전체<b>'+Q.length+'</b></span>'+(img?'<span>원본 그림<b>'+img+'</b>문항</span>':'')+'<span>푼 것<b>'+n+'</b></span><span>최근 정답<b>'+(n?Math.round(ok/n*100):0)+'%</b>'+(ex?'<small style="opacity:.7"> (문제오류 '+ex+' 제외)</small>':'')+'</span><span>오답노트<b>'+wrong+'</b></span><span>메모<b>'+memo+'</b></span>'+xLine()}
 /* ---------- 실력 측정: 시작 버튼을 누른 뒤에 푼 것만 따로 정답률 계산 ---------- */
 function xrec(k,ok){if(!S.x.on)return;var r=S.x.r[k];if(!r)r=S.x.r[k]={f:ok?1:0,n:0,c:0};r.n++;if(ok)r.c++;S.x.t=now()}
-function xSum(keys){var n=0,f=0,t=0,c=0;keys.forEach(function(k){var r=S.x.r[k];if(!r)return;n++;f+=r.f;t+=r.n;c+=r.c});return {n:n,f:f,t:t,c:c}}
+function xSum(keys){var n=0,f=0,t=0,c=0;keys.forEach(function(k){var r=S.x.r[k];if(!r||isErr(k))return;n++;f+=r.f;t+=r.n;c+=r.c});return {n:n,f:f,t:t,c:c}}
 function pc(a,b){return b?Math.round(a/b*100)+'%':'-'}
 function xLine(){var s=xSum(Object.keys(S.x.r));return '<span style="cursor:pointer;text-decoration:underline dotted" id="xBtn">'+(S.x.on?'🔴 측정 중':'📊 실력 측정')+'<b>'+(s.n?pc(s.f,s.n):(S.x.on?'0문제':'시작'))+'</b></span>'}
 function xArea(q){if(q.area==='형성평가')return '형성평가';return q.area}

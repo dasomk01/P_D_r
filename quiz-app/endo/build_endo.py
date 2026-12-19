@@ -291,3 +291,28 @@ for s,g in SG.items():
   SGO[s]=fixall(g)
 print('출제경향 상자',len(SGO),'/',len(_tc),'섹션없음',[s for s in SG if s not in _tc],'상자없음',[s for s in _tc if s not in SG],'짧은 경향',sum(1 for s in SGO if 'brief' in SGO[s]),'짧은없음',[s[:12] for s in _tc if s not in SGB])
 print(build(items,'내분비-대사학 문풀','endo-app',D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/endo-app.html'),sg=SGO))
+# 다른 세션이 아티팩트에 직접 올린 변경(git 밖) 보존: audit/live/*.json = {cards:{키:최종 카드}, sg:{섹션:상자}, sgdel:[옛 섹션]} → 완성 HTML에 덮어씀
+_LV=sorted(glob.glob(D+'/audit/live/*.json'))
+if _LV and not os.environ.get('ONLY'):
+  _p=D+'/endo-app.html'; _h=open(_p).read()
+  _m=re.search(r'(<script id="data"[^>]*>)(.*?)(</script>)',_h,re.S); _Q=json.loads(_m.group(2))
+  _g=re.search(r'(<script id="sgdata"[^>]*>)(.*?)(</script>)',_h,re.S); _G=json.loads(_g.group(2))
+  _n=0
+  for _f in _LV:
+    _o=json.load(open(_f))
+    for _i,_q in enumerate(_Q):
+      if _q['k'] in _o.get('cards',{}): _Q[_i]=_o['cards'][_q['k']]; _n+=1
+    for _s in _o.get('sgdel',[]): _G.pop(_s,None)
+    _G.update(_o.get('sg',{}))
+    if _o.get('order'):   # 카드 순서도 그쪽 순서대로(새 카드는 빌드 순서상 바로 앞 카드 뒤에)
+      _pos={k:i for i,k in enumerate(_o['order'])}; _last=-1; _key={}
+      for _i,_q in enumerate(_Q):
+        if _q['k'] in _pos: _last=_pos[_q['k']]; _key[_q['k']]=(_last,0)
+        else: _key[_q['k']]=(_last,_i+1)
+      _Q.sort(key=lambda q:_key[q['k']])
+  _G={k:_G[k] for k in sorted(_G,key=lambda s:[i for i,q in enumerate(_Q) if q['sec']==s][:1] or [9e9])}
+  _js=lambda x:json.dumps(x,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+  _h=_h[:_m.start(2)]+_js(_Q)+_h[_m.end(2):]
+  _g=re.search(r'(<script id="sgdata"[^>]*>)(.*?)(</script>)',_h,re.S)
+  _h=_h[:_g.start(2)]+_js(_G)+_h[_g.end(2):]
+  open(_p,'w').write(_h); print('live 덮어쓰기',_n,'카드')
