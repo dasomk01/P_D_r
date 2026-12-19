@@ -29,12 +29,7 @@ Y=[
 (S,'dmgen-delay',2020,'객3(2차)','제2형 당뇨병의 예방과 지연을 위한 많은 연구들이 보고되고 있다. 당뇨병을 방지하지는 못하나 그 병인 기전을 안정화 또는 지연시키는 약물이 아닌 것은?',
  ['orlistat','metformin','SGLT2 inhibitor','thiazolidinedione','α-glucosidase inhibitor'],
  [3],'정답 ③ – 강의록(박태선) 「TZD, metformin, α-glucosidase inhibitor, orlistat도 당뇨병 예방 또는 지연에 대한 비슷한 보고」 → SGLT2 억제제만 해당 없음(학습지).',[],PT),  # 학습지 57–58쪽
-(S,'dmgen-amylin',2017,'객49','2형 당뇨병의 병인에 관여하는 췌장에서 분비된 호르몬에 대한 설명으로 옳지 않은 것은?',
- ['인슐린은 간에서 first pass effect를 갖는다.','인슐린은 amylin과 10:1 비율로 동시 분비된다.','인슐린은 C-peptide와 1:1 비율로 동시 분비된다.','2형 당뇨병 초기에는 proinsulin의 분비가 상대적으로 많다.','2형 당뇨병 초기에는 first phase 인슐린 장애를 보인다.'],
- [2],'정답 ② – 인슐린:amylin은 100:1로 함께 분비(수업 중 해설). 「이전 야마에 항상 출제되는 문제」(학습지).',[],PT),  # 학습지 63–64쪽
-(S,'dmgen-amylin',2016,'객44','인슐린과 2형 당뇨병에 대한 지문이다. 적합하지 않은 것은?',
- ['인슐린은 간에서 first pass effect를 갖는다.','인슐린은 amylin과 1:10 정도 비율로 co-secretion 된다.','인슐린은 C-peptide와 1:1 비율로 co-secretion 된다.','2형 당뇨병 초기에는 first phase인슐린 분비 장애를 보인다.','2형 당뇨병 환자에서는 proinsulin의 분비가 상대적으로 많다.'],
- [2],'정답 ② – 인슐린:amylin = 100:1(수업 ppt). first pass로 약 50% 간에서 제거, C-펩티드와는 1:1(학습지).',[],BH),  # 학습지 69쪽
+# (12/19 재점검) dmgen-amylin 2017 객49·2016 객44 → y_dmgen.py 로 옮김(인슐린 분비·작용은 12/18 3교시 강의록 p.19–21 내용, audit/dm_map.md 「12/19 재점검」).
 (S,'dmgen-hypo',2016,'객45','전형적인 1형 당뇨병 환자에서 생리적으로 저혈당에 대한 방어 호르몬으로서 가장 중요시 되는 것은?',
  ['인슐린','Glucagon','Epinephrine','Cortisol','Growth hormone'],
  [3],'정답 ③ – 1형은 인슐린 결핍으로 인슐린 감소·glucagon 반응(측분비)이 모두 손상 → epinephrine(교감부신 반응)이 주 방어(학습지).',[],BH),  # 학습지 69–70쪽
