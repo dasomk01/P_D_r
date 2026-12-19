@@ -335,7 +335,7 @@ CHG=gl('chg_*.py','CHG')
 _p=D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/endo-app.html'); _h=open(_p).read()
 _m=re.search(r'(<script id="data"[^>]*>)(.*?)(</script>)',_h,re.S); _Q=json.loads(_m.group(2)); _n=0
 for _q in _Q:
-  if _q.get('prof')=='진흥용' and '당뇨' in _q.get('sec',''): _q['fl']=dict(_q.get('fl') or {},nost=1)   # 진흥용 당뇨는 정답률에서 뺌(12/19 사용자)
+  if _q.get('prof')=='진흥용' and '당뇨' in _q.get('sec','') and _q.get('area')!='티야': _q['fl']=dict(_q.get('fl') or {},nost=1)   # 진흥용 당뇨는 정답률에서 뺌, 티야는 넣음(12/19 사용자)
   _kk=_q['k'][3:] if _q['k'].startswith('en-') else _q['k']
   if _kk in CHG:
     _q['fl']=dict(_q.get('fl') or {},chg=1); _q['notes']=['🔁 12/19 변경 – '+CHG[_kk]]+[n for n in _q.get('notes',[]) if not n.startswith('🔁 12/19 변경')]; _n+=1
