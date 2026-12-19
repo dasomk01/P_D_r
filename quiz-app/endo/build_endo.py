@@ -310,7 +310,9 @@ if _LV and not os.environ.get('ONLY') and not os.environ.get('NOLIVE'):
   for _f in _LV:
     _o=json.load(open(_f))
     for _i,_q in enumerate(_Q):
-      if _q['k'] in _o.get('cards',{}): _Q[_i]=_o['cards'][_q['k']]; _n+=1
+      if _q['k'] in _o.get('cards',{}):   # 메모 답(💬)은 지금 빌드 것으로(live 카드가 옛 메모 답을 들고 있어도 최신 답이 보이게)
+        _lv=dict(_o['cards'][_q['k']]); _mm=[x for x in _q.get('notes',[]) if x.startswith('💬 메모 답')]
+        _lv['notes']=[x for x in _lv.get('notes',[]) if not x.startswith('💬 메모 답')]+_mm; _Q[_i]=_lv; _n+=1
     for _i,_q in enumerate(_Q):   # 옛 섹션 이름에 새로 들어온 카드도 합친 섹션으로
       if _q['sec'] in _o.get('secmap',{}): _Q[_i]=dict(_q,sec=_o['secmap'][_q['sec']])
     for _s in _o.get('sgdel',[]): _G.pop(_s,None)
