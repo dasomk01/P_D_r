@@ -33,7 +33,7 @@ TOP=gl('top_*.py','TOP')   # {키: 최우선 티야 근거}   # {티야키: 2차
 OVR=gl('area_*.py','OVR')   # {티야키:('티야'|'탈야', 근거)}
 FQ=gll('fq_*.py','FQ')      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
 FIX=gl('fix_choices*.py','FIX')   # 길이로 정답이 티 나지 않게 다시 쓴 선지 {키:[선지5]}
-EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS')
+EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS'); NICE=gl('yexp_*.py','NICE')
 TYB=opt('tyb','TYB',{})
 IMG=gl('yimg_*.py','IMG'); INOTE=gl('yimg_*.py','NOTE')
 YX=gl('yx_*.py','X')
@@ -127,7 +127,9 @@ def yama():
     if c['excl']: notes=notes+['학습지 정답 그대로는 채점하지 않고, 확인되면 반영할게요.']
     tb=TYB.get(k) or (TYB.get(pk) if pk else None) or TYB.get('fam:'+c['f']);ex=EXP.get(k) or (EXP.get(pk,{}) if pk else {});cls=ex.get('cls') or CLS.get(c['f'])
     parts=['📌 티야방('+tb[0]+'): '+tb[1]] if tb else []
-    if cls: parts.append('🎓 올해 수업 기준: '+cls)
+    nice=NICE.get(k) or (NICE.get(pk) if pk else None)
+    if nice: parts.append('🎓 올해 수업 기준 해설\n'+nice)
+    elif cls: parts.append('🎓 올해 수업 기준: '+cls)
     parts.append('📚 학습지 해설: '+ex['wb'] if ex.get('wb') else '📚 학습지 해설 요약: '+c['basis'])
     sec,prof=secof(c['sec'])
     cn=cfnote(c['cf'],prof)
