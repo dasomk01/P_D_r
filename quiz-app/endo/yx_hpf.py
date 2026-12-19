@@ -3,10 +3,10 @@
 NR=('선지 원문 복원 안 됨(학습지 빈칸)','w')
 _APO_TX=('정답 – apoplexy는 즉각 평가와 glucocorticoid 치료가 중요(06 p.10)','c')
 _DIU_COR=('정답 – 코르티솔은 수면 시작 시 감소, 잠에서 깰 때 최고(학습지; 올해 12/11 분비 p.5 – y_gen 기록)','c')
-_DIU_MEL=('틀림 – 멜라토닌은 밤에 생산, 햇빛에 중단(올해 강의엔 없음)','w')
+_DIU_MEL=('틀림 – 멜라토닌은 밤에 생산, 햇빛에 중단(학습지). 올해 강의엔 아민 호르몬 예(역사 p.5–6)로만, 분비 리듬은 없음','w')
 _DIU_PRL=('틀림 – 프로락틴은 밤중, 수면 시작 직후 최고(학습지; 12/11 분비 p.11 수면이 PRL 증가)','c')
 _DIU_GH=('틀림 – 성장호르몬은 수면 첫 2시간 surge(학습지; 12/11 분비 p.5 서파수면)','c')
-_DIU_TSH=('틀림 – TSH는 수면 시작 시 감소(학습지)','w')
+_DIU_TSH=('틀림 – TSH는 수면 시작 시 감소(학습지). 12/11 분비 p.11은 「TSH shows circadian variation」까지만','w')
 X = {
 ('hpf-cause',2025,'객43'):[
   ('정답 – Vascular causes: pituitary apoplexy, postpartum pituitary necrosis(06 p.9)','c'),
@@ -73,7 +73,7 @@ X = {
   ('optic chiasm 압박은 시야반맹(06 p.3·6, STT 18:15)','c'),
   ('시상하부 – 식욕·체온 등 항상성(06 p.8), 안근마비와 무관','c'),
   ('정답 – cavernous sinus 안 oculomotor·trochlear·trigeminal nerve(06 p.6 그림, STT 19:15)','c'),
-  ('전두엽 – 강의록 그림에 없음','k')],
+  ('전두엽 – personality disorder·anosmia(선종 p.8 TABLE 392-1), 안근마비와 무관','c')],
 ('hpf-apo',2018,'객8'):[
   ('맞음 – glucocorticoid 치료(06 p.10)','c'),
   ('정답(틀린 설명) – 안과 정상·의식 명료면 보존적 치료(06 p.10)','c'),
@@ -105,14 +105,14 @@ X = {
   ('LH – GnRH test(06 p.17 표)','c'),
   ('Prolactin – TRH test(06 p.16 표)','c')],
 ('hpf-fb',2016,'객1'):[
-  ('정답 – 렙틴–시상하부는 뇌하수체를 거치지 않음(학습지; 06 p.8 시상하부 식욕 조절)','w'),
+  ('정답 – 렙틴은 지방 → 시상하부 직접(비만 p.7·STT 12/17 1교시 10:48)','c'),
   ('IGF-1 → somatotrope 억제(06 p.4 표)','c'),
   ('glucocorticoid → corticotrope 억제(06 p.4 표)','c'),
   ('sex steroids → gonadotrope 억제(06 p.4 표)','c'),
   ('T3·T4 → thyrotrope 되먹임(06 p.4 표)','c')],
 ('hpf-sheehan',2016,'객2'):[
-  ('정답 – 전해질·T3·FT4 정상, 낮은 TSH·cortisol은 뇌하수체 결핍 자체 → 현 보충 유지(학습지)','w'),
-  ('FT4·T3 정상 – 감량 근거 없음(중추성에선 TSH로 용량 판단 안 함)','k'),
+  ('정답 – FT4 정상이면 유지: 중추성은 TSH 말고 free T4로 조절(저하증 p.22)','c'),
+  ('감량 근거 없음 – 「Monitor free T4 rather than TSH」(저하증 p.22), FT4 정상','c'),
   ('증상·전해질 정상 – 증량 근거 없음(수술 때는 스트레스 용량 조절, 06 p.19)','c'),
   ('새 증상 없어 영상 불필요','k'),
   ('이미 진단된 결핍 – 자극검사 불필요','k')],
@@ -121,7 +121,7 @@ X = {
   ('틀림 – ACTH는 가장 늦게(06 p.9·15)','c'),
   ('정답 – GH → FSH/LH → TSH → ACTH(06 p.9)','c'),
   ('틀림 – TSH·ACTH는 늦게(06 p.15)','c'),
-  ('틀림 – 학습지 「답이라고 적어놓은 함정」','w')],
+  ('틀림 – GH가 가장 먼저, ACTH가 마지막(06 p.9, 저하증 p.3)','c')],
 ('hpf-rep',2015,'객20'):[
   ('병행이 아니라 glucocorticoid 우선(06 p.19)','c'),
   ('GH는 「적절한 환자에서」 – 필수 아님(06 p.19)','c'),
@@ -130,7 +130,7 @@ X = {
   ('ACTH 결핍은 mineralocorticoid 비교적 보존(06 p.15) – 필수 아님','c')],
 ('hpf-sheehan',2014,'객12'):[
   ('levothyroxine보다 glucocorticoid 먼저(06 p.19)','c'),
-  ('바소프레신 – 후엽 결핍 증상 없음, Sheehan에서 후엽은 드묾(학습지)','w'),
+  ('바소프레신 – AVP 결핍은 다뇨·다음(저하증 p.22), 이 환자엔 없음','c'),
   ('정답 – cortisol 1.08로 낮음 → glucocorticoid 먼저(06 p.19)','c'),
   ('성호르몬은 나중(06 p.19)','c'),
   ('ACTH 결핍은 mineralocorticoid 비교적 보존(06 p.15) – fludrocortisone 불필요','c')],
@@ -155,7 +155,7 @@ X = {
 ('hpf-empty',2013,'객27'):[
   ('틀림 – 다산·비만 환자에서 흔함(학습지)','w'),
   ('틀림 – 수술 불필요, 대부분 기능 정상(06 p.11)','c'),
-  ('틀림 – 안심시키고 결핍 증상에 따라 치료(학습지)','w'),
+  ('틀림 – 안심시키고 결핍 증상에 따라 치료(학습지). 06 p.11은 대부분 기능 정상·일부 서서히 저하까지만','w'),
   ('정답 – 일부에서 hypopituitarism이 서서히(06 p.11)','c'),
   ('틀림 – sella는 CSF로 채워짐(06 p.11)','c')],
 ('hpf-diurnal',2012,'객21'):[_DIU_COR,_DIU_GH,_DIU_PRL,_DIU_MEL,_DIU_TSH],
@@ -169,12 +169,12 @@ X = {
 ('hpf-test',2011,'객42'):[
   ('황체형성호르몬 – GnRH test(06 p.17 표)','c'),
   ('FSH – GnRH test(06 p.17 표)','c'),
-  ('프로락틴 – TRH test(06 p.16 표); 저혈당 스트레스로도 오를 수 있으나 ITT 평가 대상 아님','k'),
+  ('프로락틴 – TRH test로 평가(06 p.16 표), ITT는 GH·ACTH(06 p.17)','c'),
   ('정답 – ITT는 ACTH–cortisol·GH 평가(06 p.17)','c'),
   ('TSH – TRH test(06 p.17 표)','c')],
 ('hpf-rep',2011,'객43'):[
   ('틀림 – TSH(갑상선 호르몬)보다 ACTH(glucocorticoid) 먼저(06 p.19)','c'),
-  ('정답 – ACTH(glucocorticoid) 먼저, 이어 TSH(06 p.19); 성·GH 순서는 학습지','w'),
+  ('정답 – 결핍 순서의 반대로 보충(STT 12/14 3교시 46:15), ACTH 교정 뒤 GH(저하증 p.18)','c'),
   ('틀림 – 결핍 순서이지 보충 순서 아님(06 p.9)','c'),
   ('틀림 – 결핍 순서(06 p.9)','c'),
   ('틀림 – TSH가 ACTH 바로 뒤여야(06 p.19)','c')],
