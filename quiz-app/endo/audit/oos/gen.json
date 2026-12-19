@@ -17,6 +17,7 @@
  {"fam":"gen-dyn","act":"keep","evidence":"분비 강의록 p.4·14–15, 소개 p.17 · STT 12/11 4교시 약 38:22–43:00 「중요한 개념」"},
  {"fam":"gen-fbsig","act":"keep","evidence":"분비 강의록 p.4(nonhormonal physiological signals)·p.12–14 · STT 12/11 4교시 약 06:14–09:09"},
  {"fam":"gen-axis","act":"keep","evidence":"분비 강의록 p.13 그림·p.12 · STT 12/11 4교시 약 32:31–38:22 「중요한 슬라이드니까 잘 보고 이해」"},
- {"fam":"gen-fbnorm","act":"read","evidence":"분비 강의록 p.3(결합단백·청소율), 소개 p.9(이소성·의인성·종양 = 과다 원인) · STT 12/11 4교시 약 02:51·16:40 – 「여성에서 남성호르몬」·「조절자 수용체 이상」 선지는 올해 강의에 없음"},
+ {"fam":"gen-fbnorm","act":"keep","evidence":"분비 강의록 p.3(농도 = 분비율·청소율, 결합단백 변화는 유리 호르몬을 꼭 바꾸지 않음), 소개 p.9(이소성·의인성·종양 = 과다 원인), 기전 p.13(TRβ 변이 RTH – 조절자 수용체 이상)·p.16(SHBG·free hormone) · STT 12/11 4교시 약 02:51·16:40, 3교시 약 21:10·33:40"},
+ {"keys":["y-gen-fbnorm-2014","y-gen-fbnorm-2013","y-gen-fbnorm-2011"],"act":"read","evidence":"정답 선지는 올해 강의에 있음(분비 p.3·기전 p.13) – 오답 선지 「남성에서 여성호르몬」은 옛 강의(학습지)에만 있고 올해 강의엔 없음"},
  {"fam":"gen-tumor","act":"read","evidence":"소개 강의록 p.9(종양 – feedback 결함으로 과잉), 분비 p.13(일차성 기능항진 = 조절호르몬↓) · STT 12/11 4교시 약 14:42 – set point 상승·잘 분화된 종양은 올해 강의에 없음"}
 ]

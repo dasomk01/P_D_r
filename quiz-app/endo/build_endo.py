@@ -299,7 +299,7 @@ print('출제경향 상자',len(SGO),'/',len(_tc),'섹션없음',[s for s in SG 
 print(build(items,'내분비-대사학 문풀','endo-app',D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/endo-app.html'),sg=SGO))
 # 다른 세션이 아티팩트에 직접 올린 변경(git 밖) 보존: audit/live/*.json = {cards:{키:최종 카드}, sg:{섹션:상자}, sgdel:[옛 섹션]} → 완성 HTML에 덮어씀
 _LV=sorted(glob.glob(D+'/audit/live/*.json'))
-if _LV and not os.environ.get('ONLY'):
+if _LV and not os.environ.get('ONLY') and not os.environ.get('NOLIVE'):
   _p=D+'/endo-app.html'; _h=open(_p).read()
   _m=re.search(r'(<script id="data"[^>]*>)(.*?)(</script>)',_h,re.S); _Q=json.loads(_m.group(2))
   _g=re.search(r'(<script id="sgdata"[^>]*>)(.*?)(</script>)',_h,re.S); _G=json.loads(_g.group(2))

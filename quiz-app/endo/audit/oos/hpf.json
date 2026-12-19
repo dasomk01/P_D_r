@@ -10,7 +10,7 @@
  {"fam":"hpf-ghd","act":"keep","evidence":"06 강의록 p.20 TABLE 391-4(Decreased fibrinolytic activity 등) – 12/14 2교시엔 안 읽은 쪽"},
  {"fam":"hpf-fb","act":"keep","evidence":"06 강의록 p.4 표(somatotrope inhibitor IGF-1, corticotrope glucocorticoids, thyrotrope T3·T4, gonadotrope sex steroids)·p.7(표적 호르몬 → 시상하부·뇌하수체 negative feedback)·p.8(시상하부 식욕 조절) · STT 12/14 2교시 약 20:13·22:10. 렙틴–시상하부 되먹임 자체는 06 강의록에 없음"},
  {"fam":"hpf-sheehan","act":"keep","evidence":"06 강의록 p.10(Sheehan: 산후 출혈·저혈압 → 허혈성 괴사 → hypopituitarism)·p.19(ACTH·TSH 결핍 동반 시 glucocorticoid 우선, 스트레스 시 용량 조절) – 12/14 2교시엔 안 읽은 쪽"},
- {"k":"y-hpf-sheehan-2016","act":"read","evidence":"보충 중 환자의 경과관찰 판단(중추성 결핍에서 TSH·cortisol 수치로 보충 적절성을 보지 않음)은 06 강의록에 없음 – p.19 보충 원칙·스트레스 용량 조절만 있음"},
+ {"k":"y-hpf-sheehan-2016","act":"keep","evidence":"정답 ① 경과관찰 근거가 올해 수업에 있음 – 07 「뇌하수체 기능 저하증」(이경애) 강의록 p.22 TSH 결핍(중추성): 「Monitor free T4 rather than TSH to adjust replacement」(FT4 정상이면 TSH 낮아도 감량 안 함), p.20 hydrocortisone 10–20 mg/day 개별화·스트레스(수술) 때 증량, 06 p.19 보충 원칙"},
  {"fam":"hpf-order","act":"keep","evidence":"06 강의록 p.9(GH → FSH/LH → TSH → ACTH 순서)·p.15(TSH·ACTH 결핍은 늦게) – 12/14 2교시엔 안 읽은 쪽"},
  {"fam":"hpf-rep","act":"keep","evidence":"06 강의록 p.19(ACTH와 TSH 결핍 동반 시 adrenal insufficiency 먼저 평가, glucocorticoid 우선) – 성호르몬·GH 순서는 강의록에 없음, 12/14 2교시엔 안 읽은 쪽"},
  {"fam":"hpf-diurnal","act":"keep","evidence":"06 강의록·STT 12/14 2교시엔 없음 – 올해 12/11 4교시 이경애 「호르몬의 분비조절」 p.5(cortisol 이른 아침 최고, GH 서파수면)·p.11(PRL 수면) 내용(y_gen 점검 기록 인용, 이번에 다시 확인하진 않음)"}
