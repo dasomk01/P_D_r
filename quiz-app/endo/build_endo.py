@@ -33,7 +33,7 @@ TOP=gl('top_*.py','TOP')   # {키: 최우선 티야 근거}   # {티야키: 2차
 OVR=gl('area_*.py','OVR')   # {티야키:('티야'|'탈야', 근거)}
 FQ=gll('fq_*.py','FQ')      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
 FIX=gl('fix_choices*.py','FIX')   # 길이로 정답이 티 나지 않게 다시 쓴 선지 {키:[선지5]}
-EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS'); NICE=gl('yexp_*.py','NICE')
+EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS'); NICE=gl('yexp_*.py','NICE'); XP=gl('xp_*.py','XP')   # xp_*.py: 카드 해설 다시 쓰기 {키:{basis,exps}}(선지 원래 순서)
 TYB=opt('tyb','TYB',{})
 IMG=gl('yimg_*.py','IMG'); INOTE=gl('yimg_*.py','NOTE')
 YX=gl('yx_*.py','X')
@@ -136,7 +136,7 @@ def yama():
     if cn: notes=[cn]+notes
     out[c['sec']].append(dict(k=P+k,fam=c['f'],area='야마',prof=prof,sec=sec,meta='근거: '+YSRC[c['sec']],tyb=bool(tb),
       year=c['ys'][0],type='객' if c['ch'] else '주',rep=rep,repyears=' · '.join(y for y in allys if y!=c['ys'][0]) if rep>1 else '',
-      stem=c['stem'],choices=c['ch'],ans=c['ans'],excl=c['excl'],imgs=imgs(k) or (imgs(pk) if pk else []),vis=[],notes=notes,basis='\n\n'.join(parts),exps=yexps(c) or (yexps(p) if p and len(p['ch'])==len(c['ch']) else []),ai='',ymod=c['m']))
+      stem=c['stem'],choices=c['ch'],ans=c['ans'],excl=c['excl'],imgs=imgs(k) or (imgs(pk) if pk else []),vis=[],notes=notes,basis='\n\n'.join(parts),exps=([e[0]+TAG[e[1]] for e in XP[k]['exps']] if k in XP and len(XP[k].get('exps',[]))==len(c['ch']) else None) or yexps(c) or (yexps(p) if p and len(p['ch'])==len(c['ch']) else []),ai='',ymod=c['m']))
   return out
 
 Y=yama()
@@ -151,6 +151,10 @@ def tiya(m):
   for t in M.Q+TQ.get(m,[])+FQ.get(m,[]):
     area,k,stem,ch,ans,basis,exps,src=t[:8]; qn=list(t[8]) if len(t)>8 else []
     ch=FIX.get(k,ch)
+    if k in XP:
+      _x=XP[k]; basis=_x.get('basis',basis)
+      if 'exps' in _x and len(_x['exps'])==len(exps): exps=_x['exps']
+      elif 'exps' in _x: errs.append((k,'XP exps 길이'))
     if area=='형성평가' and not ch:   # 🤍 주관식 형성평가 원문(선지 [] · 정답 0 – 해설 첫머리에 정답, 자가 채점)
       if exps or ans: errs.append((k,'주관식',len(exps),ans))
       tb=TYB.get(k)   # 📌 티야방 연결(수업 예제가 형성평가로 옮겨 온 경우)

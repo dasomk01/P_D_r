@@ -161,3 +161,7 @@ NICE = {
 }
 # 원리 한 줄(3가지 구분)은 해당 카드 끝에 붙임
 NICE = {k: v + '\n\n🧩 ' + _THREE if 'copeptin' in k or 'excl' in k or 'wdt' in k else v for k, v in NICE.items()}
+
+# 12/19 다시 쓰기: audit/xp/outY.json 의 nice 로 교체(강의록 쪽 이미지·STT 재대조, 오류 수정 – 증가율 +188%, AVP 측정 순서, 295 = 정상 상한 등)
+import json as _j, os as _o
+NICE = {_k: _v['nice'] for _k, _v in _j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), 'audit', 'xp', 'outY.json'), encoding='utf-8'))['cards'].items()}
