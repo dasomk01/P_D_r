@@ -29,6 +29,7 @@ def gll(pat,name):   # {모듈:[튜플]} 을 파일끼리 이어 붙임(같은 �
   return o
 TQ=gll('tq_*.py','TQ')   # 추가 티야(티야방 등) {수업 모듈:[튜플]}
 EX2=gl('ex2_*.py','EX2')
+EXB=gl('ex2_*.py','EXB')   # 처음부터 1차·2차 둘 다(설명 그대로)
 TOP=gl('top_*.py','TOP')   # {키: 최우선 티야 근거}   # {티야키: 2차 시험 범위로 옮긴 근거}
 OVR=gl('area_*.py','OVR')   # {티야키:('티야'|'탈야', 근거)}
 FQ=gll('fq_*.py','FQ')      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
@@ -267,6 +268,8 @@ for i in items:
   kk=i['k'][3:] if i['k'].startswith('en-') else i['k']
   if kk in EX2:   # ex2_*.py: 1차 수업에서 나왔지만 교수님이 「2차 시험/다음 주」라고 한 것 → 2차 시험 범위로
     i['ex']=12;i['meta']='📅 1차·2차 둘 다 – 교수님은 2차라고 했지만 혹시 몰라 1차에도 넣음: '+EX2[kk]+(' · '+i['meta'] if i.get('meta') else '')
+  if kk in EXB:
+    i['ex']=12;i['meta']='📅 1차·2차 둘 다 – '+EXB[kk]+(' · '+i['meta'] if i.get('meta') else '')
   if kk in TOP:   # top_*.py: 교수님이 수업 끝에 자기 시험 범위를 짚은 것 → ⭐ 최우선 티야
     i['top']=True
     if i['area']=='탈야': i['area']='티야'
