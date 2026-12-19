@@ -308,6 +308,8 @@ if _LV and not os.environ.get('ONLY') and not os.environ.get('NOLIVE'):
     _o=json.load(open(_f))
     for _i,_q in enumerate(_Q):
       if _q['k'] in _o.get('cards',{}): _Q[_i]=_o['cards'][_q['k']]; _n+=1
+    for _i,_q in enumerate(_Q):   # 옛 섹션 이름에 새로 들어온 카드도 합친 섹션으로
+      if _q['sec'] in _o.get('secmap',{}): _Q[_i]=dict(_q,sec=_o['secmap'][_q['sec']])
     for _s in _o.get('sgdel',[]): _G.pop(_s,None)
     _G.update(_o.get('sg',{}))
     if _o.get('order'):   # 카드 순서도 그쪽 순서대로(새 카드는 빌드 순서상 바로 앞 카드 뒤에)

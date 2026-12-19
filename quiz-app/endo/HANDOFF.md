@@ -88,3 +88,4 @@
 - v35 1797668142-c2e9: 요붕증 카드 65장(s08-01~47·형성평가 5·야마 13) 해설·선지별 해설 전면 재작성(xp_post.py ← audit/xp/out*.json, 강의록 쪽 이미지·STT 재대조). 남은 확인거리 audit/xp/issues.json.
 - v36 1797678767-1609 (12/19 밤): 야마 누락 대조(corpus: scratchpad/corpus/lec – 12/11–12/18 강의록·STT 전문) → 부신 24문항 추가(y_ade3·구역 ade3_hypo/ade3_cush/ade3_mech, audit/ade3_map.md; 알도스테론·우연종 등 17은 12/23 몫, B 5는 보류), 당뇨 amylin 3(y_dmgen). 학습지만 근거(w/k) 선지 전부 재검 → 약 290개 c로. 정답 변경: thy-ait-2015 ①, iem-msud-2015 ②④, gen-class-2012 ①④, ant-gen-2014 []·ant-acro-2012 [], dmgen-amylin-2014 [], ade3 2014객6 ④. 임신당뇨 수치 카드 9장 2차(ex2_dmcls). 메모 40개 답(memo_ans_1219_*). live_1219.json 은 오늘 git 수정과 3-way 병합(build_endo NOLIVE=1 은 오버레이 없이 빌드). terms 「스처」 단어경계.
 - v37 1797679178-9591: 부신 B 5문항 📖 읽기 카드로(y_ade3, audit/oos/ade3.json) – 2385문항.
+- v38 1797679256-567a: 새 쿠싱 카드가 옛 섹션 이름으로 따로 뜨던 것 → live secmap 으로 「12/14·16 · 뇌하수체 선종」에 합침.
