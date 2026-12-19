@@ -34,7 +34,14 @@ TOP=gl('top_*.py','TOP')   # {키: 최우선 티야 근거}   # {티야키: 2차
 OVR=gl('area_*.py','OVR')   # {티야키:('티야'|'탈야', 근거)}
 FQ=gll('fq_*.py','FQ')      # 🤍 형성평가 원문 {수업 모듈:[튜플]}
 FIX=gl('fix_choices*.py','FIX')   # 길이로 정답이 티 나지 않게 다시 쓴 선지 {키:[선지5]}
-EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS'); NICE=gl('yexp_*.py','NICE'); XP=gl('xp_*.py','XP')   # xp_*.py: 카드 해설 다시 쓰기 {키:{basis,exps}}(선지 원래 순서)
+EXP=gl('yexp_*.py','EXP'); CLS=gl('yexp_*.py','CLS'); NICE=gl('yexp_*.py','NICE');
+# 📖 읽기 쉬운 「올해 수업 기준」(easy_*.py, 12/20 사용자 요청): 같은 키면 원문 대신 이걸 보여 줌
+EZC=gl('easy_*.py','EASY_CLS'); EZE=gl('easy_*.py','EASY_EXP'); EZN=gl('easy_*.py','EASY_NICE')
+CLS.update(EZC); NICE.update(EZN)
+for _k,_v in EZE.items():
+  if _k in EXP: EXP[_k]=dict(EXP[_k],cls=_v)
+EZK={_k.replace('en-','',1) if _k.startswith('en-') else _k:_v for _k,_v in gl('easy_*.py','EASY_CARD').items()}   # 카드별·선지별 쉬운 해설(최우선)
+XP=gl('xp_*.py','XP'); print('쉬운 해설',len(EZC),len(EZE),len(EZN),'카드별',len(EZK))   # xp_*.py: 카드 해설 다시 쓰기 {키:{basis,exps}}(선지 원래 순서)
 TYB=opt('tyb','TYB',{})
 IMG=gl('yimg_*.py','IMG'); INOTE=gl('yimg_*.py','NOTE')
 YX=gl('yx_*.py','X')
@@ -129,7 +136,9 @@ def yama():
     tb=TYB.get(k) or (TYB.get(pk) if pk else None) or TYB.get('fam:'+c['f']);ex=EXP.get(k) or (EXP.get(pk,{}) if pk else {});cls=ex.get('cls') or CLS.get(c['f'])
     parts=['📌 티야방('+tb[0]+'): '+tb[1]] if tb else []
     nice=NICE.get(k) or (NICE.get(pk) if pk else None)
-    if nice: parts.append('🎓 올해 수업 기준 해설\n'+nice)
+    ezk=EZK.get(k)   # 선지가 카드마다 달라 부모 것으로 대신하지 않음
+    if ezk: parts.append('🎓 올해 수업 기준 (선지별)\n'+ezk.strip())
+    elif nice: parts.append('🎓 올해 수업 기준 해설\n'+nice)
     elif cls: parts.append('🎓 올해 수업 기준: '+cls)
     parts.append('📚 학습지 해설: '+ex['wb'] if ex.get('wb') else '📚 학습지 해설 요약: '+c['basis'])
     sec,prof=secof(c['sec'])
@@ -312,7 +321,10 @@ if _LV and not os.environ.get('ONLY') and not os.environ.get('NOLIVE'):
     for _i,_q in enumerate(_Q):
       if _q['k'] in _o.get('cards',{}):   # 메모 답(💬)은 지금 빌드 것으로(live 카드가 옛 메모 답을 들고 있어도 최신 답이 보이게)
         _lv=dict(_o['cards'][_q['k']]); _mm=[x for x in _q.get('notes',[]) if x.startswith('💬 메모 답')]
-        _lv['notes']=[x for x in _lv.get('notes',[]) if not x.startswith('💬 메모 답')]+_mm; _Q[_i]=_lv; _n+=1
+        _lv['notes']=[x for x in _lv.get('notes',[]) if not x.startswith('💬 메모 답')]+_mm; _rb=re.compile(r'🎓 올해 수업 기준.*?(?=\n\n📚 학습지 해설|\Z)',re.S)   # 🎓 칸은 지금 빌드 것(쉬운 해설)으로
+        _nb=_rb.search(_q.get('basis','')); _ob=_rb.search(_lv.get('basis',''))
+        if _nb and _ob and (_q['k'][3:] in EZK or _q['k'][3:] in EZE or _q['k'][3:] in EZN or _q.get('fam') in EZC): _lv['basis']=_lv['basis'][:_ob.start()]+_nb.group(0)+_lv['basis'][_ob.end():]
+        _Q[_i]=_lv; _n+=1
     for _i,_q in enumerate(_Q):   # 옛 섹션 이름에 새로 들어온 카드도 합친 섹션으로
       if _q['sec'] in _o.get('secmap',{}): _Q[_i]=dict(_q,sec=_o['secmap'][_q['sec']])
     for _s in _o.get('sgdel',[]): _G.pop(_s,None)
@@ -338,6 +350,8 @@ _p=D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') e
 _m=re.search(r'(<script id="data"[^>]*>)(.*?)(</script>)',_h,re.S); _Q=json.loads(_m.group(2)); _n=0
 for _q in _Q:
   if _q.get('prof')=='진흥용' and '당뇨' in _q.get('sec','') and _q.get('area')=='야마': _q['fl']=dict(_q.get('fl') or {},nost=1)   # 진흥용 당뇨 야마만 정답률에서 뺌(12/19 사용자)
+  if _q.get('area')=='야마' and _q.get('basis'):   # 「 / 」 나열은 줄바꿈으로(12/19 사용자: 슬래시는 줄글 같아 안 읽힘)
+    _q['basis']='\n\n'.join(('\n• '.join(_p2.split(' / ')) if _p2.startswith(('📌','📚')) else _p2) for _p2 in _q['basis'].split('\n\n'))
   _kk=_q['k'][3:] if _q['k'].startswith('en-') else _q['k']
   if _kk in CHG:
     _q['fl']=dict(_q.get('fl') or {},chg=1); _q['notes']=['🔁 12/19 변경 – '+CHG[_kk]]+[n for n in _q.get('notes',[]) if not n.startswith('🔁 12/19 변경')]; _n+=1
