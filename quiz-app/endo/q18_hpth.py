@@ -123,7 +123,7 @@ Q = [
  L9+' p.13 · '+S+' 약 43:45'),
 ('탈야','s18-23','수술하지 않는 일차성 부갑상선기능항진증에서 혈청 칼슘과 PTH를 함께 낮추는 약은?',
  ['Cinacalcet','Bisphosphonate','Calcitriol','Thiazide 이뇨제','Estrogen'],1,
- 'Cinacalcet(calcimimetic)은 PTH 분비를 줄이고 칼슘을 낮춘다. 강의록 19번 p.14 4) Medical Management: bisphosphonate – serum calcium level 변화 없이 bone density 증가 / calcimimetics(cinacalcet) – lower PTH secretion, lower calcium. 교수님(STT 약 44:12): 수술하지 않는 환자는 medical management로 관리한다는 정도를 알아 두라(강조 없음).',
+ 'Cinacalcet(calcimimetic)은 PTH 분비를 줄이고 칼슘을 낮춘다. 강의록 19번 p.14 4) Medical Management: bisphosphonate – serum calcium level 변화 없이 bone density 증가 / calcimimetics(cinacalcet) – lower PTH secretion, lower calcium. 교수님(12/16 STT 약 44:12): 수술하지 않는 환자는 medical management로 관리. 다음 날(12/17 3교시 STT 약 05:04–06:01) 다시 짚으며 bisphosphonate는 혈청 칼슘이 아니라 뼈를 겨냥, calcimimetics는 PTH 분비를 줄여 칼슘을 낮춘다 – 「차이점을 알고 넘어가면 좋겠어요」.',
  ['정답 – lower PTH, lower calcium(p.14).','칼슘 변화 없이 골밀도만 증가(p.14).','활성형 비타민 D – 칼슘을 올리는 쪽.','티아지드는 고칼슘혈증 원인(18번 p.11).','강의록 medical management에 없음.'],
  L9+' p.14 · '+S+' 약 44:12'),
 ('탈야','s18-24','수술하지 않는 일차성 부갑상선기능항진증의 추적 권고(강의록 TABLE 422-3)로 옳은 것은?',
