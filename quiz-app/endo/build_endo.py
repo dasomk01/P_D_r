@@ -266,7 +266,7 @@ for i in items:
   if not i['ex']: noex.add(i.get('sec',''))
   kk=i['k'][3:] if i['k'].startswith('en-') else i['k']
   if kk in EX2:   # ex2_*.py: 1차 수업에서 나왔지만 교수님이 「2차 시험/다음 주」라고 한 것 → 2차 시험 범위로
-    i['ex']=2;i['meta']='📅 2차 시험 범위 – '+EX2[kk]+(' · '+i['meta'] if i.get('meta') else '')
+    i['ex']=12;i['meta']='📅 1차·2차 둘 다 – 교수님은 2차라고 했지만 혹시 몰라 1차에도 넣음: '+EX2[kk]+(' · '+i['meta'] if i.get('meta') else '')
   if kk in TOP:   # top_*.py: 교수님이 수업 끝에 자기 시험 범위를 짚은 것 → ⭐ 최우선 티야
     i['top']=True
     if i['area']=='탈야': i['area']='티야'
@@ -318,9 +318,22 @@ if _LV and not os.environ.get('ONLY') and not os.environ.get('NOLIVE'):
         if _q['k'] in _pos: _last=_pos[_q['k']]; _key[_q['k']]=(_last,0)
         else: _key[_q['k']]=(_last,_i+1)
       _Q.sort(key=lambda q:_key[q['k']])
+  _so={}   # 섹션 순서는 빌드(수업) 순서대로 – live 순서 때문에 옮긴 카드 섹션이 앞에 끼지 않게
+  for _q in json.loads(_m.group(2)): _so.setdefault(_o.get('secmap',{}).get(_q['sec'],_q['sec']),len(_so))
+  _Q=[q for _,q in sorted(enumerate(_Q),key=lambda t:(_so.get(t[1]['sec'],9e9),t[0]))]
   _G={k:_G[k] for k in sorted(_G,key=lambda s:[i for i,q in enumerate(_Q) if q['sec']==s][:1] or [9e9])}
   _js=lambda x:json.dumps(x,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
   _h=_h[:_m.start(2)]+_js(_Q)+_h[_m.end(2):]
   _g=re.search(r'(<script id="sgdata"[^>]*>)(.*?)(</script>)',_h,re.S)
   _h=_h[:_g.start(2)]+_js(_G)+_h[_g.end(2):]
   open(_p,'w').write(_h); print('live 덮어쓰기',_n,'카드')
+# 🔁 chg_*.py {키:설명}: 바뀐 문제 표시(live 덮어쓰기 뒤에 붙임) → 앱 「🔁 박지현·진흥용 변경」 버튼
+CHG=gl('chg_*.py','CHG')
+_p=D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/endo-app.html'); _h=open(_p).read()
+_m=re.search(r'(<script id="data"[^>]*>)(.*?)(</script>)',_h,re.S); _Q=json.loads(_m.group(2)); _n=0
+for _q in _Q:
+  _kk=_q['k'][3:] if _q['k'].startswith('en-') else _q['k']
+  if _kk in CHG:
+    _q['fl']=dict(_q.get('fl') or {},chg=1); _q['notes']=['🔁 12/19 변경 – '+CHG[_kk]]+[n for n in _q.get('notes',[]) if not n.startswith('🔁 12/19 변경')]; _n+=1
+_h=_h[:_m.start(2)]+json.dumps(_Q,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+_h[_m.end(2):]
+open(_p,'w').write(_h); print('🔁 변경 표시',_n,'/',len(CHG))
