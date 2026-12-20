@@ -111,7 +111,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 <div class="wrap">
   <h1 id="ttl">내분비-대사학 문풀</h1>
   <div class="stats" id="stats"></div>
-  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/21 00:45</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
+  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/21 02:36</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
   <div class="grid">
     <select id="fEx" aria-label="시험 범위"><option value="">시험 전체</option><option value="1">1차 시험 (12/21)</option><option value="2">2차 시험 (12/29)</option></select>
     <select id="fProf" aria-label="교수"></select>
@@ -148,6 +148,8 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 (function(){
 var APP='endo-app';
 var Q=JSON.parse(document.getElementById('data').textContent);
+/* 트래커(마인드맵) 순서로 섹션·문제 정렬 */
+var TRK=["내분비대사학 소개", "호르몬의 발견과 역사", "호르몬의 구조와 작용기전", "호르몬의 분비조절", "시상하부와 뇌하수체 기능", "뇌하수체 기능저하증", "뇌하수체 선종", "뇌하수체질환의 외과적치료", "성장장애", "뇌하수체 후엽질환", "갑상선질환 총론", "갑상선기능항진증", "갑상선염", "소아 갑상선", "갑상선종양 Ⅰ", "갑상선종양 Ⅱ", "갑상선 및 부갑상선질환의 외과적치료", "칼슘과 무기인대사", "부갑상선 기능항진증", "칼슘결핍", "골다공증", "비만 및 대사증후군 Ⅰ", "비만 및 대사증후군 Ⅱ", "이상지질혈증 Ⅰ", "이상지질혈증 Ⅱ", "선천 대사질환", "당뇨병 총론", "당뇨병 분류"];(function(){function ix(s){s=s||'';for(var i=0;i<TRK.length;i++)if(s.indexOf(TRK[i])>=0)return i;return 99}Q.forEach(function(q,i){q._o=i;q._t=ix(q.sec)});Q.sort(function(x,y){return x._t-y._t||x._o-y._o})})();
 var SG={};try{SG=JSON.parse(document.getElementById('sgdata').textContent)||{}}catch(e){}
 var IMS=[];try{IMS=JSON.parse(document.getElementById('imgdata').textContent)||[]}catch(e){}
 Q.forEach(function(q){q.imgs=(q.imgs||[]).map(function(s){return s.charAt(0)==='#'?(IMS[+s.slice(1)]||''):s})});
@@ -352,7 +354,7 @@ function merge(o){if(o&&o.x&&(o.x.t||0)>(S.x.t||0)){S.x=JSON.parse(JSON.stringif
 var DB=null,UID=null,pt=null,dirty=false,busy=false,again=false,fails=0;
 // 진단 기록: 최근 40개 동작을 st/<UID>~log 에 남겨 Claude가 읽을 수 있게(오답노트 빼기 문제 추적)
 var DBG=[];function dlog(m){DBG.push(new Date().toISOString().slice(11,19)+' '+m);if(DBG.length>40)DBG.shift()}
-function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/21 00:45',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
+function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/21 02:36',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
 function changed(){lsSet(LK,S);dirty=true;clearTimeout(pt);pt=setTimeout(push,2500)}
 // 메모는 문서 하나에 256KB까지라 4개 문서로 나눠 저장(memo/UID, memo/UID~1~3). 기록(st)은 한 문서.
 var MB=4;function mdoc(i){return 'memo/'+UID+(i?'~'+i:'')}
