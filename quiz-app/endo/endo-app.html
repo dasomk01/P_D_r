@@ -111,7 +111,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 <div class="wrap">
   <h1 id="ttl">내분비-대사학 문풀</h1>
   <div class="stats" id="stats"></div>
-  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/20 14:30</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
+  <div class="sync" id="sync">이 기기에 저장 중</div><div class="sync" id="ver">앱 버전 12/21 00:45</div><div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg,#fff);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50"></div>
   <div class="grid">
     <select id="fEx" aria-label="시험 범위"><option value="">시험 전체</option><option value="1">1차 시험 (12/21)</option><option value="2">2차 시험 (12/29)</option></select>
     <select id="fProf" aria-label="교수"></select>
@@ -127,7 +127,7 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
   </div>
   <div style="margin-top:8px"><input type="search" id="fQ" placeholder="검색 (지문·정답·연도 예: 2023 객12)" aria-label="검색"></div>
   <div class="chips" id="chips">
-    <button class="chip" data-v="">전체</button><button class="chip" data-v="new">안 푼 것</button><button class="chip" data-v="wrong">오답노트</button><button class="chip" data-v="conf">헷갈림</button><button class="chip" data-v="memo">메모 있음</button><button class="chip" data-v="chg">🔁 박지현·진흥용 변경</button><button class="chip" data-v="top">⭐ 최우선 티야</button><button class="chip" data-v="yh6">🎯 윤현조 티야 기출</button><button class="chip" data-v="fh">🤍💜 형성평가</button><button class="chip" data-v="fv">🤍 형성평가 변형</button><button class="chip" id="y3" aria-pressed="false">📅 최근 3개년 기출</button><button class="chip" data-v="fam">🔁 비슷한 문제 합쳐 보기</button><button class="chip" id="oosx" aria-pressed="false">🚫 범위외 빼기</button><button class="chip" id="shuf" aria-pressed="false">섞기</button><button class="chip" id="rec" aria-pressed="false">🕒 최근순</button><button class="chip" id="rvAll" aria-pressed="false">👀 정답 다 보기</button>
+    <button class="chip" data-v="">전체</button><button class="chip" data-v="new">안 푼 것</button><button class="chip" data-v="wrong">오답노트</button><button class="chip" data-v="conf">헷갈림</button><button class="chip" data-v="memo">메모 있음</button><button class="chip" data-v="chg">🔁 박지현·진흥용 변경</button><button class="chip" data-v="top">⭐ 최우선 티야</button><button class="chip" data-v="yh6">🎯 윤현조 티야 기출</button><button class="chip" data-v="mix">🧭 3개년+올해교수 기출+오답</button><button class="chip" data-v="fh">🤍💜 형성평가</button><button class="chip" data-v="fv">🤍 형성평가 변형</button><button class="chip" id="y3" aria-pressed="false">📅 최근 3개년 기출</button><button class="chip" data-v="fam">🔁 비슷한 문제 합쳐 보기</button><button class="chip" id="oosx" aria-pressed="false">🚫 범위외 빼기</button><button class="chip" id="shuf" aria-pressed="false">섞기</button><button class="chip" id="rec" aria-pressed="false">🕒 최근순</button><button class="chip" id="rvAll" aria-pressed="false">👀 정답 다 보기</button>
   </div>
   <div class="tools">
     <button class="btn" id="bSync">기록 새로고침</button><button class="btn" id="bBak">기록 백업</button><button class="btn" id="bRes">백업 불러오기</button><button class="btn" id="bExpF">지금 보는 범위만 내보내기</button><button class="btn" id="bExp">오답·헷갈림·메모 내보내기(전체)</button>
@@ -187,6 +187,7 @@ function memoOf(k){var m=S.m[k];return m&&m.x?m.x:''}
 // 같은 묶음(킹야·킹킹야에서 선지·문장이 조금 달라 따로 둔 카드)을 한 장으로 모아 보기
 var FAM={};Q.forEach(function(q){if(q.fam)(FAM[q.fam]=FAM[q.fam]||[]).push(q)});
 // 📅 최근 3개년 기출(사용자 12/9) – 야마 중 출제·반복 연도에 2023 이후가 하나라도 있으면(2024 기출 자료는 없음)
+function isOwnY(q){if(q.area!=='야마'||!q.prof)return false;var n=q.notes||[];for(var i=0;i<n.length;i++)if(n[i].indexOf('✍️ 출제')===0&&n[i].split('—')[0].indexOf(q.prof)>=0)return true;return false}
 function isY3(q){if(q.area!=='야마')return false;var m=((q.year||'')+' '+(q.repyears||'')).match(/20\d\d/g)||[];for(var i=0;i<m.length;i++)if(+m[i]>=2023)return true;return false}
 function famRep(f){var a=FAM[f];if(F.y3)for(var i=0;i<a.length;i++)if(isY3(a[i]))return a[i];return a[0]}
 function pass(q){var k=q.k,f=S.f[k]||{},a=S.a[k];
@@ -195,7 +196,7 @@ function pass(q){var k=q.k,f=S.f[k]||{},a=S.a[k];
   var fl=q.fl||{};if(F.oosx&&(fl.oos||f.oos))return false;if(F.y3&&!isY3(q))return false;
   switch(F.st){case'inscope':if(fl.oos||f.oos)return false;break;case'tyb':if(!fl.tyb)return false;break;case'nowarn':if(fl.warn)return false;break;case'chk':if(!fl.chk)return false;break;case'inc':if(!fl.inc)return false;break;case'ydiff':if(!fl.ydiff)return false;break;
     case'img':if(!q.imgs||!q.imgs.length)return false;break;case'noimg':if(q.imgs&&q.imgs.length)return false;break;case'myerr':if(!f.err)return false;break;case'myoos':if(!f.oos)return false;break}
-  switch(F.chip){case'new':if(solved(a)||(q.fl&&q.fl.rd))return false;break;case'wrong':if(!inWrong(k))return false;break;case'conf':if(!f.conf)return false;break;case'memo':if(!memoOf(k))return false;break;case'fh':if(!(q.fl&&q.fl.fh))return false;break;case'chg':if(!(q.fl&&q.fl.chg))return false;break;case'top':if(!(q.fl&&q.fl.top))return false;break;case'yh6':if(!(q.fl&&q.fl.yh6))return false;break;case'fv':if(!(q.fl&&q.fl.fv))return false;break;case'fam':if(q.fam&&famRep(q.fam)!==q)return false;break}
+  switch(F.chip){case'new':if(solved(a)||(q.fl&&q.fl.rd))return false;break;case'wrong':if(!inWrong(k))return false;break;case'conf':if(!f.conf)return false;break;case'memo':if(!memoOf(k))return false;break;case'fh':if(!(q.fl&&q.fl.fh))return false;break;case'chg':if(!(q.fl&&q.fl.chg))return false;break;case'top':if(!(q.fl&&q.fl.top))return false;break;case'yh6':if(!(q.fl&&q.fl.yh6))return false;break;case'mix':if(!((q.area==='야마'&&(isY3(q)||isOwnY(q)))||inWrong(k)||f.conf||memoOf(k)))return false;break;case'fv':if(!(q.fl&&q.fl.fv))return false;break;case'fam':if(q.fam&&famRep(q.fam)!==q)return false;break}
   if(F.q){var t=(q.year+' '+q.meta+' '+q.stem+' '+q.choices.join(' ')+' '+q.ans.map(function(n){return q.choices[n-1]||''}).join(' ')+' '+q.sec+' '+(q.notes||[]).join(' ')+' '+memoOf(k)).toLowerCase();
     var ws=F.q.toLowerCase().split(/\s+/).filter(Boolean);for(var i=0;i<ws.length;i++)if(t.indexOf(ws[i])<0)return false}
   return true}
@@ -351,7 +352,7 @@ function merge(o){if(o&&o.x&&(o.x.t||0)>(S.x.t||0)){S.x=JSON.parse(JSON.stringif
 var DB=null,UID=null,pt=null,dirty=false,busy=false,again=false,fails=0;
 // 진단 기록: 최근 40개 동작을 st/<UID>~log 에 남겨 Claude가 읽을 수 있게(오답노트 빼기 문제 추적)
 var DBG=[];function dlog(m){DBG.push(new Date().toISOString().slice(11,19)+' '+m);if(DBG.length>40)DBG.shift()}
-function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/20 14:30',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
+function dflush(){if(!DB||!UID)return;DB.doc('st/'+UID+'~log').set({v:'12/21 00:45',ua:navigator.userAgent.slice(0,120),log:DBG.slice()}).catch(function(){})}
 function changed(){lsSet(LK,S);dirty=true;clearTimeout(pt);pt=setTimeout(push,2500)}
 // 메모는 문서 하나에 256KB까지라 4개 문서로 나눠 저장(memo/UID, memo/UID~1~3). 기록(st)은 한 문서.
 var MB=4;function mdoc(i){return 'memo/'+UID+(i?'~'+i:'')}
