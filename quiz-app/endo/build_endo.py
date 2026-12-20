@@ -345,15 +345,17 @@ if _LV and not os.environ.get('ONLY') and not os.environ.get('NOLIVE'):
   _h=_h[:_g.start(2)]+_js(_G)+_h[_g.end(2):]
   open(_p,'w').write(_h); print('live 덮어쓰기',_n,'카드')
 # 🔁 chg_*.py {키:설명}: 바뀐 문제 표시(live 덮어쓰기 뒤에 붙임) → 앱 「🔁 박지현·진흥용 변경」 버튼
-CHG=gl('chg_*.py','CHG')
+CHG=gl('chg_*.py','CHG'); YH6=gl('yh6_*.py','YH6')
 _p=D+('/test-app.html' if os.environ.get('ONLY') and not os.environ.get('PUB') else '/endo-app.html'); _h=open(_p).read()
 _m=re.search(r'(<script id="data"[^>]*>)(.*?)(</script>)',_h,re.S); _Q=json.loads(_m.group(2)); _n=0
 for _q in _Q:
   if _q.get('prof')=='진흥용' and '당뇨' in _q.get('sec','') and _q.get('area')=='야마': _q['fl']=dict(_q.get('fl') or {},nost=1)   # 진흥용 당뇨 야마만 정답률에서 뺌(12/19 사용자)
   if _q.get('area')=='야마' and _q.get('basis'):   # 「 / 」 나열은 줄바꿈으로(12/19 사용자: 슬래시는 줄글 같아 안 읽힘)
     _q['basis']='\n\n'.join(('\n• '.join(_p2.split(' / ')) if _p2.startswith(('📌','📚')) else _p2) for _p2 in _q['basis'].split('\n\n'))
+  if _q.get('area')=='야마' and _q.get('prof')=='윤현조' and _q.get('fam') in YH6:   # 🎯 윤현조 티야 6문제 관련 기출(12/20 사용자)
+    _q['fl']=dict(_q.get('fl') or {},yh6=1); _q['notes']=['🎯 윤현조 티야 '+YH6[_q['fam']]+' – STT 12/16 6교시 20:17–24:15 「시험 문제 알려드릴게요」']+[n for n in _q.get('notes',[]) if not n.startswith('🎯 윤현조 티야')]
   _kk=_q['k'][3:] if _q['k'].startswith('en-') else _q['k']
   if _kk in CHG:
     _q['fl']=dict(_q.get('fl') or {},chg=1); _q['notes']=['🔁 12/19 변경 – '+CHG[_kk]]+[n for n in _q.get('notes',[]) if not n.startswith('🔁 12/19 변경')]; _n+=1
 _h=_h[:_m.start(2)]+json.dumps(_Q,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+_h[_m.end(2):]
-open(_p,'w').write(_h); print('🔁 변경 표시',_n,'/',len(CHG),'· 정답률 제외(진흥용 당뇨)',sum(1 for q in _Q if (q.get('fl') or {}).get('nost')))
+open(_p,'w').write(_h); print('🎯 윤현조 티야 기출',sum(1 for q in _Q if (q.get('fl') or {}).get('yh6')),'· 🔁 변경 표시',_n,'/',len(CHG),'· 정답률 제외(진흥용 당뇨)',sum(1 for q in _Q if (q.get('fl') or {}).get('nost')))
