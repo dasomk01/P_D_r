@@ -183,7 +183,8 @@ function syncCtl(){$('fEx').value=F.ex;$('fProf').value=F.prof;secOpts();$('fSec
 function solved(a){return !!(a&&(a.c!=null||a.self))}
 // 오답노트 = 틀린 적 있음 또는 🟡헷갈림 (빼기 누르면 제외)
 function sesT(){var ts=[];['a','f','m'].forEach(function(x){for(var k in S[x]){var t=S[x][k]&&S[x][k].t;if(t)ts.push(t)}});ts.sort(function(a,b){return a-b});var s=ts[0]||0;for(var i=1;i<ts.length;i++)if(ts[i]-ts[i-1]>4*3600e3)s=ts[i];return s}
-var SEST=0;function inSes(k){var a=S.a[k],f=S.f[k],m=S.m[k];if(a&&((a.wt||(a.ok===false?a.t:0))>=SEST))return true;if(f&&f.conf&&(f.t||0)>=SEST)return true;if(m&&m.x&&m.x.trim()&&(m.t||0)>=SEST)return true;return false}
+var SESPIN={};['en-y-lipid-sec-2025','en-y-lipid-sec-2023','en-y-lipid-sec-2022','en-y-lipid-sec-2021','en-y-lipid-sec-2020','en-y-lipid-sec-2019','en-y-lipid-sec-2018','en-y-lipid-sec-2017','en-y-lipid-sec-2016','en-y-lipid-sec-2015','en-y-lipid-sec-2013','en-y-lipid-sec-2012','en-s25-28','en-s25-29','en-s25-30','en-s25-31','en-s25-32','en-s25-33'].forEach(function(k){SESPIN[k]=1});
+var SEST=0;function inSes(k){if(SESPIN[k])return true;var a=S.a[k],f=S.f[k],m=S.m[k];if(a&&((a.wt||(a.ok===false?a.t:0))>=SEST))return true;if(f&&f.conf&&(f.t||0)>=SEST)return true;if(m&&m.x&&m.x.trim()&&(m.t||0)>=SEST)return true;return false}
 function wasWrong(k){var a=S.a[k];return !!(a&&a.w>0)}
 // 오답노트 = 틀린 문제 + 🟡헷갈림 + 메모 단 문제 (「오답노트에서 빼기」로 제외)
 function inWrong(k){var f=S.f[k]||{};return !!((wasWrong(k)||f.conf||memoOf(k).trim())&&!f.out)}
