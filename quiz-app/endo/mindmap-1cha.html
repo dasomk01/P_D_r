@@ -33,6 +33,12 @@ main{padding:20px 16px 60px}
 .node .m i{font-style:normal;color:var(--c);font-weight:700}
 .chips{display:flex;flex-wrap:wrap;gap:5px}
 .chips span{font:14px/1.3 "Gowun Dodum",sans-serif;background:light-dark(#f4eee6,#2a2232);border-radius:8px;padding:3px 8px}
+.chips span.k{background:light-dark(#fff3cf,#3a2f12);box-shadow:inset 0 0 0 1px light-dark(#ecc860,#8a6d1c)}
+.chips span.t{background:light-dark(#e6f0ff,#16243a);box-shadow:inset 0 0 0 1px light-dark(#9cc0f5,#2f5b9a)}
+.chips span.kt{background:linear-gradient(90deg,light-dark(#fff3cf,#3a2f12),light-dark(#e6f0ff,#16243a));box-shadow:inset 0 0 0 1px light-dark(#d5b45a,#6a6040);font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font:13px/1.3 "Gowun Dodum",sans-serif}
+.legend span{padding:2px 8px;border-radius:8px;color:#1d1726}
+.legend .k{background:#fff3cf}.legend .t{background:#e6f0ff}.legend .kt{background:linear-gradient(90deg,#fff3cf,#e6f0ff);font-weight:700}.legend .p{background:#f4eee6}
 .chips span.x{background:none;border:1px dashed var(--line);color:var(--sub)}
 .axis{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px}
 @media(max-width:760px){.axis{grid-template-columns:minmax(0,1fr)}}
@@ -66,6 +72,8 @@ main{padding:20px 16px 60px}
  .stem{height:8px}.brs{padding-top:8px;gap:6px}.brs.multi>.br::before{top:-8px;height:8px}.br{flex-basis:150px}
  .br>.bt{font-size:8.5px;padding:2px 7px;margin:0 0 4px}.lvl{gap:4px;grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}.lk{margin:1px 0}.lk::before{height:6px}
  .node .t .d{font-size:7px;padding:1px 3px}
+ .legend{margin-top:3px;gap:3px;font-size:8px}.legend span{padding:0 5px}
+ .chips span.k,.chips span.t,.chips span.kt{padding:1px 3px}
  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--sub);font-size:13px}
@@ -76,6 +84,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--sub);font-
 <h1>1차 범위 한 장 지도</h1>
 <p>총론 → 시상하부·뇌하수체 → 갑상선 → 칼슘·뼈 → 대사. 위에서 아래로, 호르몬이 흘러가는 순서야.</p>
 <div class="who" id="who"></div>
+<div class="legend"><span class="k">👑 킹야 (2회 이상 기출)</span><span class="t">📌 티야 (티야방·교수님 강조)</span><span class="kt">👑📌 둘 다 = 1순위</span><span class="p">무표시 = 수업 큰 줄기</span></div>
 </div></header>
 <main id="map"></main>
 <footer>수업 제목·날짜·교수는 앱의 1차 범위 구역 그대로야. 각 단계 맨 위(기초)가 뿌리 수업이고, 선으로 이어진 줄기마다 ① → ② → ③ 순서로 내려가. 칩은 각 수업의 큰 줄기만 적었어. 점선 칩은 진흥용 교수님이 2차 시험에서 다시 한다고 한 부분(STT 12/18 4교시 04:08). 박지현 교수님 진단 기준은 1차에 그대로 둠.</footer>
@@ -85,33 +94,34 @@ const P={박지현:'--pj',진흥용:'--jh',이경애:'--lk',김민선:'--km',윤
 const n=(d,p,t,c)=>({d,p,t,c});
 const S=[
  {h:'총론',b:'12/11',why:'호르몬이 뭔지 → 어떻게 작용하는지 → 어떻게 조절·진단하는지. 뒤의 모든 수업의 바탕이야.',
-  root:[n('12/11','박지현','내분비대사학 소개',['호르몬 종류와 분비 장소','되먹임 기본'])],
-  br:[{t:'호르몬 그 자체',ch:[[n('12/11','진흥용','호르몬의 발견과 역사',['역사 연표','정의·분류·운반']),n('12/11','박지현','호르몬의 구조와 작용기전',['수용체 종류','신호 전달'])],[n('12/11','이경애','분비조절, 과다·결핍 진단',['되먹임 축','자극·억제 검사 원리'])]]}]},
+  root:[n('12/11','박지현','내분비대사학 소개',['t:과다·결핍·저항성 구분','t:억제(−) 경로까지','t:primary = 샘 자체 결함','t:과다→억제 / 결핍→자극 검사','면역분석법'])],
+  br:[{t:'호르몬 그 자체',ch:[[n('12/11','진흥용','호르몬의 발견과 역사',['kt:호르몬 5분류','k:펩타이드 vs 스테로이드 특성','k:최초 호르몬 = 세크레틴','kt:국소조절 4가지 (소마토스타틴 = 측분비)','운반단백 TBG·CBG·SHBG','T4→T3 (prehormone)']),n('12/11','박지현','호르몬의 구조와 작용기전',['k:교차반응 TSH–hCG','수용체 위치 (막 vs 핵)','GPCR Gs·Gi·Gq','RTK','핵수용체 1·2형','수용체 변이 (AR·TR)','SERM'])]]},{t:'조절 · 진단',ch:[[n('12/11','이경애','분비조절, 과다·결핍 진단',['kt:동적검사 (과다→억제·결핍→자극)','k:되먹임 정상 유지','k:일주기 = 코르티솔','k:박동 분비 = 생식샘자극호르몬','k:기능성 종양 = 되먹임 부분 작동','t:사분면 해석 표','t:불현성 = TSH 먼저'])]]}]},
  {h:'시상하부 · 뇌하수체',b:'12/14–16',why:'윗선 사령부. 여기서 내려가는 신호가 갑상선·부신·성선·성장을 움직여.',
-  root:[n('12/14','박지현','시상하부와 뇌하수체 기능',['해부','전엽 세포 계열','조절 인자'])],
-  br:[{t:'전엽 · 너무 적음',ch:[[n('12/14','이경애','뇌하수체 기능저하증',['원인','호르몬별 결핍과 보충'])]]},
-      {t:'전엽 · 혹(너무 많음)',ch:[[n('12/14·16','박지현','뇌하수체 선종',['프로락틴','말단비대','쿠싱'])],[n('12/14','이종명','뇌하수체질환의 외과적치료',['경접형동 수술'])]]},
-      {t:'전엽 · 성장호르몬 축(소아)',ch:[[n('12/14','김민선','성장장애',['저신장 평가','성장호르몬 치료 대상','성조숙증'])]]},
-      {t:'후엽 · 물(AVP)',ch:[[n('12/14','진흥용','뇌하수체 후엽질환',['요붕증','SIAD','저나트륨 치료'])]]}]},
+  root:[n('12/14','박지현','시상하부와 뇌하수체 기능',['t:해부 (시신경교차·해면정맥동)','t:Pit-1 계열','조절 인자','되먹임 축'])],
+  br:[{t:'전엽 · 너무 적음',ch:[[n('12/14','이경애','뇌하수체 기능저하증',['k:졸중 (두통+시야+저혈압)','k:손상 순서 GH→FSH·LH→TSH→ACTH','k:인슐린 저혈당 검사 = GH','k:보충은 코르티솔 먼저','쉬한 증후군'])]]},
+      {t:'전엽 · 혹(너무 많음)',ch:[[n('12/14·16','박지현','뇌하수체 선종',['k:쿠싱 감별 (이소성 소세포암)','k:고프로락틴 원인·줄기 효과','k:말단비대 → 75 g OGTT','t:양측 반맹','t:프로락틴 = 약 먼저 / 말단비대 = 수술 먼저','우연종'])],[n('12/14','이종명','뇌하수체질환의 외과적치료',['k:MRI 보고 수술법 (경접형동)','t:진단명·MRI 감별만','t:라트케 낭종 = 관찰','t:GH 선종 = 수술','전엽·후엽 혈관 (dynamic MRI)'])]]},
+      {t:'전엽 · 성장호르몬 축(소아)',ch:[[n('12/14','김민선','성장장애',['kt:MPH (부+모±13)/2','k:체질성 = 골연령 지연','k:가족성 vs 체질성 vs 결핍','k:SGA 따라잡기','성장호르몬 치료 대상','성조숙증'])]]},
+      {t:'후엽 · 물(AVP)',ch:[[n('12/14','진흥용','뇌하수체 후엽질환',['kt:요붕증 알고리즘 (Na·코펩틴 21.4·4.9)','k:수분제한 검사 해석','k:SIAD 진단','t:SIAD 치료 수분제한→3%→vaptan','t:Na 하루 10 넘게 교정 X','리튬 = 신성'])]]}]},
  {h:'갑상선',b:'12/15–16',why:'뇌하수체 TSH 아래 첫 번째 표적. 기능 줄기와 혹 줄기로 갈라져.',
-  root:[n('12/15','진흥용','갑상선질환 총론·기능평가',['TSH·fT4 요약도','스캔·섭취율'])],
-  br:[{t:'기능 줄기 (많다·염증·적다)',ch:[[n('12/15','진흥용','갑상선기능항진증',['그레이브스','항갑상선제·방사성요오드','중독 위기']),n('12/16','진흥용','갑상선염 및 기타질환',['아급성·무통성','하시모토','아미오다론']),n('12/15','김민선','소아 갑상선기능저하증',['선천 저하증 선별','무형성·이소성'])]]},
-      {t:'혹 줄기 (결절 → 암 → 수술)',ch:[[n('12/15','윤현조','갑상선종양 Ⅰ',['결절 알고리즘','FNA·TIRADS'])],[n('12/16','윤현조','갑상선종양 Ⅱ',['분화암 수술·추적','수질암'])],[n('12/16','윤현조','갑상선·부갑상선 외과적치료',['수술 합병증','부갑상선 수술'])]]}]},
+  root:[n('12/15','진흥용','갑상선질환 총론·기능평가',['t:기능평가 요약도 (TSH·fT4)','t:TSH = 가장 중요한 표지','k:T4→T3 전환 감소','k:호르몬 합성 그림','NIS·스캔·섭취율'])],
+  br:[{t:'기능 줄기 (많다·염증·적다)',ch:[[n('12/15','진흥용','갑상선기능항진증',['k:항갑상선제 무과립구증 → 백혈구','k:TPP → 칼륨 확인','k:임신 갑상선 (hCG)','k:갑상선 폭풍','k:중독증 ≠ 항진증','t:Graves 표기','AIT 1·2형']),n('12/16','진흥용','갑상선염 및 기타질환',['kt:아급성 = 통증·ESR↑·섭취율↓','t:항갑상선제 X → NSAID·스테로이드','k:무통성 vs 인위성 (Tg)','kt:임신 levothyroxine 증량','t:아침 공복','하시모토','아미오다론']),n('12/15','김민선','소아 갑상선기능저하증',['k:신생아 선별','k:무형성 = Tg 측정 불가','t:2–3세 뇌 발달','t:골연령 (무릎)','이소성 = 스캔'])]]},
+      {t:'혹 줄기 (결절 → 암 → 수술)',ch:[[n('12/15','윤현조','갑상선종양 Ⅰ',['kt:FNA 여포암 X → 수술','k:초음파 양성 결절','kt:고음 불가 = 상후두신경','kt:쉰 목소리 = 되돌이후두신경','결절 알고리즘·TIRADS'])],[n('12/16','윤현조','갑상선종양 Ⅱ',['kt:수술 후 저칼슘','kt:혈종 → 상처 열기','kt:수질암 RET·MEN2A','kt:추적 Tg / 칼시토닌·CEA','k:131I 전신 스캔'])],[n('12/16','윤현조','갑상선·부갑상선 외과적치료',['kt:일차성 = 부갑상선 선종','kt:혈류 = 하갑상선동맥','kt:자가이식 = 팔(상완요골근)','아전절제 vs 전절제+이식'])]]}]},
  {h:'칼슘 · 부갑상선 · 뼈',b:'12/16–17',why:'갑상선 뒤에 붙은 부갑상선이 칼슘을 쥐고, 그 결과가 뼈로 가.',
-  root:[n('12/16','박지현','칼슘과 무기인대사',['PTH·비타민 D·칼시토닌','고칼슘 응급 처치'])],
-  br:[{t:'칼슘 많음',ch:[[n('12/16','박지현','부갑상선 기능항진증',['진단','수술 기준','국소화 검사'])]]},
-      {t:'칼슘 적음',ch:[[n('12/17','박지현','칼슘결핍 및 기타질환',['저칼슘','가성 부갑상선저하'])]]},
-      {t:'결과 = 뼈',ch:[[n('12/17','박지현','골다공증',['진단·위험인자','약 선택'])]]}]},
+  root:[n('12/16','박지현','칼슘과 무기인대사',['kt:고칼슘 응급 = 수액 먼저','t:고칼슘 → PTH 꼭 측정','k:PTHrP 악성 (PTH 억제)','t:PTH·활성 비타민 D','PTH = 인 재흡수↓','FGF23'])],
+  br:[{t:'칼슘 많음',ch:[[n('12/16','박지현','부갑상선 기능항진증',['k:검사 해석 증례','k:약물 (비스포스포네이트·칼시토닌)','수술 기준','국소화 검사'])]]},
+      {t:'칼슘 적음',ch:[[n('12/17','박지현','칼슘결핍 및 기타질환',['k:수술 후 저칼슘 테타니','k:가성 부갑상선저하','k:골연화증 원인','t:저칼슘 중증도 먼저','마그네슘'])]]},
+      {t:'결과 = 뼈',ch:[[n('12/17','박지현','골다공증',['kt:약제 특징 (CTX로 효과)','t:골흡수억제 vs 골형성','k:테리파라타이드','t:골육종 (쥐)','k:T-score 진단','2차 원인 (스테로이드)','골표지자 P1NP·CTX'])]]}]},
  {h:'대사',b:'12/17–18',why:'맨 아래 몸 전체의 연료 관리. 에너지 → 지방 → 선천 효소 → 당 네 줄기.',
   root:[],
-  br:[{t:'에너지 (비만)',ch:[[n('12/17','이경애','비만 및 대사증후군 Ⅰ',['정의·진단','생활습관'])],[n('12/17','이경애','비만 및 대사증후군 Ⅱ',['약물·수술','대사증후군'])]]},
-      {t:'지방 (지질)',ch:[[n('12/18','이경애','이상지질혈증 Ⅰ',['지단백 대사','FH','이차성'])],[n('12/18','이경애','이상지질혈증 Ⅱ',['검사','치료'])]]},
-      {t:'선천 효소',ch:[[n('12/17','김진규','선천 대사질환',['아미노산·탄수화물 대사 이상','선별검사'])]]},
-      {t:'당 (당뇨)',ch:[[n('12/18','박지현','당뇨병 총론',['선별','진단 기준'])],[n('12/18','진흥용','당뇨병 분류',['1형·2형·LADA·MODY','*진단 기준','*임신당뇨'])]]}]}
+  br:[{t:'에너지 (비만)',ch:[[n('12/17','이경애','비만 및 대사증후군 Ⅰ',['t:BMI ≥25 국내 단계','t:복부비만 허리둘레','k:내장 비만 = 복강 내 지방','k:6개월 목표 10%','약물 유발 체중 증가'])],[n('12/17','이경애','비만 및 대사증후군 Ⅱ',['t:약 기전·금기·부작용','k:체중 감소 → 아디포넥틴↑','k:인크레틴','k:인슐린 저항성','수술 적응증','대사증후군 기준'])]]},
+      {t:'지방 (지질)',ch:[[n('12/18','이경애','이상지질혈증 Ⅰ',['kt:FH 증례','kt:지단백 기원·ApoB·core','t:HDL = ApoA-I·역수송','t:ApoB-100 = LDLR 리간드','이차성 원인'])],[n('12/18','이경애','이상지질혈증 Ⅱ',['t:PCSK9 → LDLR 분해','k:약물 기전','k:치료','검사'])]]},
+      {t:'선천 효소',ch:[[n('12/17','김진규','선천 대사질환',['kt:갈락토스혈증 = 대장균 패혈증','t:PKU 쥐오줌','kt:당원병 I형 (볼 통통·저혈당)','t:윌슨 = 항상','k:효소 보충 = 폼페','k:MSUD·신생아 선별'])]]},
+      {t:'당 (당뇨)',ch:[[n('12/18','박지현','당뇨병 총론',['kt:진단 기준 + 전당뇨 (IFG·IGT)','t:선별 35세·고위험군','k:인슐린','k:2형 = 무증상 많음','병인 호르몬'])],[n('12/18','진흥용','당뇨병 분류',['kt:1형 vs 2형','t:2형 진단 시 β세포 50%','LADA·MODY','*진단 기준','*임신당뇨'])]]}]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chip=c=>{if(c[0]==='*')return `<span class="x">${esc(c.slice(1))} (2차)</span>`;const m=c.match(/^(kt|k|t):/);if(!m)return `<span>${esc(c)}</span>`;const s=c.slice(m[0].length);return `<span class="${m[1]}">${m[1].includes('k')?'👑':''}${m[1].includes('t')?'📌':''}${esc(s)}</span>`;};
 const DEP=['기초','①','②','③'];
-const card=(x,dep,kid)=>`<div class="node${kid?' kid':''}" style="--c:var(${P[x.p]})"><div class="t">${dep?`<span class="d">${dep}</span>`:''}${esc(x.t)}</div><div class="m">${esc(x.d)} · <i>${esc(x.p)}</i></div><div class="chips">${x.c.map(c=>c[0]==='*'?`<span class="x">${esc(c.slice(1))} (2차)</span>`:`<span>${esc(c)}</span>`).join('')}</div></div>`;
+const card=(x,dep,kid)=>`<div class="node${kid?' kid':''}" style="--c:var(${P[x.p]})"><div class="t">${dep?`<span class="d">${dep}</span>`:''}${esc(x.t)}</div><div class="m">${esc(x.d)} · <i>${esc(x.p)}</i></div><div class="chips">${x.c.map(chip).join('')}</div></div>`;
 const branch=(b,hasRoot)=>`<div class="br"><span class="bt">${esc(b.t)}</span>${b.ch.map((lv,j)=>`${j?'<div class="lk"></div>':''}<div class="lvl">${lv.map(x=>card(x,DEP[j+(hasRoot?1:0)]||'',true)).join('')}</div>`).join('')}</div>`;
 const stage=s=>`<div class="tree">${s.root.length?`<div class="root">${s.root.map(x=>card(x,'기초',false)).join('')}</div><div class="stem"></div>`:''}<div class="brs${s.br.length>1&&s.root.length?' multi':''}"${s.root.length?'':' style="padding-top:0;border-top:0"'}>${s.br.map(b=>branch(b,!!s.root.length)).join('')}</div></div>`;
 document.getElementById('map').innerHTML=S.map((s,i)=>`${i?'<div class="arrow">아래로</div>':''}<section class="stage"><h2>${esc(s.h)} <b>${esc(s.b)}</b></h2><p class="why">${esc(s.why)}</p>${stage(s)}</section>`).join('');
