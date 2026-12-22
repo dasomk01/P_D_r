@@ -1,0 +1,14 @@
+[
+ {"fam":"dmcc-dkdrx","act":"keep","evidence":"강의록 「33. 당뇨병 만성합병증」 p.17★★ 신장 보호 약물 · STT 12/22 4교시(이경애) 약 18:08–22:08"},
+ {"fam":"dmcc-dkd","act":"keep","evidence":"강의록 p.13–17 · STT 12/22 4교시 약 10:02–22:08"},
+ {"fam":"dmcc-scr","act":"keep","evidence":"강의록 p.16 UACR 「가장 표준적인 진단검사」 · STT 12/22 4교시 약 16:21–18:08"},
+ {"fam":"dmcc-gen","act":"keep","evidence":"강의록 p.3·5·25 · STT 12/22 3교시 약 43:01–49:19"},
+ {"fam":"dmcc-neuro","act":"keep","evidence":"강의록 p.18–23 · STT 12/22 4교시 약 22:08–30:04"},
+ {"fam":"dmcc-mono","act":"keep","evidence":"강의록 p.20–21 모노필라멘트 · STT 12/22 4교시 약 25:31–26:28"},
+ {"fam":"dmcc-pad","act":"read","evidence":"강의록 p.24·27·28·29(말초동맥질환·맥박·재개통 전 혈관 평가)만 있고 발목위팔지수(ABI)는 올해 수업에 없음 · STT 12/22 4교시 약 38:18·40:09"},
+ {"fam":"dmcc-foot","act":"keep","evidence":"강의록 p.29 핵심 치료 원칙 · STT 12/22 4교시 약 38:18–40:53 「매우매우 중요하니까 잘 알고 계세요」"},
+ {"fam":"dmcc-retina","act":"keep","evidence":"강의록 p.6·8–12 · STT 12/22 4교시 약 00:00–10:02"},
+ {"fam":"dmcc-vasc","act":"keep","evidence":"강의록 p.3–4·14·24(미세혈관 → 신장·망막, 기저막 두께 증가, 사망 원인) · STT 12/22 3교시 약 43:01·4교시 약 30:58"},
+ {"fam":"dmcc-cvd","act":"keep","evidence":"강의록 p.24–26(아스피린 2차 예방·1차 개별화) · STT 12/22 4교시 약 30:58–35:24"},
+ {"fam":"dmcc-ct","act":"oos","evidence":"강의록 「33. 당뇨병 만성합병증」 p.1–31·STT 12/22 4교시 00:00–42:47에 조영제 전 metformin(비구아나이드) 중지 언급 없음 – 12/23 당뇨병 관리 수업 해당 여부 확인 필요"}
+]

@@ -1,0 +1,7 @@
+[
+ {"fam":"dmpath-t1","act":"keep","evidence":"강의록 「30. 당뇨병 병인 및 경과」 p.3–7 · STT 12/22 1교시(박지현) 약 06:33–17:25 – CD8+·HLA 50%·ICA 85%·Stage·teplizumab 그대로"},
+ {"fam":"dmpath-delay","act":"keep","evidence":"강의록 「30」 p.17 Metformin and GLP-1 agonists delay T2DM onset · STT 12/22 1교시 약 35:29"},
+ {"fam":"dmpath-glu","act":"read","evidence":"강의록 「30」 p.15 α세포 글루카곤 분비 증가 → 간 포도당 생성(STT 12/22 1교시 약 32:06)만 있음. 외부 인슐린·I/G ratio·저혈당 방어 순서는 올해 이 수업에 없음(저혈당 수업 확인 필요)"},
+ {"fam":"dmpath-beta","act":"read","evidence":"강의록 「30」 p.14 포도당·지질 독성으로 β세포 기능 악화, p.17 생활습관·체중 감량 – β세포 여량을 지키는 약 비교는 올해 수업에 없음(STT 12/22 1교시 약 29:37–30:27·34:31)"},
+ {"fam":"dmpath-epi","act":"oos","evidence":"12/22 1교시 강의록 「30」 p.1–19·STT 전문에 국내 조절률·입원율·인슐린 사용 비율 없음. 12/18 총론 강의록 「28」 p.14는 유병률만"}
+]
