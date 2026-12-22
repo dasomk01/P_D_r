@@ -17,6 +17,15 @@ IM=json.loads(re.search(r'<script id="imgdata"[^>]*>(.*?)</script>',h,re.S).grou
 Q2=[q for q in Q if q.get('ex') in (2,12)]
 if IM is not None:   # 그림 번호(#n) → 원래 data URI 로 되돌려 다시 넣음
   for q in Q2: q['imgs']=[IM[int(s[1:])] if isinstance(s,str) and s.startswith('#') else s for s in q['imgs']]
+# 1차 섹션에 있던 카드는 2차 앱에서 해당 2차 수업 섹션으로 옮겨 붙임(ex2_from1.py SEC2, 12/18 당뇨 → 12/22 진단)
+import glob,importlib
+SEC2={}
+for _p in sorted(glob.glob(D+'/ex2_*.py')): SEC2.update(getattr(importlib.import_module(os.path.basename(_p)[:-3]),'SEC2',{}))
+for q in Q2:
+  s=SEC2.get(q['k'][3:]) or ('12/22 · 당뇨병 진단 및 증상' if q['sec'].startswith('12/18 · 당뇨') else None)
+  if s and s!=q['sec']: q['meta']='📦 1차 「'+q['sec']+'」에서 옮겨 옴 · '+q.get('meta',''); q['sec']=s; q['prof']=next((x['prof'] for x in Q2 if x['sec']==s and x.get('ex')==2),q['prof'])
+ORD=[q['sec'] for q in Q if q.get('ex')==2]; ORD=list(dict.fromkeys(ORD))
+Q2=[q for _,q in sorted(enumerate(Q2),key=lambda t:(ORD.index(t[1]['sec']) if t[1]['sec'] in ORD else 99,0 if t[1].get('ex')==2 else 1,t[0]))]
 secs=[];[secs.append(q['sec']) for q in Q2 if q['sec'] not in secs]
 G2={s:G[s] for s in secs if s in G}
 # mk.build 가 다시 계산하는 값(fl 등)을 잃지 않게 카드 그대로 넣음

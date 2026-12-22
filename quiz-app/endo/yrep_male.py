@@ -1,0 +1,21 @@
+# 고환기능 장애(남성 성기능) 야마: 묶음(male-…)은 주제 단위 – 킹야(같은 문제 반복)는 아래 같은 문제끼리만 셈.
+RG={
+'y-male-pri-2025':'pri-drug','y-male-pri-2022':'pri-drug','y-male-pri-2019':'pri-pe','y-male-pri-2020':'pri-trauma',
+'y-male-pde-2025':'pde-a','y-male-pde-2022':'pde-a','y-male-pde-2018':'pde-a',
+'y-male-pde-2017':'pde-b','y-male-pde-2016':'pde-b','y-male-pde-2015':'pde-b',
+'y-male-pde-2014':'pde-ha','y-male-pde-2013':'pde-ha',
+'y-male-pde-2021':'pde-ci','y-male-pde-2019':'pde-19',
+'y-male-mech-2025':'mech-a','y-male-mech-2023':'mech-a','y-male-mech-2022':'mech-a','y-male-mech-2019':'mech-a',
+'y-male-mech-2018':'mech-a','y-male-mech-2017':'mech-a',
+'y-male-mech-2021':'mech-b','y-male-mech-2020':'mech-b',
+'y-male-nerve-2018':'nerve-a','y-male-nerve-2017':'nerve-a','y-male-nerve-2013':'nerve-13','y-male-nerve-2019':'fracture',
+'y-male-kli-2025':'kli','y-male-kli-2023':'kli','y-male-kli-2022':'kli',
+'y-male-alo-2021':'alo-tx','y-male-alo-2018':'alo','y-male-alo-2017':'alo','y-male-alo-2016':'alo','y-male-alo-2015':'alo',
+'y-male-drug-2020':'ed-least','y-male-drug-2013':'ed-least','y-male-drug-2015':'ed-stmt','y-male-drug-2014':'ed-stmt2',
+'y-male-ejac-2014':'ejac','y-male-ejac-2013':'ejac',
+'y-male-horm-2021':'horm-effect','y-male-horm-2020':'horm-effect',
+'y-male-horm-2012':'t-stmt','y-male-horm-2011':'t-stmt','y-male-horm-2011-객34':'t-low',
+'y-male-axis-2012':'hpg','y-male-axis-2011':'hpg','y-male-axis-2011-객30':'ptf',
+'y-male-axis-2012-객1':'gnrh','y-male-axis-2011-객31':'gnrh','y-male-axis-2011-객33':'testis',
+'y-male-edtx-2016':'rigiscan','y-male-edtx-2016-객24':'prosth','y-male-edtx-2015':'prosth',
+}

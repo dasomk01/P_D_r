@@ -118,3 +118,4 @@
 - v61 (1797804001-2929): ⏪ 이번 회차 오답 칩 — 마지막 4시간 이상 공백 뒤부터 틀림(a.wt)·헷갈림·메모만; a.wt 기록 추가
 - v62 (1797807796-9145): ⏪ 이번 회차 오답에 이상지질 이차성 원인(lipid-sec 야마 12 + 티야 s25-28~33) 고정 포함 → 97
 - v63 (1797808030-a63d): ⏪ 모은 오답 — f.sv=1로 고정 유지, 카드의 「⏪ 여기서 빼기」(f.sv=0,f.so)로만 빠짐, 뺀 뒤 새로 틀리면 다시 들어옴
+- v64 (12/22): **2차 앱 따로** – build_endo2.py → endo2-app.html(앱 키 endo2-app), 아티팩트 slug `51a9d65c-0247-4944-98cb-3c4c5fa5de87` (https://claude.ai/artifact/B5t5JyfeyJadW53bCSekSS, db 선언 1차와 같음). 2차 = 12/22–12/28 수업만(누적 아님, 사용자). 학습지 야마 13단원(L_dmpath·dmdx·dmac·dmcc·hypog·dmrx·adr2·cah·symp·male·path·img2·nm, PRE 섹션 「12/DD · …」, 배치표 audit/<코드>_map.md) 362장 + 1차에 있던 중복 기출 172장(ex2_from1.py EXB·SEC2 → 2차 앱에선 2차 섹션으로 옮겨 붙임) + 12/18 당뇨 EX2/EXB 43 = 577장. 해설은 아직 학습지 기준(w/k, 1차 강의 근거만 c) – 2차 강의록·STT 올라오면 yexp·티야·탈야·형성평가 추가. build_endo.py live 덮어쓰기에서 ex 는 빌드 값 유지.

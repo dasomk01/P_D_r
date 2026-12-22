@@ -320,7 +320,7 @@ if _LV and not os.environ.get('ONLY') and not os.environ.get('NOLIVE'):
     _o=json.load(open(_f))
     for _i,_q in enumerate(_Q):
       if _q['k'] in _o.get('cards',{}):   # 메모 답(💬)은 지금 빌드 것으로(live 카드가 옛 메모 답을 들고 있어도 최신 답이 보이게)
-        _lv=dict(_o['cards'][_q['k']]); _mm=[x for x in _q.get('notes',[]) if x.startswith('💬 메모 답')]
+        _lv=dict(_o['cards'][_q['k']],ex=_q.get('ex',0)); _mm=[x for x in _q.get('notes',[]) if x.startswith('💬 메모 답')]
         _lv['notes']=[x for x in _lv.get('notes',[]) if not x.startswith('💬 메모 답')]+_mm; _rb=re.compile(r'🎓 올해 수업 기준.*?(?=\n\n📚 학습지 해설|\Z)',re.S)   # 🎓 칸은 지금 빌드 것(쉬운 해설)으로
         _nb=_rb.search(_q.get('basis','')); _ob=_rb.search(_lv.get('basis',''))
         if _nb and _ob and (_q['k'][3:] in EZK or _q['k'][3:] in EZE or _q['k'][3:] in EZN or _q.get('fam') in EZC): _lv['basis']=_lv['basis'][:_ob.start()]+_nb.group(0)+_lv['basis'][_ob.end():]
