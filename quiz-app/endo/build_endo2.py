@@ -24,6 +24,13 @@ for _p in sorted(glob.glob(D+'/ex2_*.py')): SEC2.update(getattr(importlib.import
 for q in Q2:
   s=SEC2.get(q['k'][3:]) or ('12/22 · 당뇨병 진단 및 증상' if q['sec'].startswith('12/18 · 당뇨') else None)
   if s and s!=q['sec']: q['meta']='📦 1차 「'+q['sec']+'」에서 옮겨 옴 · '+q.get('meta',''); q['sec']=s; q['prof']=next((x['prof'] for x in Q2 if x['sec']==s and x.get('ex')==2),q['prof'])
+# 📦 옮겨 온 1차 카드의 「2차 수업 기준」 해설: ex2n_<코드>.py N2={카드키(en- 뺀 것):'해설'} → 2차 앱에서만 해설 맨 앞에(1차 앱은 그대로)
+N2={}
+for _p in sorted(glob.glob(D+'/ex2n_*.py')): N2.update(getattr(importlib.import_module(os.path.basename(_p)[:-3]),'N2',{}))
+from terms import fixall
+for q in Q2:
+  if q['k'][3:] in N2: q['basis']='🎓 2차 수업 기준\n'+fixall(N2[q['k'][3:]]).strip()+'\n\n'+q.get('basis','')
+print('2차 수업 기준 해설(옮겨 온 카드)',sum(1 for q in Q2 if q['k'][3:] in N2),'/',len(N2),'키없음',[k for k in N2 if 'en-'+k not in {q['k'] for q in Q2}])
 ORD=[q['sec'] for q in Q if q.get('ex')==2]; ORD=list(dict.fromkeys(ORD))
 Q2=[q for _,q in sorted(enumerate(Q2),key=lambda t:(ORD.index(t[1]['sec']) if t[1]['sec'] in ORD else 99,0 if t[1].get('ex')==2 else 1,t[0]))]
 secs=[];[secs.append(q['sec']) for q in Q2 if q['sec'] not in secs]
