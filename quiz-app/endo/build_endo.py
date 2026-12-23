@@ -181,10 +181,10 @@ def tiya(m):
     tb=TYB.get(k)
     if not tb and src.startswith('티야방'): tb=(src.split()[1],'')
     if tb and tb[1]: basis='📌 티야방('+tb[0]+'): '+tb[1]+'\n\n'+basis
-    topic=area if area not in ('티야','형성평가','탈야') else ''
+    topic=area if area not in ('티야','형성평가','탈야','PAMA') else ''
     if k in OVR: area=OVR[k][0]   # area_*.py: 티야(교수님이 강조한 것) / 탈야(강조 안 한 나머지 강의록) 판정
-    if area!='형성평가' and (src.startswith('티야방') or k in TYB): area='티야'   # 티야방에 나온 건 모두 티야
-    if area not in ('형성평가','탈야'): area='티야'   # 영역은 티야·탈야·야마·형성평가뿐. 소주제는 근거 줄 앞에 표시
+    if area not in ('형성평가','PAMA') and (src.startswith('티야방') or k in TYB): area='티야'   # 티야방에 나온 건 모두 티야
+    if area not in ('형성평가','탈야','PAMA'): area='티야'   # PAMA = PACIFIC 강의록 안 문제(12/23 사용자, 김민선)   # 영역은 티야·탈야·야마·형성평가뿐. 소주제는 근거 줄 앞에 표시
     fv=k.startswith('fv-')   # 🤍 형성평가 변형
     items.append(dict(k=P+k,area=area,prof=prof,sec=sec,fv=fv,meta=('📍티야 출처: '+OVR[k][1]+' · ' if area=='티야' and k in OVR and not tb else '')+('📌티야방 · ' if tb else '')+(topic+' · ' if topic else '')+'근거: '+src,tyb=bool(tb),
       year='',type='객',rep=1,stem=stem,choices=ch,ans=[ans],imgs=imgs(k),vis=[],notes=qn,basis=basis,exps=exps,ai=''))
