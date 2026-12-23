@@ -1,0 +1,10 @@
+[
+ {"fam":"hypog-tx","act":"keep","evidence":"강의록 「34. 저혈당_이경애」 p.19(경구 15–20 g·IV 포도당 25 g·글루카곤 1 mg/비강 3 mg)·p.20 · STT 12/23 1교시(이경애) 약 42:42–44:33"},
+ {"fam":"hypog-lab","act":"keep","evidence":"강의록 p.13(외부 인슐린·분비촉진제 소견)·p.14(인슐린종)·p.17 감별 표·p.22 · STT 12/23 1교시 약 31:37·32:32–33:29·38:17–41:49"},
+ {"fam":"hypog-haaf","act":"keep","evidence":"강의록 p.9–10(HAAF·무감지·2–3주 회피) · STT 12/23 1교시 약 20:09–25:05 「개념적으로 잘 이해」 · 총정리 약 46:03"},
+ {"fam":"hypog-cause","act":"keep","evidence":"강의록 p.7(원인 표)·p.9(신기능 저하)·p.12·p.16·p.17·p.22 · STT 12/23 1교시 약 10:51–15:31·20:09"},
+ {"fam":"hypog-glucagon","act":"keep","evidence":"강의록 p.19(글루카곤 피하·근육 1 mg, 비강 3 mg) · STT 12/23 1교시 약 39:51·43:35"},
+ {"fam":"hypog-def","act":"keep","evidence":"강의록 p.5 표(인슐린 감소 first·글루카곤 second·에피네프린 third)·p.10 · STT 12/23 1교시 약 05:39·22:11·형성평가 약 47:02"},
+ {"k":"y-hypog-def-2014","act":"oos","evidence":"강의록 「34. 저혈당_이경애」 p.1–23·STT 12/23 1교시 전체에 혈당 조절 3요소(hormonal·neural·substrate effect) 내용 없음 – 학습지도 「수업시간에 강조하신 부분이 아니라」."},
+ {"fam":"hypog-sx","act":"keep","evidence":"강의록 p.6 증상 표(아드레날린성·콜린성·신경당결핍) · STT 12/23 1교시 약 09:00–10:51"}
+]

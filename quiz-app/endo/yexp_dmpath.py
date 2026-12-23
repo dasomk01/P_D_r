@@ -12,5 +12,5 @@ EXP = {
  'y-dmpath-t1-2025-객32(2차)': {'cls':'🔎 정답 ④ 그대로 – 강의록 p.6: teplizumab may delay progression of Stage 3 by several years in high-risk individuals(Stage 1·2 고위험군). 교수님(STT 약 16:43): Stage 3로 진행하는 것을 delay 시켜 주는 약 – 기능 회복·저항성 개선 약이 아님.'},
  'y-dmpath-t1-2011': {'cls':'🔎 정답 ⑤ 그대로(역가 감소는 학습지 기준). 올해 강의록으로 확인되는 것: ② 틀림 – p.3 「Most, but not all」 ③ 틀림 – Stage 1부터 자가항체(p.6·7, 고혈당 전) ④ 틀림 – 파괴의 주역은 CD8+ T 세포(p.5).'},
  'y-dmpath-delay-2023': {'cls':'🔎 올해 기준 복수 정답 → 채점 제외. 학습지 정답 ① orlistat(옛 박태선 강의 4가지 목록) + 올해 강의록 p.17 「Metformin and GLP-1 agonists delay T2DM onset」으로 ④ GLP-1 agonist도 맞음(쪽 이미지 확인, 교수님 STT 약 35:29).'},
- 'y-dmpath-glu-2016': {'cls':'🔎 저혈당 방어 호르몬 순서는 올해 이 수업(병인·경과)에 없음 – 학습지 정답 ③ epinephrine 그대로(저혈당 수업에서 확인 필요).'},
+ 'y-dmpath-glu-2016': {'cls':'🔎 정답 ③ 에피네프린 – 12/23 저혈당 수업에서 확인됨. 1형은 인슐린을 못 줄이고 글루카곤도 안 올라서, 에피네프린이 가장 중요한 방어(저혈당 강의록 p.5 「글루카곤이 결핍되면 critical」·p.10, 교수님 STT 12/23 1교시 약 05:39·22:11).'},
 }
