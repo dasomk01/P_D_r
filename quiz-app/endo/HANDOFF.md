@@ -122,3 +122,4 @@
 - v65 (12/22 13시): 2차 앱 12/22 1–4교시 수업 반영(q29_dmpath·q30_dmdx·q31_dmac·q32_dmcc + area·fq·cg/sg/sgb·yexp·yx 태그 2차 기준·ex2n N2 82장·top_dmdx 11) → 831장, 아티팩트 1797913664-2d51. 2차 강의록·STT 전문 scratchpad/corpus/lec2. 브리프 scratchpad/brief_lec2.md.
 - v66 (2차 1798000286-6396): 12/23 저혈당 q33·당뇨관리 q34·부신 q35 + 1차 당뇨 야마 스윕(ex2_dmpath/dmdx_sw/dmcc/hypog/dmrx). 2차 1072장. 6교시 CAH 자료 미업로드.
 - v67 (2차 1798014383-ce25): 12/23 6교시 CAH q36 + PAMA 12(PACIFIC, 1차 범위 41 제외). 2차 1142장.
+- v68 (2차): 부신피질 강의록 Ⅰ·Ⅱ PDF 반영(adr2 113장, 형성평가 원문4+변형8). 2차 1192장.
