@@ -37,8 +37,17 @@ for q in Q2:
 N2={}
 for _p in sorted(glob.glob(D+'/ex2n_*.py')): N2.update(getattr(importlib.import_module(os.path.basename(_p)[:-3]),'N2',{}))
 from terms import fixall
+# 🎓 2차 야마 쉬운 해설(1차와 같은 형식: 🧩·정답·①–⑤·📒·📝): easy2_<코드>.py EZ2={카드키:'…'} → 기존 🎓 칸·N2 를 대신함(12/24 사용자 「해설 1차처럼」)
+EZ2={}
+for _p in sorted(glob.glob(D+'/easy2_*.py')): EZ2.update(getattr(importlib.import_module(os.path.basename(_p)[:-3]),'EZ2',{}))
 for q in Q2:
-  if q['k'][3:] in N2: q['basis']='🎓 2차 수업 기준\n'+fixall(N2[q['k'][3:]]).strip()+'\n\n'+q.get('basis','')
+  _e=EZ2.get(q['k'][3:])
+  if _e and q['area']=='야마':
+    _ps=[s for s in q.get('basis','').split('\n\n') if s.strip() and not s.startswith('🎓')]
+    _tb=[s for s in _ps if s.startswith('📌')]; _rest=[s for s in _ps if not s.startswith('📌')]
+    q['basis']='\n\n'.join(_tb+['🎓 2차 수업 기준 (선지별)\n'+fixall(_e).strip()]+_rest); q['_ez2']=1
+for q in Q2:
+  if q['k'][3:] in N2 and not q.get('_ez2'): q['basis']='🎓 2차 수업 기준\n'+fixall(N2[q['k'][3:]]).strip()+'\n\n'+q.get('basis','')
 print('2차 수업 기준 해설(옮겨 온 카드)',sum(1 for q in Q2 if q['k'][3:] in N2),'/',len(N2),'키없음',[k for k in N2 if 'en-'+k not in {q['k'] for q in Q2}])
 ORD=[q['sec'] for q in Q if q.get('ex')==2]; ORD=list(dict.fromkeys(ORD))
 Q2=[q for _,q in sorted(enumerate(Q2),key=lambda t:(ORD.index(t[1]['sec']) if t[1]['sec'] in ORD else 99,0 if t[1].get('ex')==2 else 1,t[0]))]
