@@ -1,2 +1,2 @@
-# PAMA(PACIFIC 강의록 안 문제) 빌드 연결 – build_endo.py 는 fq_*.py 만 읽으므로 pama_male.py 의 FQ 를 그대로 다시 내보냄(내용은 pama_male.py 하나만 고칠 것).
-from pama_male import FQ
+# PAMA 칼만증후군 02·03(pama_male.py)은 빼기로 함(12/24 사용자: 김민선 2차 수업은 칼만을 안 다룸 → PAMA 2차 범위 아님). pama_male.py 는 참고용으로만 남김.
+FQ = {}
