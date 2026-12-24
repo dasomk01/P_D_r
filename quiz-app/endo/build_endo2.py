@@ -19,11 +19,20 @@ if IM is not None:   # 그림 번호(#n) → 원래 data URI 로 되돌려 다�
   for q in Q2: q['imgs']=[IM[int(s[1:])] if isinstance(s,str) and s.startswith('#') else s for s in q['imgs']]
 # 1차 섹션에 있던 카드는 2차 앱에서 해당 2차 수업 섹션으로 옮겨 붙임(ex2_from1.py SEC2, 12/18 당뇨 → 12/22 진단)
 import glob,importlib
-SEC2={}
+SEC2={}   # ex2_re.py: 2차 안 재배치(학습지 단원 ≠ 올해 수업, 12/24 사용자)
 for _p in sorted(glob.glob(D+'/ex2_*.py')): SEC2.update(getattr(importlib.import_module(os.path.basename(_p)[:-3]),'SEC2',{}))
+_SP={}   # 섹션 → 그 수업 교수(티야 카드 기준, 옮기기 전 값으로)
+for x in sorted(Q2,key=lambda x:x['area']=='야마'):   # 티야 먼저, 없으면(12/28 수업 전) 그 섹션 본래 야마
+  if x.get('ex')==2 and x['k'][3:] not in SEC2: _SP.setdefault(x['sec'],x['prof'])
 for q in Q2:
   s=SEC2.get(q['k'][3:]) or ('12/22 · 당뇨병 진단 및 증상' if q['sec'].startswith('12/18 · 당뇨') else None)
-  if s and s!=q['sec']: q['meta']='📦 1차 「'+q['sec']+'」에서 옮겨 옴 · '+q.get('meta',''); q['sec']=s; q['prof']=next((x['prof'] for x in Q2 if x['sec']==s and x.get('ex')==2),q['prof'])
+  if s and s!=q['sec']: q['meta']=('📍 학습지는 「'+q['sec']+'」 단원 – 올해는 이 수업에서 다룸 · ' if q.get('ex')==2 else '📦 1차 「'+q['sec']+'」에서 옮겨 옴 · ')+q.get('meta',''); q['sec']=s; q['prof']=_SP.get(s,q['prof'])
+# 📍 2차 안 재배치 카드(ex2_zre.py): 새 수업에서 다루니 범위외·읽기 표시와 옛 「범위 안/밖·올해 담당」 메모를 걷어냄
+import ex2_zre as _Z
+for q in Q2:
+  if q['k'][3:] in _Z.SEC2:
+    q['fl']={f:v for f,v in (q.get('fl') or {}).items() if f not in ('oos','rd')}
+    q['notes']=[re.sub(r' — 올해 담당 .*$','',n) for n in q.get('notes',[]) if not n.startswith(('✅ 범위','🚫 범위','📖'))]
 # 📦 옮겨 온 1차 카드의 「2차 수업 기준」 해설: ex2n_<코드>.py N2={카드키(en- 뺀 것):'해설'} → 2차 앱에서만 해설 맨 앞에(1차 앱은 그대로)
 N2={}
 for _p in sorted(glob.glob(D+'/ex2n_*.py')): N2.update(getattr(importlib.import_module(os.path.basename(_p)[:-3]),'N2',{}))
