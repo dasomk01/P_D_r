@@ -37,6 +37,28 @@ for q in Q2:
 N2={}
 for _p in sorted(glob.glob(D+'/ex2n_*.py')): N2.update(getattr(importlib.import_module(os.path.basename(_p)[:-3]),'N2',{}))
 from terms import fixall
+# 🏷️ 1차 때 붙인 태그를 2차 기준으로 정리(12/24 사용자: 변경 기록 없이 그냥 바꿈)
+#   ✍️ 「올해 담당」 = 지금 섹션 교수 · 🔁 변경 기록·🎯 윤현조·정답률 제외(진흥용 당뇨, 1차 규칙)·📌 1차 티야방 없앰 · 읽기/범위외는 ex2_rdfix.py
+try: import ex2_rdfix as _RF
+except ImportError: _RF=None
+def _cf(n,prof):
+  m=re.match(r'(✍️ 출제: )(.*?)( — 올해 담당 .*)?$',n)
+  if not m: return n
+  body=m.group(2); ps=[re.sub(r' 교수님$','',x.split(' (')[0]).strip() for x in body.split(' / ')]
+  return m.group(1)+body+(' — 올해 담당 '+prof+' 교수님과 다른 교수님 출제 포함' if any(x not in (prof,'미상') for x in ps) else '')
+for q in Q2:
+  if q['area']!='야마': continue
+  k=q['k'][3:]; fl=dict(q.get('fl') or {})
+  for f in ('chg','yh6','nost','tyb'): fl.pop(f,None)
+  ns=[_cf(n,q['prof']) for n in q.get('notes',[]) if not n.startswith(('🔁','🎯'))]
+  if _RF:
+    for D_,flag,keep in ((getattr(_RF,'RD_OFF',{}),'rd',0),(getattr(_RF,'RD_KEEP',{}),'rd',1),(getattr(_RF,'OOS_OFF',{}),'oos',0),(getattr(_RF,'OOS_KEEP',{}),'oos',1)):
+      if k in D_:
+        ns=[n for n in ns if not n.startswith(('📖 읽기','🚫 범위','✅ 범위'))]+[D_[k]]
+        if keep: fl[flag]=1
+        else: fl.pop(flag,None)
+  q['fl']=fl; q['notes']=ns
+  if q.get('basis','').startswith('📌 티야방(12/1'): q['basis']=q['basis'].split('\n\n',1)[1] if '\n\n' in q['basis'] else ''
 # 🎓 2차 야마 쉬운 해설(1차와 같은 형식: 🧩·정답·①–⑤·📒·📝): easy2_<코드>.py EZ2={카드키:'…'} → 기존 🎓 칸·N2 를 대신함(12/24 사용자 「해설 1차처럼」)
 EZ2={}
 for _p in sorted(glob.glob(D+'/easy2_*.py')): EZ2.update(getattr(importlib.import_module(os.path.basename(_p)[:-3]),'EZ2',{}))
@@ -46,6 +68,18 @@ for q in Q2:
     _ps=[s for s in q.get('basis','').split('\n\n') if s.strip() and not s.startswith('🎓')]
     _tb=[s for s in _ps if s.startswith('📌')]; _rest=[s for s in _ps if not s.startswith('📌')]
     q['basis']='\n\n'.join(_tb+['🎓 2차 수업 기준 (선지별)\n'+fixall(_e).strip()]+_rest); q['_ez2']=1
+    _ol=[l for l in _e.strip().split('\n') if l[:1] in '①②③④⑤⑥⑦⑧⑨⑩']   # 보기별 한 줄(exps)도 EZ2 로 – 1차 때 단 🎓/📚 표시를 2차 기준으로
+    if q.get('choices') and len(_ol)==len(q['choices']):
+      def _x(l):
+        s=re.sub(r'^[①-⑩]\s*(✖|⭕|✅|❌|❓)?\s*','',l).replace(' ← 정답','')
+        tg=' 🧠수업 외 지식(학습지·올해 수업 모두 없음)' if '🧠' in s else (' 📚학습지에만(올해 수업엔 없음)' if '📚' in s and '(🎓' not in s else (' 🎓1차 수업(2차 수업엔 없음)' if re.search(r'\(🎓 1차',s) and not re.search(r'(STT 12/2|\(🎓 (?!1차)|· (?!1차)[^·()]*강의록)',s) else ' 🎓올해 수업'))
+        s=re.sub(r'\s*·\s*(📚 올해 수업엔 없음\(학습지\)|🧠 수업·학습지 둘 다 없음)','',s)
+        return s.strip()+tg
+      q['exps']=[_x(l) for l in _ol]
+    _m=re.search(r'📒 외울 것[^(\n]*\(([^\n]*)\)',_e)
+    if _m and q['meta'].startswith(('📦','📍')) and not (_RF and q['k'][3:] in {**getattr(_RF,'RD_OFF',{}),**getattr(_RF,'OOS_OFF',{})}):
+      _s=_m.group(1); _n=('📚 2차 수업엔 없는 내용 – 근거는 '+_s) if _s.lstrip().startswith(('1차','학습지')) else '✅ 범위 안 – 2차 수업에서 다룸: '+_s
+      q['notes']=[_n if n.startswith('✅ 범위') else n for n in q['notes']]
 for q in Q2:
   if q['k'][3:] in N2 and not q.get('_ez2'): q['basis']='🎓 2차 수업 기준\n'+fixall(N2[q['k'][3:]]).strip()+'\n\n'+q.get('basis','')
 print('2차 수업 기준 해설(옮겨 온 카드)',sum(1 for q in Q2 if q['k'][3:] in N2),'/',len(N2),'키없음',[k for k in N2 if 'en-'+k not in {q['k'] for q in Q2}])
