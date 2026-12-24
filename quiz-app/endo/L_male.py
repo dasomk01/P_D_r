@@ -1,10 +1,13 @@
-# 12/24 2교시 신유섭 · 고환기능 장애 – 2차 시험 범위. 아직 수업 자료(강의록·STT) 없음 → 학습지 기출(야마)만.
-# 학습지 「남성 성기능 장애」 579–609쪽 전부(56문항). 표: audit/male_map.md
+# 12/24 2–3교시 신유섭 · 고환기능 장애 – 2차 시험 범위.
+# 수업 자료: 강의록 「41. 고환장애 기능_신유섭」 34쪽(Male Sexual Dysfunction – 쪽 이미지로 1–34쪽 확인, 퀴즈·증례 슬라이드 없음)
+#   · STT 「1224 2-3교시 신유섭」 끝까지(01:52–41:10). 3교시 칸엔 따로 올라온 자료 없음(STT 한 파일이 2–3교시).
+# 티야·탈야 q38_male(76장), 형성평가 fq_male(수업 중 질문 1 + 변형 1), PAMA pama_male(PACIFIC 칼만 02·03, 빌드 연결 fq_male_pama).
+# 야마: 학습지 「남성 성기능 장애」 579–609쪽 56문항(y_male) – 표: audit/male_map.md · 탈야 커버: audit/tal_male.md
 from lessons import W
 ORDER = '1224-2'
-MOD = None
+MOD = 'q38_male'
 YMODS = ['y_male']
-YSEC = {}
+YSEC = {'male': 'q38_male'}
 YSRC = {'male': W+'「남성 성기능 장애」 579–609쪽'}
-PRE = {'male': ('12/24 · 고환기능 장애', '신유섭', None)}
+PRE = {}
 PREFAM = {}

@@ -1,0 +1,15 @@
+[
+ {"fam":"path-pheo","act":"keep","evidence":"강의록 원본 p.103–106 · STT 12/24 5교시(김경민) 약 01:20:34–01:23:53 – chromaffin cell 종양, Zellballen, WHO 2022 전이 잠재력"},
+ {"fam":"path-adrstmt","act":"keep","evidence":"강의록 원본 p.89·91·102–104 · STT 약 01:09:47–01:12:40·01:20:34"},
+ {"fam":"path-adrhtn","act":"keep","evidence":"강의록 원본 p.87–88·107(같은 줄기 형성평가) · STT 약 01:08:06–01:09:47·01:24:16–01:25:49"},
+ {"fam":"path-pitcomb","act":"keep","evidence":"강의록 원본 p.5–6 · STT 12/24 4교시 약 03:50–04:40"},
+ {"fam":"path-pitad","act":"keep","evidence":"강의록 원본 p.7–9·14–15 · STT 약 07:11–08:38"},
+ {"fam":"path-tshoma","act":"keep","evidence":"강의록 원본 p.9 Thyrotroph adenoma – PIT1, GATA3 – TSH – Hyperthyroidism · STT 약 09:31"},
+ {"fam":"path-pitmal","act":"keep","evidence":"강의록 원본 p.10 악성종양의 진단: 전이의 증거 → metastatic PitNET · STT 약 10:04·10:41"},
+ {"fam":"path-sheehan","act":"keep","evidence":"강의록 원본 p.15 Sheehan syndrome · STT 약 13:53"},
+ {"fam":"path-cush","act":"keep","evidence":"강의록 원본 p.84–86 · STT 약 01:05:23–01:07:08"},
+ {"fam":"path-dmvasc","act":"keep","evidence":"강의록 원본 p.74–76 · STT 약 01:00:34–01:02:57"},
+ {"fam":"path-dn","act":"keep","evidence":"강의록 원본 p.77–78 결절성 사구체경화·기저막 비후·사이질 경화 · STT 약 01:02:57–01:03:33. 면역형광(IgG 선상, 2015 객2·2014 객32)·fibrin cap·괴사유두염(2011 객17)은 올해 수업에 없음 – 학습지 기준"},
+ {"fam":"path-thy","act":"keep","evidence":"강의록 원본 p.39·41–44·67(형성평가) · STT 약 32:26–33:05·54:11–55:02"},
+ {"fam":"path-cah","act":"keep","evidence":"강의록 원본 p.89–91 · STT 약 01:09:47–01:14:16"}
+]
