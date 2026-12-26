@@ -57,6 +57,7 @@ for q in Q2:
         ns=[n for n in ns if not n.startswith(('📖 읽기','🚫 범위','✅ 범위'))]+[D_[k]]
         if keep: fl[flag]=1
         else: fl.pop(flag,None)
+  if fl.get('oos') or fl.get('rd'): fl['nost']=1   # 범위 외·읽기 카드는 정답률에서 뺌(12/26 사용자)
   q['fl']=fl; q['notes']=ns
   if q.get('basis','').startswith('📌 티야방(12/1'): q['basis']=q['basis'].split('\n\n',1)[1] if '\n\n' in q['basis'] else ''
 # 🎓 2차 야마 쉬운 해설(1차와 같은 형식: 🧩·정답·①–⑤·📒·📝): easy2_<코드>.py EZ2={카드키:'…'} → 기존 🎓 칸·N2 를 대신함(12/24 사용자 「해설 1차처럼」)
