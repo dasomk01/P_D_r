@@ -43,6 +43,7 @@ for _k,_v in EZE.items():
 EZK={_k.replace('en-','',1) if _k.startswith('en-') else _k:_v for _k,_v in gl('easy_*.py','EASY_CARD').items()}   # 카드별·선지별 쉬운 해설(최우선)
 XP=gl('xp_*.py','XP'); print('쉬운 해설',len(EZC),len(EZE),len(EZN),'카드별',len(EZK))   # xp_*.py: 카드 해설 다시 쓰기 {키:{basis,exps}}(선지 원래 순서)
 TYB=opt('tyb','TYB',{})
+TYB.update(gl('tyb2_*.py','TYB'))   # 📌 티야방 2차 탭(12/26)
 IMG=gl('yimg_*.py','IMG'); INOTE=gl('yimg_*.py','NOTE')
 YX=gl('yx_*.py','X')
 RG=gl('yrep_*.py','RG')   # {카드키:같은 문제 이름} – 킹야 계산용
