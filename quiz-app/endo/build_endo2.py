@@ -85,6 +85,10 @@ for q in Q2:
   if q['k'][3:] in N2 and not q.get('_ez2'): q['basis']='🎓 2차 수업 기준\n'+fixall(N2[q['k'][3:]]).strip()+'\n\n'+q.get('basis','')
 print('2차 수업 기준 해설(옮겨 온 카드)',sum(1 for q in Q2 if q['k'][3:] in N2),'/',len(N2),'키없음',[k for k in N2 if 'en-'+k not in {q['k'] for q in Q2}])
 ORD=[q['sec'] for q in Q if q.get('ex')==2]; ORD=list(dict.fromkeys(ORD))
+try:
+  from ex2_rdfix import DROP2 as _D2
+except ImportError: _D2=set()
+Q2=[q for q in Q2 if q['k'][3:] not in _D2]   # 범위 외 확정 카드 뺌
 Q2=[q for _,q in sorted(enumerate(Q2),key=lambda t:(ORD.index(t[1]['sec']) if t[1]['sec'] in ORD else 99,0 if t[1].get('ex')==2 else 1,t[0]))]
 secs=[];[secs.append(q['sec']) for q in Q2 if q['sec'] not in secs]
 G2={s:G[s] for s in secs if s in G}
