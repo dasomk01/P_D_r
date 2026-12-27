@@ -39,3 +39,7 @@ OOS_KEEP = {
 # 범위 외 확정 → 2차 앱에서 아예 뺌(12/27 사용자 「범위 외가 맞으면 빼줘」, PACIFIC(PAMA)은 그대로)
 #   OOS_KEEP 5장 + 사용자가 앱에서 범위외로 표시한 1차 성장장애 카드 7장(2차 CAH 수업에 체질성 지연·영양결핍·톡소·진성 성조숙 GnRH 없음 – 1223_6 STT·강의록 확인)
 DROP2 = set(OOS_KEEP) | {'y-grow-14girl-2019','y-grow-14girl-2020','y-grow-14girl-2021','y-grow-14girl-2022','y-grow-cause2y-2017','y-grow-cause2y-2018','y-grow-precoc-2019'}
+
+# 12/27 사용자 「그래도 범위 안으로 넣어줘」 – 클라인펠터 2025 는 읽기 해제(정답률에도 넣음)
+RD_KEEP.pop('y-male-kli-2025', None)
+RD_OFF['y-male-kli-2025'] = '✅ 범위 안 – 사용자 요청으로 풀이 카드: 클라인펠터 자체는 2차 신유섭 수업에 없지만 T 보충 시 PSA(41 강의록 p.22)·골밀도(p.21)는 수업 내용'
