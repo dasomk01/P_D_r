@@ -102,6 +102,10 @@ n=build(items,'내분비-대사학 2차 문풀','endo2-app',D+'/endo2-app.html',
 h2=open(D+'/endo2-app.html',encoding='utf-8').read()
 m=re.search(r'(<script id="data"[^>]*>)(.*?)(</script>)',h2,re.S); Q3=json.loads(m.group(2))
 for a,b in zip(Q3,Q2): a['fl']=dict(b.get('fl') or {},**(a.get('fl') or {})); a['ans']=b['ans']; a['notes']=b['notes']
+from drg2 import DRG as _DRG   # 💊 약 비교표 카드
+for a in Q3:
+  if a['k'][3:] in _DRG: a['fl']['drg']=1
+assert all(('en-'+k) in {a['k'] for a in Q3} for k in _DRG), [k for k in _DRG if 'en-'+k not in {a['k'] for a in Q3}]
 h2=h2[:m.start(2)]+json.dumps(Q3,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+h2[m.end(2):]
 open(D+'/endo2-app.html','w',encoding='utf-8').write(h2)
 import collections
