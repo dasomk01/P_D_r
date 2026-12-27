@@ -141,3 +141,4 @@
 - v84 (2차): 범위 외 확정 12장 2차에서 뺌(ex2_rdfix.DROP2: OOS_KEEP 5 + 사용자 범위외 표시 성장 7, PAMA 4는 유지), CAH 메모 답 5(memo_ans_1227_1800)·easy2_cah 해설(not-2023·2021 고전형 70%, tx-2016 ⑤).
 - v85 (2차): 기출만 근거로 올린 티야 48장 탈야로 되돌림(sty_*.json 에 강조 발언 있는 20장만 남김, 근거에서 [기출] 삭제). 2차 티야 466/탈야 354.
 - v86 (2차): 메모 답 13(memo_ans_1227_2000), y-dmpath-delay-2023 복수정답 ①④(ansfix_zmemo1227b), y-male-kli-2025 읽기 해제(사용자 요청), easy2_dmpath·male 해설 수정.
+- v87 (2차): 사용자 범위외 표시 2장(y-mets-adipo-2013, y-dmgen-liver-2012) 2차 corpus 확인 후 뺌(DROP2). 2차 1479.
