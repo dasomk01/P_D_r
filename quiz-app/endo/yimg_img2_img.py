@@ -1,0 +1,44 @@
+# 📷 12/28 황승배 영상 사진 티야(tq_img2_img.py) 그림: 강의록 PDF 150 dpi 쪽에서 영상만 자름(슬라이드 제목·캡션·필기 지움, 폭 ≤1000px, JPEG 80).
+# 자르기 스크립트·좌표: scratchpad crop_img2.py. 키 뒤 주석 = 강의록 쪽.
+IMG = {
+ 'tp-img2-01':['img/tp-img2-01.jpg'],   # p.4
+ 'tp-img2-02':['img/tp-img2-02.jpg'],   # p.9
+ 'tp-img2-03':['img/tp-img2-03.jpg'],   # p.9
+ 'tp-img2-04':['img/tp-img2-04.jpg'],   # p.10
+ 'tp-img2-05':['img/tp-img2-05.jpg'],   # p.11
+ 'tp-img2-06':['img/tp-img2-06.jpg'],   # p.12
+ 'tp-img2-07':['img/tp-img2-07.jpg'],   # p.14
+ 'tp-img2-08':['img/tp-img2-08.jpg'],   # p.17
+ 'tp-img2-09':['img/tp-img2-09.jpg'],   # p.18
+ 'tp-img2-10':['img/tp-img2-10.jpg'],   # p.19
+ 'tp-img2-11':['img/tp-img2-11.jpg'],   # p.20
+ 'tp-img2-12':['img/tp-img2-12.jpg'],   # p.21
+ 'tp-img2-13':['img/tp-img2-13.jpg'],   # p.21
+ 'tp-img2-14':['img/tp-img2-14.jpg'],   # p.22
+ 'tp-img2-15':['img/tp-img2-15.jpg'],   # p.22
+ 'tp-img2-16':['img/tp-img2-16.jpg'],   # p.23
+ 'tp-img2-17':['img/tp-img2-17.jpg'],   # p.24
+ 'tp-img2-18':['img/tp-img2-18.jpg'],   # p.25
+ 'tp-img2-19':['img/tp-img2-19.jpg'],   # p.26
+ 'tp-img2-20':['img/tp-img2-20.jpg'],   # p.28
+ 'tp-img2-21':['img/tp-img2-21.jpg'],   # p.28
+ 'tp-img2-22':['img/tp-img2-22.jpg'],   # p.28
+ 'tp-img2-23':['img/tp-img2-23.jpg'],   # p.33
+ 'tp-img2-24':['img/tp-img2-24.jpg'],   # p.36
+ 'tp-img2-25':['img/tp-img2-25.jpg'],   # p.37
+ 'tp-img2-26':['img/tp-img2-26.jpg'],   # p.38
+ 'tp-img2-27':['img/tp-img2-27.jpg'],   # p.39
+ 'tp-img2-28':['img/tp-img2-28.jpg'],   # p.40
+ 'tp-img2-29':['img/tp-img2-29.jpg'],   # p.41
+ 'tp-img2-30':['img/tp-img2-30.jpg'],   # p.42
+ 'tp-img2-31':['img/tp-img2-31.jpg'],   # p.46
+ 'tp-img2-32':['img/tp-img2-32.jpg'],   # p.48
+ 'tp-img2-33':['img/tp-img2-33.jpg'],   # p.49
+ 'tp-img2-34':['img/tp-img2-34.jpg'],   # p.50
+ 'tp-img2-35':['img/tp-img2-35.jpg'],   # p.51
+ 'tp-img2-36':['img/tp-img2-36.jpg'],   # p.52
+ 'tp-img2-37':['img/tp-img2-37.jpg'],   # p.57
+ 'tp-img2-38':['img/tp-img2-38.jpg'],   # p.58
+ 'tp-img2-39':['img/tp-img2-39.jpg'],   # p.59
+}
+NOTE = {}

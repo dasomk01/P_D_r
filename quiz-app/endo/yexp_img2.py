@@ -1,0 +1,28 @@
+# 🔎 올해 2차 수업 기준 점검(내분비질환의 영상소견 야마 y_img2) – 12/28 1–2교시 황승배 강의록 p.1–63(쪽 이미지 전부 확인)·STT 「1228 1-2교시 황승배」 전문(00:11–01:02:20) 읽고 점검.
+# 정답: 2022 객37(img2-ndi)만 올해 강의록 p.10 증례와 같은 환자라 ① 중추성 요붕증(ansfix_zimg2.py – 다른 에이전트가 이미 넣음, 같은 판단). 나머지 학습지 정답은 올해 강의록·STT와 맞음.
+# 올해 강의록에 없는 것: 부신(갈색세포종) 영상 전체(img2-adrloc·img2-pheo) – 올해 황승배 강의는 뇌하수체·갑상선·부갑상선만(p.2 Outline). 범위 판정은 확인 필요(다른 수업에서 다루는지 미확인 – oos 표시 안 함).
+#   meningioma·aneurysm·hydrocephalus 같은 오답 선지 질환과 「번호 사진 고르기」의 옛 강의록 사진 세트(정경호 교수님 시절)는 올해 강의록에 없음 → 정답 근거는 학습지 해설.
+CLS = {
+ 'img2-apo': '🔎 학습지 정답 ④ 그대로 – 올해 강의록에 같은 증례가 있음.\n강의록 p.23 ★: Pituitary apoplexy – 64세 남자, 갑자기 발생한 두통, 시야검사상 visual field defect(+) · T2WI(heterogenous)·Precontrast T1WI(출혈 의심)·Precontrast CT · 발생기전: hemorrhage or infarction, within pre-existing adenoma · 증상: 갑작스런 심한 두통, 시야장애, 안구통, 뇌하수체기능저하.\n교수님(STT 약 20:05–21:01): 모르던 선종에 갑자기 출혈·경색이 생기면 심한 두통과 시야 이상이 오고 MR에서 출혈이 의심된다.\n(학습지 해설의 「대용량 스테로이드」는 올해 영상 강의에는 없음.)',
+ 'img2-apopick': '🔎 학습지 정답 그대로(사진 번호는 학습지 해설 기준).\n올해 강의록 p.23 ★ 졸중 영상(T2 불균질·조영 전 T1/CT 출혈)과 p.20 거대선종(눈사람)·p.4 CT 석회화(머리인두종)로 구별하는 원리는 같음. 다만 선지 사진 세트 자체(aneurysm 포함)는 옛 강의록 사진이라 올해 강의록에 그대로 있지는 않음.',
+ 'img2-rcc': '🔎 학습지 정답 ⑤ 추적 관찰 그대로 – 올해 강의록과 맞음.\n강의록 p.24: Rathke\'s cleft cyst – Nonneoplastic cyst · Most are incidental or asymptomatic · 필기 「치료가 없음」 · Intracystic nodule(dot) sign: low SI on T2WI · p.25 T1 저·고신호 반반.\n교수님(STT 약 21:57–22:53): 라트케 낭종은 흔하고 치료가 필요 없다 – 시간이 지나도 변화가 없거나 저절로 줄고, observation한다.',
+ 'img2-incid': '🔎 학습지 정답 ① 경과 관찰 그대로 – 올해 강의록과 맞음.\n강의록 p.26: Pituitary incidentaloma – 15–20% on T1WI C+ · Non-enhancing lesion · Benign nonneoplastic cyst(Rathke\'s cleft cyst) >> nonfunctioning adenoma · 4/M, growth hormone deficiency 증례 · p.16 선종은 Very rare in prepubescent children.\n교수님(STT 약 25:26–26:26): 성장호르몬 결핍으로 찍은 MRI에서 보인 작은 낭종은 원인이 아니라 우연히 발견된 것이다.',
+ 'img2-pa': '🔎 학습지 정답 ③ 뇌하수체선종 그대로 – 올해 강의록과 맞음.\n강의록 p.20 ★: Pituitary macroadenoma – "Snowman" or "figure of eight" appearance · 종괴 효과에 의한 두통, 시야장애 · p.16 Prolactinoma is most common functional adenoma.\n교수님(STT 약 16:58–17:50): 위에 diaphragma sellae가 덮고 있어 주로 위로 자라 눈사람 모양이 된다.',
+ 'img2-micro': '🔎 학습지 정답 ② microadenoma 그대로 – 올해 수업 Quiz 1과 같은 줄기.\n강의록 p.62 Quiz 1: 27세 여자, 유즙분비 과다·이차성 무월경, prolactin 75.6 ng/ml → sella MRI(같은 계열 MRI 사진) · p.17 ★ 미세선종(<10 mm), dynamic · p.18 ★ Prolactinoma(30세 여자, 유즙분비).\n교수님(STT 약 01:01:20): MR을 해서 미세선종으로 보이는지 거대선종으로 보이는지 보고, 치료는 도파민 작용제.',
+ 'img2-pamass': '🔎 학습지 정답 ② pituitary adenoma 그대로 – 올해 강의록과 맞음.\n강의록 p.20 ★: 거대선종 – 비기능성이 많고 종괴 효과로 두통·시야장애(bitemporal hemianopsia).\n[총정리] STT 약 58:33: 시험에서는 이측 반맹으로 병원에 왔다는 설명이 같이 나오지만 영상을 보고 선종을 구분할 줄 알아야 한다.\n(오답 meningioma·aneurysm·hydrocephalus는 올해 강의록에 없음.)',
+ 'img2-pacor': '🔎 학습지 정답 ② pituitary adenoma 그대로.\n강의록 p.16–20: 선종 – 미세선종은 dynamic에서 덜 조영된 결손, 거대선종은 눈사람 모양 · p.8 coronal 구조. stalk이 종양에 밀려 기울어지는 소견은 올해 강의록에 직접 쓰여 있지 않음(학습지 해설).',
+ 'img2-loc': '🔎 학습지 정답 ④ pituitary gland 그대로.\n강의록 p.20 ★: 거대선종의 종괴 효과로 두통, 시야장애(bitemporal hemianopsia) · p.8 coronal에서 양옆 해면정맥동 – 대광반사·안구운동 정상 = 해면정맥동 침범 없음은 학습지 해설.',
+ 'img2-vf': '🔎 학습지 답 Bitemporal hemianopsia 그대로.\n강의록 p.20 ★: 종괴 효과에 의한 두통, 시야장애(bitemporal hemianopsia) 유발 – 위로 자란 거대선종이 시신경 교차를 누름.',
+ 'img2-diffpick': '🔎 학습지 정답 ① craniopharyngioma 그대로(사진 번호는 학습지 해설 기준).\n올해 강의록에서 머리인두종은 p.4 CT 석회화(필기 「sella 근처 젊은 나이 석회화 – craniopharyngioma」, STT 약 01:40–02:43)로만 나옴. 나머지 ②–⑤ 거대선종은 p.20–21.',
+ 'img2-cranio': '🔎 학습지 정답 ① 그대로(사진 번호는 학습지 해설 기준).\n올해 강의록 p.4: CT – Calcification 진단에 도움(필기 「sella 근처 젊은 나이 석회화 – craniopharyngioma」). 머리인두종 MRI 사진은 올해 강의록에 없음.',
+ 'img2-papick': '🔎 학습지 정답 ③ 그대로(학습지에 ①·② 사진만 실림).\n올해 강의록 p.20(거대선종 눈사람)·p.4(머리인두종 CT 석회화)·p.23(졸중). meningioma·aneurysm 사진은 올해 강의록에 없음.',
+ 'img2-cdi': '🔎 학습지 정답 ④ 중추성 요붕증 그대로 – 올해 강의록에 같은 증례.\n강의록 p.10 ★: Posterior pituitary bright spot이 보이지 않는 경우 – Common(95%) in Central DI, Up to 20% in normal imaging · 25-year-old woman, Central DI, ADH 1.9↓(normal 8–20 mg/dl), polyuria·polydipsia.\n교수님(STT 약 06:52): 요붕증 증상·검사가 있는데 bright spot이 안 보이면 요붕증 소견, 증상 없는 정상인이면 정상의 약 20%로 해석한다.',
+ 'img2-ndi': '🔎 올해 수업 기준 정답 ①(중추성 요붕증 – bright spot 소실) – 학습지 답 ②(신성)와 다름. 정답 수정은 ansfix_zimg2.py에 이미 있음(같은 판단).\n강의록 p.10 ★: 25-year-old woman, Central diabetes insipidus, ADH 1.9↓(normal 8–20), polyuria·polydipsia – 이 문제와 같은 환자. 신성 요붕증은 올해 영상 강의에 나오지 않음.\n교수님(STT 약 06:52): 이 환자는 실제 환자로 25세 여성, ADH가 떨어져 있었고 후엽 bright spot이 안 보였다.\n학습지는 단위 pg/ml(1 초과)를 근거로 신성 요붕증 → bright spot이 보이는 ②로 풀었음.',
+ 'img2-dyn': '🔎 학습지 정답(dynamic contrast enhancement) 그대로 – 올해 강의록과 맞음.\n강의록 p.17 ★: 20–30% of microadenomas seen only with dynamic study · Dynamic contrast-enhanced thin section T1WI · adenoma enhances more slowly than adjacent normal pituitary gland · 대조도 최대 60 seconds · No contrast·30·70·110·150 s 연속 영상.\n교수님(STT 약 12:20): 작은 미세선종을 MR에서 발견하려면 반드시 dynamic contrast enhancement를 해야 한다.',
+ 'img2-arrow': '🔎 학습지 정답 그대로.\n올해 강의록 p.7: Sagittal T1WI(S·A·P·C·M·B·CL 글자 표시, 필기 「stalk」) + 해부 그림(Pars distalis·Pars nervosa·Infundibulum·Optic chiasm·Mammillary body·Tuber cinereum) · p.9 후엽 bright spot.\n교수님(STT 약 04:08): 정상 T1 sagittal 영상에서 전엽·후엽·pituitary stalk이 보이고 앞쪽에 optic chiasm, 위에 hypothalamus가 있다.',
+ 'img2-adrloc': '🔎 학습지 정답 그대로 – 단, 올해 황승배 강의록(p.1–63)·STT에는 부신(갈색세포종) 영상이 없음(뇌하수체·갑상선·부갑상선만, p.2 Outline). 올해 다른 수업에서 다루는지 확인 필요.',
+ 'img2-pheo': '🔎 학습지 답(Pheochromocytoma) 그대로 – 단, 올해 황승배 강의록·STT에는 부신 영상이 없음(p.2 Outline: 뇌하수체·갑상선·부갑상선). 확인 필요.',
+ 'img2-usmal': '🔎 학습지 정답 ④(irregular margin) 그대로 – 올해 강의록과 맞음.\n강의록 p.41 ★: 악성 갑상선 결절의 초음파 특징 – 1. Hypoechoic solid 2. Nonparallel orientation 3. Irregular margin 4. Calcification · p.39 Irregular(울퉁불퉁).\n교수님(STT 약 36:31–37:31): hypoechoic solid이면서 세 가지 중 하나만 있어도 악성도가 확 올라가고, 국가고시에는 이 중 하나가 나온다.',
+}
+EXP = {}
+NICE = {}
