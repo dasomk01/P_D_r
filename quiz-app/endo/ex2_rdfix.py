@@ -53,3 +53,6 @@ for _k in ['y-thy-eyeimg-2021','y-thy-eyeimg-2020','y-thy-eyeimg-2018','y-thy-ey
     RD_KEEP.pop(_k, None); RD_OFF[_k] = '✅ 범위 안 – 12/28 황승배 영상소견 섹션(사용자 요청). 안와 CT 자체는 올해 영상 강의록에 없어 해설은 1차 강의록 기준'
 for _k in ['y-tnod-usimg-2025','y-tnod-usimg-2022','y-tnod-usimg-2021','y-tnod-usimg-2020','y-tnod-usimg-2019','y-tnod-usimg-2018','y-tnod-usimg-2015','y-tnod-usimg-2013','y-tnod-usimg-2011','y-tnod-usben-2011','y-tnod-usmal-2017']:
     RD_KEEP.pop(_k, None); RD_OFF[_k] = '✅ 범위 안 – 12/28 황승배 영상소견: 갑상선 결절 초음파(K-TIRADS·악성 의심 소견, 영상 강의록 p.36–45)'
+# 12/28 사용자 「안와는 보기처리 해」 → 안와 CT 6장은 다시 읽기 카드
+for _k in ['y-thy-eyeimg-2021','y-thy-eyeimg-2020','y-thy-eyeimg-2018','y-thy-eyeimg-2016','y-thy-eyeimg-2014','y-thy-eyeimg-2011']:
+    RD_OFF.pop(_k, None); RD_KEEP[_k] = '📖 읽기 카드 – 안와 CT(갑상선 눈병증)는 올해 황승배 영상 강의록·STT에 없음(사용자 요청으로 읽기)'
