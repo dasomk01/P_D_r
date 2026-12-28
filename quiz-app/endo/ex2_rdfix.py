@@ -85,3 +85,8 @@ for _k in ['y-dmgen-screen-2016','y-dmgen-screen-2017-객53','y-mets-dx12-2012',
 #   hpth-bone 4장: 부갑상선항진증 뼈 X선(골막하 흡수·손끝 흡수·소금후추 두개골·갈색종)은 12/28 영상 강의록(부갑상선은 초음파·SPECT/CT·FNA만, p.53–61)·STT·핵의학(MIBI만, p.38–43)·다른 2차 수업 어디에도 없음(img2.pdf·nm.pdf 글자 검색, 1228_1·1228_3 STT 확인)
 #   grow-ghd-2011: GH 결핍 아이의 IGF-1↓·뼈나이 지연·성장속도 4 cm는 2차 강의록·STT에 없음 – 저혈당 강의록 p.7(STT 12/23 1교시 12:48)엔 GH 결핍이 저혈당 원인이라는 것뿐, IGF-1↓는 12/23 6교시 PACIFIC(PAMA 문제집) p.3에만(STT 안 다룸)
 DROP2 |= {'y-hpth-bone-2011','y-hpth-bone-2012','y-hpth-bone-2013','y-hpth-bone-2014','y-grow-ghd-2011'}
+# 12/28 사용자 「ㅇㅇ」 → 부갑상선 뼈 X선 4장은 빼지 말고 읽기 카드(안와 CT와 같은 처리)
+for _k in ['y-hpth-bone-2011','y-hpth-bone-2012','y-hpth-bone-2013','y-hpth-bone-2014']:
+    DROP2.discard(_k); OOS_OFF.pop(_k, None); RD_KEEP[_k] = '📖 읽기 카드 – 부갑상선항진증 뼈 X선 소견(골막하 흡수·소금후추 두개골·갈색종)은 올해 2차 영상·핵의학 수업에 없음(영상 p.53–61은 초음파·SPECT/CT, 핵의학 p.38–43은 MIBI만) – 사용자 요청으로 읽기'
+# 12/28 사용자 범위외 표시 y-ca-highpth-2023 검토 → 범위 안: Ca↑·PTH↑ = 부갑상선 선종(일차성) 증례가 2차 영상·핵의학에 있음 + MEN 표
+OOS_KEEP.pop('y-ca-highpth-2023', None); OOS_OFF['y-ca-highpth-2023'] = '✅ 범위 안 – Ca↑·PTH↑ 증례 = 부갑상선 선종(일차성 항진증): 12/28 영상 강의록 p.57–58(Ca 13.1·PTH 170.6, Ca 13.3·PTH 378.1), 핵의학 p.37 「56세 여자, Ca, PTH 증가」 → MIBI · MEN1 = 부갑상선(12/23 부신 Ⅱ p.46·12/24 교감신경계 MEN 표) · 사르코이드·비타민 D 중독·PTHrP 감별은 1차 칼슘 수업'
