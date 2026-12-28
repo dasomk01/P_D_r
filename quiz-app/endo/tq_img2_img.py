@@ -147,7 +147,7 @@ M('tp-img2-09', '📷 1년 전부터 유즙분비가 많은 30세 여자(prolact
 M('tp-img2-10', '📷 42세 여자가 쿠싱 증후군으로 왔고 cortisol·ACTH가 올라 있었다. 왼쪽은 조영 후 coronal T1(파란 화살표), 오른쪽은 시행한 시술 영상이다. 옳은 것은?',
   ['MRI에서 안 보여 하추체정맥동 채혈(IPSS)로 위치 확인','MRI에서 큰 선종이 보여 바로 경접형동 수술','부신 정맥 채혈로 부신 종양의 위치를 찾음','뇌혈관 조영술로 뇌동맥류를 확인함','정상 소견이므로 수술 없이 경과 관찰'],
   'ACTH 분비 미세선종은 30–50%가 MRI에서 안 보여, 양측 하추체정맥동 채혈(IPSS)로 ACTH가 높은 쪽(이 증례는 오른쪽 >> 왼쪽)을 찾아 그 부분만 수술한다.\n'
-  '📷 영상 소견: 왼쪽 조영 T1 – 뚜렷한 덩이가 보이지 않음(MR에서 보이지 않음). 오른쪽 – 양쪽 하추체정맥동에 catheter를 넣고 조영한 정맥 채혈 영상.\n'
+  '📷 영상 소견: 왼쪽 조영 T1 – 파란 화살표 자리(줄기 오른쪽 위)가 주변보다 살짝 덜 조영돼 보이긴 해도, 확실한 덩이라고 할 만큼 뚜렷하지 않아 – 강의록은 이 증례를 「MR에서 보이지 않음」으로 정리. 그래서 위치를 정맥 채혈로 찾아. 오른쪽 – 양쪽 하추체정맥동에 catheter를 넣고 조영한 정맥 채혈 영상.\n'
   '강의록 p.19 ★: ACTH-secreting microadenoma(2nd m/c) – 42세 여자, Cushing syndrome, elevated cortisol & ACTH · MR에서 보이지 않음 · Bilateral inferior petrosal sinus sampling → ACTH level: Rt >> Lt · often occult(30–50%) due to early symptoms.\n'
   '교수님(STT 약 15:06–16:03): ACTH 선종은 초기부터 증상이 나와 작을 때 발견돼 MRI에서 못 찾는 경우가 많다. 치료약이 없어 무조건 수술해야 하는데 위치를 몰라 양쪽 정맥동에 catheter를 넣어 ACTH가 나오는 쪽을 보고 들어간다.',
   ['정답 – 영상 소견: MR에서 안 보임 + IPSS(p.19).',
@@ -211,7 +211,7 @@ C('tp-img2-18', '📷 다른 환자들의 뇌하수체 낭종 MRI다(왼쪽 T2·
   '📷 영상 소견: 왼쪽 – T2에서 밝고 T1에서 어두운 낭종. 가운데 – T1에서 밝은 낭종(T1 hyperintensity). 오른쪽 – 안장 위 stalk 쪽의 낭종.\n'
   '강의록 p.25: T1WI – hypointense(50%), hyperintense(50%) · Suprasellar location(필기 「아래쪽에서 올라와서 sphenoid sinus나 stalk 쪽에도 생성 가능」).\n'
   '교수님(STT 약 24:30): 낭종이라 T2 고신호·T1 저신호·조영 안 됨이 맞지만 절반 정도는 T1에서 밝고, 아래쪽·위쪽 stalk 쪽에도 생긴다.',
-  '영상 소견: 조영 안 되는 낭종, T1 저·고신호 반반, 안장 위 가능.', E('25','24:30')),
+  '영상 소견: 조영 안 되는 낭종, T1 저·고신호 반반, 안장 위 가능.\n🆚 거대선종이랑 구별: 왼쪽 위 T2에서 위로 동그랗게 솟아 눈사람처럼 보일 수 있지만, ① T2에서 물처럼 새하얗고 속이 균일 ② 조영이 안 돼(선종은 고형이라 조영됨) ③ 왼쪽 아래 T1에선 까맣고 가운데 T1에선 하얘 = 낭 내용물 차이(T1 저·고신호 반반, p.25) ④ 크기도 1–2 cm로 작아. 거대선종은 1 cm 넘는 고형 덩이가 조영되고 안장을 넓히며 위로 자라 허리가 잘록한 눈사람(p.20)이야. 문제 글의 「조영이 안 되는 낭종」이 결정적 단서.', E('25','24:30')),
 C('tp-img2-19', '📷 성장호르몬 결핍으로 MRI를 찍은 4세 남아의 조영 후 sagittal T1이다(빨간 화살표). 가장 알맞은 해석은?',
   ['incid','micro','apo','es','germ'],
   '뇌하수체 우연종(incidentaloma) – 우연히 발견된 작은 낭종이고 성장호르몬 결핍의 원인이 아니다.\n'
@@ -397,7 +397,7 @@ M('tp-img2-38', '📷 피로감이 심하고 골다공증을 진단받은 37세 
 C('tp-img2-39', '📷 갑상선 아래쪽에 낭종이 발견된 환자의 초음파(위 두 장)와 coronal CT(아래)다. 혈청 칼슘·PTH는 정상이었고, 초음파 유도 흡인액의 PTH가 높았다. 진단은?',
   ['ptcy','tcyst','pta','ptca','spong'],
   '부갑상선 낭종(parathyroid cyst)이다 – 대부분 비기능성이라 혈청 칼슘·PTH가 정상이고 아래쪽 극에 잘 생기며, 흡인액 PTH 상승으로 부갑상선 기원을 확인한다.\n'
-  '📷 영상 소견: 초음파 – 갑상선 아래쪽에 벽이 얇고 속이 까만 단순 낭종. CT – 목 아래쪽(갑상선 아래)에 경계 좋은 저음영 낭종.\n'
+  '📷 영상 소견: 초음파 – 갑상선 아래쪽에 벽이 얇고 속이 완전히 까만(무에코) 단순 낭종, 속에 회색 고형 부분이 없어. 🆚 선종이면 「저에코 타원형 경계 좋은 고형 결절」(회색 알갱이가 차 있음) + 도플러 혈류 많음(polar vessel)이야(강의록 p.56). 단 선종도 가끔 낭성 변화가 있어(p.56) – 그래서 결정타는 흡인액 PTH↑ + 혈청 Ca·PTH 정상(비기능성 낭종). CT – 목 아래쪽(갑상선 아래)에 경계 좋은 저음영 낭종.\n'
   '강의록 p.59: Parathyroid cyst – Non-functioning cyst >> functioning cyst · Normal serum calcium & PTH level · Inferior pole is commonly involved · DDx with other cervical cyst(thyroid cyst, thymic cyst, branchial cleft cyst) · US guided FNA → elevated PTH in the aspirated fluid · p.60 Elevated PTH = specific for parathyroid tissue.\n'
   '교수님(STT 약 56:52–57:45): 낭종이 보이면 갑상선에 생긴 건지 부갑상선에 생긴 건지 알기 어렵다. 꼭 확인해야 하면 흡인해서 그 안의 PTH를 본다.',
   '영상 소견: 아래쪽 단순 낭종 + 흡인액 PTH↑(혈청 Ca·PTH 정상).', E('59–60','56:52–57:45')),
