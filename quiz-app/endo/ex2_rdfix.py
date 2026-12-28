@@ -90,3 +90,7 @@ for _k in ['y-hpth-bone-2011','y-hpth-bone-2012','y-hpth-bone-2013','y-hpth-bone
     DROP2.discard(_k); OOS_OFF.pop(_k, None); RD_KEEP[_k] = '📖 읽기 카드 – 부갑상선항진증 뼈 X선 소견(골막하 흡수·소금후추 두개골·갈색종)은 올해 2차 영상·핵의학 수업에 없음(영상 p.53–61은 초음파·SPECT/CT, 핵의학 p.38–43은 MIBI만) – 사용자 요청으로 읽기'
 # 12/28 사용자 범위외 표시 y-ca-highpth-2023 검토 → 범위 안: Ca↑·PTH↑ = 부갑상선 선종(일차성) 증례가 2차 영상·핵의학에 있음 + MEN 표
 OOS_KEEP.pop('y-ca-highpth-2023', None); OOS_OFF['y-ca-highpth-2023'] = '✅ 범위 안 – Ca↑·PTH↑ 증례 = 부갑상선 선종(일차성 항진증): 12/28 영상 강의록 p.57–58(Ca 13.1·PTH 170.6, Ca 13.3·PTH 378.1), 핵의학 p.37 「56세 여자, Ca, PTH 증가」 → MIBI · MEN1 = 부갑상선(12/23 부신 Ⅱ p.46·12/24 교감신경계 MEN 표) · 사르코이드·비타민 D 중독·PTHrP 감별은 1차 칼슘 수업'
+# 12/29 사용자 범위외 표시 검토: grow-hypopit-2015·2016 → DROP2 (grow-ghd-2011·성장 7장과 같은 근거: 뼈나이·성장속도·주산기 가사로 GH 결핍 진단·유전적/체질성/특발성 왜소 감별은 1차 성장장애 수업뿐. 2차 김경민 병리 p.13–15 Hypopituitarism 원인 목록(종양·외상·수술·졸중·Sheehan·라트케·빈 안장)엔 주산기 가사·소아 성장 없음, STT 12/24 4교시도 없음)
+# pm-cah-12(케톤 저혈당)는 PACIFIC(PAMA)라 사용자 지시(「김민선 퍼시픽 범위 외는 그냥 냅둬」)대로 그대로 둠 – 사용자 범위외 표시로 정답률엔 안 들어감
+for _k in ['y-grow-hypopit-2015','y-grow-hypopit-2016']:
+    RD_KEEP.pop(_k, None); RD_OFF.pop(_k, None); OOS_OFF.pop(_k, None); DROP2.add(_k)
