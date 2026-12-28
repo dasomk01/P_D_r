@@ -56,3 +56,5 @@ for _k in ['y-tnod-usimg-2025','y-tnod-usimg-2022','y-tnod-usimg-2021','y-tnod-u
 # 12/28 사용자 「안와는 보기처리 해」 → 안와 CT 6장은 다시 읽기 카드
 for _k in ['y-thy-eyeimg-2021','y-thy-eyeimg-2020','y-thy-eyeimg-2018','y-thy-eyeimg-2016','y-thy-eyeimg-2014','y-thy-eyeimg-2011']:
     RD_OFF.pop(_k, None); RD_KEEP[_k] = '📖 읽기 카드 – 안와 CT(갑상선 눈병증)는 올해 황승배 영상 강의록·STT에 없음(사용자 요청으로 읽기)'
+# 12/28 메모 「이건 범위안으로 돌려주라 답은 할 수 잇으니까」
+RD_KEEP.pop('y-nm-dediff-2014', None); RD_OFF['y-nm-dediff-2014'] = '✅ 범위 안 – 사용자 요청: FDG-PET·탈분화는 수업에 짧게만 나왔지만 NIS 원리(핵의학 강의록 p.8)로 풀 수 있음'

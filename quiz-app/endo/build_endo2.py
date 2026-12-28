@@ -58,7 +58,7 @@ for q in Q2:
         if keep: fl[flag]=1
         else: fl.pop(flag,None)
   # 12/28 사용자: 영상의학·핵의학 수업 끝났으니 「아직 수업 안 함」류 옛 메모 정리
-  ns=[n.replace('(영상의학 수업은 아직 없음)',' · 12/28 황승배 영상 강의록 p.36–45에서도 다룸') for n in ns if not n.startswith(('📖 영상의학 문제','학습지: 「아직 수업이 나가지 않은'))]
+  ns=[re.sub(r'올해 결절 초음파 소견·K-TIRADS는 12/15 4교시 윤현조 강의록 p\.18–19에서 배움\(영상의학 수업은 아직 없음\)','올해 결절 초음파 소견·K-TIRADS는 12/28 황승배 영상 강의록 p.36–45(12/15 윤현조 p.18–19에도)',n).replace('④번과 같은 irregular margin 사진으로 실린 것','이 사진이 ④번인지는 확실하지 않음') for n in ns if not n.startswith(('📖 영상의학 문제','학습지: 「아직 수업이 나가지 않은'))]
   if fl.get('oos') or fl.get('rd'): fl['nost']=1   # 범위 외·읽기 카드는 정답률에서 뺌(12/26 사용자)
   q['fl']=fl; q['notes']=ns
   if q.get('basis','').startswith('📌 티야방(12/1'): q['basis']=q['basis'].split('\n\n',1)[1] if '\n\n' in q['basis'] else ''
