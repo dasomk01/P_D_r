@@ -148,3 +148,4 @@
 - v91 (2차): 메모 답 16(memo_ans_1228_0300)+2017 객5 추가 답(memo_ans_1228_0330). a1c-2021 ①② 복수정답(ansfix_zmemo1228a), dx-2017·2021·2022 문제 위 정답 노출 노트 지움. 해설: ectopic-2016, dx-2021, a1c-2021, screen-2017(ARR 기출 패턴 비교·2017 객3 대비).
 - v92 (2차): 12/28 황승배 영상 수업(q40_img2 티야40·탈야39, 사진 티야 39 tp-img2-*, 형성평가 6, cg/sg/sgb_img2, yexp_img2), 12/28 야마 EZ2(easy2_img2 60·easy2_nm 35), img2-ndi-2022 정답 ②→①(ansfix_zimg2, 올해 p.10 증례=중추성), 티야방 새 탭(쿠싱 26·관리Ⅱ 18 연결, s34-69 티야), sty_adr2 s35-81 뺌. 자료: Somed PDF·STT (somsom 호스트 허용).
 - v93 (2차): 12/28 임석태 핵의학(q41_nm 티야18·탈야56, 사진 티야 27 tp-nm-*, 형성평가 10, cg/sg/sgb_nm, yexp_nm, nm-dediff oos read), img2-diffpick-2020 그림 다시 자름(학습지 664–665쪽, ②–⑤가 갑상선 초음파로 잘못 잘려 있었음). 2차 1715장.
+- v94 (2차): 12/28 황승배 영상소견 섹션 읽기 카드 17장(thy-eyeimg 6, tnod-usimg 9·usben·usmal) → 풀이 카드(ex2_rdfix RD_OFF, 사용자 요청).

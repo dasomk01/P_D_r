@@ -48,3 +48,8 @@ DROP2 |= {'y-mets-adipo-2013','y-dmgen-liver-2012'}
 # 12/27 사용자 「간에 대한 인슐린 작용은 냅두고 읽기 카드로」
 DROP2.discard('y-dmgen-liver-2012')
 RD_KEEP['y-dmgen-liver-2012'] = '📖 읽기 카드 – 2차 수업엔 간 저항성 → 포도당신생 억제 실패 → 공복 고혈당(병인 강의록 p.15)까지만 있고, 간 포도당 uptake 허용·결정인자 구분은 없음(학습지 내용) · 정답률엔 안 들어감'
+# 12/28 사용자 「황승배 야마 보기처리해놓은 거 고쳐라, 2차잖아」 → 12/28 영상소견 섹션 읽기 카드 전부 풀이 카드로
+for _k in ['y-thy-eyeimg-2021','y-thy-eyeimg-2020','y-thy-eyeimg-2018','y-thy-eyeimg-2016','y-thy-eyeimg-2014','y-thy-eyeimg-2011']:
+    RD_KEEP.pop(_k, None); RD_OFF[_k] = '✅ 범위 안 – 12/28 황승배 영상소견 섹션(사용자 요청). 안와 CT 자체는 올해 영상 강의록에 없어 해설은 1차 강의록 기준'
+for _k in ['y-tnod-usimg-2025','y-tnod-usimg-2022','y-tnod-usimg-2021','y-tnod-usimg-2020','y-tnod-usimg-2019','y-tnod-usimg-2018','y-tnod-usimg-2015','y-tnod-usimg-2013','y-tnod-usimg-2011','y-tnod-usben-2011','y-tnod-usmal-2017']:
+    RD_KEEP.pop(_k, None); RD_OFF[_k] = '✅ 범위 안 – 12/28 황승배 영상소견: 갑상선 결절 초음파(K-TIRADS·악성 의심 소견, 영상 강의록 p.36–45)'
