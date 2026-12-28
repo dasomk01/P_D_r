@@ -11,7 +11,7 @@ IMG = {
  'y-img2-diffpick-2020':['img/img2-diffpick-2020.jpg'],  # 664–665쪽 2020 객46 ①–⑤(세로로 이어 붙임)
  'y-img2-diffpick-2014':['img/img2-diffpick-2014.jpg'],  # 680쪽 2014 객31 ①–⑤
  'y-img2-cranio-2012':['img/img2-cranio-2012.jpg'],      # 683쪽 2012 객37 ①–⑤
- 'y-img2-papick-2013':['img/img2-papick-2013.jpg'],      # 680쪽 2013 객14 ①·②(③–⑤는 해설 글과 겹쳐 뺌)
+ 'y-img2-papick-2013':['img/img2-papick-2013.jpg','img/img2-papick-2013b.jpg'],      # 680쪽 2013 객14 ①·②(③–⑤는 해설 글과 겹쳐 뺌)
  'y-img2-cdi-2023':['img/img2-cdi-2023.jpg'],            # 657쪽 2023 객18 조영 전 sagittal T1(화살표)
  'y-img2-ndi-2022':['img/img2-ndi-2022.jpg'],            # 660–661쪽 2022 객37 ①–⑤(세로로 이어 붙임)
  'y-img2-dyn-2020':['img/img2-dyn-2020.jpg'],            # 665쪽 2020 객47 coronal MRI
