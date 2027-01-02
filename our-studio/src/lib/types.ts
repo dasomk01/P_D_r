@@ -368,3 +368,69 @@ export interface Activity {
   title: string;
   created_at: string;
 }
+
+// ── 우리 계획 ───────────────────────────────────────────
+export type PlanScope = "personal" | "shared" | "account";
+
+export interface Goal {
+  id: string;
+  year: number;
+  scope: PlanScope;
+  owner: string | null;
+  project_id: ProjectId | null;
+  title: string;
+  description: string;
+  category: string;
+  target_value: number | null;
+  current_value: number | null;
+  unit: string;
+  status: "active" | "done" | "dropped";
+  sort_order: number;
+  created_by: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface PlanItem {
+  id: string;
+  month: string;
+  scope: PlanScope;
+  owner: string | null;
+  project_id: ProjectId | null;
+  goal_id: string | null;
+  title: string;
+  done: boolean;
+  done_at: string | null;
+  done_by: string | null;
+  sort_order: number;
+  created_by: string | null;
+  created_at: string;
+}
+
+export interface MonthReview {
+  id: string;
+  month: string;
+  author: string;
+  good: string;
+  regret: string;
+  next: string;
+  memory: string;
+  to_partner: string;
+  mood: number | null;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface MonthPhoto {
+  id: string;
+  month: string;
+  storage_path: string;
+  thumb_path: string | null;
+  mime_type: string;
+  width: number | null;
+  height: number | null;
+  caption: string;
+  is_cover: boolean;
+  uploaded_by: string | null;
+  created_at: string;
+}

@@ -3,6 +3,10 @@
 import { supabase } from "./supabase/client";
 import { must } from "./live";
 import type {
+  Goal,
+  MonthPhoto,
+  MonthReview,
+  PlanItem,
   Activity,
   Approval,
   Asset,
@@ -86,4 +90,22 @@ export async function getActivity(limit = 20): Promise<Activity[]> {
 
 export async function getCharacters(): Promise<Character[]> {
   return must(await sb().from("characters").select("*").order("sort_order")) as Character[];
+}
+
+// ── 우리 계획 ───────────────────────────────────────────
+
+export async function getGoals(year: number): Promise<Goal[]> {
+  return must(await sb().from("goals").select("*").eq("year", year).order("sort_order")) as Goal[];
+}
+
+export async function getPlanItems(months: string[]): Promise<PlanItem[]> {
+  return must(await sb().from("plan_items").select("*").in("month", months).order("sort_order")) as PlanItem[];
+}
+
+export async function getReviews(month: string): Promise<MonthReview[]> {
+  return must(await sb().from("month_reviews").select("*").eq("month", month)) as MonthReview[];
+}
+
+export async function getMonthPhotos(month: string): Promise<MonthPhoto[]> {
+  return must(await sb().from("month_photos").select("*").eq("month", month).order("created_at")) as MonthPhoto[];
 }

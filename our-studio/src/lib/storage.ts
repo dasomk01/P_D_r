@@ -171,3 +171,38 @@ export function saveBlob(blob: Blob, filename: string) {
   a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
+
+/** 이달의 사진 올리기 (썸네일 포함) */
+export async function uploadMonthPhoto(file: File, month: string, caption = ""): Promise<import("./types").MonthPhoto> {
+  const sb = supabase();
+  const path = `plans/${month}/${safeName(file.name)}`;
+  const up = await sb.storage.from(STORAGE_BUCKET).upload(path, file, { contentType: file.type || "image/jpeg" });
+  if (up.error) throw new Error(`업로드 실패 (${file.name}): ${up.error.message}`);
+  let thumb_path: string | null = null;
+  let width: number | null = null;
+  let height: number | null = null;
+  const thumb = await makeThumb(file);
+  if (thumb) {
+    width = thumb.width;
+    height = thumb.height;
+    const tp = path.replace(/\.[^.]+$/, "") + ".thumb.jpg";
+    if (!(await sb.storage.from(STORAGE_BUCKET).upload(tp, thumb.blob, { contentType: "image/jpeg" })).error) thumb_path = tp;
+  }
+  const { data, error } = await sb
+    .from("month_photos")
+    .insert({ month, storage_path: path, thumb_path, mime_type: file.type || "image/jpeg", width, height, caption })
+    .select()
+    .single();
+  if (error) {
+    await sb.storage.from(STORAGE_BUCKET).remove([path, ...(thumb_path ? [thumb_path] : [])]);
+    throw new Error(error.message);
+  }
+  return data as import("./types").MonthPhoto;
+}
+
+export async function deleteMonthPhoto(p: { id: string; storage_path: string; thumb_path: string | null }) {
+  const sb = supabase();
+  const { error } = await sb.from("month_photos").delete().eq("id", p.id);
+  if (error) throw new Error(error.message);
+  await sb.storage.from(STORAGE_BUCKET).remove([p.storage_path, ...(p.thumb_path ? [p.thumb_path] : [])]);
+}
