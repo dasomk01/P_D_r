@@ -70,7 +70,8 @@ async function shot(page, name, full = true) {
 
     // ── 2. 대시보드 ───────────────────────────────────────
     if (run("dashboard")) {
-      await A.page.waitForSelector("text=Good to see you");
+      await A.page.goto(BASE + "/content");
+      await A.page.waitForSelector("text=인스타 작업실");
       await A.page.waitForSelector("text=Next up · 다음 제작 추천");
       ok(await A.page.isVisible("text=부산 해운대 당일치기"), "대시보드: '다음 제작' 아이디어가 추천 1순위로 표시");
       await shot(A.page, "01-dashboard");
@@ -365,7 +366,7 @@ async function shot(page, name, full = true) {
     // ── 8. 모바일 화면 ───────────────────────────────────
     if (run("mobile")) {
       const M = await login(browser, "bunny@ourstudio.test", { width: 390, height: 844 });
-      await M.page.waitForSelector("text=Good to see you");
+      await M.page.waitForSelector("text=이번 달");
       await shot(M.page, "m1-dashboard");
       await M.page.goto(BASE + "/ideas");
       await M.page.waitForSelector('[data-testid="idea-card"]');
